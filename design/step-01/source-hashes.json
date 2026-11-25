@@ -4,8 +4,8 @@
   "hash": "sha256",
   "files": {
     ".gitignore": "4db5867fe137d66effbc4556e6528229d127ffe949708cfd7bbb72202ab8366f",
-    "AGENTS.md": "973dde4a4feb09db00d25c0498b066e9efc4a0bb0118c08525f610fcefb89df4",
-    "README.md": "a79e17e3a431d2b5768b6be39bae5678561604e9b6dd4c3e60a44eada2b73781",
+    "AGENTS.md": "81b9a60eea258a12cb8e06add59ec27a02b0b45240da162d052592de9f2a9f10",
+    "README.md": "861a60f383f9b01550bb70ed83b1cb0b5fd2032a621fa30fe76dc3719e41e725",
     "design/step-01/D01-today.png": "1b630fab6def569453427b0ba4e590801ce3b9043a92a779ef53595ab0f7cfb6",
     "design/step-01/D03-study.png": "9ad35665a2197f445057d22bc9ebdc7adccc6ace9ce49a63278c3bdb1d7d4fbb",
     "design/step-01/D04-practice.png": "1906308b88e82552bff1d928745a1cec4a3d218b811425182237937ad04de84e",
@@ -41,7 +41,7 @@
     "design/step-01/screens/T02-group-layouts.svg": "f1dc5229a5b4ff886d945996756ec9bc6c502b5806162867bfd8647a99cc5bb6",
     "design/step-01/validation.md": "02c1d54f55cd2b80637be15f0df1314cf6615288d0504c81ce37c699b7d5520e",
     "docs/architecture.md": "ad6496f214f56124490466d904ae432836aaeb0aaece676a1a06d00f67e4eea0",
-    "docs/checkpoint.md": "de5f2a2436d50f4439f81cc2d160bb7673f19c1ac438ba4aad7e77c669c06d95",
+    "docs/checkpoint.md": "14b7536c6ec28c0d7c891f67bc80d4d79e38d409fc469ee3ddc6663fd1f3f215",
     "docs/design-decisions.md": "466f61352cee4e1b366f8f82324e0b121c375d012e273f2a9352cd81f3f6eedf",
     "docs/design.md": "40db8e6e7873043ab55a4718b0bbdd5e0c99363ba7921daf45dded42be731791",
     "docs/execution-plan.md": "414a3d38309f9cb01d5202fb9156900560c83f57d8311348297508cb97373ebe",
@@ -52,5 +52,5 @@
     "docs/stage-01-audit.md": "924b44a7d7ded1f6a0291b0e11d8b22fb5a76f66baa774c8ef02a3c6bafc088c",
     "scripts/audit_project.py": "56ed971bfb4984dc447ffa41d020430e69838e992d9719e1fbb6ca9cd3a62731"
   },
-  "maintenance_note": "Stage 03: original design SVG/PNG unchanged; current engineering documentation and audit tooling hashes refreshed."
+  "maintenance_note": "HTTP domain maintenance: design SVG/PNG unchanged; engineering documentation hashes refreshed."
 }

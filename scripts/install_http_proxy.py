@@ -14,15 +14,16 @@ def run(*args, **kwargs):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--host', required=True, help='Verified server hostname or public IPv4 address')
+    parser.add_argument('--alias', action='append', default=[], help='Additional verified hostname/IP to retain; repeatable')
     args = parser.parse_args()
-    if not re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9.-]{0,252}', args.host):
+    if not all(re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9.-]{0,252}', name) for name in [args.host, *args.alias]):
         raise SystemExit('Invalid server hostname')
     modules = run('sudo', '-n', 'apache2ctl', '-M', capture_output=True, text=True).stdout
     if not all(name in modules for name in ('proxy_module', 'proxy_http_module', 'headers_module')):
         raise SystemExit('Apache proxy/proxy_http/headers modules are required; no other sites changed.')
     rendered = ROOT / '.runtime/wordtree-http.conf'
     rendered.parent.mkdir(exist_ok=True)
-    rendered.write_text((ROOT / 'infra/apache/wordtree.conf').read_text().replace('@HOST@', args.host))
+    rendered.write_text((ROOT / 'infra/apache/wordtree.conf').read_text().replace('@HOST@', args.host).replace('@ALIASES@', ' '.join(dict.fromkeys(args.alias))))
     available = Path('/etc/apache2/sites-available/wordtree.conf')
     previous = run('sudo', '-n', 'cat', str(available), capture_output=True).stdout if available.exists() else None
     enabled = Path('/etc/apache2/sites-enabled/wordtree.conf').is_symlink()

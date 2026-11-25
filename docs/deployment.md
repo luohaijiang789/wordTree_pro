@@ -1,12 +1,12 @@
 # 本服务器部署
 
-用户已追加要求测试走 80 或 443，当前正式测试入口为 **http://47.254.85.14/**（HTTP 80）。Apache 使用独立 wordtree 命名虚拟主机代理到 Next `0.0.0.0:3000`；API `127.0.0.1:8100`，PostgreSQL `127.0.0.1:5432`。原默认站点、127.0.0.1:8080 及现有 443/8000 服务保留。不要将 :3000 当用户测试入口。
+用户已追加要求测试走 80 或 443，当前正式测试入口为 **http://lhj.bbroot.com/**（HTTP 80）。Apache 使用独立 wordtree 命名虚拟主机代理到 Next `0.0.0.0:3000`；API `127.0.0.1:8100`，PostgreSQL `127.0.0.1:5432`。原默认站点、127.0.0.1:8080 及现有 443/8000 服务保留。不要将 :3000 当用户测试入口。
 
 ## 当前状态与边界
 
 Web 与 API 使用生产模式，由 systemd 管理并启用开机启动。PostgreSQL 16 为系统服务。第 3 步已上线数据库词库元数据与原始词表搜索/分页；本地有 3 组可审核内容草稿，没有已发布课程、登录、个人记录或复习算法。
 
-服务器内网地址 172.17.20.233；公网地址 47.254.85.14。原 3000 公网回连未通，用户要求改 80 后，通过公网 IP 的 HTTP 页面、同源健康 API 与浏览器流程验收；不再把历史 :3000 超时当成当前 :80 状态。UFW inactive，未更改防火墙。命名 vhost 匹配 47.254.85.14、localhost、127.0.0.1 和 0.0.0.0；其他 Host 仍由原默认站点处理，所以直接访问内网 IP 可能仍看到 Apache 原站。
+服务器内网地址 172.17.20.233；公网地址 47.254.85.14。原 3000 公网回连未通，用户要求改 80 后，通过公网 IP 的 HTTP 页面、同源健康 API 与浏览器流程验收；不再把历史 :3000 超时当成当前 :80 状态。UFW inactive，未更改防火墙。命名 vhost 匹配 lhj.bbroot.com、47.254.85.14、localhost、127.0.0.1 和 0.0.0.0；其他 Host 仍由原默认站点处理，所以直接访问内网 IP 可能仍看到 Apache 原站。
 
 ## 新机器初始化
 
@@ -27,7 +27,7 @@ npm run db:upgrade
 NODE_OPTIONS=--max-old-space-size=1024 npm run build
 .venv/bin/python scripts/deploy.py
 # 已有 Apache 及 proxy/proxy_http/headers 模块时安装本项目 vhost
-.venv/bin/python scripts/install_http_proxy.py --host 47.254.85.14
+.venv/bin/python scripts/install_http_proxy.py --host lhj.bbroot.com --alias 47.254.85.14
 ```
 
 全新机器还需 Apache 2.4，并启用 proxy、proxy_http、headers；安装脚本只检查模块，不替换其他站点或自动接管 443。当前服务器已具备这些模块，不重复安装。vhost 模板在 infra/apache/wordtree.conf；安装时先 configtest，再 reload，不重启/停止整个 Apache。移除本项目入口可执行 sudo a2dissite wordtree，再 configtest 和 reload，其他站点保持。
@@ -55,7 +55,7 @@ curl -fsS http://127.0.0.1/api/v1/health/ready
 
 `npm run test:api` 检查 readiness、错误边界与三方向 API。`.venv/bin/python scripts/verify_database.py` 使用随机命名临时数据库验证真实迁移升/降/升及探针，最后删除临时库，绝不降级应用数据库。此命令需要本机 sudo postgres 权限。
 
-`npm run test:e2e` 默认经本机 HTTP 80 检查运行中的生产服务；公网验收使用 `E2E_BASE_URL=http://47.254.85.14 E2E_PROOF_DIRECTORY=output/phase-03 npm run test:e2e`。截图只在指定目录时保存，不覆盖历史阶段证据。默认复用本服务器 Chromium 缓存；其他机器可设置 `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH`，或通过 Playwright 安装对应 Chromium。`E2E_BASE_URL` 可指定验收地址。
+`npm run test:e2e` 默认经本机 HTTP 80 检查运行中的生产服务；公网验收使用 `E2E_BASE_URL=http://lhj.bbroot.com E2E_PROOF_DIRECTORY=output/phase-03 npm run test:e2e`。截图只在指定目录时保存，不覆盖历史阶段证据。默认复用本服务器 Chromium 缓存；其他机器可设置 `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH`，或通过 Playwright 安装对应 Chromium。`E2E_BASE_URL` 可指定验收地址。
 
 维护窗口可执行 `RECOVERY_PROOF_DIRECTORY=output/phase-03 node scripts/verify_recovery.mjs`：短暂停止本项目 API，确认错误页，恢复 API 后点击重新加载并核实页面恢复。此命令会中断词库服务，不包含在默认浏览器测试中；当前用户已经授权本服务器开发部署，首次阶段验收实际执行过。脚本 finally 恢复 API，不操作其他服务。
 
@@ -68,3 +68,5 @@ curl -fsS http://127.0.0.1/api/v1/health/ready
 迁移或导入前运行 `.venv/bin/python scripts/backup_database.py`，生成忽略 Git 的 .runtime/backups/*.dump，目录 700、文件 600，数据库密码仅以子进程环境传入。当前备份已生成；恢复前应另建临时库验证并检查版本兼容，勿直接覆盖应用库。
 
 本机仅约 1.6GB RAM。Chrome 与生产服务同机执行时曾出现内存/磁盘压力和 5 秒请求超时；现对本项目 API/Web 设置 MemoryLow 128M/192M 软保护、MemorySwapMax=0（不是增加机器内存或硬性占满 RAM），并在 API 启动时预热 3 个有界数据库连接；Chromium 限制渲染进程并关闭 GPU；不改其他服务和全局内核参数。先完成迁移、导入与重启，再顺序运行浏览器验收。保留原 SQL 3 秒与服务端 HTTP 5 秒超时；不将此环境当完整容量/冷启动性能基准。
+
+域名修复：lhj.bbroot.com 的 DNS 本已指向 47.254.85.14，原配置缺少该 Host，因而落到 Apache 默认欢迎页。现以域名为 ServerName、IP 为额外 ServerAlias，后续安装命令必须保留 --alias 47.254.85.14。HTTP 域名与 IP 均验证；HTTPS 握手目前失败，未修改既有 443 服务。详见 [域名验收](domain-http-fix.md)。

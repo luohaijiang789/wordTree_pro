@@ -1,6 +1,6 @@
 # WordTree Pro
 
-专注雅思、托福、计算机专业英语。**第 3 步数据与内容模型已落地，并部署在本服务器**：Next.js + TypeScript + shadcn/ui，FastAPI + PostgreSQL，Alembic 迁移，systemd 常驻运行。测试入口为 **http://47.254.85.14/**（80 端口），Apache 代理到 Next :3000。
+专注雅思、托福、计算机专业英语。**第 3 步数据与内容模型已落地，并部署在本服务器**：Next.js + TypeScript + shadcn/ui，FastAPI + PostgreSQL，Alembic 迁移，systemd 常驻运行。测试入口为 **http://lhj.bbroot.com/**（80 端口），Apache 代理到 Next :3000。
 
 当前可以浏览五个入口，并搜索/翻页查询 PostgreSQL 中的原始词表。三组、13 个义项的图示/例句/题目样板已经形成编辑草稿；仍无已发布课程、账号、个人记录或 FSRS。原始词表不等于学习课程。
 
@@ -28,10 +28,10 @@ npm run dev
 ```sh
 NODE_OPTIONS=--max-old-space-size=1024 npm run build
 .venv/bin/python scripts/deploy.py
-.venv/bin/python scripts/install_http_proxy.py --host 47.254.85.14
+.venv/bin/python scripts/install_http_proxy.py --host lhj.bbroot.com --alias 47.254.85.14
 ```
 
-浏览器直接使用 http://47.254.85.14/（80），不加 :3000。Next 后端仍在 3000；API/数据库仅监听本机。其他 Apache 站点及 443 服务保留。不要把整个仓库公开托管。
+浏览器直接使用 http://lhj.bbroot.com/（80），不加 :3000。Next 后端仍在 3000；API/数据库仅监听本机。其他 Apache 站点及 443 服务保留。不要把整个仓库公开托管。
 
 ## 项目结构
 

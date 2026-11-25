@@ -6,6 +6,10 @@
 
 **第 3 步：数据与内容模型已落地并部署。下一任务仅为第 4 步：账号与记录。** 每阶段继续完成审计、必要验证、交接和本地 Git 提交；用 git log -1 查看实际提交，不把自身哈希写入同一提交。用户要求分次执行，不自动跨阶段。
 
+## 域名维护补记
+
+第 3 步后的部署修复，不启动第 4 步。用户给出的 http://lhj.bbroot.com/ 解析正确，但原命名 vhost 只包含 IP，导致落到 Apache 默认页；现已绑定域名并保留 IP 别名。后续主入口和 E2E_BASE_URL 优先使用 http://lhj.bbroot.com；安装命令为 `.venv/bin/python scripts/install_http_proxy.py --host lhj.bbroot.com --alias 47.254.85.14`，不可重装时遗漏域名。HTTPS 目前未配置，既有 443 服务保留。见 [修复验收](domain-http-fix.md)。
+
 ## 用户最新部署要求
 
 用户指定测试走 80 或 443，已使用 **http://47.254.85.14/**（HTTP 80），不要再让用户访问 :3000。Apache 新增独立 wordtree 命名 vhost，代理到 Next :3000，保留原默认站点、127.0.0.1:8080 与既有 443 服务。安装脚本 scripts/install_http_proxy.py --host 47.254.85.14；只 configtest + reload，不替换全局站点。

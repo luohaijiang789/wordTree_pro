@@ -1,15 +1,20 @@
 # WordTree Pro
 
-专注雅思、托福、计算机专业英语。**第 3 步数据与内容模型已落地，并部署在本服务器**：Next.js + TypeScript + shadcn/ui，FastAPI + PostgreSQL，Alembic 迁移，systemd 常驻运行。测试入口为 **http://lhj.bbroot.com/**（80 端口），Apache 代理到 Next :3000。
+当前首版重点是无需账号的可视化学习：[看图学英语](http://lhj.bbroot.com/pictures)、[词根词缀](http://lhj.bbroot.com/roots)、[概念与流程](http://lhj.bbroot.com/concepts)。11 个主题、89 条跨主题学习词条（88 个不同拼写），包含人体/房间/商场、act/re-/-able/bio-、水循环/HTTP 等。支持点击图中词条、详情、构词色块、音节/音标、设备朗读、词源与遮挡回想。账号最后且可不实现，下一阶段继续扩充内容。
 
-当前可以浏览五个入口，并搜索/翻页查询 PostgreSQL 中的原始词表。三组、13 个义项的图示/例句/题目样板已经形成编辑草稿；仍无已发布课程、账号、个人记录或 FSRS。原始词表不等于学习课程。
+这是项目来源核对版，尚非独立专家审定；音标口音与格式未统一，朗读依赖设备，不保存学习成绩。原始导入词库与正式教学内容分开。当前方案见 [学习内容](docs/learning-content.md)，最新验收见 [交接](docs/checkpoint.md)。早期设计与阶段记录保留作为历史，不代表当前导航或完成范围。
+
+
+专注雅思、托福、计算机专业英语。**第 4 步内容学习系统已落地，并部署在本服务器**：Next.js + TypeScript + shadcn/ui，FastAPI + PostgreSQL，Alembic 迁移，systemd 常驻运行。测试入口为 **http://lhj.bbroot.com/**（80 端口），Apache 代理到 Next :3000。
+
+当前三个学习模块由 PostgreSQL 中发布的版本内容提供，原始词表可另行检索。历史三组、13 个义项的草稿版本保留。尚无账号、个人记录或 FSRS。
 
 ## 开始与维护
 
 - [交接记录](docs/checkpoint.md)：当前可用内容、下一步唯一任务。
 - [分次计划](docs/execution-plan.md)：每次只做一个阶段，审计、验收并创建本地 Git 提交。
 - [服务器部署](docs/deployment.md)：初始化、构建、启停、日志、配置与恢复。
-- [本阶段验收](docs/stage-03-audit.md)：版本、检查结果与限制。
+- [本阶段验收](docs/content-first-01-audit.md)：版本、检查结果与限制。
 
 ```sh
 npm ci
@@ -26,6 +31,8 @@ npm run dev
 生产部署：
 
 ```sh
+.venv/bin/python scripts/backup_database.py
+.venv/bin/python scripts/publish_learning.py
 NODE_OPTIONS=--max-old-space-size=1024 npm run build
 .venv/bin/python scripts/deploy.py
 .venv/bin/python scripts/install_http_proxy.py --host lhj.bbroot.com --alias 47.254.85.14
@@ -76,6 +83,6 @@ python3 scripts/audit_project.py
 | 托福 | 6,974 | ECDICT toefl 标签，待义项与教学校对 |
 | 计算机英语 | 56 | translate-skill 51 条种子 + 项目 5 条网络术语补充，待审核 |
 
-见 [数据说明](data/README.md)、[来源锁](data/sources.lock.json) 与 [许可](data/licenses/)。雅思与托福重叠 2,911 个标准化词形，并非官方完整考试词表。已有快照保留在本地，不重复下载；`python3 scripts/import_vocabulary.py --offline` 可以重建忽略 Git 的 JSON 与 SQLite。正式 PostgreSQL 导入报告见 [质量报告](output/phase-03/data-quality.json)；原型目录仍保留原始 51 条 CS 种子基线。模型与事务规则见 [内容模型](docs/content-model.md)，原创课程样板可打开 [本地审阅板](output/phase-03/editorial-preview.html)。下一阶段仅做账号与记录。
+见 [数据说明](data/README.md)、[来源锁](data/sources.lock.json) 与 [许可](data/licenses/)。雅思与托福重叠 2,911 个标准化词形，并非官方完整考试词表。已有快照保留在本地，不重复下载；`python3 scripts/import_vocabulary.py --offline` 可以重建忽略 Git 的 JSON 与 SQLite。正式 PostgreSQL 导入报告见 [质量报告](output/phase-03/data-quality.json)；原型目录仍保留原始 51 条 CS 种子基线。模型与事务规则见 [内容模型](docs/content-model.md)，原创课程样板可打开 [本地审阅板](output/phase-03/editorial-preview.html)。下一阶段仅做内容深化与扩充。
 
 参考站：[wordtree.cn](https://wordtree.cn/)。已考察公开功能，登录后今日任务仍未核实。界面与教学样例为本项目重新设计，未导入原站付费词库或素材。shadcn 组件代码遵循随附 [MIT 许可](data/licenses/shadcn-ui.MIT.txt)。

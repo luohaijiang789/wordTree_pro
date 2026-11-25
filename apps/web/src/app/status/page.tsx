@@ -22,7 +22,7 @@ export default async function Status() {
         <CardHeader>
           <CardTitle className="text-xl">WordTree 基础服务</CardTitle>
           <CardDescription className="text-base">
-            课程筹备中，学习与个人记录功能将分阶段开放。
+            图解与词族内容已开放，学习无需账号；内容将持续核对和扩充。
           </CardDescription>
         </CardHeader>
         <CardContent>

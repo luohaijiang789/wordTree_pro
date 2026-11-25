@@ -106,6 +106,40 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/learning/lessons": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Lessons */
+        get: operations["list_learning_lessons"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/learning/lessons/{collection_id}/{slug}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Lesson */
+        get: operations["get_learning_lesson"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
 }
 export type webhooks = Record<string, never>;
 export interface components {
@@ -141,6 +175,55 @@ export interface components {
         CollectionList: {
             /** Items */
             items: components["schemas"]["Collection"][];
+        };
+        /** DiagramDraft */
+        DiagramDraft: {
+            /**
+             * Kind
+             * @enum {string}
+             */
+            kind: "table" | "flow" | "anatomy" | "branches" | "scene";
+            /** Title */
+            title: string;
+            /** Note */
+            note: string;
+            /** Nodes */
+            nodes: components["schemas"]["DiagramNode"][];
+            /** Edges */
+            edges: components["schemas"]["DiagramEdge"][];
+            /** Layout */
+            layout?: ("act" | "re" | "able" | "bio" | "water-cycle" | "http" | "digital-neighborhood" | "resources" | "room" | "mall") | null;
+            /** Focus */
+            focus?: string | null;
+            /** Teaching */
+            teaching?: {
+                [key: string]: components["schemas"]["TeachingNote"];
+            } | null;
+            origin?: components["schemas"]["OriginNote"] | null;
+        };
+        /** DiagramEdge */
+        DiagramEdge: {
+            /** Source */
+            source: string;
+            /** Target */
+            target: string;
+            /** Label */
+            label: string;
+        };
+        /** DiagramNode */
+        DiagramNode: {
+            /** Word */
+            word: string;
+            /** Label */
+            label: string;
+            /** X */
+            x?: number | null;
+            /** Y */
+            y?: number | null;
+            /** Label Y */
+            label_y?: number | null;
+            /** Side */
+            side?: ("left" | "right") | null;
         };
         /** EntryPage */
         EntryPage: {
@@ -194,6 +277,108 @@ export interface components {
             /** Source Checksum */
             source_checksum: string;
         };
+        /** LearningWord */
+        LearningWord: {
+            /** Id */
+            id: string;
+            /** Word */
+            word: string;
+            /** Pos */
+            pos: string;
+            /** Domain */
+            domain: string;
+            /** Definition Zh */
+            definition_zh: string;
+            /** Definition En */
+            definition_en: string;
+            /** Evidence */
+            evidence: string[];
+            /** Example En */
+            example_en: string;
+            /** Example Zh */
+            example_zh: string;
+            /** Prompt */
+            prompt: string;
+            /** Answer */
+            answer: string[];
+            /** Rubric */
+            rubric: string;
+        };
+        /** LessonDetail */
+        LessonDetail: {
+            /** Id */
+            id: string;
+            /**
+             * Collection Id
+             * @enum {string}
+             */
+            collection_id: "ielts" | "toefl" | "cs";
+            /** Slug */
+            slug: string;
+            /** Title */
+            title: string;
+            /** Kind */
+            kind: string;
+            /** Version */
+            version: number;
+            /** Learning Goal */
+            learning_goal: string;
+            /** Release Id */
+            release_id: string;
+            /**
+             * Category
+             * @enum {string}
+             */
+            category: "pictures" | "roots" | "concepts";
+            diagram: components["schemas"]["DiagramDraft"];
+            /** Words */
+            words: components["schemas"]["LearningWord"][];
+            /**
+             * Review Method
+             * @constant
+             */
+            review_method: "project-source-check";
+        };
+        /** LessonList */
+        LessonList: {
+            /** Items */
+            items: components["schemas"]["LessonSummary"][];
+        };
+        /** LessonSummary */
+        LessonSummary: {
+            /** Id */
+            id: string;
+            /**
+             * Collection Id
+             * @enum {string}
+             */
+            collection_id: "ielts" | "toefl" | "cs";
+            /** Slug */
+            slug: string;
+            /** Title */
+            title: string;
+            /** Kind */
+            kind: string;
+            /** Version */
+            version: number;
+            /** Learning Goal */
+            learning_goal: string;
+            /**
+             * Category
+             * @enum {string}
+             */
+            category: "pictures" | "roots" | "concepts";
+            /** Word Count */
+            word_count: number;
+            /** Preview Words */
+            preview_words: string[];
+            /** Focus */
+            focus: string;
+            /** Layout */
+            layout: string | null;
+            /** Diagram Kind */
+            diagram_kind: string;
+        };
         /** LiveStatus */
         LiveStatus: {
             /**
@@ -212,6 +397,22 @@ export interface components {
              * @default 0.2.0
              */
             version: string;
+        };
+        /** OriginNote */
+        OriginNote: {
+            /** Summary */
+            summary: string;
+            /** Stages */
+            stages: components["schemas"]["OriginStage"][];
+            /** Evidence */
+            evidence: string[];
+        };
+        /** OriginStage */
+        OriginStage: {
+            /** Label */
+            label: string;
+            /** Meaning */
+            meaning: string;
         };
         /** PublishedGroup */
         PublishedGroup: {
@@ -240,6 +441,23 @@ export interface components {
              */
             migrations: "current" | "pending" | "unavailable";
         };
+        /** TeachingNote */
+        TeachingNote: {
+            /** Memory */
+            memory: string;
+            /** Parts */
+            parts?: components["schemas"]["WordPart"][] | null;
+            /** Caution */
+            caution?: string | null;
+            /** Phonetic */
+            phonetic?: string | null;
+            /** Syllables */
+            syllables?: string[] | null;
+            /** Origin Note */
+            origin_note?: string | null;
+            /** Origin Evidence */
+            origin_evidence?: string[] | null;
+        };
         /** ValidationError */
         ValidationError: {
             /** Location */
@@ -252,6 +470,18 @@ export interface components {
             input?: unknown;
             /** Context */
             ctx?: Record<string, never>;
+        };
+        /** WordPart */
+        WordPart: {
+            /** Text */
+            text: string;
+            /**
+             * Kind
+             * @enum {string}
+             */
+            kind: "prefix" | "root" | "suffix" | "base";
+            /** Meaning */
+            meaning: string;
         };
     };
     responses: never;
@@ -415,6 +645,58 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["GroupList"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    list_learning_lessons: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["LessonList"];
+                };
+            };
+        };
+    };
+    get_learning_lesson: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                collection_id: "ielts" | "toefl" | "cs";
+                slug: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["LessonDetail"];
                 };
             };
             /** @description Validation Error */

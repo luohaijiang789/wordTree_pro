@@ -32,6 +32,37 @@ class SenseDraft(StrictModel):
 class DiagramNode(StrictModel):
     word: str
     label: str
+    x: float | None = Field(default=None, ge=0, le=100)
+    y: float | None = Field(default=None, ge=0, le=100)
+    label_y: float | None = Field(default=None, ge=4, le=96)
+    side: Literal['left', 'right'] | None = None
+
+
+class WordPart(StrictModel):
+    text: str = Field(min_length=1, max_length=40)
+    kind: Literal['prefix', 'root', 'suffix', 'base']
+    meaning: str = Field(min_length=1, max_length=100)
+
+
+class TeachingNote(StrictModel):
+    memory: str = Field(min_length=1, max_length=600)
+    parts: list[WordPart] | None = None
+    caution: str | None = None
+    phonetic: str | None = None
+    syllables: list[str] | None = None
+    origin_note: str | None = None
+    origin_evidence: list[HttpUrl] | None = None
+
+
+class OriginStage(StrictModel):
+    label: str
+    meaning: str
+
+
+class OriginNote(StrictModel):
+    summary: str = Field(min_length=1)
+    stages: list[OriginStage] = Field(min_length=2, max_length=5)
+    evidence: list[HttpUrl] = Field(min_length=1)
 
 
 class DiagramEdge(StrictModel):
@@ -41,11 +72,15 @@ class DiagramEdge(StrictModel):
 
 
 class DiagramDraft(StrictModel):
-    kind: Literal['table', 'flow']
+    kind: Literal['table', 'flow', 'anatomy', 'branches', 'scene']
     title: str
     note: str
     nodes: list[DiagramNode] = Field(min_length=1, max_length=40)
     edges: list[DiagramEdge]
+    layout: Literal['act', 're', 'able', 'bio', 'water-cycle', 'http', 'digital-neighborhood', 'resources', 'room', 'mall'] | None = None
+    focus: str | None = None
+    teaching: dict[str, TeachingNote] | None = None
+    origin: OriginNote | None = None
 
 
 class GroupDraft(StrictModel):
@@ -66,6 +101,24 @@ class GroupDraft(StrictModel):
             raise ValueError('Diagram nodes must uniquely reference exactly the group senses')
         if any(normalize(e.source) not in nodes or normalize(e.target) not in nodes for e in self.diagram.edges):
             raise ValueError('Dangling diagram edge')
+        if self.diagram.kind == 'anatomy' and any(n.x is None or n.y is None or n.label_y is None or n.side is None for n in self.diagram.nodes):
+            raise ValueError('Anatomy labels require bounded positions and a side')
+        if self.diagram.layout in ('room', 'mall', 'digital-neighborhood') and any(n.x is None or n.y is None for n in self.diagram.nodes):
+            raise ValueError('Picture scenes require a bounded position for every label')
+        if self.diagram.teaching:
+            if set(self.diagram.teaching) != words:
+                raise ValueError('Teaching notes must match the selected senses')
+            for word, note in self.diagram.teaching.items():
+                if note.parts and normalize(''.join(part.text for part in note.parts)) != word:
+                    raise ValueError('Teaching decomposition must reconstruct the spelling')
+                if note.syllables and normalize(''.join(note.syllables)) != word:
+                    raise ValueError('Syllable teaching annotation must reconstruct the spelling')
+                if note.origin_note and not note.origin_evidence:
+                    raise ValueError('Origin claims require explicit evidence')
+                if note.origin_evidence and any(url.scheme != 'https' for url in note.origin_evidence):
+                    raise ValueError('Origin evidence must use HTTPS')
+        if self.diagram.origin and any(url.scheme != 'https' for url in self.diagram.origin.evidence):
+            raise ValueError('Origin evidence must use HTTPS')
         for sense in self.senses:
             if any(url.scheme != 'https' for url in sense.evidence):
                 raise ValueError('Evidence must use HTTPS')
@@ -139,7 +192,7 @@ def apply_editorial(connection, bundle):
             exercise_ids.append(eid)
             revision_ids.append(rid)
             pinned.append((rid, position))
-        doc = group.diagram.model_dump()
+        doc = group.diagram.model_dump(mode='json', exclude_none=True)
         # Replace word-only references with pinned sense-revision IDs.
         ids = {normalize(s.word): rid for s, (rid, _) in zip(group.senses, pinned)}
         for node in doc['nodes']:

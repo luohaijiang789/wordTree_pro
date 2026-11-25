@@ -130,7 +130,7 @@ export async function ImportedEntries({
                 </EmptyDescription>
               </EmptyHeader>
               <Button asChild variant="outline">
-                <Link href={path}>全部词表</Link>
+                <Link href={`${path}?q=`}>全部词表</Link>
               </Button>
             </Empty>
           )}

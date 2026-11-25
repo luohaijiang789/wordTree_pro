@@ -11,6 +11,7 @@ from app.config import Settings, get_settings
 from app.database import DatabaseProbe, PostgresDatabase
 from app.health.router import router as health_router
 from app.catalog.router import router as catalog_router
+from app.content.router import router as learning_router
 
 logger = logging.getLogger('wordtree')
 
@@ -59,6 +60,7 @@ def create_app(settings: Settings | None = None, database: DatabaseProbe | None 
 
     app.include_router(health_router, prefix='/api/v1')
     app.include_router(catalog_router, prefix='/api/v1')
+    app.include_router(learning_router, prefix='/api/v1')
     return app
 
 

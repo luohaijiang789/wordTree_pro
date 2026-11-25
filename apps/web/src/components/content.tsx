@@ -81,7 +81,7 @@ export function Collections({ items }: { items: Collection[] }) {
           </CardContent>
           <CardFooter className="justify-between gap-3">
             <span className="text-sm text-muted-foreground">
-              {item.imported_lexemes.toLocaleString("zh-CN")} 条原始词形
+              {item.published_groups} 组图解主题
             </span>
             <Button variant="ghost" asChild>
               <Link href={`/library/${item.id}`}>

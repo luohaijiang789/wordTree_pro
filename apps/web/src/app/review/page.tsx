@@ -1,15 +1,5 @@
-import { RotateCcw } from "lucide-react";
-import { EmptySurface, PageHeading } from "@/components/content";
-export const metadata = { title: "复习" };
-export default function Review() {
-  return (
-    <>
-      <PageHeading eyebrow="RECALL · 复习" title="给记忆一次重新想起的机会">
-        主动回想，让词汇从眼熟走向会用。
-      </PageHeading>
-      <EmptySurface icon={RotateCcw} title="复习会从学习之后开始">
-        课程发布并开始学习后，这里将承接后续复习。现在可以先了解三个学习方向。
-      </EmptySurface>
-    </>
-  );
-}
+import Link from "next/link";
+import { PageHeading } from "@/components/content";
+import { Button } from "@/components/ui/button";
+export const metadata = { title: "回想练习" };
+export default function Review() { return <><PageHeading eyebrow="RECALL · 主动回想" title="给记忆一次重新想起的机会">进入一个主题后，切换“遮挡回想”，先想目标词，再看参考解释。当前不生成到期队列，不记录掌握度。</PageHeading><Button asChild><Link href="/roots">选择一个词族开始</Link></Button></>; }

@@ -2,6 +2,8 @@ import "server-only";
 import type { components } from "@/lib/generated/api";
 
 export type Collection = components["schemas"]["Collection"];
+export type Lesson = components["schemas"]["LessonDetail"];
+export type LessonSummary = components["schemas"]["LessonSummary"];
 type CollectionList = components["schemas"]["CollectionList"];
 type ReadyStatus = components["schemas"]["ReadyStatus"];
 const base = process.env.INTERNAL_API_URL || "http://127.0.0.1:8100";
@@ -16,6 +18,20 @@ async function read<T>(path: string): Promise<T> {
 }
 export const getCollections = () =>
   read<CollectionList>("/catalog/collections");
+export const getLessons = () =>
+  read<components["schemas"]["LessonList"]>("/learning/lessons");
+export async function getLesson(
+  collection: string,
+  slug: string,
+): Promise<Lesson | null> {
+  const response = await fetch(
+    `${base}/api/v1/learning/lessons/${encodeURIComponent(collection)}/${encodeURIComponent(slug)}`,
+    { cache: "no-store", signal: AbortSignal.timeout(5000) },
+  );
+  if (response.status === 404) return null;
+  if (!response.ok) throw new Error("学习内容暂时不可用");
+  return response.json();
+}
 export const getImportedEntries = (
   collectionId: Collection["id"],
   q: string,

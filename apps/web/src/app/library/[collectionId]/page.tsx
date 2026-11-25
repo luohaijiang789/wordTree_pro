@@ -1,16 +1,13 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { BookOpen, ArrowLeft } from "lucide-react";
-import {
-  CollectionIcon,
-  PageHeading,
-} from "@/components/content";
+import { ArrowLeft } from "lucide-react";
+import { CollectionIcon, PageHeading } from "@/components/content";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { getCollections } from "@/lib/api";
+import { getCollections, getLessons } from "@/lib/api";
+import { LessonCards } from "@/components/learning/directory";
 import { collectionIds } from "@/lib/collections";
 import { ImportedEntries } from "@/components/imported-entries";
-import { Alert, AlertTitle, AlertDescription } from "@/components/ui/alert";
 export const dynamic = "force-dynamic";
 export default async function CollectionPage({
   params,
@@ -24,6 +21,10 @@ export default async function CollectionPage({
   const { items } = await getCollections();
   const item = items.find((item) => item.id === collectionId);
   if (!item) notFound();
+  const { items: allLessons } = await getLessons();
+  const lessons = allLessons.filter(
+    (lesson) => lesson.collection_id === item.id,
+  );
   const query = await searchParams;
   const q = typeof query.q === "string" ? query.q.trim() : "";
   const rawPage = typeof query.page === "string" ? Number(query.page) : 1;
@@ -53,8 +54,14 @@ export default async function CollectionPage({
           ))}
         </div>
       </div>
-      <Alert><BookOpen aria-hidden="true" /><AlertTitle>课程正在整理中</AlertTitle><AlertDescription>下方可查询已导入词表。正式词组、图示和练习经过内容审核后再开放。</AlertDescription></Alert>
-      <ImportedEntries collectionId={item.id} q={q} page={page} />
+      {lessons.length > 0 && <LessonCards lessons={lessons} />}
+      <details
+        className="raw-catalog-section"
+        open={query.q !== undefined || query.page !== undefined}
+      >
+        <summary>原始词表查询（尚未教学审核）</summary>
+        <ImportedEntries collectionId={item.id} q={q} page={page} />
+      </details>
     </>
   );
 }

@@ -180,7 +180,34 @@ def main():
     for source in report['raw_catalog']['sources']:
         if source['repository'].startswith('local:'):
             require(digest(ROOT / source['repository'][6:]) == source['checksum'], 'Project CS source checksum mismatch')
-    print('PASS: current editorial source/renderer/HTML receipts, CS source checksum and draft/report boundaries')
+    print('PASS: historical phase-03 editorial source/renderer/HTML receipts, CS source checksum and draft/report boundaries')
+    learning_path = ROOT / 'data/editorial/learning-v1.json'
+    learning = json.loads(learning_path.read_text())
+    review = json.loads((ROOT / 'data/editorial/learning-v1.review.json').read_text())
+    published = json.loads((ROOT / 'output/content-first-01/publication.json').read_text())
+    require(digest(learning_path) == review['bundle_sha256'] == published['bundle_sha256'], 'Learning source/review/release hash mismatch')
+    keys = sorted(f"{g['collection_id']}/{g['slug']}/v{g['version']}" for g in learning['groups'])
+    require(keys == sorted(review['group_keys']), 'Source-check group scope mismatch')
+    require(review['method'] == published['review_method'] == 'project-source-check', 'Learning review method must be explicit')
+    require(published['status'] == 'published' and published['groups'] == len(keys) == 11, 'Unexpected starter release group count')
+    require(sum(len(g['senses']) for g in learning['groups']) == published['entries'] == 89, 'Learning entry count mismatch')
+    references = set()
+    for group in learning['groups']:
+        references.update(url for word in group['senses'] for url in word['evidence'])
+        references.update(group['diagram'].get('origin', {}).get('evidence', []))
+        notes = group['diagram']['teaching']
+        require(set(notes) == {w['word'].lower() for w in group['senses']}, 'Missing teaching notes')
+        for word, note in notes.items():
+            references.update(note.get('origin_evidence', []))
+            require(note['phonetic'] and ''.join(note['syllables']).lower() == word, 'Missing phonetic or invalid syllable spelling')
+            require(not note.get('origin_note') or note.get('origin_evidence'), 'Origin claim lacks evidence')
+    require(references <= set(review['source_urls']), 'Learning review source index is incomplete')
+    license_text = (ROOT / 'data/licenses/mermaid-MIT.txt').read_text()
+    require('Permission is hereby granted' in license_text and 'Knut Sveidqvist' in license_text, 'Missing Mermaid license')
+    proof = json.loads((ROOT / 'output/content-first-01/preview-manifest.json').read_text())
+    for name, expected in proof['files'].items():
+        require(digest(ROOT / name) == expected, f'Learning preview receipt mismatch: {name}')
+    print('PASS: 11 learning themes, 89 entries, explicit review/release scope, Mermaid license and current preview receipts')
     print('Audit complete. Secret-pattern checks are limited; browser results above are recorded evidence, not a new browser run.')
 
 

@@ -253,6 +253,83 @@
           }
         }
       }
+    },
+    "/api/v1/learning/lessons": {
+      "get": {
+        "tags": [
+          "learning-content"
+        ],
+        "summary": "Lessons",
+        "operationId": "list_learning_lessons",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LessonList"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/learning/lessons/{collection_id}/{slug}": {
+      "get": {
+        "tags": [
+          "learning-content"
+        ],
+        "summary": "Lesson",
+        "operationId": "get_learning_lesson",
+        "parameters": [
+          {
+            "name": "collection_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "enum": [
+                "ielts",
+                "toefl",
+                "cs"
+              ],
+              "type": "string",
+              "title": "Collection Id"
+            }
+          },
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Slug"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LessonDetail"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {
@@ -337,6 +414,210 @@
           "items"
         ],
         "title": "CollectionList"
+      },
+      "DiagramDraft": {
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "table",
+              "flow",
+              "anatomy",
+              "branches",
+              "scene"
+            ],
+            "title": "Kind"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "note": {
+            "type": "string",
+            "title": "Note"
+          },
+          "nodes": {
+            "items": {
+              "$ref": "#/components/schemas/DiagramNode"
+            },
+            "type": "array",
+            "maxItems": 40,
+            "minItems": 1,
+            "title": "Nodes"
+          },
+          "edges": {
+            "items": {
+              "$ref": "#/components/schemas/DiagramEdge"
+            },
+            "type": "array",
+            "title": "Edges"
+          },
+          "layout": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "act",
+                  "re",
+                  "able",
+                  "bio",
+                  "water-cycle",
+                  "http",
+                  "digital-neighborhood",
+                  "resources",
+                  "room",
+                  "mall"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Layout"
+          },
+          "focus": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Focus"
+          },
+          "teaching": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "$ref": "#/components/schemas/TeachingNote"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Teaching"
+          },
+          "origin": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/OriginNote"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "kind",
+          "title",
+          "note",
+          "nodes",
+          "edges"
+        ],
+        "title": "DiagramDraft"
+      },
+      "DiagramEdge": {
+        "properties": {
+          "source": {
+            "type": "string",
+            "title": "Source"
+          },
+          "target": {
+            "type": "string",
+            "title": "Target"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "source",
+          "target",
+          "label"
+        ],
+        "title": "DiagramEdge"
+      },
+      "DiagramNode": {
+        "properties": {
+          "word": {
+            "type": "string",
+            "title": "Word"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "x": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 100.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "X"
+          },
+          "y": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 100.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Y"
+          },
+          "label_y": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 96.0,
+                "minimum": 4.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Label Y"
+          },
+          "side": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "left",
+                  "right"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Side"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "word",
+          "label"
+        ],
+        "title": "DiagramNode"
       },
       "EntryPage": {
         "properties": {
@@ -463,6 +744,270 @@
         ],
         "title": "ImportedEntry"
       },
+      "LearningWord": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "word": {
+            "type": "string",
+            "title": "Word"
+          },
+          "pos": {
+            "type": "string",
+            "title": "Pos"
+          },
+          "domain": {
+            "type": "string",
+            "title": "Domain"
+          },
+          "definition_zh": {
+            "type": "string",
+            "title": "Definition Zh"
+          },
+          "definition_en": {
+            "type": "string",
+            "title": "Definition En"
+          },
+          "evidence": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Evidence"
+          },
+          "example_en": {
+            "type": "string",
+            "title": "Example En"
+          },
+          "example_zh": {
+            "type": "string",
+            "title": "Example Zh"
+          },
+          "prompt": {
+            "type": "string",
+            "title": "Prompt"
+          },
+          "answer": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Answer"
+          },
+          "rubric": {
+            "type": "string",
+            "title": "Rubric"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "word",
+          "pos",
+          "domain",
+          "definition_zh",
+          "definition_en",
+          "evidence",
+          "example_en",
+          "example_zh",
+          "prompt",
+          "answer",
+          "rubric"
+        ],
+        "title": "LearningWord"
+      },
+      "LessonDetail": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "collection_id": {
+            "type": "string",
+            "enum": [
+              "ielts",
+              "toefl",
+              "cs"
+            ],
+            "title": "Collection Id"
+          },
+          "slug": {
+            "type": "string",
+            "title": "Slug"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "kind": {
+            "type": "string",
+            "title": "Kind"
+          },
+          "version": {
+            "type": "integer",
+            "title": "Version"
+          },
+          "learning_goal": {
+            "type": "string",
+            "title": "Learning Goal"
+          },
+          "release_id": {
+            "type": "string",
+            "title": "Release Id"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "pictures",
+              "roots",
+              "concepts"
+            ],
+            "title": "Category"
+          },
+          "diagram": {
+            "$ref": "#/components/schemas/DiagramDraft"
+          },
+          "words": {
+            "items": {
+              "$ref": "#/components/schemas/LearningWord"
+            },
+            "type": "array",
+            "title": "Words"
+          },
+          "review_method": {
+            "type": "string",
+            "const": "project-source-check",
+            "title": "Review Method"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "collection_id",
+          "slug",
+          "title",
+          "kind",
+          "version",
+          "learning_goal",
+          "release_id",
+          "category",
+          "diagram",
+          "words",
+          "review_method"
+        ],
+        "title": "LessonDetail"
+      },
+      "LessonList": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/LessonSummary"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "LessonList"
+      },
+      "LessonSummary": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "collection_id": {
+            "type": "string",
+            "enum": [
+              "ielts",
+              "toefl",
+              "cs"
+            ],
+            "title": "Collection Id"
+          },
+          "slug": {
+            "type": "string",
+            "title": "Slug"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "kind": {
+            "type": "string",
+            "title": "Kind"
+          },
+          "version": {
+            "type": "integer",
+            "title": "Version"
+          },
+          "learning_goal": {
+            "type": "string",
+            "title": "Learning Goal"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "pictures",
+              "roots",
+              "concepts"
+            ],
+            "title": "Category"
+          },
+          "word_count": {
+            "type": "integer",
+            "title": "Word Count"
+          },
+          "preview_words": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Preview Words"
+          },
+          "focus": {
+            "type": "string",
+            "title": "Focus"
+          },
+          "layout": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Layout"
+          },
+          "diagram_kind": {
+            "type": "string",
+            "title": "Diagram Kind"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "collection_id",
+          "slug",
+          "title",
+          "kind",
+          "version",
+          "learning_goal",
+          "category",
+          "word_count",
+          "preview_words",
+          "focus",
+          "layout",
+          "diagram_kind"
+        ],
+        "title": "LessonSummary"
+      },
       "LiveStatus": {
         "properties": {
           "status": {
@@ -484,6 +1029,62 @@
         },
         "type": "object",
         "title": "LiveStatus"
+      },
+      "OriginNote": {
+        "properties": {
+          "summary": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Summary"
+          },
+          "stages": {
+            "items": {
+              "$ref": "#/components/schemas/OriginStage"
+            },
+            "type": "array",
+            "maxItems": 5,
+            "minItems": 2,
+            "title": "Stages"
+          },
+          "evidence": {
+            "items": {
+              "type": "string",
+              "maxLength": 2083,
+              "minLength": 1,
+              "format": "uri"
+            },
+            "type": "array",
+            "minItems": 1,
+            "title": "Evidence"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "summary",
+          "stages",
+          "evidence"
+        ],
+        "title": "OriginNote"
+      },
+      "OriginStage": {
+        "properties": {
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "meaning": {
+            "type": "string",
+            "title": "Meaning"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "label",
+          "meaning"
+        ],
+        "title": "OriginStage"
       },
       "PublishedGroup": {
         "properties": {
@@ -544,6 +1145,100 @@
         ],
         "title": "ReadyStatus"
       },
+      "TeachingNote": {
+        "properties": {
+          "memory": {
+            "type": "string",
+            "maxLength": 600,
+            "minLength": 1,
+            "title": "Memory"
+          },
+          "parts": {
+            "anyOf": [
+              {
+                "items": {
+                  "$ref": "#/components/schemas/WordPart"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Parts"
+          },
+          "caution": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Caution"
+          },
+          "phonetic": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Phonetic"
+          },
+          "syllables": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Syllables"
+          },
+          "origin_note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Origin Note"
+          },
+          "origin_evidence": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string",
+                  "maxLength": 2083,
+                  "minLength": 1,
+                  "format": "uri"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Origin Evidence"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "memory"
+        ],
+        "title": "TeachingNote"
+      },
       "ValidationError": {
         "properties": {
           "loc": {
@@ -583,6 +1278,40 @@
           "type"
         ],
         "title": "ValidationError"
+      },
+      "WordPart": {
+        "properties": {
+          "text": {
+            "type": "string",
+            "maxLength": 40,
+            "minLength": 1,
+            "title": "Text"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "prefix",
+              "root",
+              "suffix",
+              "base"
+            ],
+            "title": "Kind"
+          },
+          "meaning": {
+            "type": "string",
+            "maxLength": 100,
+            "minLength": 1,
+            "title": "Meaning"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "text",
+          "kind",
+          "meaning"
+        ],
+        "title": "WordPart"
       }
     }
   }

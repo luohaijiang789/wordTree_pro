@@ -23,11 +23,10 @@ test("production navigation, API readiness and three collection directions", asy
   await expect(page.getByRole("link", { name: "了解方向" })).toHaveCount(3);
   const nav = page.getByRole("navigation", { name: "主导航", exact: true });
   for (const [name, path, title] of [
-    ["词库探索", "/library", "找到与你目标相连的词汇"],
-    ["复习", "/review", "给记忆一次重新想起的机会"],
-    ["生词本", "/notebook", "留下那些值得再看一眼的词"],
-    ["工作台", "/workbench", "把学习的线索，放在一起"],
-    ["今日学习", "/today", "每天一点，让词汇慢慢生根。"],
+    ["看图学英语", "/pictures", "看图学英语"],
+    ["词根词缀", "/roots", "词根词缀学习"],
+    ["概念与流程", "/concepts", "概念与流程"],
+    ["学习首页", "/today", "每天一点，让词汇慢慢生根。"],
   ]) {
     await nav.getByRole("link", { name, exact: true }).click();
     await expect(page).toHaveURL(new RegExp(`${path}$`));
@@ -39,16 +38,16 @@ test("production navigation, API readiness and three collection directions", asy
   }
   if (process.env.E2E_PROOF_DIRECTORY) {
     await mkdir(process.env.E2E_PROOF_DIRECTORY, { recursive: true });
-    await page.screenshot({ path: `${process.env.E2E_PROOF_DIRECTORY}/today-desktop.png`, fullPage: true });
+    await page.screenshot({
+      path: `${process.env.E2E_PROOF_DIRECTORY}/today-desktop.png`,
+      fullPage: true,
+    });
   }
   for (const id of ["ielts", "toefl", "cs"]) {
     await page.goto(`/library/${id}`);
     await expect(
-      page.getByText("课程正在整理中", { exact: true }),
+      page.getByRole("link", { name: "开始理解" }).first(),
     ).toBeVisible();
-    await expect(
-      nav.getByRole("link", { name: "词库探索", exact: true }),
-    ).toHaveAttribute("aria-current", "page");
     await page.getByRole("link", { name: "全部学习方向" }).click();
     await expect(page).toHaveURL(/\/library$/);
   }
@@ -89,14 +88,16 @@ test("phone navigation and responsive pages do not overflow", async ({
   await page.goto("/today");
   if (process.env.E2E_PROOF_DIRECTORY) {
     await mkdir(process.env.E2E_PROOF_DIRECTORY, { recursive: true });
-    await page.screenshot({ path: `${process.env.E2E_PROOF_DIRECTORY}/today-mobile.png`, fullPage: true });
+    await page.screenshot({
+      path: `${process.env.E2E_PROOF_DIRECTORY}/today-mobile.png`,
+      fullPage: true,
+    });
   }
   const nav = page.getByRole("navigation", { name: "手机导航" });
   await expect(nav.getByRole("link")).toHaveCount(4);
-  await nav.getByRole("link", { name: "我的", exact: true }).click();
-  await page.getByRole("link", { name: "看看生词本" }).click();
-  await expect(page).toHaveURL(/\/notebook$/);
+  await nav.getByRole("link", { name: "看图", exact: true }).click();
+  await expect(page).toHaveURL(/\/pictures$/);
   await expect(
-    nav.getByRole("link", { name: "我的", exact: true }),
+    nav.getByRole("link", { name: "看图", exact: true }),
   ).toHaveAttribute("aria-current", "page");
 });

@@ -4,8 +4,8 @@
   "hash": "sha256",
   "files": {
     ".gitignore": "4db5867fe137d66effbc4556e6528229d127ffe949708cfd7bbb72202ab8366f",
-    "AGENTS.md": "81b9a60eea258a12cb8e06add59ec27a02b0b45240da162d052592de9f2a9f10",
-    "README.md": "861a60f383f9b01550bb70ed83b1cb0b5fd2032a621fa30fe76dc3719e41e725",
+    "AGENTS.md": "681354553d8f1197daee6fdcc908a2c1ad50bfab1517f438dcba817a8f36965c",
+    "README.md": "52fac56dd303586a3ba3a86bbb6a4a56092a88651630144c895cf62f5bdbbab0",
     "design/step-01/D01-today.png": "1b630fab6def569453427b0ba4e590801ce3b9043a92a779ef53595ab0f7cfb6",
     "design/step-01/D03-study.png": "9ad35665a2197f445057d22bc9ebdc7adccc6ace9ce49a63278c3bdb1d7d4fbb",
     "design/step-01/D04-practice.png": "1906308b88e82552bff1d928745a1cec4a3d218b811425182237937ad04de84e",
@@ -40,17 +40,17 @@
     "design/step-01/screens/T01-course-templates.svg": "f01f1136dfa9d803bd1cd722c0eda59d08721939f1e2f358ca2c4dfc75ed78c6",
     "design/step-01/screens/T02-group-layouts.svg": "f1dc5229a5b4ff886d945996756ec9bc6c502b5806162867bfd8647a99cc5bb6",
     "design/step-01/validation.md": "02c1d54f55cd2b80637be15f0df1314cf6615288d0504c81ce37c699b7d5520e",
-    "docs/architecture.md": "ad6496f214f56124490466d904ae432836aaeb0aaece676a1a06d00f67e4eea0",
-    "docs/checkpoint.md": "14b7536c6ec28c0d7c891f67bc80d4d79e38d409fc469ee3ddc6663fd1f3f215",
-    "docs/design-decisions.md": "466f61352cee4e1b366f8f82324e0b121c375d012e273f2a9352cd81f3f6eedf",
+    "docs/architecture.md": "47034cf7e2a2478e292998a31f85e394ec646040dbb68c3e6af0cf7320f7fca3",
+    "docs/checkpoint.md": "09a73ff10210325413b74f581275d371edcce897379713430b794f6b0bd38b8e",
+    "docs/design-decisions.md": "2d40ebbe5ebd41908bdaa867a7267b489e25baae4aa01dcd90fa2f72f4a87341",
     "docs/design.md": "40db8e6e7873043ab55a4718b0bbdd5e0c99363ba7921daf45dded42be731791",
-    "docs/execution-plan.md": "414a3d38309f9cb01d5202fb9156900560c83f57d8311348297508cb97373ebe",
-    "docs/feature-matrix.md": "8e055c91aa827c316d07729aa642ea821324d9a7201223db9feba64441473be4",
-    "docs/product-spec.md": "b51149a07bf8525ef1114e7849d8188458483047a2640e97dfbe6904811e91f5",
+    "docs/execution-plan.md": "bb63555093d4600329e07dcb8f6066f0892fbfe255eec1ca69459e5cd1db96b1",
+    "docs/feature-matrix.md": "f094b634f9c2dc9182cbea7c074c1125308ffc44acd7e493bccf2f2f5e058c6f",
+    "docs/product-spec.md": "53d0dcb32cc079d025169562fc5a7b363f208d2eac45edffa345da1ba6e3d08a",
     "docs/research.md": "a127d4a9034300a82558e6a572b9509cbf9c886ed7a0d937e57a99d4eb451309",
     "docs/site-audit.md": "c168d82397bf8e4b8f1ccbf0bf89dd26e88b38479ca4d374ebc4ea847ada597d",
     "docs/stage-01-audit.md": "924b44a7d7ded1f6a0291b0e11d8b22fb5a76f66baa774c8ef02a3c6bafc088c",
-    "scripts/audit_project.py": "56ed971bfb4984dc447ffa41d020430e69838e992d9719e1fbb6ca9cd3a62731"
+    "scripts/audit_project.py": "388c0932a3e75f27df43a21efb4afae341e6aa7a5bcd9cf90fa3cb155326b0e6"
   },
-  "maintenance_note": "HTTP domain maintenance: design SVG/PNG unchanged; engineering documentation hashes refreshed."
+  "maintenance_note": "Content-first phase 04: engineering/plan/audit documentation hashes refreshed; original design SVG/PNG unchanged. Current production previews and source hashes live in output/content-first-01."
 }

@@ -7,7 +7,7 @@ export default async function Library() {
   return (
     <>
       <PageHeading eyebrow="EXPLORE · 词库探索" title="找到与你目标相连的词汇">
-        课程将围绕词族、话题和真实语境组织，审核完成后逐步开放。
+        从词族、话题和专业语境选择内容。原始词表查询与图解学习分开展示。
       </PageHeading>
       <Collections items={items} />
     </>

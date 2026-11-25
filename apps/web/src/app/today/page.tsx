@@ -1,69 +1,81 @@
 import Link from "next/link";
-import { ArrowRight, GitBranch, Images, RotateCcw, Sprout } from "lucide-react";
+import { ArrowRight, Sparkles } from "lucide-react";
 import { PageHeading, Collections } from "@/components/content";
+import { MethodLinks, LessonCards } from "@/components/learning/directory";
+import { SceneArt } from "@/components/learning/artwork";
 import { Button } from "@/components/ui/button";
-import { getCollections } from "@/lib/api";
+import { Badge } from "@/components/ui/badge";
+import { getCollections, getLessons } from "@/lib/api";
 export const dynamic = "force-dynamic";
-export const metadata = { title: "今日学习" };
+export const metadata = { title: "学习首页" };
 export default async function Today() {
-  const { items } = await getCollections();
+  const [{ items }, { items: lessons }] = await Promise.all([
+    getCollections(),
+    getLessons(),
+  ]);
+  const featured = ["act-family", "room-map", "http-messages"].flatMap((slug) =>
+    lessons.filter((l) => l.slug === slug),
+  );
   return (
     <>
       <PageHeading
-        eyebrow="TODAY · 今日学习"
+        eyebrow="LEARN THROUGH CONNECTIONS"
         title="每天一点，让词汇慢慢生根。"
       >
-        从一组有联系的词开始，理解它们，再试着把它们想起来。
+        一幅图看见含义，一个词根展开词族，再用一次回想把线索连起来。无需登录，直接开始。
       </PageHeading>
-      <div className="today-grid">
-        <section className="start-panel">
-          <span className="start-icon">
-            <Sprout aria-hidden="true" />
-          </span>
-          <h2>你的学习，从这里开始</h2>
+      <section className="content-hero">
+        <div>
+          <Badge variant="secondary">
+            <Sparkles data-icon="inline-start" />
+            看图 · 构词 · 语境
+          </Badge>
+          <h2>
+            让单词有位置，
+            <br />
+            让记忆有联系。
+          </h2>
           <p>
-            雅思、托福与计算机英语课程正在筹备。先了解适合你的方向，课程发布后再开始第一组学习。
+            在房间里找物品，沿词缀展开一片词汇，再走进过程与情景。每个词条都可以查看解释、例句和来源。
           </p>
-          <Button asChild>
-            <Link href="/library">
-              探索三个学习方向
-              <ArrowRight data-icon="inline-end" aria-hidden="true" />
-            </Link>
-          </Button>
-        </section>
-        <section className="rhythm-panel" aria-label="学习方法">
-          <h2>让记忆多一些联系</h2>
-          {[
-            {
-              icon: GitBranch,
-              title: "先建立联系",
-              text: "词根、词族和主题，把零散的单词连起来。",
-            },
-            {
-              icon: Images,
-              title: "再理解语境",
-              text: "用例句、图示和对照，理解具体含义。",
-            },
-            {
-              icon: RotateCcw,
-              title: "最后主动回想",
-              text: "先试着想起来，再看答案和解释。",
-            },
-          ].map((item) => (
-            <div className="rhythm-step" key={item.title}>
-              <item.icon aria-hidden="true" />
-              <div>
-                <strong>{item.title}</strong>
-                <p>{item.text}</p>
-              </div>
-            </div>
-          ))}
-        </section>
-      </div>
+          <div className="flex flex-wrap gap-3">
+            <Button asChild>
+              <Link href="/pictures">
+                从一幅图开始
+                <ArrowRight data-icon="inline-end" />
+              </Link>
+            </Button>
+            <Button asChild variant="outline">
+              <Link href="/roots">展开一个词根</Link>
+            </Button>
+          </div>
+          <span>{lessons.length} 个来源核对主题 · 先理解，再回想</span>
+        </div>
+        <div className="hero-scene" aria-hidden="true">
+          <SceneArt kind="room" />
+          <span className="hero-word hero-word-one">
+            window <small>窗户</small>
+          </span>
+          <span className="hero-word hero-word-two">
+            sofa <small>沙发</small>
+          </span>
+          <span className="hero-word hero-word-three">
+            table <small>桌子</small>
+          </span>
+        </div>
+      </section>
+      <MethodLinks />
       <div className="section-heading">
         <div>
-          <h2>选择你的学习方向</h2>
-          <p>三个方向，各有适合的语境和知识图示。</p>
+          <h2>今天，从一个联系开始</h2>
+          <p>图解、词族与流程，各选一个角度理解。</p>
+        </div>
+      </div>
+      <LessonCards lessons={featured} />
+      <div className="section-heading">
+        <div>
+          <h2>按学习方向探索</h2>
+          <p>雅思与日常话题、托福学术概念、计算机专业语境。</p>
         </div>
       </div>
       <Collections items={items} />

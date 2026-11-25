@@ -1,6 +1,8 @@
 # WordTree Pro 实现架构
 
-状态：第 3 步数据与内容模型已落地并导入 PostgreSQL；模型和查询边界见 [content-model.md](content-model.md)，验收见 [stage-03-audit.md](stage-03-audit.md)。本文仍描述完整目标，账号、worker、FSRS 等尚待后续阶段。当前 HTTP 80 入口与运维以 [deployment.md](deployment.md) 为准。
+2026-11-25 内容优先修订：用户要求先做好内容，账号最后且可不实现。当前入口为学习首页、看图学英语、词根词缀、概念与流程，词表查询为辅助。已实现范围与边界见 [学习内容方案](learning-content.md)；本文其余账号/同步/排程描述属于远期方案，历史五导航与设计稿不代表当前界面。
+
+状态：第 4 步内容学习系统实现；学习 API 只读、无需账号。历史第 3 步模型及原始导入保留。当前运维入口为 HTTP 80。
 
 产品行为以 [正式产品规范](product-spec.md)、[功能矩阵](feature-matrix.md) 与 [关键决策](design-decisions.md) 为准；技术依据见 [调研记录](research.md)。后续依照分次执行计划逐步开发。
 
@@ -16,7 +18,7 @@
 | --- | --- | --- |
 | Web | Next.js App Router + React + TypeScript | 公开介绍/词条页、登录后学习界面、编辑界面 |
 | UI | Tailwind CSS + shadcn/ui + 项目设计 tokens | 可复用基础组件、焦点/弹层/表单行为、统一视觉 |
-| 教学画布 | React Flow + SVG/HTML | 可交互的词族/概念地图；简单结构图和流程图 |
+| 教学画布 | Mermaid 12.3.0 + SVG/HTML | 词族与过程关系图、原创场景定位；React Flow 暂不引入 |
 | 数据请求 | TanStack Query | 请求缓存、加载状态、失效刷新；用户数据随账号隔离 |
 | 局部交互 | React state；复杂画布再引入 Zustand | 当前选中节点、展开状态；不复制数据库事实 |
 | API | FastAPI + Pydantic | 登录、词库、课程、会话、复习、内容审核 |

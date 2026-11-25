@@ -70,3 +70,19 @@ curl -fsS http://127.0.0.1/api/v1/health/ready
 本机仅约 1.6GB RAM。Chrome 与生产服务同机执行时曾出现内存/磁盘压力和 5 秒请求超时；现对本项目 API/Web 设置 MemoryLow 128M/192M 软保护、MemorySwapMax=0（不是增加机器内存或硬性占满 RAM），并在 API 启动时预热 3 个有界数据库连接；Chromium 限制渲染进程并关闭 GPU；不改其他服务和全局内核参数。先完成迁移、导入与重启，再顺序运行浏览器验收。保留原 SQL 3 秒与服务端 HTTP 5 秒超时；不将此环境当完整容量/冷启动性能基准。
 
 域名修复：lhj.bbroot.com 的 DNS 本已指向 47.254.85.14，原配置缺少该 Host，因而落到 Apache 默认欢迎页。现以域名为 ServerName、IP 为额外 ServerAlias，后续安装命令必须保留 --alias 47.254.85.14。HTTP 域名与 IP 均验证；HTTPS 握手目前失败，未修改既有 443 服务。详见 [域名验收](domain-http-fix.md)。
+
+## 内容优先首版发布
+
+当前学习页面无需登录；账号与云同步暂不实现。沿用数据库、服务、80 域名入口，不新增外部账户服务。初次安装先完成旧词库导入，再显式发布经来源核对的教学主题：
+
+```sh
+.venv/bin/python scripts/backup_database.py
+.venv/bin/python scripts/publish_learning.py
+NODE_OPTIONS=--max-old-space-size=1024 npm run build
+.venv/bin/python scripts/deploy.py
+E2E_BASE_URL=http://lhj.bbroot.com E2E_PROOF_DIRECTORY=output/content-first-01 npm run test:e2e
+```
+
+发布脚本校验 data/editorial/learning-v1.review.json 与源稿哈希、组版本清单及检查项目，事务失败回滚。不要为了让校验通过而自动刷新审核收据；须先核对正文与来源。修改已发布内容须递增相关版本并重新核对，保留历史版本。渲染器样式调整不改变正文版本。当前 release 状态表示项目来源核对，不是独立专家审核。
+
+发布报告位于 output/content-first-01/publication.json；运行时真实备份只在忽略 Git 的 .runtime/backups。顺序完成发布/部署后再跑浏览器，不并发改变服务状态。API/词表的原超时边界保留；Mermaid 仅在浏览器延迟加载，不阻塞只读 API。

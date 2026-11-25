@@ -1,0 +1,124 @@
+import { test, expect } from "@playwright/test";
+import { mkdir } from "node:fs/promises";
+
+async function proof(page: import("@playwright/test").Page, name: string) {
+  if (!process.env.E2E_PROOF_DIRECTORY) return;
+  await mkdir(process.env.E2E_PROOF_DIRECTORY, { recursive: true });
+  await page.screenshot({
+    path: `${process.env.E2E_PROOF_DIRECTORY}/${name}.png`,
+    fullPage: true,
+  });
+}
+
+test("three learning modules and multiple picture scenes are available without login", async ({
+  page,
+}) => {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  for (const [route, count] of [
+    ["pictures", 3],
+    ["roots", 4],
+    ["concepts", 4],
+  ] as const) {
+    await page.goto(`/${route}`);
+    await expect(page.getByRole("link", { name: "开始理解" })).toHaveCount(
+      count,
+    );
+  }
+  for (const [slug, word] of [
+    ["body-map", "wrist"],
+    ["room-map", "window"],
+    ["mall-map", "escalator"],
+  ]) {
+    await page.goto(`/explore/ielts/${slug}`);
+    const label = page.getByRole("button", {
+      name: `选择 ${word}`,
+      exact: true,
+    });
+    await label.click();
+    await expect(page.locator(".word-detail h2")).toHaveText(word);
+    await expect(label).toHaveAttribute("aria-pressed", "true");
+    await page.getByRole("button", { name: "遮住中文", exact: true }).click();
+    await expect(label.locator("span")).toHaveCount(0);
+    await page.getByRole("button", { name: "显示中文", exact: true }).click();
+    await proof(page, slug);
+  }
+  expect(errors).toEqual([]);
+});
+
+test("actual Mermaid root map, word detail, keyboard selection and recall", async ({
+  page,
+}) => {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await page.goto("/explore/ielts/act-family");
+  const map = page.locator(".mermaid-map");
+  await expect(map.locator("g.node")).toHaveCount(13, { timeout: 15000 });
+  const reaction = map.getByRole("button", {
+    name: "选择 reaction",
+    exact: true,
+  });
+  await reaction.focus();
+  await page.keyboard.press("Enter");
+  await expect(page.locator(".word-detail h2")).toHaveText("reaction");
+  await expect(reaction).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator(".word-detail")).toContainText("记忆联想");
+  await expect(
+    page.getByRole("heading", { name: "这些词从哪里来？" }),
+  ).toBeVisible();
+  await page.getByRole("button", { name: "放大导图", exact: true }).click();
+  await page.getByRole("button", { name: "恢复导图大小", exact: true }).click();
+  await page.getByRole("button", { name: "遮住中文", exact: true }).click();
+  await expect(
+    map.getByRole("button", { name: "选择 reaction", exact: true }),
+  ).not.toContainText("反应");
+  await page.getByRole("button", { name: "显示中文", exact: true }).click();
+  await expect(
+    map.getByRole("button", { name: "选择 reaction", exact: true }),
+  ).toContainText("反应");
+  await expect(map.getByRole("button", {name: "选择 reaction", exact: true})).toHaveAttribute("aria-pressed", "true");
+  await proof(page, "act-family");
+  await page.getByRole("button", { name: "遮挡回想", exact: true }).click();
+  await expect(map).toHaveCount(0);
+  await expect(page.locator(".word-detail")).toHaveCount(0);
+  await expect(page.locator(".recall-answer")).toHaveCount(0);
+  await page.getByRole("button", { name: "需要中文提示", exact: true }).click();
+  await expect(page.locator(".recall-hint")).toBeVisible();
+  await page.getByRole("button", { name: "揭晓参考词", exact: true }).click();
+  await expect(page.locator(".recall-answer h3")).toHaveText("reaction");
+  await page.getByRole("button", { name: "下一个词", exact: true }).click();
+  await expect(page.locator(".recall-answer")).toHaveCount(0);
+  expect(errors).toEqual([]);
+});
+
+test("flow diagrams and responsive study pages, including genuine 404", async ({
+  page,
+}) => {
+  for (const width of [390, 768, 1440]) {
+    await page.setViewportSize({ width, height: 1000 });
+    for (const path of [
+      "/pictures",
+      "/roots",
+      "/explore/ielts/body-map",
+      "/explore/ielts/room-map",
+      "/explore/ielts/act-family",
+      "/explore/cs/http-messages",
+    ]) {
+      await page.goto(path);
+      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      if (path.includes("act-family") || path.includes("http-messages")) {
+        await expect(page.locator(".mermaid-map g.node").first()).toBeVisible({
+          timeout: 15000,
+        });
+      }
+      expect(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth <= innerWidth,
+        ),
+      ).toBe(true);
+    }
+    if (width === 390) await proof(page, "http-mobile");
+  }
+  const response = await page.goto("/explore/ielts/missing");
+  expect(response?.status()).toBe(404);
+});

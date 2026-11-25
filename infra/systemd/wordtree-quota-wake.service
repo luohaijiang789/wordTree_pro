@@ -1,0 +1,17 @@
+[Unit]
+Description=WordTree Codex quota sleep and same-thread continuation
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=@USER@
+WorkingDirectory=@ROOT@
+Environment=HOME=@HOME@
+Environment=PATH=@CODEXDIR@:/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/python3 @ROOT@/scripts/codex_quota.py wait
+Restart=no
+TimeoutStopSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+UMask=0077

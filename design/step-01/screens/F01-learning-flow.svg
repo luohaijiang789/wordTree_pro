@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="720" viewBox="0 0 1440 720" role="img" aria-labelledby="title desc">
+<title id="title">学习闭环与返回流程</title><desc id="desc">WordTree Pro 正式设计矢量线框，控件为静态示意，数字和课程为演示样例。</desc>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}.word{font-family:Georgia,"Times New Roman",serif}path,line{stroke-linecap:round;stroke-linejoin:round}</style>
+<rect x="0" y="0" width="1440" height="720" rx="0" fill="#F4F7F5" stroke="none" stroke-width="1"/>
+<text x="32" y="58" font-size="30" fill="#203C32" font-weight="650" class="" text-anchor="start">从选词库到后续复习，每一步都有返回位置。</text>
+<text x="32" y="96" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">登录后的原站细节尚待核实；此处是本项目的自主交互设计。</text>
+<rect x="32" y="168" width="252" height="142" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="52" y="212" font-size="24" fill="#203C32" font-weight="600" class="" text-anchor="start">选方向</text>
+<text x="52" y="255.0" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">雅思 / 托福 / 计算机</text>
+<line x1="286" y1="239" x2="310" y2="239" stroke="#22634B" stroke-width="2" stroke-dasharray=""/>
+<rect x="312" y="168" width="252" height="142" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="332" y="212" font-size="24" fill="#203C32" font-weight="600" class="" text-anchor="start">学一组</text>
+<text x="332" y="255.0" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">理解关系与当前义项</text>
+<line x1="566" y1="239" x2="590" y2="239" stroke="#22634B" stroke-width="2" stroke-dasharray=""/>
+<rect x="592" y="168" width="252" height="142" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="612" y="212" font-size="24" fill="#203C32" font-weight="600" class="" text-anchor="start">做练习</text>
+<text x="612" y="255.0" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">回想 / 配对 / 语境</text>
+<line x1="846" y1="239" x2="870" y2="239" stroke="#22634B" stroke-width="2" stroke-dasharray=""/>
+<rect x="872" y="168" width="252" height="142" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="892" y="212" font-size="24" fill="#203C32" font-weight="600" class="" text-anchor="start">留下记录</text>
+<text x="892" y="255.0" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">首次答案 / 提示 / 重试</text>
+<line x1="1126" y1="239" x2="1150" y2="239" stroke="#22634B" stroke-width="2" stroke-dasharray=""/>
+<rect x="1152" y="168" width="252" height="142" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="1172" y="212" font-size="24" fill="#203C32" font-weight="600" class="" text-anchor="start">后续复习</text>
+<text x="1172" y="255.0" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">到期卡片 / 四级评级</text>
+<path d="M 1276 310 L 1276 374 L 718 374 L 718 310" stroke="#355F8D" stroke-width="2" fill="none"/>
+<text x="996" y="362" font-size="16" fill="#355F8D" font-weight="500" class="" text-anchor="start">再次主动回想</text>
+<rect x="32" y="450" width="326" height="184" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="52" y="490" font-size="21" fill="#203C32" font-weight="600" class="" text-anchor="start">随时暂停</text>
+<text x="52" y="536.0" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">保存当前会话；今日页继续。</text>
+<rect x="382" y="450" width="326" height="184" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="402" y="490" font-size="21" fill="#203C32" font-weight="600" class="" text-anchor="start">自由探索</text>
+<text x="402" y="536.0" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">只浏览不推进排程。</text>
+<rect x="732" y="450" width="326" height="184" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="752" y="490" font-size="21" fill="#203C32" font-weight="600" class="" text-anchor="start">阅读模式</text>
+<text x="752" y="536.0" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">保存词条位置，不用页码代替。</text>
+<rect x="1082" y="450" width="326" height="184" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="1102" y="490" font-size="21" fill="#203C32" font-weight="600" class="" text-anchor="start">故障恢复</text>
+<text x="1102" y="536.0" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">媒体可降级，提交可安全重试。</text>
+</svg>

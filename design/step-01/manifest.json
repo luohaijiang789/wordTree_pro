@@ -1,0 +1,120 @@
+{
+  "version": "design-1.0",
+  "status": "static-design-not-production",
+  "screens": [
+    {
+      "id": "D01-today",
+      "file": "screens/D01-today.svg",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "id": "D02-library",
+      "file": "screens/D02-library.svg",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "id": "D03-study",
+      "file": "screens/D03-study.svg",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "id": "D04-practice",
+      "file": "screens/D04-practice.svg",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "id": "D05-review",
+      "file": "screens/D05-review.svg",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "id": "D06-reading",
+      "file": "screens/D06-reading.svg",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "id": "D07-workbench",
+      "file": "screens/D07-workbench.svg",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "id": "M01-today",
+      "file": "screens/M01-today.svg",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "id": "M02-library",
+      "file": "screens/M02-library.svg",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "id": "M03-study",
+      "file": "screens/M03-study.svg",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "id": "M04-detail",
+      "file": "screens/M04-detail.svg",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "id": "M05-practice",
+      "file": "screens/M05-practice.svg",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "id": "M06-review",
+      "file": "screens/M06-review.svg",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "id": "M07-reading",
+      "file": "screens/M07-reading.svg",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "id": "M08-workbench",
+      "file": "screens/M08-workbench.svg",
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "templates": {
+    "id": "T01-course-templates",
+    "file": "screens/T01-course-templates.svg",
+    "width": 1440,
+    "height": 900
+  },
+  "relations": {
+    "id": "T02-group-layouts",
+    "file": "screens/T02-group-layouts.svg",
+    "width": 1440,
+    "height": 930
+  },
+  "flow": {
+    "id": "F01-learning-flow",
+    "file": "screens/F01-learning-flow.svg",
+    "width": 1440,
+    "height": 720
+  },
+  "total_screen_count": 15,
+  "notes": [
+    "All counts are illustrative.",
+    "No source-site artwork is used in these drawings.",
+    "Original illustration is not a photo."
+  ]
+}

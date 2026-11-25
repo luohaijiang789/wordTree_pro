@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" role="img" aria-labelledby="title desc">
+<title id="title">D03 组学习 · act 行动义项</title><desc id="desc">WordTree Pro 正式设计矢量线框，控件为静态示意，数字和课程为演示样例。</desc>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}.word{font-family:Georgia,"Times New Roman",serif}path,line{stroke-linecap:round;stroke-linejoin:round}</style>
+<rect x="0" y="0" width="1440" height="960" rx="0" fill="#F4F7F5" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="1440" height="84" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="32" y="49" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="start">返回词库</text>
+<text x="240" y="39" font-size="24" fill="#203C32" font-weight="650" class="" text-anchor="start">行动与变化 · act</text>
+<text x="240" y="66" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">雅思 IELTS / 理解关联 / 当前词 1 / 5</text>
+<rect x="1080" y="25" width="130" height="28" rx="6" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="1092" y="44" font-size="14" fill="#22634B" font-weight="500" class="" text-anchor="start">中文：显示</text>
+<rect x="1230" y="20" width="178" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="1319.0" y="47.0" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="middle">学习偏好</text>
+<rect x="24" y="108" width="952" height="728" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="48" y="146" font-size="18" fill="#203C32" font-weight="600" class="" text-anchor="start">词族关系</text>
+<text x="48" y="174" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">围绕 act 理解行动、状态与反应，点击词条查看用法。</text>
+<rect x="48" y="198" width="70" height="28" rx="6" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="60" y="217" font-size="14" fill="#22634B" font-weight="500" class="" text-anchor="start">词根</text>
+<rect x="130" y="198" width="70" height="28" rx="6" fill="#ECF2F9" stroke="none" stroke-width="1"/>
+<text x="142" y="217" font-size="14" fill="#355F8D" font-weight="500" class="" text-anchor="start">前缀</text>
+<rect x="212" y="198" width="70" height="28" rx="6" fill="#F3EDF8" stroke="none" stroke-width="1"/>
+<text x="224" y="217" font-size="14" fill="#71509A" font-weight="500" class="" text-anchor="start">后缀</text>
+<rect x="70" y="427" width="194" height="72" rx="9" fill="#EAF2ED" stroke="#22634B" stroke-width="2"/>
+<text x="86" y="455" font-size="23" fill="#22634B" font-weight="600" class="word" text-anchor="start">act</text>
+<text x="86" y="480" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">v. 采取行动</text>
+<path d="M 264 463 C 380 463 370 330 484 330" stroke="#D6E1D9" stroke-width="2" fill="none"/>
+<rect x="484" y="294" width="436" height="72" rx="9" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="500" y="322" font-size="23" fill="#22634B" font-weight="600" class="word" text-anchor="start">action</text>
+<text x="500" y="347" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">n. 行动</text>
+<rect x="854" y="302" width="56" height="56" rx="10" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<rect x="862.4" y="340.64" width="39.199999999999996" height="4.48" rx="3" fill="#B9D2C0" stroke="none" stroke-width="1"/>
+<circle cx="879.2" cy="317.68" r="5.04" fill="#22634B"/>
+<path d="M 879.2 323.84 L 879.2 334.48 M 879.2 327.2 L 890.4 324.4 M 879.2 334.48 L 873.04 341.2 M 879.2 334.48 L 886.48 341.2" stroke="#22634B" stroke-width="3" fill="none"/>
+<rect x="890.4" y="319.36" width="7.28" height="10.64" rx="3" fill="#8DB39B" stroke="none" stroke-width="1"/>
+<path d="M 264 463 C 380 463 370 440 484 440" stroke="#D6E1D9" stroke-width="2" fill="none"/>
+<rect x="484" y="404" width="436" height="72" rx="9" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="500" y="432" font-size="23" fill="#22634B" font-weight="600" class="word" text-anchor="start">active</text>
+<text x="500" y="457" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">adj. 活跃的</text>
+<rect x="854" y="412" width="56" height="56" rx="10" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<rect x="862.4" y="450.64" width="39.199999999999996" height="4.48" rx="3" fill="#B9D2C0" stroke="none" stroke-width="1"/>
+<circle cx="879.2" cy="427.68" r="5.04" fill="#22634B"/>
+<path d="M 879.2 433.84 L 879.2 444.48 M 879.2 437.2 L 890.4 434.4 M 879.2 444.48 L 873.04 451.2 M 879.2 444.48 L 886.48 451.2" stroke="#22634B" stroke-width="3" fill="none"/>
+<rect x="890.4" y="429.36" width="7.28" height="10.64" rx="3" fill="#8DB39B" stroke="none" stroke-width="1"/>
+<line x1="861.28" y1="431.04" x2="870.24" y2="431.04" stroke="#22634B" stroke-width="2" stroke-dasharray=""/>
+<line x1="859.6" y1="436.64" x2="868.0" y2="436.64" stroke="#22634B" stroke-width="2" stroke-dasharray=""/>
+<path d="M 264 463 C 380 463 370 550 484 550" stroke="#D6E1D9" stroke-width="2" fill="none"/>
+<rect x="484" y="514" width="436" height="72" rx="9" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="500" y="542" font-size="23" fill="#22634B" font-weight="600" class="word" text-anchor="start">react</text>
+<text x="500" y="567" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">v. 作出反应</text>
+<rect x="854" y="522" width="56" height="56" rx="10" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<rect x="862.4" y="560.64" width="39.199999999999996" height="4.48" rx="3" fill="#B9D2C0" stroke="none" stroke-width="1"/>
+<circle cx="879.2" cy="537.68" r="5.04" fill="#22634B"/>
+<path d="M 879.2 543.84 L 879.2 554.48 M 879.2 547.2 L 890.4 544.4 M 879.2 554.48 L 873.04 561.2 M 879.2 554.48 L 886.48 561.2" stroke="#22634B" stroke-width="3" fill="none"/>
+<rect x="890.4" y="539.36" width="7.28" height="10.64" rx="3" fill="#8DB39B" stroke="none" stroke-width="1"/>
+<path d="M 897.68 530.96 L 892.64 538.8 L 898.8 538.24 L 894.88 546.64" stroke="#925417" stroke-width="2" fill="none"/>
+<path d="M 264 463 C 380 463 370 660 484 660" stroke="#D6E1D9" stroke-width="2" fill="none"/>
+<rect x="484" y="624" width="436" height="72" rx="9" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="500" y="652" font-size="23" fill="#22634B" font-weight="600" class="word" text-anchor="start">enact</text>
+<text x="500" y="677" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">v. 制定法律</text>
+<rect x="854" y="632" width="56" height="56" rx="10" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<rect x="867.44" y="640.4" width="30.800000000000004" height="36.4" rx="4" fill="#FFFFFF" stroke="#9CBBA7" stroke-width="1"/>
+<line x1="873.04" y1="649.36" x2="892.08" y2="649.36" stroke="#22634B" stroke-width="2" stroke-dasharray=""/>
+<line x1="873.04" y1="656.64" x2="892.08" y2="656.64" stroke="#22634B" stroke-width="2" stroke-dasharray=""/>
+<line x1="873.04" y1="663.92" x2="892.08" y2="663.92" stroke="#22634B" stroke-width="2" stroke-dasharray=""/>
+<circle cx="892.08" cy="671.2" r="5.04" fill="#925417"/>
+<rect x="48" y="753" width="904" height="56" rx="8" fill="#F4F7F5" stroke="none" stroke-width="1"/>
+<text x="64" y="787" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">图示 / 列表互通 · 浏览关联不自动记录为掌握</text>
+<rect x="996" y="108" width="420" height="728" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<rect x="1020" y="132" width="196" height="28" rx="6" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="1032" y="151" font-size="14" fill="#22634B" font-weight="500" class="" text-anchor="start">当前义项：采取行动</text>
+<text x="1020" y="211" font-size="38" fill="#22634B" font-weight="600" class="word" text-anchor="start">act</text>
+<text x="1110" y="210" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">/ækt/</text>
+<rect x="1300" y="174" width="92" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="1346.0" y="201.0" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="middle">朗读</text>
+<rect x="1020" y="238" width="372" height="160" rx="10" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<rect x="1075.8" y="348.4" width="260.4" height="12.8" rx="3" fill="#B9D2C0" stroke="none" stroke-width="1"/>
+<circle cx="1187.4" cy="282.8" r="14.399999999999999" fill="#22634B"/>
+<path d="M 1187.4 300.4 L 1187.4 330.8 M 1187.4 310.0 L 1261.8 302.0 M 1187.4 330.8 L 1146.48 350.0 M 1187.4 330.8 L 1235.76 350.0" stroke="#22634B" stroke-width="7.199999999999999" fill="none"/>
+<rect x="1261.8" y="287.6" width="48.36" height="30.4" rx="3" fill="#8DB39B" stroke="none" stroke-width="1"/>
+<text x="1020" y="433" font-size="22" fill="#203C32" font-weight="600" class="" text-anchor="start">v. 采取行动</text>
+<text x="1020" y="468" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">其他义项：演戏 · 法令（展开）</text>
+<text x="1020" y="516.0" font-size="19" fill="#203C32" font-weight="400" class="" text-anchor="start">The city must act quickly to</text>
+<text x="1020" y="547.35" font-size="19" fill="#203C32" font-weight="400" class="" text-anchor="start">protect residents.</text>
+<text x="1020" y="585.0" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">城市必须迅速采取行动，保护居民。</text>
+<rect x="1020" y="650" width="372" height="64" rx="8" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="1036" y="675" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">常见搭配</text>
+<text x="1036" y="699" font-size="17" fill="#22634B" font-weight="500" class="" text-anchor="start">take action · 采取行动</text>
+<rect x="1020" y="750" width="112" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="1076.0" y="777.0" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="middle">收藏</text>
+<rect x="1144" y="750" width="112" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="1200.0" y="777.0" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="middle">重点</text>
+<rect x="1268" y="750" width="124" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="1330.0" y="777.0" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="middle">纠错</text>
+<rect x="0" y="860" width="1440" height="100" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<line x1="0" y1="860" x2="1440" y2="860" stroke="#D6E1D9" stroke-width="1" stroke-dasharray=""/>
+<rect x="24" y="883" width="160" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="104.0" y="910.0" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="middle">上一词</text>
+<text x="218" y="910" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">1 / 5 · 本机已保存</text>
+<rect x="774" y="883" width="172" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="860.0" y="910.0" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="middle">这组已熟悉</text>
+<rect x="966" y="883" width="172" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="1052.0" y="910.0" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="middle">下一词</text>
+<rect x="1158" y="883" width="258" height="44" rx="8" fill="#22634B" stroke="none" stroke-width="1"/>
+<text x="1287.0" y="910.0" font-size="16" fill="#FFFFFF" font-weight="600" class="" text-anchor="middle">去练习</text>
+</svg>

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "counts": {
+    "ielts": 5040,
+    "toefl": 6974,
+    "cs": 51
+  },
+  "quality": {
+    "ecdict_rows": 770611,
+    "blank_word": 0,
+    "duplicate_memberships": {},
+    "conflicting_duplicates": {},
+    "missing_translation": {
+      "ielts": 0,
+      "toefl": 0,
+      "cs": 0
+    },
+    "missing_phonetic": {
+      "ielts": 246,
+      "toefl": 109,
+      "cs": 51
+    },
+    "counts": {
+      "ielts": 5040,
+      "toefl": 6974,
+      "cs": 51
+    },
+    "ielts_toefl_overlap": 2911,
+    "notes": [
+      "考试归属依据上游标签，并非官方考试完整词表。",
+      "计算机术语是种子词库，未覆盖整个计算机学科；不使用通用释义替代专业义项。",
+      "所有导入词条尚待教学审核；没有自动生成或推断词根关系。",
+      "缺失字段保留为空，不伪造音标、例句或配图。"
+    ]
+  },
+  "files": {
+    "ielts": "data/processed/ielts.json",
+    "toefl": "data/processed/toefl.json",
+    "cs": "data/processed/cs.json"
+  },
+  "sources": [
+    {
+      "id": "ecdict",
+      "repository": "skywind3000/ECDICT",
+      "revision": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+      "license": "MIT"
+    },
+    {
+      "id": "cs-glossary",
+      "repository": "CompPsyUnion/translate-skill",
+      "revision": "88128882f47e89125303de497165cda7d99e2423",
+      "license": "MIT"
+    }
+  ]
+}

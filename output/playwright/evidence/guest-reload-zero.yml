@@ -1,0 +1,80 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e3]:
+    - banner [ref=f4e4]:
+      - generic [ref=f4e5]:
+        - link "WordTree logo WordTree" [ref=f4e7] [cursor=pointer]:
+          - /url: /
+          - img "WordTree logo" [ref=f4e8]
+          - generic [ref=f4e9]: WordTree
+        - generic [ref=f4e10]:
+          - link "大学" [ref=f4e12] [cursor=pointer]:
+            - /url: /library?category=university
+          - link "小初高" [ref=f4e16] [cursor=pointer]:
+            - /url: /library?category=school
+          - link "留学/商务" [ref=f4e20] [cursor=pointer]:
+            - /url: /library?category=abroad
+          - link "其他" [ref=f4e24] [cursor=pointer]:
+            - /url: /library?category=other
+          - link "🧪 内测体验" [ref=f4e27] [cursor=pointer]:
+            - /url: /membership/beta
+          - button "📲 下载App" [ref=f4e28]:
+            - generic [ref=f4e29]: 📲
+            - generic [ref=f4e30]: 下载App
+        - generic [ref=f4e31]:
+          - button "隐藏中文翻译" [ref=f4e32]
+          - link "新版工作台 NEW" [ref=f4e41] [cursor=pointer]:
+            - /url: /?tab=workbench&mode=app
+            - generic [ref=f4e45]: 新版工作台
+            - generic [ref=f4e46]: NEW
+          - link "登录" [ref=f4e47] [cursor=pointer]:
+            - /url: /login
+          - link "注册" [ref=f4e48] [cursor=pointer]:
+            - /url: /register
+    - banner [ref=f4e49]:
+      - link "返回词库" [ref=f4e50] [cursor=pointer]:
+        - /url: /zh/ielts
+      - generic [ref=f4e54]:
+        - generic [ref=f4e55]: IELTS雅思词汇(真经版)
+        - 'heading "root : word_act" [level=1] [ref=f4e59]'
+      - generic [ref=f4e60]: 0 / 862
+    - generic [ref=f4e63]:
+      - generic [ref=f4e64]: 分组
+      - generic [ref=f4e65]: 0 / 862
+    - main [ref=f4e67]:
+      - generic [ref=f4e69]:
+        - generic [ref=f4e71]:
+          - button "Share" [ref=f4e73]
+          - generic [ref=f4e76]:
+            - generic [ref=f4e77] [cursor=pointer]: act
+            - generic [ref=f4e79] [cursor=pointer]: v.行动
+          - generic [ref=f4e80]:
+            - generic [ref=f4e81] [cursor=pointer]:
+              - generic [ref=f4e82]: "1"
+              - generic [ref=f4e83]: actress
+            - generic [ref=f4e86] [cursor=pointer]:
+              - generic [ref=f4e87]: "2"
+              - generic [ref=f4e88]: enact
+            - generic [ref=f4e91] [cursor=pointer]:
+              - generic [ref=f4e92]: "3"
+              - generic [ref=f4e93]: practical
+            - generic [ref=f4e96] [cursor=pointer]:
+              - generic [ref=f4e97]: "4"
+              - generic [ref=f4e98]: react
+            - generic [ref=f4e101] [cursor=pointer]:
+              - generic [ref=f4e102]: "5"
+              - generic [ref=f4e103]: transaction
+        - generic [ref=f4e107]:
+          - generic [ref=f4e108]: 👈
+          - heading "选择一个单词" [level=3] [ref=f4e110]
+          - paragraph [ref=f4e111]: 点击思维导图中的任意节点以查看详细信息和发音。
+          - generic [ref=f4e112]:
+            - generic [ref=f4e113]: 已掌握 0 / 6
+            - button "So Easy，都<记住了>？" [ref=f4e115]
+            - generic [ref=f4e116]:
+              - button "连连看" [ref=f4e117]
+              - button "例句填空" [ref=f4e124]
+    - contentinfo [ref=f4e129]:
+      - generic [ref=f4e130]:
+        - 'button "← 上一组: able" [ref=f4e131]'
+        - 'button "下一组: bio →" [ref=f4e132]'
+  - alert [ref=f4e133]

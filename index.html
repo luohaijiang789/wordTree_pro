@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="WordTree Pro 设计原型：连接词汇，生长知识。专注雅思、托福与计算机专业英语。">
+  <title>WordTree Pro · 让词汇，连成知识</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="studio.css">
+  <script src="data.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#learn"><span class="brandmark">w<span>✳</span></span><span>wordtree<span class="pro">PRO</span></span></a>
+    <div class="workspace"><span class="workspace-icon">W</span><div>我的学习空间<small>每天一点，向上生长</small></div></div>
+    <div class="nav-label">学习</div>
+    <nav aria-label="主导航">
+      <a href="#learn" data-page="learn"><span>◈</span>词汇探索</a>
+      <a href="#library" data-page="library"><span>▤</span>本地词库</a>
+      <a href="#today" data-page="today"><span>▦</span>今日学习</a>
+      <a href="#review" data-page="review"><span>↻</span>复习中心<span id="review-count" class="count">0</span></a>
+      <a href="#saved" data-page="saved"><span>▱</span>我的生词本</a>
+    </nav>
+    <div class="nav-label">我的词库</div>
+    <div id="side-courses"></div>
+    <div class="sidebar-bottom"><div class="growth-art">✳</div><b>不止记住，更能用出。</b><p>从一个词根，长出一片词汇森林。</p><button class="text-button" id="about">关于这个设计</button></div>
+    <div class="profile"><span class="avatar">W</span><div>探索者<small>本地体验 · 无需登录</small></div><span>◌</span></div>
+  </aside>
+  <main>
+    <header class="topbar"><div class="breadcrumb">我的学习空间 <span>/</span> <b id="page-name">词汇探索</b></div><span class="prototype">DESIGN PREVIEW · 设计原型</span></header>
+    <div class="content">
+      <section class="intro"><div><div class="eyebrow">MAKE CONNECTIONS. GROW YOUR WORDS.</div><h1 id="heading">让词汇，<span>连成知识。</span></h1><p id="subtitle">从一个词根出发，理解一组单词。把零散的记忆，变成有迹可循的生长。</p></div><div class="intro-stamp"><span>✳</span><small>GROW A LITTLE<br>EVERY DAY</small></div></section>
+      <div id="course-tabs" class="course-tabs" aria-label="选择词库"></div>
+      <section id="learn-page">
+        <div class="section-heading"><div><h2 id="course-title"></h2><p id="course-description"></p></div><button class="button primary" id="start-learning">开始这组学习</button></div>
+        <div class="explorer-toolbar"><div id="filters" class="filters" aria-label="分组方式"></div><label class="search"><span>⌕</span><input id="search" type="search" placeholder="搜索单词、词根或释义" aria-label="搜索单词、词根或释义"><kbd>/</kbd></label></div>
+        <div class="learning-grid"><section class="map-panel"><header class="panel-head"><div><span class="tiny-label">WORD CONNECTIONS</span><h3 id="group-title"></h3></div><div class="segmented"><button id="map-view" aria-pressed="true">词汇地图</button><button id="list-view" aria-pressed="false">单词列表</button></div></header><div id="map" class="map"></div><footer class="map-footer"><span><i></i> 当前词汇</span><span>点击节点，探索词义与用法</span><button class="text-button" id="reset-map">重置选择</button></footer></section><aside id="word-detail" class="word-detail" aria-label="单词详情"></aside></div>
+        <div class="section-heading groups-heading"><div><h2>继续探索</h2><p>换个角度，建立新的连接。</p></div><span id="group-count" class="muted"></span></div><div id="groups" class="group-cards"></div>
+        <div class="principle"><span>✳</span><div><b>理解关联，比重复记忆多走一步。</b><p>先发现规律，再主动回想，最后放进真实语境里。</p></div><button id="practice-entry" class="button">试试主动回想</button></div>
+        <section class="studio"><div class="section-heading"><div><div class="eyebrow">LEARNING STUDIO</div><h2>同一个世界，换一种方式理解。</h2><p>按内容选择图示，让颜色和空间承担解释。</p></div><span class="tag">教学设计样例</span></div><div class="studio-tabs" role="group" aria-label="选择教学展示"><button data-studio="flow" aria-pressed="true">流程图</button><button data-studio="compare" aria-pressed="false">概念对照表</button><button data-studio="image" aria-pressed="false">图像词卡</button></div><div id="studio-content"></div></section>
+      </section>
+      <section id="other-page" hidden></section>
+      <footer class="page-footer"><span>wordtree pro <span>·</span> 让每一次学习，都有迹可循。</span><span>原创交互设计 · 示例词库</span></footer>
+    </div>
+  </main>
+  <dialog id="study-dialog"><form method="dialog"><button class="close" aria-label="关闭学习">×</button></form><div id="study-content"></div></dialog>
+  <dialog id="about-dialog"><form method="dialog"><button class="close" aria-label="关闭说明">×</button></form><div class="eyebrow">DESIGN NOTES</div><h2>让关联成为学习的起点。</h2><p>这是 WordTree Pro 的本地设计原型，展示三个学习方向、分组探索与主动回想。所有词条与例句均为设计样例，并非完整考试词库。</p><p>生词与学习记录仅保存在此浏览器中。语音使用浏览器朗读，依赖设备语音支持。此版本未接入账号、云端同步或正式的间隔复习系统。</p></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

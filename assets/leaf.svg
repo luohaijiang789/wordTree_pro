@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" role="img" aria-labelledby="title desc">
+<title id="title">一片叶子的结构示意</title><desc id="desc">叶片为绿色，叶脉为深绿色，从中间叶柄向上生长。此图是原创结构插图，并非实物照片。</desc>
+<defs><linearGradient id="leaf" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#abd199"/><stop offset="1" stop-color="#38794f"/></linearGradient></defs>
+<rect width="560" height="360" fill="#edf3e9"/><circle cx="270" cy="177" r="132" fill="#e0ebda"/>
+<path d="M252 282C95 225 171 82 399 52C415 200 371 282 252 282Z" fill="url(#leaf)"/>
+<g stroke="#37734b" fill="none" stroke-linecap="round"><path d="M219 323Q274 212 384 71" stroke-width="5"/><path d="M256 258L193 186M280 222L218 139M308 182L264 110M331 152L313 87M264 247L350 246M291 208L382 200M321 166L394 148" stroke-width="2.5"/></g>
+<g fill="none" stroke="#829a7e"><path d="M195 165H112V142"/><path d="M315 191H443V217"/></g>
+<g fill="#416344" font-family="Georgia,serif" font-size="20"><text x="83" y="130">leaf</text><text x="420" y="243">vein</text></g><text x="25" y="336" fill="#7f967c" font-size="11" font-family="sans-serif" letter-spacing="2">BOTANICAL STUDY · ORIGINAL ILLUSTRATION</text>
+</svg>

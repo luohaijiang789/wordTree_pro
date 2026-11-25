@@ -1,0 +1,116 @@
+- generic [ref=f6e1]:
+  - generic [ref=f6e842]:
+    - banner [ref=f6e843]:
+      - generic [ref=f6e844]:
+        - generic [ref=f6e845]:
+          - button "返回上一页" [ref=f6e846]
+          - generic [ref=f6e849]:
+            - heading "act" [level=1] [ref=f6e850]
+            - paragraph [ref=f6e851]: IELTS雅思词汇(真经版) · 第 2/862 组
+        - generic [ref=f6e852]:
+          - button "隐藏中文翻译" [ref=f6e853]
+          - button "点击单词：简约版详情，点击切换档位" [ref=f6e1182]
+          - link "返回学习工作台" [ref=f6e1069] [cursor=pointer]:
+            - /url: /?tab=workbench
+    - generic [ref=f6e879]:
+      - generic [ref=f6e880]: 分组
+      - generic [ref=f6e881]: 0 / 862
+    - main [ref=f6e883]:
+      - generic [ref=f6e884]:
+        - generic [ref=f6e886]:
+          - generic [ref=f6e888]:
+            - img "act" [ref=f6e890]
+            - button "act 详情" [ref=f6e891] [cursor=pointer]:
+              - generic [ref=f6e892]: act
+            - generic [ref=f6e893]:
+              - generic [ref=f6e894]: "[ækt]"
+              - generic [ref=f6e895]: v.行动
+          - generic [ref=f6e896]:
+            - generic [ref=f6e897] [cursor=pointer]:
+              - generic [aria-hidden]: "1"
+              - generic:
+                - generic:
+                  - img "actress"
+              - generic [ref=f6e899]:
+                - generic [ref=f6e900]:
+                  - button "actress" [ref=f6e901]
+                  - generic [ref=f6e908]: "[ˈæktrǝs]"
+                - generic [ref=f6e909]: n.女演员
+            - generic [ref=f6e910] [cursor=pointer]:
+              - generic [aria-hidden]: "2"
+              - generic:
+                - generic:
+                  - img "enact"
+              - generic [ref=f6e912]:
+                - generic [ref=f6e913]:
+                  - button "enact" [active] [ref=f6e914]
+                  - generic [ref=f6e921]: "[ɪˈnækt]"
+                - generic [ref=f6e922]: v.制定(法律)；通过(法律)
+            - generic [ref=f6e923] [cursor=pointer]:
+              - generic [aria-hidden]: "3"
+              - generic:
+                - generic:
+                  - img "practical"
+              - generic [ref=f6e925]:
+                - generic [ref=f6e926]:
+                  - button "practical" [ref=f6e927]
+                  - generic [ref=f6e934]: "[ˈpræktɪk(ǝ)l]"
+                - generic [ref=f6e935]: adj.实际的；实践的
+            - generic [ref=f6e936] [cursor=pointer]:
+              - generic [aria-hidden]: "4"
+              - generic:
+                - generic:
+                  - img "react"
+              - generic [ref=f6e938]:
+                - generic [ref=f6e939]:
+                  - button "react" [ref=f6e940]
+                  - generic [ref=f6e947]: "[riˈækt]"
+                - generic [ref=f6e948]: v.反应
+            - generic [ref=f6e949] [cursor=pointer]:
+              - generic [aria-hidden]: "5"
+              - generic:
+                - generic:
+                  - img "transaction"
+              - generic [ref=f6e951]:
+                - generic [ref=f6e952]:
+                  - button "transaction" [ref=f6e953]
+                  - generic [ref=f6e960]: "[trænˈzækʃ(ǝ)n]"
+                - generic [ref=f6e961]: n.交易；业务
+          - dialog "enact 简要详情" [ref=f6e1184]:
+            - button "关闭简约详情" [ref=f6e1185] [cursor=pointer]
+            - generic [ref=f6e1189]:
+              - generic [ref=f6e1190]: 例句
+              - generic [ref=f6e1191] [cursor=pointer]:
+                - button "英音" [ref=f6e1194]
+                - generic [ref=f6e1198]:
+                  - generic [ref=f6e1199]: The government decided to enact stricter laws to reduce air pollution in the city.
+                  - text: 政府决定制定更严格的法律，以减少该市的空气污染。
+            - generic [ref=f6e1201]:
+              - generic [ref=f6e1202]: 助记
+              - generic [ref=f6e1206]:
+                - generic [ref=f6e1207]:
+                  - generic [ref=f6e1208]:
+                    - generic [ref=f6e1209]: 🔌
+                    - generic [ref=f6e1210]: "前缀:"
+                  - generic [ref=f6e1212]:
+                    - text: en-
+                    - generic [ref=f6e1213]: (使...；进入；置于...)
+                - generic [ref=f6e1214]:
+                  - generic [ref=f6e1215]:
+                    - generic [ref=f6e1216]: ☯️
+                    - generic [ref=f6e1217]: "反义词:"
+                  - generic [ref=f6e1218]: repeal
+        - generic [ref=f6e1070]:
+          - generic [ref=f6e1071]:
+            - generic [ref=f6e1072]: 已掌握 0 / 6
+            - generic [ref=f6e1074]:
+              - button "So Easy，都<记住了>？" [ref=f6e1075] [cursor=pointer]
+              - button "Share" [ref=f6e1076] [cursor=pointer]
+          - generic [ref=f6e1080]:
+            - button "连连看" [ref=f6e1081] [cursor=pointer]
+            - button "例句填空" [ref=f6e1088] [cursor=pointer]
+    - contentinfo:
+      - generic [ref=f6e1093]:
+        - button "← 上一组:" [ref=f6e1094]
+        - button "下一组:" [ref=f6e1095]
+  - alert [ref=f6e841]: 词根组act - IELTS雅思词汇(真经版) 分类速记 - WordTree单词树

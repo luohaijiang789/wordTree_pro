@@ -1,0 +1,29 @@
+{
+  "svgCount": 18,
+  "overflow": [],
+  "smallText": [],
+  "screenSwitches": [
+    "今日学习",
+    "词库探索",
+    "组学习",
+    "练习",
+    "复习",
+    "阅读",
+    "工作台"
+  ],
+  "boardWidths": [
+    {
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390
+    }
+  ],
+  "detailToggle": true
+}

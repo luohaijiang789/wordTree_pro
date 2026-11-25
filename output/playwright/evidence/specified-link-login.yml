@@ -1,0 +1,32 @@
+- generic [active] [ref=e1]:
+  - complementary "添加到桌面提示" [ref=e2]:
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - heading "添加到桌面，学习更方便" [level=2] [ref=e10]
+        - button "关闭添加到桌面提醒" [ref=e11] [cursor=pointer]
+      - paragraph [ref=e15]: 安装后可从桌面快速打开学习平台，像 App 一样使用。
+      - generic [ref=e16]:
+        - button "暂不提醒" [ref=e17] [cursor=pointer]
+        - button "添加到桌面" [ref=e18] [cursor=pointer]
+  - generic [ref=e24]:
+    - generic [ref=e25]:
+      - heading "欢迎回来" [level=1] [ref=e26]
+      - paragraph [ref=e27]: 登录您的 WordTree 账号
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - generic [ref=e30]: 用户名或邮箱
+        - textbox "请输入用户名或邮箱" [ref=e31]
+      - generic [ref=e32]:
+        - generic [ref=e33]: 密码
+        - generic [ref=e34]:
+          - textbox "请输入密码" [ref=e35]
+          - button [ref=e36]
+      - button "立即登录" [ref=e40]
+    - paragraph [ref=e41]:
+      - text: 还没有账号？
+      - link "立即注册" [ref=e42] [cursor=pointer]:
+        - /url: /zh/register
+    - paragraph [ref=e43]:
+      - text: 忘记账号？
+      - button "找回密码" [ref=e44]
+  - alert [ref=e45]

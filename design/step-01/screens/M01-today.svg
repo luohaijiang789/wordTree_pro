@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-labelledby="title desc">
+<title id="title">今日学习</title><desc id="desc">WordTree Pro 正式设计矢量线框，控件为静态示意，数字和课程为演示样例。</desc>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}.word{font-family:Georgia,"Times New Roman",serif}path,line{stroke-linecap:round;stroke-linejoin:round}</style>
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F4F7F5" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="390" height="84" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="18" y="22" font-size="12" fill="#203C32" font-weight="600" class="" text-anchor="start">9:41</text>
+<text x="309" y="22" font-size="12" fill="#53695F" font-weight="400" class="" text-anchor="start">设计示意</text>
+<text x="18" y="64" font-size="19" fill="#203C32" font-weight="650" class="" text-anchor="start">今日学习</text>
+<line x1="0" y1="84" x2="390" y2="84" stroke="#D6E1D9" stroke-width="1" stroke-dasharray=""/>
+<rect x="0" y="772" width="390" height="72" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<line x1="0" y1="772" x2="390" y2="772" stroke="#D6E1D9" stroke-width="1" stroke-dasharray=""/>
+<rect x="17" y="782" width="62" height="44" rx="8" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="48" y="810" font-size="14" fill="#22634B" font-weight="600" class="" text-anchor="middle">今日</text>
+<text x="146" y="810" font-size="14" fill="#53695F" font-weight="600" class="" text-anchor="middle">词库</text>
+<text x="244" y="810" font-size="14" fill="#53695F" font-weight="600" class="" text-anchor="middle">复习</text>
+<text x="342" y="810" font-size="14" fill="#53695F" font-weight="600" class="" text-anchor="middle">我的</text>
+<rect x="16" y="102" width="99.04" height="28" rx="6" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="28" y="121" font-size="14" fill="#22634B" font-weight="500" class="" text-anchor="start">雅思 IELTS</text>
+<text x="16" y="172" font-size="25" fill="#203C32" font-weight="650" class="" text-anchor="start">今天，先想起一点。</text>
+<text x="16" y="207" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">20 分钟预算 · 演示数据</text>
+<rect x="16" y="232" width="358" height="136" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<rect x="32" y="247" width="100" height="28" rx="6" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="44" y="266" font-size="14" fill="#22634B" font-weight="500" class="" text-anchor="start">继续上次</text>
+<text x="32" y="305" font-size="19" fill="#203C32" font-weight="600" class="" text-anchor="start">行动与变化 · 3 / 5 词</text>
+<rect x="218" y="310" width="140" height="44" rx="8" fill="#22634B" stroke="none" stroke-width="1"/>
+<text x="288.0" y="337.0" font-size="16" fill="#FFFFFF" font-weight="600" class="" text-anchor="middle">继续本次</text>
+<rect x="16" y="386" width="358" height="202" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="32" y="425" font-size="24" fill="#203C32" font-weight="650" class="" text-anchor="start">12 张卡片待复习</text>
+<text x="32" y="463.0" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">可以先练 6 张，剩下的稍后继续。</text>
+<rect x="32" y="524" width="326" height="44" rx="8" fill="#22634B" stroke="none" stroke-width="1"/>
+<text x="195.0" y="551.0" font-size="16" fill="#FFFFFF" font-weight="600" class="" text-anchor="middle">开始复习</text>
+<rect x="16" y="606" width="358" height="120" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="32" y="644" font-size="18" fill="#203C32" font-weight="600" class="" text-anchor="start">再学一组新词</text>
+<text x="32" y="675" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">按剩余时间安排，不无限加量</text>
+<text x="32" y="704" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">行动与变化 · 查看这组</text>
+</svg>

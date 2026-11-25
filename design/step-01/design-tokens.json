@@ -1,0 +1,71 @@
+{
+  "version": "design-1.0",
+  "status": "design-only",
+  "colors": {
+    "ink": "#203C32",
+    "muted": "#53695F",
+    "green": "#22634B",
+    "greenBg": "#EAF2ED",
+    "blue": "#355F8D",
+    "blueBg": "#ECF2F9",
+    "amber": "#925417",
+    "amberBg": "#FBF0DE",
+    "purple": "#71509A",
+    "purpleBg": "#F3EDF8",
+    "bg": "#F4F7F5",
+    "white": "#FFFFFF",
+    "line": "#D6E1D9",
+    "error": "#9A3C39",
+    "errorBg": "#FAEEEB"
+  },
+  "type_px": {
+    "body": 16,
+    "label": 14,
+    "metadata": 12,
+    "word": 32,
+    "heading": 28
+  },
+  "line_height": 1.65,
+  "spacing_px": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48
+  ],
+  "radii_px": {
+    "control": 8,
+    "panel": 12,
+    "sheet": 20
+  },
+  "min_touch_px": 44,
+  "focus": {
+    "width_px": 3,
+    "color": "#355F8D",
+    "offset_px": 3
+  },
+  "layout": {
+    "desktop_artboard": [
+      1440,
+      960
+    ],
+    "mobile_artboard": [
+      390,
+      844
+    ],
+    "sidebar_px": 200,
+    "mobile_gutter_px": 16,
+    "detail_px": 384
+  },
+  "semantics": {
+    "root": "green",
+    "prefix": "blue",
+    "suffix": "purple",
+    "contrast": "amber",
+    "process": "blue",
+    "status": "text-and-symbol-not-color-only"
+  },
+  "numbers": "All learner counts on the artboards are illustrative."
+}

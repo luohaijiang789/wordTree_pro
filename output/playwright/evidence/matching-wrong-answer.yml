@@ -1,0 +1,139 @@
+- generic [ref=f3e1]:
+  - generic [ref=f3e3]:
+    - banner [ref=f3e4]:
+      - generic [ref=f3e5]:
+        - link "WordTree logo WordTree" [ref=f3e7] [cursor=pointer]:
+          - /url: /
+          - img "WordTree logo" [ref=f3e8]
+          - generic [ref=f3e9]: WordTree
+        - generic [ref=f3e10]:
+          - link "大学" [ref=f3e12] [cursor=pointer]:
+            - /url: /library?category=university
+          - link "小初高" [ref=f3e16] [cursor=pointer]:
+            - /url: /library?category=school
+          - link "留学/商务" [ref=f3e20] [cursor=pointer]:
+            - /url: /library?category=abroad
+          - link "其他" [ref=f3e24] [cursor=pointer]:
+            - /url: /library?category=other
+          - link "🧪 内测体验" [ref=f3e27] [cursor=pointer]:
+            - /url: /membership/beta
+          - button "📲 下载App" [ref=f3e28]:
+            - generic [ref=f3e29]: 📲
+            - generic [ref=f3e30]: 下载App
+        - generic [ref=f3e31]:
+          - button "隐藏中文翻译" [ref=f3e32]
+          - link "新版工作台 NEW" [ref=f3e41] [cursor=pointer]:
+            - /url: /?tab=workbench&mode=app
+            - generic [ref=f3e45]: 新版工作台
+            - generic [ref=f3e46]: NEW
+          - link "登录" [ref=f3e47] [cursor=pointer]:
+            - /url: /login
+          - link "注册" [ref=f3e48] [cursor=pointer]:
+            - /url: /register
+    - banner [ref=f3e49]:
+      - link "返回词库" [ref=f3e50] [cursor=pointer]:
+        - /url: /zh/ielts
+      - generic [ref=f3e54]:
+        - generic [ref=f3e55]: IELTS雅思词汇(真经版)
+        - 'heading "root : word_act" [level=1] [ref=f3e59]'
+      - generic [ref=f3e60]: 0 / 862
+    - generic [ref=f3e63]:
+      - generic [ref=f3e64]: 分组
+      - generic [ref=f3e65]: 0 / 862
+    - main [ref=f3e67]:
+      - generic [ref=f3e69]:
+        - generic [ref=f3e71]:
+          - button "Share" [ref=f3e73]
+          - generic [ref=f3e76]:
+            - generic [ref=f3e77] [cursor=pointer]: act
+            - generic [ref=f3e79] [cursor=pointer]: v.行动
+          - generic [ref=f3e80]:
+            - generic [ref=f3e81] [cursor=pointer]:
+              - generic [ref=f3e82]: "1"
+              - generic [ref=f3e83]: actress
+            - generic [ref=f3e86] [cursor=pointer]:
+              - generic [ref=f3e87]: "2"
+              - generic [ref=f3e88]: enact
+            - generic [ref=f3e91] [cursor=pointer]:
+              - generic [ref=f3e92]: "3"
+              - generic [ref=f3e93]: practical
+            - generic [ref=f3e96] [cursor=pointer]:
+              - generic [ref=f3e97]: "4"
+              - generic [ref=f3e98]: react
+            - generic [ref=f3e101] [cursor=pointer]:
+              - generic [ref=f3e102]: "5"
+              - generic [ref=f3e103]: transaction
+        - generic [ref=f3e107]:
+          - generic [ref=f3e108]: 👈
+          - heading "选择一个单词" [level=3] [ref=f3e110]
+          - paragraph [ref=f3e111]: 点击思维导图中的任意节点以查看详细信息和发音。
+          - generic [ref=f3e112]:
+            - generic [ref=f3e113]: 已掌握 0 / 6
+            - button "So Easy，都<记住了>？" [ref=f3e115]
+            - generic [ref=f3e116]:
+              - button "连连看" [ref=f3e117]
+              - button "例句填空" [ref=f3e124]
+            - generic [ref=f3e135]:
+              - generic [ref=f3e136]:
+                - generic [ref=f3e137]:
+                  - generic [ref=f3e138]:
+                    - generic [ref=f3e139]: 连连看：
+                    - text: act
+                  - generic [ref=f3e140]: 0 / 6 | ①选择单词；②匹配词义
+                - button "关闭" [ref=f3e141]
+              - generic [ref=f3e145]:
+                - generic [ref=f3e146]:
+                  - generic [ref=f3e147]: 单词
+                  - generic [ref=f3e149]:
+                    - button "act" [ref=f3e150] [cursor=pointer]
+                    - button "actress" [ref=f3e156] [cursor=pointer]
+                    - button "enact" [ref=f3e162] [cursor=pointer]
+                    - button "practical" [ref=f3e168] [cursor=pointer]
+                    - button "react" [ref=f3e174] [cursor=pointer]
+                    - button "transaction" [ref=f3e180] [cursor=pointer]
+                - generic [ref=f3e186]:
+                  - generic [ref=f3e187]: 释义
+                  - generic [ref=f3e189]:
+                    - button "adj.实际的；实践的；实用的 配对" [ref=f3e190] [cursor=pointer]:
+                      - generic [ref=f3e191]:
+                        - generic [ref=f3e192]: adj.实际的；实践的；实用的
+                        - generic [ref=f3e193]: 配对
+                    - button "n.女演员 配对" [active] [ref=f3e194] [cursor=pointer]:
+                      - generic [ref=f3e195]:
+                        - generic [ref=f3e196]: n.女演员
+                        - generic [ref=f3e197]: 配对
+                    - button "v.行动；表现；演戏；n.行动 配对" [ref=f3e198] [cursor=pointer]:
+                      - generic [ref=f3e199]:
+                        - generic [ref=f3e200]: v.行动；表现；演戏；n.行动
+                        - generic [ref=f3e201]: 配对
+                    - button "v.制定(法律)；通过(法律)；扮演(角色) 配对" [ref=f3e202] [cursor=pointer]:
+                      - generic [ref=f3e203]:
+                        - generic [ref=f3e204]: v.制定(法律)；通过(法律)；扮演(角色)
+                        - generic [ref=f3e205]: 配对
+                    - button "n.交易；业务 配对" [ref=f3e206] [cursor=pointer]:
+                      - generic [ref=f3e207]:
+                        - generic [ref=f3e208]: n.交易；业务
+                        - generic [ref=f3e209]: 配对
+                    - button "v.反应 配对" [ref=f3e210] [cursor=pointer]:
+                      - generic [ref=f3e211]:
+                        - generic [ref=f3e212]: v.反应
+                        - generic [ref=f3e213]: 配对
+            - generic [ref=f3e215]:
+              - generic [ref=f3e216]:
+                - generic [ref=f3e217]:
+                  - heading "act" [level=3] [ref=f3e218]
+                  - generic [ref=f3e219]: /ækt/
+                - button "关闭" [ref=f3e220]
+              - generic [ref=f3e225]:
+                - generic [ref=f3e226]:
+                  - generic [ref=f3e227]: 再认一下
+                  - generic [ref=f3e228]: v.行动;表现;演戏;n.行动;装模作样;(戏)幕;法令
+                - generic [ref=f3e229]:
+                  - generic [ref=f3e230]: 例句
+                  - generic [ref=f3e231]: If the river levels continue to rise, the local government must act quickly to protect nearby residents.
+                  - generic [ref=f3e232]: 如果河水水位继续上涨，当地政府必须迅速采取行动，保护附近居民。
+    - contentinfo [ref=f3e129]:
+      - generic [ref=f3e130]:
+        - 'button "← 上一组: able" [ref=f3e131]'
+        - 'button "下一组: bio →" [ref=f3e132]'
+  - alert [ref=f3e133]

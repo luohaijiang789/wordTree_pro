@@ -1,0 +1,98 @@
+### Page
+- Page URL: https://wordtree.cn/search?q=act&mode=app
+- Page Title: WordTree单词树 | 基于词根词缀、词族、场景主题等方法的新式单词分组速记工具
+- Console: 3 errors, 0 warnings
+### Snapshot
+```yaml
+- generic [active] [ref=f13e1]:
+  - alert [ref=f13e150]
+  - generic [ref=f13e152]:
+    - banner [ref=f13e153]:
+      - generic [ref=f13e154]:
+        - generic [ref=f13e155]:
+          - button "返回上一页" [ref=f13e156]
+          - generic [ref=f13e159]:
+            - 'heading "搜索: act" [level=1] [ref=f13e160]'
+            - paragraph [ref=f13e161]: 词根网络 · 智能记忆
+        - generic [ref=f13e162]:
+          - button "隐藏中文翻译" [ref=f13e212]
+          - link "工作台" [ref=f13e163] [cursor=pointer]:
+            - /url: /?tab=workbench
+    - generic [ref=f13e171]:
+      - generic [ref=f13e172]:
+        - textbox "输入单词，见证奇迹……" [ref=f13e177]
+        - button "Search" [ref=f13e178]
+      - generic [ref=f13e179]:
+        - generic [ref=f13e180]: "最近搜索:"
+        - button "unemployment" [ref=f13e184]
+        - button "repression" [ref=f13e185]
+        - button "overrule" [ref=f13e186]
+        - button "foreseeable" [ref=f13e187]
+        - button "unrepresentative" [ref=f13e188]
+    - main [ref=f13e189]:
+      - generic [ref=f13e191]:
+        - img "act" [ref=f13e194]
+        - generic [ref=f13e197]:
+          - heading "act" [level=1] [ref=f13e199]
+          - generic [ref=f13e200]:
+            - generic [ref=f13e201]: /ækt/
+            - button "英音" [ref=f13e203]
+      - generic [ref=f13e207]:
+        - heading "📚 词义 （Meanings）" [level=3] [ref=f13e221]:
+          - generic [ref=f13e222]: 📚
+          - text: 词义 （Meanings）
+        - generic [ref=f13e209]:
+          - button "IELTS雅思词汇(真经版)" [ref=f13e223]
+          - button "剑桥KET词汇" [ref=f13e224]
+          - button "剑桥PET词汇" [ref=f13e225]
+          - button "IELTS雅思词汇(完整版)" [ref=f13e226]
+          - button "沪教牛津版七年级词汇" [ref=f13e227]
+          - button "考研英语词汇(红宝书版)" [ref=f13e228]
+          - button "大学英语四级词汇" [ref=f13e229]
+          - button "六级词汇(闪过版)" [ref=f13e230]
+          - button "考研英语词汇(恋练有词版)" [ref=f13e231]
+          - button "人教版中考词汇" [ref=f13e232]
+          - button "上海中考英语考纲词汇" [ref=f13e233]
+        - generic [ref=f13e234]:
+          - generic [ref=f13e235]:
+            - generic [ref=f13e236]: Definition in 《IELTS雅思词汇(真经版)》
+            - generic [ref=f13e237]: v.行动;表现;演戏;n.行动;装模作样;(戏)幕;法令
+          - generic [ref=f13e238] [cursor=pointer]:
+            - generic [ref=f13e239]: Example Sentence
+            - button "英音" [ref=f13e242]
+            - generic [ref=f13e246]: If the river levels continue to rise, the local government must act quickly to protect nearby residents.
+            - generic [ref=f13e248]: 如果河水水位继续上涨，当地政府必须迅速采取行动，保护附近居民。
+          - generic [ref=f13e249]:
+            - heading "🌳 关联词汇 (Associated Vocabulary)" [level=4] [ref=f13e250]
+            - generic [ref=f13e253]:
+              - generic [ref=f13e255]:
+                - button "Share" [ref=f13e257]
+                - generic [ref=f13e260]:
+                  - generic [ref=f13e261] [cursor=pointer]: act
+                  - generic [ref=f13e263] [cursor=pointer]: v.行动
+                - generic [ref=f13e264]:
+                  - generic [ref=f13e265] [cursor=pointer]:
+                    - generic [ref=f13e266]: "1"
+                    - generic [ref=f13e267]: actress
+                  - generic [ref=f13e270] [cursor=pointer]:
+                    - generic [ref=f13e271]: "2"
+                    - generic [ref=f13e272]: enact
+                  - generic [ref=f13e275] [cursor=pointer]:
+                    - generic [ref=f13e276]: "3"
+                    - generic [ref=f13e277]: practical
+                  - generic [ref=f13e280] [cursor=pointer]:
+                    - generic [ref=f13e281]: "4"
+                    - generic [ref=f13e282]: react
+                  - generic [ref=f13e285] [cursor=pointer]:
+                    - generic [ref=f13e286]: "5"
+                    - generic [ref=f13e287]: transaction
+              - generic [ref=f13e291]:
+                - generic [ref=f13e292]: 👈
+                - heading "选择一个单词" [level=3] [ref=f13e294]
+                - paragraph [ref=f13e295]: 点击思维导图中的任意节点以查看详细信息和发音。
+                - generic [ref=f13e297]:
+                  - button "连连看" [ref=f13e298]
+                  - button "例句填空" [ref=f13e305]
+```
+### Events
+- New console entries: .playwright-cli/console-2026-11-25T09-46-02-888Z.log#L3

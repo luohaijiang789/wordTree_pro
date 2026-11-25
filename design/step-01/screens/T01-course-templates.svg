@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">三类课程教学样板</title><desc id="desc">WordTree Pro 正式设计矢量线框，控件为静态示意，数字和课程为演示样例。</desc>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}.word{font-family:Georgia,"Times New Roman",serif}path,line{stroke-linecap:round;stroke-linejoin:round}</style>
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#F4F7F5" stroke="none" stroke-width="1"/>
+<text x="32" y="54" font-size="30" fill="#203C32" font-weight="650" class="" text-anchor="start">同一套学习闭环，三种内容组织方式。</text>
+<text x="32" y="91" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">以下词义、图示和例句为设计样例，尚未完成正式教学审核。</text>
+<rect x="24" y="120" width="448" height="748" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<rect x="48" y="144" width="170" height="28" rx="6" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="60" y="163" font-size="14" fill="#22634B" font-weight="500" class="" text-anchor="start">雅思 IELTS</text>
+<rect x="48" y="192" width="400" height="176" rx="10" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<rect x="108.0" y="313.44" width="280.0" height="14.08" rx="3" fill="#B9D2C0" stroke="none" stroke-width="1"/>
+<circle cx="228.0" cy="241.28" r="15.84" fill="#22634B"/>
+<path d="M 228.0 260.64 L 228.0 294.08 M 228.0 271.2 L 308.0 262.4 M 228.0 294.08 L 184.0 315.2 M 228.0 294.08 L 280.0 315.2" stroke="#22634B" stroke-width="7.92" fill="none"/>
+<rect x="308.0" y="246.56" width="52.0" height="33.44" rx="3" fill="#8DB39B" stroke="none" stroke-width="1"/>
+<text x="48" y="409" font-size="26" fill="#203C32" font-weight="600" class="" text-anchor="start">行动与变化</text>
+<text x="48" y="446" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">词族 + 当前义项 + 话题表达</text>
+<rect x="48" y="474" width="132" height="28" rx="6" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="60" y="493" font-size="14" fill="#22634B" font-weight="500" class="" text-anchor="start">act</text>
+<text x="202" y="495" font-size="16" fill="#203C32" font-weight="400" class="" text-anchor="start">采取行动</text>
+<rect x="48" y="522" width="132" height="28" rx="6" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="60" y="541" font-size="14" fill="#22634B" font-weight="500" class="" text-anchor="start">action</text>
+<text x="202" y="543" font-size="16" fill="#203C32" font-weight="400" class="" text-anchor="start">行动</text>
+<rect x="48" y="570" width="132" height="28" rx="6" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="60" y="589" font-size="14" fill="#22634B" font-weight="500" class="" text-anchor="start">active</text>
+<text x="202" y="591" font-size="16" fill="#203C32" font-weight="400" class="" text-anchor="start">活跃的</text>
+<text x="48" y="661" font-size="22" fill="#203C32" font-weight="400" class="" text-anchor="start">The city must act quickly to</text>
+<text x="48" y="696" font-size="22" fill="#203C32" font-weight="400" class="" text-anchor="start">protect residents.</text>
+<text x="48" y="766.0" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">检验：遮住释义，选择正确词形，再试着表达。</text>
+<rect x="496" y="120" width="448" height="748" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<rect x="520" y="144" width="170" height="28" rx="6" fill="#FBF0DE" stroke="none" stroke-width="1"/>
+<text x="532" y="163" font-size="14" fill="#925417" font-weight="500" class="" text-anchor="start">托福 TOEFL</text>
+<rect x="520" y="192" width="400" height="176" rx="10" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<path d="M 552.0 325.76 L 664.0 227.2 L 776.0 325.76 Z" stroke="#22634B" stroke-width="1" fill="#9FBBA2"/>
+<path d="M 660.0 250.08 Q 716.0 315.2 880.0 325.76" stroke="#355F8D" stroke-width="4" fill="none"/>
+<line x1="788.0" y1="327.52" x2="880.0" y2="327.52" stroke="#B68953" stroke-width="2" stroke-dasharray=""/>
+<line x1="788.0" y1="333.68" x2="880.0" y2="333.68" stroke="#B68953" stroke-width="2" stroke-dasharray=""/>
+<line x1="788.0" y1="339.84000000000003" x2="880.0" y2="339.84000000000003" stroke="#B68953" stroke-width="2" stroke-dasharray=""/>
+<line x1="788.0" y1="346.0" x2="880.0" y2="346.0" stroke="#B68953" stroke-width="2" stroke-dasharray=""/>
+<text x="520" y="409" font-size="26" fill="#203C32" font-weight="600" class="" text-anchor="start">地质过程</text>
+<text x="520" y="446" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">学术主题 + 过程 + 概念边界</text>
+<rect x="520" y="474" width="154" height="28" rx="6" fill="#FBF0DE" stroke="none" stroke-width="1"/>
+<text x="532" y="493" font-size="14" fill="#925417" font-weight="500" class="" text-anchor="start">erosion</text>
+<text x="692" y="495" font-size="16" fill="#203C32" font-weight="400" class="" text-anchor="start">侵蚀过程</text>
+<rect x="520" y="522" width="154" height="28" rx="6" fill="#FBF0DE" stroke="none" stroke-width="1"/>
+<text x="532" y="541" font-size="14" fill="#925417" font-weight="500" class="" text-anchor="start">sediment</text>
+<text x="692" y="543" font-size="16" fill="#203C32" font-weight="400" class="" text-anchor="start">沉积物</text>
+<rect x="520" y="570" width="154" height="28" rx="6" fill="#FBF0DE" stroke="none" stroke-width="1"/>
+<text x="532" y="589" font-size="14" fill="#925417" font-weight="500" class="" text-anchor="start">deposition</text>
+<text x="692" y="591" font-size="16" fill="#203C32" font-weight="400" class="" text-anchor="start">沉积过程</text>
+<text x="520" y="661" font-size="22" fill="#203C32" font-weight="400" class="" text-anchor="start">Moving water can carry sediment</text>
+<text x="520" y="696" font-size="22" fill="#203C32" font-weight="400" class="" text-anchor="start">and deposit it elsewhere.</text>
+<text x="520" y="766.0" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">检验：区分过程与物质，用新语境解释。</text>
+<rect x="968" y="120" width="448" height="748" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<rect x="992" y="144" width="170" height="28" rx="6" fill="#ECF2F9" stroke="none" stroke-width="1"/>
+<text x="1004" y="163" font-size="14" fill="#355F8D" font-weight="500" class="" text-anchor="start">计算机英语</text>
+<rect x="992" y="192" width="400" height="176" rx="10" fill="#ECF2F9" stroke="none" stroke-width="1"/>
+<rect x="1012" y="210" width="104" height="36" rx="6" fill="#FFFFFF" stroke="#A4BED4" stroke-width="1"/>
+<rect x="1268" y="210" width="104" height="36" rx="6" fill="#FFFFFF" stroke="#A4BED4" stroke-width="1"/>
+<text x="1064" y="234" font-size="16" fill="#355F8D" font-weight="500" class="" text-anchor="middle">Client</text>
+<text x="1320" y="234" font-size="16" fill="#355F8D" font-weight="500" class="" text-anchor="middle">Server</text>
+<line x1="1064" y1="248" x2="1064" y2="352" stroke="#A4BED4" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="1320" y1="248" x2="1320" y2="352" stroke="#A4BED4" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="1064" y1="281" x2="1320" y2="281" stroke="#355F8D" stroke-width="2" stroke-dasharray=""/>
+<path d="M 1312 275 L 1320 281 L 1312 287" stroke="#355F8D" stroke-width="2" fill="none"/>
+<text x="1192.0" y="272" font-size="14" fill="#355F8D" font-weight="400" class="" text-anchor="middle">request</text>
+<line x1="1320" y1="328" x2="1064" y2="328" stroke="#355F8D" stroke-width="2" stroke-dasharray=""/>
+<path d="M 1072 322 L 1064 328 L 1072 334" stroke="#355F8D" stroke-width="2" fill="none"/>
+<text x="1192.0" y="319" font-size="14" fill="#355F8D" font-weight="400" class="" text-anchor="middle">response</text>
+<text x="992" y="409" font-size="26" fill="#203C32" font-weight="600" class="" text-anchor="start">请求与响应</text>
+<text x="992" y="446" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">过程图 + 易混对照 + 工程语境</text>
+<rect x="992" y="474" width="140" height="28" rx="6" fill="#ECF2F9" stroke="none" stroke-width="1"/>
+<text x="1004" y="493" font-size="14" fill="#355F8D" font-weight="500" class="" text-anchor="start">request</text>
+<text x="1150" y="494" font-size="16" fill="#203C32" font-weight="400" class="" text-anchor="start">客户端发出</text>
+<rect x="992" y="522" width="140" height="28" rx="6" fill="#ECF2F9" stroke="none" stroke-width="1"/>
+<text x="1004" y="541" font-size="14" fill="#355F8D" font-weight="500" class="" text-anchor="start">response</text>
+<text x="1150" y="542" font-size="16" fill="#203C32" font-weight="400" class="" text-anchor="start">服务端返回</text>
+<line x1="992" y1="585" x2="1392" y2="585" stroke="#D6E1D9" stroke-width="1" stroke-dasharray=""/>
+<text x="992" y="624" font-size="22" fill="#355F8D" font-weight="600" class="word" text-anchor="start">latency</text>
+<text x="1196" y="624" font-size="22" fill="#355F8D" font-weight="600" class="word" text-anchor="start">throughput</text>
+<text x="992" y="657" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">多久 · ms</text>
+<text x="1196" y="657" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">多少 · requests/s</text>
+<text x="992" y="715.0" font-size="18" fill="#355F8D" font-weight="400" class="" text-anchor="start">const response = await fetch(url);</text>
+<text x="992" y="778.0" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">检验：补全流程标签，解释延迟与吞吐量。</text>
+</svg>

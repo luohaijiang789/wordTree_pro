@@ -1,0 +1,111 @@
+- generic [ref=f5e1]:
+  - generic [ref=f5e2]:
+    - complementary [ref=f5e3]:
+      - generic [ref=f5e4]:
+        - img "WordTree Logo" [ref=f5e6]
+        - generic [ref=f5e7]:
+          - generic [ref=f5e8]: WordTree 单词树
+          - generic [ref=f5e9]: 词根网络 · 智能记忆
+      - navigation [ref=f5e10]:
+        - generic [ref=f5e11]: 主导航菜单
+        - button "今日任务" [ref=f5e12]
+        - button "工作台" [ref=f5e17]
+        - button "我的" [ref=f5e24]
+      - generic [ref=f5e29]:
+        - button "经典官网主页" [ref=f5e30]
+        - link "开通 VIP 特权 开通" [ref=f5e35] [cursor=pointer]:
+          - /url: /membership?mode=app
+          - generic [ref=f5e36]:
+            - generic [ref=f5e37]: 开通 VIP 特权
+            - generic [ref=f5e41]: 开通
+        - generic [ref=f5e42]:
+          - generic [ref=f5e43]:
+            - generic "学习者" [ref=f5e44]: 客
+            - generic [ref=f5e45]:
+              - generic [ref=f5e46]: 未登录学习者
+              - generic [ref=f5e47]: 点击登录同步进度
+          - link "登录" [ref=f5e48] [cursor=pointer]:
+            - /url: /login
+    - generic [ref=f5e49]:
+      - banner [ref=f5e50]:
+        - generic [ref=f5e51]: 学习工作台
+        - generic [ref=f5e53]:
+          - button "经典主页" [ref=f5e54]
+          - button "兑换码" [ref=f5e59]
+          - button "下载App" [ref=f5e63]
+      - main [ref=f5e67]:
+        - generic [ref=f5e68]:
+          - generic [ref=f5e70]:
+            - generic [ref=f5e79]:
+              - generic [ref=f5e80]: 学习荣誉与掌握统计
+              - heading "我的词汇成就馆" [level=2] [ref=f5e84]
+              - paragraph [ref=f5e85]: 已累计通关 0 个词根记忆组
+            - generic [ref=f5e86]:
+              - generic [ref=f5e87]:
+                - generic [ref=f5e88]: "0"
+                - generic [ref=f5e89]: 收藏词
+              - generic [ref=f5e91]:
+                - generic [ref=f5e92]: "0"
+                - generic [ref=f5e93]: 重点词
+              - generic [ref=f5e95]:
+                - generic [ref=f5e96]: "0"
+                - generic [ref=f5e97]: 勋章
+          - generic [ref=f5e98]:
+            - button "单词计划管理 登录后开启智能计划与排序" [ref=f5e99]:
+              - generic [ref=f5e105]:
+                - generic [ref=f5e106]: 单词计划管理
+                - generic [ref=f5e107]: 登录后开启智能计划与排序
+            - link "词库中心 浏览四六级、考研、雅思、托福官方词库" [ref=f5e110] [cursor=pointer]:
+              - /url: /library?mode=app
+              - generic [ref=f5e115]:
+                - generic [ref=f5e116]: 词库中心
+                - generic [ref=f5e117]: 浏览四六级、考研、雅思、托福官方词库
+            - button "我的收藏 登录后同步生词本与收藏" [ref=f5e120]:
+              - generic [ref=f5e125]:
+                - generic [ref=f5e126]: 我的收藏
+                - generic [ref=f5e127]: 登录后同步生词本与收藏
+            - button "重点关注 登录后开启高频易错词统计" [ref=f5e130]:
+              - generic [ref=f5e135]:
+                - generic [ref=f5e136]: 重点关注
+                - generic [ref=f5e137]: 登录后开启高频易错词统计
+            - button "打卡学习日历 点击展开查看月度学习打卡热力" [ref=f5e140]:
+              - generic [ref=f5e145]:
+                - generic [ref=f5e146]: 打卡学习日历
+                - generic [ref=f5e147]: 点击展开查看月度学习打卡热力
+            - button "学习发音设置 自动发音开关、美式/英式口音偏好" [ref=f5e150]:
+              - generic [ref=f5e156]:
+                - generic [ref=f5e157]: 学习发音设置
+                - generic [ref=f5e158]: 自动发音开关、美式/英式口音偏好
+            - generic [ref=f5e161]:
+              - button "显示设置 中文翻译显示中" [ref=f5e162] [cursor=pointer]:
+                - generic [ref=f5e168]:
+                  - generic [ref=f5e169]: 显示设置
+                  - generic [ref=f5e170]: 中文翻译显示中
+              - button "打开显示设置" [active] [ref=f5e171] [cursor=pointer]
+            - generic [ref=f5e174]:
+              - button "思维导图版本 新版：全屏双栏导图·含点击单词设置" [ref=f5e234] [cursor=pointer]:
+                - generic [ref=f5e182]:
+                  - generic [ref=f5e183]: 思维导图版本
+                  - generic [ref=f5e184]: 新版：全屏双栏导图·含点击单词设置
+              - button "打开思维导图设置" [ref=f5e185] [cursor=pointer]
+    - generic [ref=f5e307]:
+      - generic [ref=f5e308]:
+        - generic [ref=f5e315]:
+          - heading "显示设置" [level=3] [ref=f5e316]
+          - paragraph [ref=f5e317]: 翻译呈现方式
+        - button [ref=f5e318]
+      - generic [ref=f5e322]:
+        - generic [ref=f5e323]:
+          - generic [ref=f5e324]:
+            - generic [ref=f5e325]: 显示中文翻译
+            - paragraph [ref=f5e330]: 关闭后进入全英文回忆模式，中文以银色涂层呈现
+          - button "关闭中文翻译显示" [pressed] [ref=f5e331] [cursor=pointer]
+        - generic [ref=f5e332]:
+          - generic [ref=f5e333]:
+            - generic [ref=f5e334]: 效果预览
+            - generic [ref=f5e335]: 显示中文
+          - generic [ref=f5e336]: n.碎片；片段
+          - paragraph [ref=f5e337]: 关闭开关后，词义、例句中文与导图节点词义会变成银色涂层，点击即可揭晓。
+        - paragraph [ref=f5e344]: 仅遮挡中文词义正文与例句翻译，词性、音标、英文例句、英文释义与助记保持可见；英文站不生效。
+        - button "完成设置" [ref=f5e346]
+  - alert [ref=f5e188]

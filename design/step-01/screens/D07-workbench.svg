@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" role="img" aria-labelledby="title desc">
+<title id="title">工作台</title><desc id="desc">WordTree Pro 正式设计矢量线框，控件为静态示意，数字和课程为演示样例。</desc>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}.word{font-family:Georgia,"Times New Roman",serif}path,line{stroke-linecap:round;stroke-linejoin:round}</style>
+<rect x="0" y="0" width="1440" height="960" rx="0" fill="#F4F7F5" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="200" height="960" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<line x1="200" y1="0" x2="200" y2="960" stroke="#D6E1D9" stroke-width="1" stroke-dasharray=""/>
+<rect x="24" y="26" width="32" height="32" rx="8" fill="#22634B" stroke="none" stroke-width="1"/>
+<text x="40" y="49" font-size="26" fill="#FFFFFF" font-weight="600" class="word" text-anchor="middle">w</text>
+<text x="66" y="49" font-size="22" fill="#203C32" font-weight="700" class="" text-anchor="start">wordtree</text>
+<text x="24" y="97" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">连接词汇，理解世界</text>
+<text x="32" y="164" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">今日学习</text>
+<text x="32" y="218" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">词库探索</text>
+<text x="32" y="272" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">复习</text>
+<text x="32" y="326" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">生词本</text>
+<rect x="16" y="352" width="168" height="44" rx="8" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="32" y="380" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="start">工作台</text>
+<line x1="24" y1="448" x2="176" y2="448" stroke="#D6E1D9" stroke-width="1" stroke-dasharray=""/>
+<text x="24" y="482" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">学习方向</text>
+<text x="32" y="522" font-size="14" fill="#22634B" font-weight="600" class="" text-anchor="start">雅思 IELTS</text>
+<text x="32" y="562" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">托福 TOEFL</text>
+<text x="32" y="602" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">计算机英语</text>
+<rect x="16" y="810" width="168" height="78" rx="8" fill="#F4F7F5" stroke="none" stroke-width="1"/>
+<text x="28" y="837" font-size="14" fill="#203C32" font-weight="600" class="" text-anchor="start">试学记录保存在本机</text>
+<text x="28" y="865" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">登录后可同步</text>
+<text x="24" y="929" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">Design 1.0 · 演示数据</text>
+<rect x="201" y="0" width="1239" height="72" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<line x1="200" y1="72" x2="1440" y2="72" stroke="#D6E1D9" stroke-width="1" stroke-dasharray=""/>
+<text x="240" y="44" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">我的学习 / 工作台</text>
+<rect x="1200" y="23" width="120" height="28" rx="6" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="1212" y="42" font-size="14" fill="#22634B" font-weight="500" class="" text-anchor="start">静态设计稿</text>
+<text x="240" y="138" font-size="28" fill="#203C32" font-weight="650" class="" text-anchor="start">记录与偏好，都有自己的位置。</text>
+<text x="240" y="178" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">日历帮助回看；实际回想与语境表现才用于学习判断。</text>
+<rect x="240" y="214" width="720" height="320" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="264" y="249" font-size="18" fill="#203C32" font-weight="600" class="" text-anchor="start">学习记录</text>
+<text x="264" y="322" font-size="44" fill="#22634B" font-weight="600" class="" text-anchor="start">6</text>
+<text x="264" y="357" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">本次练习义项</text>
+<text x="490" y="322" font-size="44" fill="#22634B" font-weight="600" class="" text-anchor="start">4</text>
+<text x="490" y="357" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">首次独立完成</text>
+<text x="716" y="322" font-size="44" fill="#22634B" font-weight="600" class="" text-anchor="start">2</text>
+<text x="716" y="357" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">提示后完成</text>
+<text x="264" y="410" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">最近两周 · 有记录的日子</text>
+<rect x="264" y="442" width="32" height="32" rx="5" fill="#22634B" stroke="none" stroke-width="1"/>
+<rect x="310" y="442" width="32" height="32" rx="5" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<rect x="356" y="442" width="32" height="32" rx="5" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<rect x="402" y="442" width="32" height="32" rx="5" fill="#22634B" stroke="none" stroke-width="1"/>
+<rect x="448" y="442" width="32" height="32" rx="5" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<rect x="494" y="442" width="32" height="32" rx="5" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<rect x="540" y="442" width="32" height="32" rx="5" fill="#22634B" stroke="none" stroke-width="1"/>
+<rect x="586" y="442" width="32" height="32" rx="5" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<rect x="632" y="442" width="32" height="32" rx="5" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<rect x="678" y="442" width="32" height="32" rx="5" fill="#22634B" stroke="none" stroke-width="1"/>
+<rect x="724" y="442" width="32" height="32" rx="5" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<rect x="770" y="442" width="32" height="32" rx="5" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<rect x="816" y="442" width="32" height="32" rx="5" fill="#22634B" stroke="none" stroke-width="1"/>
+<rect x="862" y="442" width="32" height="32" rx="5" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="264" y="508" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">演示数据 · 不以打卡代替记忆效果</text>
+<rect x="984" y="214" width="400" height="320" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="1008" y="249" font-size="18" fill="#203C32" font-weight="600" class="" text-anchor="start">当前计划</text>
+<text x="1008" y="301" font-size="22" fill="#203C32" font-weight="600" class="" text-anchor="start">雅思 · 20 分钟 / 天</text>
+<text x="1008" y="347.0" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">目标和预算可调整，不因此清空已有学习记录。</text>
+<rect x="1008" y="456" width="180" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="1098.0" y="483.0" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="middle">管理计划</text>
+<rect x="240" y="558" width="1144" height="284" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="264" y="593" font-size="18" fill="#203C32" font-weight="600" class="" text-anchor="start">学习偏好</text>
+<text x="264" y="626" font-size="16" fill="#203C32" font-weight="500" class="" text-anchor="start">中文呈现</text>
+<text x="672" y="626" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">显示 / 遮挡</text>
+<text x="1272" y="626" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">修改</text>
+<text x="264" y="677" font-size="16" fill="#203C32" font-weight="500" class="" text-anchor="start">发音</text>
+<text x="672" y="677" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">英音 · 自动播放关</text>
+<text x="1272" y="677" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">修改</text>
+<text x="264" y="728" font-size="16" fill="#203C32" font-weight="500" class="" text-anchor="start">单词详情</text>
+<text x="672" y="728" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">完整 / 简约 / 只朗读</text>
+<text x="1272" y="728" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">修改</text>
+<text x="264" y="779" font-size="16" fill="#203C32" font-weight="500" class="" text-anchor="start">阅读</text>
+<text x="672" y="779" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">精读 / 图像拆解</text>
+<text x="1272" y="779" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">修改</text>
+<text x="240" y="900" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">保存范围与同步状态独立显示；账号过期后保留站内来源，登录后恢复。</text>
+</svg>

@@ -1,0 +1,12 @@
+data/raw/
+data/processed/
+__pycache__/
+.DS_Store
+.playwright-cli/
+.env
+.env.*
+!.env.example
+!.env.sample
+.venv/
+node_modules/
+.next/

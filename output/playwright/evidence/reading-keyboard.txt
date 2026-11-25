@@ -1,0 +1,455 @@
+### Page
+- Page URL: https://wordtree.cn/ielts/doc?mode=app
+- Page Title: IELTS雅思词汇(真经版) - 在线画册文档
+- Console: 3 errors, 0 warnings
+### Snapshot
+```yaml
+- generic [ref=f8e1]:
+  - generic [ref=f8e5]:
+    - generic [ref=f8e6]:
+      - generic [ref=f8e7]:
+        - button "导图精读版" [ref=f8e10]
+        - button "漫画拆解版" [active] [ref=f8e16]
+      - generic [ref=f8e21]:
+        - generic [ref=f8e22]:
+          - link "回到主页" [ref=f8e23] [cursor=pointer]:
+            - /url: /?mode=app
+          - link "版本页" [ref=f8e27] [cursor=pointer]:
+            - /url: /ielts?mode=app
+        - button "当前为彩色拆分效果，点击将页面单词全部变为纯黑" [ref=f8e32]
+        - 'button "释义: 开" [ref=f8e39]'
+        - generic [ref=f8e55]:
+          - button "护眼纸" [ref=f8e56]
+          - button "纯白" [ref=f8e57]
+        - button "全屏阅读" [ref=f8e58]
+      - generic [ref=f8e64]:
+        - 'button "上一页 (快捷键: ←)" [ref=f8e65]'
+        - generic [ref=f8e68]:
+          - generic [ref=f8e69]: 第
+          - combobox [ref=f8e70] [cursor=pointer]:
+            - option "1"
+            - option "2" [selected]
+            - option "3"
+            - option "4"
+            - option "5"
+            - option "6"
+            - option "7"
+            - option "8"
+            - option "9"
+            - option "10"
+            - option "11"
+            - option "12"
+            - option "13 🔒 (VIP)"
+            - option "14 🔒 (VIP)"
+            - option "15 🔒 (VIP)"
+            - option "16 🔒 (VIP)"
+            - option "17 🔒 (VIP)"
+            - option "18 🔒 (VIP)"
+            - option "19 🔒 (VIP)"
+            - option "20 🔒 (VIP)"
+            - option "21 🔒 (VIP)"
+            - option "22 🔒 (VIP)"
+            - option "23 🔒 (VIP)"
+            - option "24 🔒 (VIP)"
+            - option "25 🔒 (VIP)"
+            - option "26 🔒 (VIP)"
+            - option "27 🔒 (VIP)"
+            - option "28 🔒 (VIP)"
+            - option "29 🔒 (VIP)"
+            - option "30 🔒 (VIP)"
+            - option "31 🔒 (VIP)"
+            - option "32 🔒 (VIP)"
+            - option "33 🔒 (VIP)"
+            - option "34 🔒 (VIP)"
+            - option "35 🔒 (VIP)"
+            - option "36 🔒 (VIP)"
+            - option "37 🔒 (VIP)"
+            - option "38 🔒 (VIP)"
+            - option "39 🔒 (VIP)"
+            - option "40 🔒 (VIP)"
+            - option "41 🔒 (VIP)"
+            - option "42 🔒 (VIP)"
+            - option "43 🔒 (VIP)"
+            - option "44 🔒 (VIP)"
+            - option "45 🔒 (VIP)"
+            - option "46 🔒 (VIP)"
+            - option "47 🔒 (VIP)"
+            - option "48 🔒 (VIP)"
+            - option "49 🔒 (VIP)"
+            - option "50 🔒 (VIP)"
+            - option "51 🔒 (VIP)"
+            - option "52 🔒 (VIP)"
+            - option "53 🔒 (VIP)"
+            - option "54 🔒 (VIP)"
+            - option "55 🔒 (VIP)"
+            - option "56 🔒 (VIP)"
+            - option "57 🔒 (VIP)"
+            - option "58 🔒 (VIP)"
+            - option "59 🔒 (VIP)"
+            - option "60 🔒 (VIP)"
+            - option "61 🔒 (VIP)"
+            - option "62 🔒 (VIP)"
+            - option "63 🔒 (VIP)"
+            - option "64 🔒 (VIP)"
+            - option "65 🔒 (VIP)"
+            - option "66 🔒 (VIP)"
+            - option "67 🔒 (VIP)"
+            - option "68 🔒 (VIP)"
+            - option "69 🔒 (VIP)"
+            - option "70 🔒 (VIP)"
+            - option "71 🔒 (VIP)"
+            - option "72 🔒 (VIP)"
+            - option "73 🔒 (VIP)"
+            - option "74 🔒 (VIP)"
+            - option "75 🔒 (VIP)"
+            - option "76 🔒 (VIP)"
+            - option "77 🔒 (VIP)"
+            - option "78 🔒 (VIP)"
+            - option "79 🔒 (VIP)"
+            - option "80 🔒 (VIP)"
+            - option "81 🔒 (VIP)"
+            - option "82 🔒 (VIP)"
+            - option "83 🔒 (VIP)"
+            - option "84 🔒 (VIP)"
+            - option "85 🔒 (VIP)"
+            - option "86 🔒 (VIP)"
+            - option "87 🔒 (VIP)"
+            - option "88 🔒 (VIP)"
+            - option "89 🔒 (VIP)"
+            - option "90 🔒 (VIP)"
+            - option "91 🔒 (VIP)"
+            - option "92 🔒 (VIP)"
+            - option "93 🔒 (VIP)"
+            - option "94 🔒 (VIP)"
+            - option "95 🔒 (VIP)"
+            - option "96 🔒 (VIP)"
+            - option "97 🔒 (VIP)"
+            - option "98 🔒 (VIP)"
+            - option "99 🔒 (VIP)"
+            - option "100 🔒 (VIP)"
+            - option "101 🔒 (VIP)"
+            - option "102 🔒 (VIP)"
+            - option "103 🔒 (VIP)"
+            - option "104 🔒 (VIP)"
+            - option "105 🔒 (VIP)"
+            - option "106 🔒 (VIP)"
+            - option "107 🔒 (VIP)"
+            - option "108 🔒 (VIP)"
+            - option "109 🔒 (VIP)"
+            - option "110 🔒 (VIP)"
+            - option "111 🔒 (VIP)"
+            - option "112 🔒 (VIP)"
+            - option "113 🔒 (VIP)"
+            - option "114 🔒 (VIP)"
+            - option "115 🔒 (VIP)"
+            - option "116 🔒 (VIP)"
+            - option "117 🔒 (VIP)"
+            - option "118 🔒 (VIP)"
+            - option "119 🔒 (VIP)"
+            - option "120 🔒 (VIP)"
+            - option "121 🔒 (VIP)"
+            - option "122 🔒 (VIP)"
+            - option "123 🔒 (VIP)"
+            - option "124 🔒 (VIP)"
+            - option "125 🔒 (VIP)"
+            - option "126 🔒 (VIP)"
+            - option "127 🔒 (VIP)"
+            - option "128 🔒 (VIP)"
+            - option "129 🔒 (VIP)"
+            - option "130 🔒 (VIP)"
+            - option "131 🔒 (VIP)"
+            - option "132 🔒 (VIP)"
+            - option "133 🔒 (VIP)"
+            - option "134 🔒 (VIP)"
+            - option "135 🔒 (VIP)"
+            - option "136 🔒 (VIP)"
+            - option "137 🔒 (VIP)"
+            - option "138 🔒 (VIP)"
+            - option "139 🔒 (VIP)"
+            - option "140 🔒 (VIP)"
+            - option "141 🔒 (VIP)"
+            - option "142 🔒 (VIP)"
+            - option "143 🔒 (VIP)"
+            - option "144 🔒 (VIP)"
+            - option "145 🔒 (VIP)"
+            - option "146 🔒 (VIP)"
+            - option "147 🔒 (VIP)"
+            - option "148 🔒 (VIP)"
+            - option "149 🔒 (VIP)"
+            - option "150 🔒 (VIP)"
+            - option "151 🔒 (VIP)"
+            - option "152 🔒 (VIP)"
+            - option "153 🔒 (VIP)"
+            - option "154 🔒 (VIP)"
+            - option "155 🔒 (VIP)"
+            - option "156 🔒 (VIP)"
+            - option "157 🔒 (VIP)"
+            - option "158 🔒 (VIP)"
+            - option "159 🔒 (VIP)"
+            - option "160 🔒 (VIP)"
+            - option "161 🔒 (VIP)"
+            - option "162 🔒 (VIP)"
+            - option "163 🔒 (VIP)"
+            - option "164 🔒 (VIP)"
+            - option "165 🔒 (VIP)"
+            - option "166 🔒 (VIP)"
+            - option "167 🔒 (VIP)"
+            - option "168 🔒 (VIP)"
+            - option "169 🔒 (VIP)"
+            - option "170 🔒 (VIP)"
+            - option "171 🔒 (VIP)"
+            - option "172 🔒 (VIP)"
+            - option "173 🔒 (VIP)"
+            - option "174 🔒 (VIP)"
+            - option "175 🔒 (VIP)"
+            - option "176 🔒 (VIP)"
+            - option "177 🔒 (VIP)"
+            - option "178 🔒 (VIP)"
+            - option "179 🔒 (VIP)"
+            - option "180 🔒 (VIP)"
+            - option "181 🔒 (VIP)"
+            - option "182 🔒 (VIP)"
+            - option "183 🔒 (VIP)"
+            - option "184 🔒 (VIP)"
+            - option "185 🔒 (VIP)"
+            - option "186 🔒 (VIP)"
+            - option "187 🔒 (VIP)"
+            - option "188 🔒 (VIP)"
+            - option "189 🔒 (VIP)"
+            - option "190 🔒 (VIP)"
+            - option "191 🔒 (VIP)"
+            - option "192 🔒 (VIP)"
+            - option "193 🔒 (VIP)"
+            - option "194 🔒 (VIP)"
+            - option "195 🔒 (VIP)"
+            - option "196 🔒 (VIP)"
+            - option "197 🔒 (VIP)"
+            - option "198 🔒 (VIP)"
+            - option "199 🔒 (VIP)"
+            - option "200 🔒 (VIP)"
+            - option "201 🔒 (VIP)"
+            - option "202 🔒 (VIP)"
+            - option "203 🔒 (VIP)"
+            - option "204 🔒 (VIP)"
+            - option "205 🔒 (VIP)"
+            - option "206 🔒 (VIP)"
+            - option "207 🔒 (VIP)"
+            - option "208 🔒 (VIP)"
+            - option "209 🔒 (VIP)"
+            - option "210 🔒 (VIP)"
+            - option "211 🔒 (VIP)"
+            - option "212 🔒 (VIP)"
+            - option "213 🔒 (VIP)"
+            - option "214 🔒 (VIP)"
+            - option "215 🔒 (VIP)"
+            - option "216 🔒 (VIP)"
+            - option "217 🔒 (VIP)"
+            - option "218 🔒 (VIP)"
+            - option "219 🔒 (VIP)"
+            - option "220 🔒 (VIP)"
+            - option "221 🔒 (VIP)"
+            - option "222 🔒 (VIP)"
+            - option "223 🔒 (VIP)"
+            - option "224 🔒 (VIP)"
+            - option "225 🔒 (VIP)"
+            - option "226 🔒 (VIP)"
+            - option "227 🔒 (VIP)"
+          - generic [ref=f8e71]: / 227 页
+        - 'button "下一页 (快捷键: →)" [ref=f8e72]'
+    - generic [ref=f8e76]:
+      - generic [ref=f8e77]:
+        - generic [ref=f8e78]:
+          - generic [ref=f8e79]: IELTS雅思词汇(真经版)
+          - generic [ref=f8e80]: 视觉漫画联想版
+        - generic [ref=f8e81]:
+          - generic [ref=f8e82]: 免费试读前 12 页
+          - generic [ref=f8e83]: PAGE 2 / 227
+      - generic [ref=f8e517]:
+        - generic [ref=f8e518]:
+          - generic [ref=f8e826] [cursor=pointer]:
+            - generic [ref=f8e827]: "#act"
+            - generic [ref=f8e830]: "#01"
+            - img "react" [ref=f8e832]
+            - generic [ref=f8e833]:
+              - generic [ref=f8e836]:
+                - generic [ref=f8e837]: react
+                - generic [ref=f8e838]: /riˈækt/
+              - generic [ref=f8e843]: v.反应
+          - generic [ref=f8e844] [cursor=pointer]:
+            - generic [ref=f8e845]: "#02"
+            - img "transaction" [ref=f8e847]
+            - generic [ref=f8e848]:
+              - generic [ref=f8e851]:
+                - generic [ref=f8e852]: transaction
+                - generic [ref=f8e853]: /trænˈzækʃ(ǝ)n/
+              - generic [ref=f8e858]: n.交易
+          - generic [ref=f8e859] [cursor=pointer]:
+            - generic [ref=f8e860]: "#admit"
+            - generic [ref=f8e863]: "#03"
+            - img "admission" [ref=f8e865]
+            - generic [ref=f8e866]:
+              - generic [ref=f8e869]:
+                - generic [ref=f8e870]: admission
+                - generic [ref=f8e871]: /ǝdˈmɪʃ(ǝ)n/
+              - generic [ref=f8e876]: n.允许进入
+          - generic [ref=f8e877] [cursor=pointer]:
+            - generic [ref=f8e878]: "#04"
+            - img "admit" [ref=f8e880]
+            - generic [ref=f8e881]:
+              - generic [ref=f8e884]:
+                - generic [ref=f8e885]: admit
+                - generic [ref=f8e886]: /ǝdˈmɪt/
+              - generic [ref=f8e891]: v.承认
+          - generic [ref=f8e892] [cursor=pointer]:
+            - generic [ref=f8e893]: "#affect"
+            - generic [ref=f8e896]: "#05"
+            - img "affect" [ref=f8e898]
+            - generic [ref=f8e899]:
+              - generic [ref=f8e902]:
+                - generic [ref=f8e903]: affect
+                - generic [ref=f8e904]: /ǝˈfekt/
+              - generic [ref=f8e909]: v.影响
+          - generic [ref=f8e910] [cursor=pointer]:
+            - generic [ref=f8e911]: "#06"
+            - img "affection" [ref=f8e913]
+            - generic [ref=f8e914]:
+              - generic [ref=f8e917]:
+                - generic [ref=f8e918]: affection
+                - generic [ref=f8e919]: /ǝˈfekʃ(ǝ)n/
+              - generic [ref=f8e924]: n.钟爱
+          - generic [ref=f8e925] [cursor=pointer]:
+            - generic [ref=f8e926]: "#agree"
+            - generic [ref=f8e929]: "#07"
+            - img "agreeable" [ref=f8e931]
+            - generic [ref=f8e932]:
+              - generic [ref=f8e935]:
+                - generic [ref=f8e936]: agreeable
+                - generic [ref=f8e937]: /ǝˈɡriːǝb(ǝ)l/
+              - generic [ref=f8e942]: adj.愉悦的
+          - generic [ref=f8e943] [cursor=pointer]:
+            - generic [ref=f8e944]: "#08"
+            - generic [ref=f8e945]:
+              - img "agreement"
+            - generic [ref=f8e946]:
+              - generic [ref=f8e949]:
+                - generic [ref=f8e950]: agreement
+                - generic [ref=f8e951]: /ǝˈɡriːmǝnt/
+              - generic [ref=f8e956]: n.一致
+          - generic [ref=f8e957] [cursor=pointer]:
+            - generic [ref=f8e958]: "#09"
+            - generic [ref=f8e959]:
+              - img "disagree"
+            - generic [ref=f8e960]:
+              - generic [ref=f8e963]:
+                - generic [ref=f8e964]: disagree
+                - generic [ref=f8e965]: /ˌdɪsǝˈɡriː/
+              - generic [ref=f8e970]: v.不同意
+          - generic [ref=f8e971] [cursor=pointer]:
+            - generic [ref=f8e972]: "#aid"
+            - generic [ref=f8e975]: "#10"
+            - generic [ref=f8e976]:
+              - img "aid"
+            - generic [ref=f8e977]:
+              - generic [ref=f8e980]:
+                - generic [ref=f8e981]: aid
+                - generic [ref=f8e982]: /eɪd/
+              - generic [ref=f8e987]: v.帮助
+          - generic [ref=f8e988] [cursor=pointer]:
+            - generic [ref=f8e989]: "#11"
+            - generic [ref=f8e990]:
+              - img "auxiliary"
+            - generic [ref=f8e991]:
+              - generic [ref=f8e994]:
+                - generic [ref=f8e995]: auxiliary
+                - generic [ref=f8e996]: /ɔːɡˈzɪliǝri/
+              - generic [ref=f8e1001]: adj.辅助的
+          - generic [ref=f8e1002] [cursor=pointer]:
+            - generic [ref=f8e1003]: "#allow"
+            - generic [ref=f8e1006]: "#12"
+            - generic [ref=f8e1007]:
+              - img "allow"
+            - generic [ref=f8e1008]:
+              - generic [ref=f8e1011]:
+                - generic [ref=f8e1012]: allow
+                - generic [ref=f8e1013]: /ǝˈlaʊ/
+              - generic [ref=f8e1018]: v.允许
+          - generic [ref=f8e1019] [cursor=pointer]:
+            - generic [ref=f8e1020]: "#13"
+            - generic [ref=f8e1021]:
+              - img "shallow"
+            - generic [ref=f8e1022]:
+              - generic [ref=f8e1025]:
+                - generic [ref=f8e1026]: shallow
+                - generic [ref=f8e1027]: /ˈʃælǝʊ/
+              - generic [ref=f8e1032]: adj.浅的
+          - generic [ref=f8e1033] [cursor=pointer]:
+            - generic [ref=f8e1034]: "#14"
+            - generic [ref=f8e1035]:
+              - img "swallow"
+            - generic [ref=f8e1036]:
+              - generic [ref=f8e1039]:
+                - generic [ref=f8e1040]: swallow
+                - generic [ref=f8e1041]: /ˈswɒlǝʊ/
+              - generic [ref=f8e1046]: v.吞咽
+          - generic [ref=f8e1047] [cursor=pointer]:
+            - generic [ref=f8e1048]: "#alter"
+            - generic [ref=f8e1051]: "#15"
+            - generic [ref=f8e1052]:
+              - img "alter"
+            - generic [ref=f8e1053]:
+              - generic [ref=f8e1056]:
+                - generic [ref=f8e1057]: alter
+                - generic [ref=f8e1058]: /ˈɔːltǝ(r)/
+              - generic [ref=f8e1063]: v.变更
+          - generic [ref=f8e1064] [cursor=pointer]:
+            - generic [ref=f8e1065]: "#16"
+            - generic [ref=f8e1066]:
+              - img "alternate"
+            - generic [ref=f8e1067]:
+              - generic [ref=f8e1070]:
+                - generic [ref=f8e1071]: alternate
+                - generic [ref=f8e1072]: /ɔːlˈtɜːnǝt/
+              - generic [ref=f8e1077]: adj.交替的
+        - generic [ref=f8e771]:
+          - generic [ref=f8e772]:
+            - generic [ref=f8e773]: "#act · 词根组"
+            - button "朗读" [ref=f8e774]
+          - generic [ref=f8e780]:
+            - generic [ref=f8e781]: transaction
+            - generic [ref=f8e783]: /trænˈzækʃ(ǝ)n/
+          - generic [ref=f8e784]:
+            - img "transaction" [ref=f8e1078]
+            - generic [ref=f8e787]: n.交易
+          - generic [ref=f8e788]:
+            - generic [ref=f8e789]: 助记拆解
+            - generic [ref=f8e794]:
+              - generic [ref=f8e795]: ✂️
+              - generic [ref=f8e796]: trans
+              - generic [ref=f8e1079]: action
+            - generic [ref=f8e798]:
+              - generic [ref=f8e799]:
+                - generic [ref=f8e800]: "🔌 前缀:"
+                - generic [ref=f8e801]: trans-
+                - generic [ref=f8e802]: (穿过；越过；转换)
+              - generic [ref=f8e1080]:
+                - generic [ref=f8e1081]: "📎 后缀:"
+                - generic [ref=f8e1082]: "-action"
+                - generic [ref=f8e1083]: (行为；过程；结果)
+          - generic [ref=f8e807]:
+            - generic [ref=f8e808]:
+              - generic [ref=f8e809]: 例句
+              - button "播放例句原声发音" [ref=f8e814]
+            - generic "点击播放例句音频" [ref=f8e819] [cursor=pointer]:
+              - paragraph [ref=f8e820]: “The online store allows customers to complete each transaction securely within a few minutes.”
+              - paragraph [ref=f8e821]: 这个网上商店允许顾客在几分钟内安全地完成每笔交易。
+      - generic [ref=f8e512]:
+        - generic [ref=f8e513]:
+          - generic [ref=f8e514]: 图例：
+          - generic [ref=f8e515]: ■ 前缀
+          - generic [ref=f8e822]: ■ 核心词根
+          - generic [ref=f8e823]: ■ 次词根
+          - generic [ref=f8e824]: ■ 后缀
+          - generic [ref=f8e825]: 词根 无拆分高亮
+        - generic [ref=f8e516]: 支持键盘 ← / → 翻页 · ↑ / ↓ 选词
+  - alert [ref=f8e9]
+```

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-labelledby="title desc">
+<title id="title">语境练习</title><desc id="desc">WordTree Pro 正式设计矢量线框，控件为静态示意，数字和课程为演示样例。</desc>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}.word{font-family:Georgia,"Times New Roman",serif}path,line{stroke-linecap:round;stroke-linejoin:round}</style>
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F4F7F5" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="390" height="84" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="18" y="22" font-size="12" fill="#203C32" font-weight="600" class="" text-anchor="start">9:41</text>
+<text x="309" y="22" font-size="12" fill="#53695F" font-weight="400" class="" text-anchor="start">设计示意</text>
+<text x="18" y="64" font-size="19" fill="#203C32" font-weight="650" class="" text-anchor="start">返回  /  语境练习</text>
+<text x="329" y="64" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">设置</text>
+<line x1="0" y1="84" x2="390" y2="84" stroke="#D6E1D9" stroke-width="1" stroke-dasharray=""/>
+<text x="16" y="113" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">第 2 / 6 题 · 提交前状态</text>
+<line x1="16" y1="134" x2="374" y2="134" stroke="#D6E1D9" stroke-width="4" stroke-dasharray=""/>
+<rect x="16" y="158" width="358" height="330" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<rect x="32" y="176" width="116" height="28" rx="6" fill="#ECF2F9" stroke="none" stroke-width="1"/>
+<text x="44" y="195" font-size="14" fill="#355F8D" font-weight="500" class="" text-anchor="start">语境选词</text>
+<text x="32" y="255" font-size="23" fill="#203C32" font-weight="400" class="" text-anchor="start">The city must _____</text>
+<text x="32" y="292" font-size="23" fill="#203C32" font-weight="400" class="" text-anchor="start">quickly to protect</text>
+<text x="32" y="329" font-size="23" fill="#203C32" font-weight="400" class="" text-anchor="start">residents.</text>
+<rect x="32" y="370" width="160" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="112.0" y="397.0" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="middle">提示：中文</text>
+<text x="32" y="447.0" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">使用提示后，记录为提示后完成。</text>
+<rect x="16" y="510" width="358" height="52" rx="8" fill="#22634B" stroke="none" stroke-width="1"/>
+<text x="195.0" y="541.0" font-size="16" fill="#FFFFFF" font-weight="600" class="" text-anchor="middle">act</text>
+<rect x="16" y="574" width="358" height="52" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="195.0" y="605.0" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="middle">active</text>
+<rect x="16" y="638" width="358" height="52" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="195.0" y="669.0" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="middle">action</text>
+<rect x="16" y="730" width="358" height="52" rx="8" fill="#22634B" stroke="none" stroke-width="1"/>
+<text x="195.0" y="761.0" font-size="16" fill="#FFFFFF" font-weight="600" class="" text-anchor="middle">提交答案</text>
+<text x="16" y="818" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">答错保留解释，再允许重试。</text>
+</svg>

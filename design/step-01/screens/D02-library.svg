@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" role="img" aria-labelledby="title desc">
+<title id="title">词库探索</title><desc id="desc">WordTree Pro 正式设计矢量线框，控件为静态示意，数字和课程为演示样例。</desc>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}.word{font-family:Georgia,"Times New Roman",serif}path,line{stroke-linecap:round;stroke-linejoin:round}</style>
+<rect x="0" y="0" width="1440" height="960" rx="0" fill="#F4F7F5" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="200" height="960" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<line x1="200" y1="0" x2="200" y2="960" stroke="#D6E1D9" stroke-width="1" stroke-dasharray=""/>
+<rect x="24" y="26" width="32" height="32" rx="8" fill="#22634B" stroke="none" stroke-width="1"/>
+<text x="40" y="49" font-size="26" fill="#FFFFFF" font-weight="600" class="word" text-anchor="middle">w</text>
+<text x="66" y="49" font-size="22" fill="#203C32" font-weight="700" class="" text-anchor="start">wordtree</text>
+<text x="24" y="97" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">连接词汇，理解世界</text>
+<text x="32" y="164" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">今日学习</text>
+<rect x="16" y="190" width="168" height="44" rx="8" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="32" y="218" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="start">词库探索</text>
+<text x="32" y="272" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">复习</text>
+<text x="32" y="326" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">生词本</text>
+<text x="32" y="380" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">工作台</text>
+<line x1="24" y1="448" x2="176" y2="448" stroke="#D6E1D9" stroke-width="1" stroke-dasharray=""/>
+<text x="24" y="482" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">学习方向</text>
+<text x="32" y="522" font-size="14" fill="#22634B" font-weight="600" class="" text-anchor="start">雅思 IELTS</text>
+<text x="32" y="562" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">托福 TOEFL</text>
+<text x="32" y="602" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">计算机英语</text>
+<rect x="16" y="810" width="168" height="78" rx="8" fill="#F4F7F5" stroke="none" stroke-width="1"/>
+<text x="28" y="837" font-size="14" fill="#203C32" font-weight="600" class="" text-anchor="start">试学记录保存在本机</text>
+<text x="28" y="865" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">登录后可同步</text>
+<text x="24" y="929" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">Design 1.0 · 演示数据</text>
+<rect x="201" y="0" width="1239" height="72" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<line x1="200" y1="72" x2="1440" y2="72" stroke="#D6E1D9" stroke-width="1" stroke-dasharray=""/>
+<text x="240" y="44" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">我的学习 / 词库探索</text>
+<rect x="1200" y="23" width="120" height="28" rx="6" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="1212" y="42" font-size="14" fill="#22634B" font-weight="500" class="" text-anchor="start">静态设计稿</text>
+<text x="240" y="133" font-size="28" fill="#203C32" font-weight="650" class="" text-anchor="start">选择一个方向，建立你的词汇网络。</text>
+<rect x="240" y="165" width="236" height="44" rx="8" fill="#22634B" stroke="none" stroke-width="1"/>
+<text x="358.0" y="192.0" font-size="16" fill="#FFFFFF" font-weight="600" class="" text-anchor="middle">雅思 IELTS</text>
+<rect x="492" y="165" width="236" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="610.0" y="192.0" font-size="16" fill="#925417" font-weight="600" class="" text-anchor="middle">托福 TOEFL</text>
+<rect x="744" y="165" width="236" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="862.0" y="192.0" font-size="16" fill="#355F8D" font-weight="600" class="" text-anchor="middle">计算机英语</text>
+<rect x="240" y="232" width="1144" height="104" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="264" y="268" font-size="22" fill="#203C32" font-weight="600" class="" text-anchor="start">雅思 · 主题表达与阅读理解</text>
+<text x="264" y="303" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">按学习目标选择主题，理解关联、学习用法，再试着回想。</text>
+<rect x="1168" y="263" width="192" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="1264.0" y="290.0" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="middle">阅读这个词库</text>
+<rect x="240" y="365" width="128" height="28" rx="6" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="252" y="384" font-size="14" fill="#22634B" font-weight="500" class="" text-anchor="start">全部</text>
+<rect x="380" y="365" width="128" height="28" rx="6" fill="#ECF2F9" stroke="none" stroke-width="1"/>
+<text x="392" y="384" font-size="14" fill="#355F8D" font-weight="500" class="" text-anchor="start">词根词族</text>
+<rect x="520" y="365" width="128" height="28" rx="6" fill="#ECF2F9" stroke="none" stroke-width="1"/>
+<text x="532" y="384" font-size="14" fill="#355F8D" font-weight="500" class="" text-anchor="start">词缀</text>
+<rect x="660" y="365" width="128" height="28" rx="6" fill="#ECF2F9" stroke="none" stroke-width="1"/>
+<text x="672" y="384" font-size="14" fill="#355F8D" font-weight="500" class="" text-anchor="start">复合词</text>
+<rect x="800" y="365" width="128" height="28" rx="6" fill="#ECF2F9" stroke="none" stroke-width="1"/>
+<text x="812" y="384" font-size="14" fill="#355F8D" font-weight="500" class="" text-anchor="start">对照</text>
+<rect x="940" y="365" width="128" height="28" rx="6" fill="#ECF2F9" stroke="none" stroke-width="1"/>
+<text x="952" y="384" font-size="14" fill="#355F8D" font-weight="500" class="" text-anchor="start">场景主题</text>
+<rect x="240" y="418" width="1144" height="48" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="260" y="449" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">搜索单词、词根、主题或中文释义</text>
+<rect x="240" y="494" width="368" height="274" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<rect x="260" y="514" width="80" height="28" rx="6" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="272" y="533" font-size="14" fill="#22634B" font-weight="500" class="" text-anchor="start">词根词族</text>
+<text x="260" y="589" font-size="23" fill="#203C32" font-weight="600" class="" text-anchor="start">行动与变化</text>
+<text x="260" y="626.0" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">act · action · active · react</text>
+<rect x="260" y="702" width="158" height="44" rx="8" fill="#22634B" stroke="none" stroke-width="1"/>
+<text x="339.0" y="729.0" font-size="16" fill="#FFFFFF" font-weight="600" class="" text-anchor="middle">查看这组</text>
+<rect x="628" y="494" width="368" height="274" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<rect x="648" y="514" width="80" height="28" rx="6" fill="#ECF2F9" stroke="none" stroke-width="1"/>
+<text x="660" y="533" font-size="14" fill="#355F8D" font-weight="500" class="" text-anchor="start">场景主题</text>
+<text x="648" y="589" font-size="23" fill="#203C32" font-weight="600" class="" text-anchor="start">环境与可持续发展</text>
+<text x="648" y="626.0" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">sustainable · conserve · emission</text>
+<rect x="648" y="702" width="158" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="727.0" y="729.0" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="middle">查看这组</text>
+<rect x="1016" y="494" width="368" height="274" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<rect x="1036" y="514" width="80" height="28" rx="6" fill="#FBF0DE" stroke="none" stroke-width="1"/>
+<text x="1048" y="533" font-size="14" fill="#925417" font-weight="500" class="" text-anchor="start">概念对照</text>
+<text x="1036" y="589" font-size="23" fill="#203C32" font-weight="600" class="" text-anchor="start">扩张与收缩</text>
+<text x="1036" y="626.0" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">expand / contract</text>
+<rect x="1036" y="702" width="158" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="1115.0" y="729.0" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="middle">查看这组</text>
+<text x="240" y="817" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">未发布或待审核内容不进入正式学习；无课程时提供样例与清楚空态。</text>
+<text x="240" y="900" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">点击组卡片进入探索，保留方向、搜索、筛选和滚动位置。</text>
+</svg>

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "ecdict",
+      "repository": "skywind3000/ECDICT",
+      "revision": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+      "file": "ecdict.csv",
+      "license": "LICENSE",
+      "license_name": "MIT",
+      "download": {
+        "url": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv",
+        "path": "data/raw/ecdict.csv",
+        "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+        "bytes": 66009548
+      },
+      "license_file": {
+        "url": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/LICENSE",
+        "path": "data/licenses/ecdict-LICENSE.txt",
+        "sha256": "f8552dd246f61a4e064569eae6194a01c6b3d63b03bf27c6ca863593c549ed0f",
+        "bytes": 1063
+      }
+    },
+    {
+      "id": "cs-glossary",
+      "repository": "CompPsyUnion/translate-skill",
+      "revision": "88128882f47e89125303de497165cda7d99e2423",
+      "file": ".agents/skills/translate-skill/resources/glossary_cs.csv",
+      "license": "LICENSE",
+      "license_name": "MIT",
+      "download": {
+        "url": "https://raw.githubusercontent.com/CompPsyUnion/translate-skill/88128882f47e89125303de497165cda7d99e2423/.agents/skills/translate-skill/resources/glossary_cs.csv",
+        "path": "data/raw/cs-glossary.csv",
+        "sha256": "e61db0dcb1320297993f2bac1ec8ac9ec6e86d8b246f320296628ee23450086f",
+        "bytes": 1917
+      },
+      "license_file": {
+        "url": "https://raw.githubusercontent.com/CompPsyUnion/translate-skill/88128882f47e89125303de497165cda7d99e2423/LICENSE",
+        "path": "data/licenses/cs-glossary-LICENSE.txt",
+        "sha256": "4299c643b01c5182bff280a6c29366ec50232be4af992d3ccff3e1902b1af017",
+        "bytes": 1078
+      }
+    }
+  ],
+  "built_at": "2026-11-25T09:17:53.032130+00:00"
+}

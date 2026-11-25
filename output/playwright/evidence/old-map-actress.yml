@@ -1,0 +1,122 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e24]:
+    - banner [ref=f2e25]:
+      - generic [ref=f2e26]:
+        - link "WordTree logo WordTree" [ref=f2e28] [cursor=pointer]:
+          - /url: /
+          - img "WordTree logo" [ref=f2e29]
+          - generic [ref=f2e30]: WordTree
+        - generic [ref=f2e31]:
+          - link "大学" [ref=f2e33] [cursor=pointer]:
+            - /url: /library?category=university
+          - link "小初高" [ref=f2e37] [cursor=pointer]:
+            - /url: /library?category=school
+          - link "留学/商务" [ref=f2e41] [cursor=pointer]:
+            - /url: /library?category=abroad
+          - link "其他" [ref=f2e45] [cursor=pointer]:
+            - /url: /library?category=other
+          - link "🧪 内测体验" [ref=f2e48] [cursor=pointer]:
+            - /url: /membership/beta
+          - button "📲 下载App" [ref=f2e49]:
+            - generic [ref=f2e50]: 📲
+            - generic [ref=f2e51]: 下载App
+        - generic [ref=f2e52]:
+          - button "隐藏中文翻译" [ref=f2e53]
+          - link "新版工作台 NEW" [ref=f2e62] [cursor=pointer]:
+            - /url: /?tab=workbench&mode=app
+            - generic [ref=f2e66]: 新版工作台
+            - generic [ref=f2e67]: NEW
+          - link "登录" [ref=f2e68] [cursor=pointer]:
+            - /url: /login
+          - link "注册" [ref=f2e69] [cursor=pointer]:
+            - /url: /register
+    - banner [ref=f2e70]:
+      - link "返回词库" [ref=f2e71] [cursor=pointer]:
+        - /url: /zh/ielts
+      - generic [ref=f2e75]:
+        - generic [ref=f2e76]: IELTS雅思词汇(真经版)
+        - 'heading "root : word_act" [level=1] [ref=f2e80]'
+      - generic [ref=f2e81]: 0 / 862
+    - generic [ref=f2e84]:
+      - generic [ref=f2e85]: 分组
+      - generic [ref=f2e86]: 0 / 862
+    - main [ref=f2e88]:
+      - generic [ref=f2e90]:
+        - generic [ref=f2e92]:
+          - button "Share" [ref=f2e94]
+          - generic [ref=f2e97]:
+            - generic [ref=f2e98] [cursor=pointer]: act
+            - generic [ref=f2e100] [cursor=pointer]: v.行动
+          - generic [ref=f2e101]:
+            - generic [ref=f2e102] [cursor=pointer]:
+              - generic [ref=f2e103]: "1"
+              - generic [ref=f2e104]: actress
+            - generic [ref=f2e107] [cursor=pointer]:
+              - generic [ref=f2e108]: "2"
+              - generic [ref=f2e109]: enact
+            - generic [ref=f2e112] [cursor=pointer]:
+              - generic [ref=f2e113]: "3"
+              - generic [ref=f2e114]: practical
+            - generic [ref=f2e117] [cursor=pointer]:
+              - generic [ref=f2e118]: "4"
+              - generic [ref=f2e119]: react
+            - generic [ref=f2e122] [cursor=pointer]:
+              - generic [ref=f2e123]: "5"
+              - generic [ref=f2e124]: transaction
+        - generic [ref=f2e207]:
+          - generic [ref=f2e208]:
+            - generic [ref=f2e209]:
+              - img "actress" [ref=f2e211]
+              - generic [ref=f2e212] [cursor=pointer]:
+                - button "英音" [ref=f2e215]
+                - generic [ref=f2e219]:
+                  - generic [ref=f2e220]:
+                    - generic [ref=f2e221]: The
+                    - text: actress
+                    - generic [ref=f2e222]: gave a powerful performance in the drama, and the audience applauded for several minutes.
+                  - text: 这位女演员在这部剧中表现出色，观众鼓掌了好几分钟。
+            - generic [ref=f2e223]:
+              - generic [ref=f2e225]:
+                - heading "actress ✂️" [level=2] [ref=f2e227]:
+                  - generic [ref=f2e228]: actress
+                  - button "✂️" [ref=f2e229]
+                - generic [ref=f2e230]:
+                  - generic [ref=f2e231]: /ˈæktrǝs/
+                  - button "英音" [ref=f2e233]
+              - generic [ref=f2e237]:
+                - generic [ref=f2e238]:
+                  - generic [ref=f2e239]: n.女演员
+                  - button "词条纠错反馈" [ref=f2e240] [cursor=pointer]:
+                    - generic [ref=f2e243]: 纠错
+                - generic [ref=f2e244]:
+                  - generic [ref=f2e245]: 助记
+                  - generic [ref=f2e249]:
+                    - generic [ref=f2e250]:
+                      - generic [ref=f2e251]:
+                        - generic [ref=f2e252]: 📎
+                        - generic [ref=f2e253]: "后缀:"
+                      - generic [ref=f2e255]:
+                        - text: "-ess"
+                        - generic [ref=f2e256]: (女性；雌性)
+                    - generic [ref=f2e257]:
+                      - generic [ref=f2e258]:
+                        - generic [ref=f2e259]: ☯️
+                        - generic [ref=f2e260]: "反义词:"
+                      - generic [ref=f2e262]:
+                        - generic [ref=f2e263]: actor
+                        - generic [ref=f2e264]: (n. 男演员)
+          - generic [ref=f2e265]:
+            - generic [ref=f2e266]:
+              - button "记住了" [ref=f2e267]
+              - generic: 记住了
+            - generic [ref=f2e271]:
+              - button "收藏" [ref=f2e272]
+              - generic: 收藏
+            - generic [ref=f2e276]:
+              - button "关注" [ref=f2e277]
+              - generic: 关注
+    - contentinfo [ref=f2e150]:
+      - generic [ref=f2e151]:
+        - 'button "← 上一组: able" [ref=f2e152]'
+        - 'button "下一组: bio →" [ref=f2e153]'
+  - alert [ref=f2e154]

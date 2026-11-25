@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-labelledby="title desc">
+<title id="title">词库探索</title><desc id="desc">WordTree Pro 正式设计矢量线框，控件为静态示意，数字和课程为演示样例。</desc>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}.word{font-family:Georgia,"Times New Roman",serif}path,line{stroke-linecap:round;stroke-linejoin:round}</style>
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F4F7F5" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="390" height="84" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="18" y="22" font-size="12" fill="#203C32" font-weight="600" class="" text-anchor="start">9:41</text>
+<text x="309" y="22" font-size="12" fill="#53695F" font-weight="400" class="" text-anchor="start">设计示意</text>
+<text x="18" y="64" font-size="19" fill="#203C32" font-weight="650" class="" text-anchor="start">词库探索</text>
+<line x1="0" y1="84" x2="390" y2="84" stroke="#D6E1D9" stroke-width="1" stroke-dasharray=""/>
+<rect x="0" y="772" width="390" height="72" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<line x1="0" y1="772" x2="390" y2="772" stroke="#D6E1D9" stroke-width="1" stroke-dasharray=""/>
+<text x="48" y="810" font-size="14" fill="#53695F" font-weight="600" class="" text-anchor="middle">今日</text>
+<rect x="115" y="782" width="62" height="44" rx="8" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="146" y="810" font-size="14" fill="#22634B" font-weight="600" class="" text-anchor="middle">词库</text>
+<text x="244" y="810" font-size="14" fill="#53695F" font-weight="600" class="" text-anchor="middle">复习</text>
+<text x="342" y="810" font-size="14" fill="#53695F" font-weight="600" class="" text-anchor="middle">我的</text>
+<rect x="16" y="104" width="114" height="44" rx="8" fill="#22634B" stroke="none" stroke-width="1"/>
+<text x="73.0" y="131.0" font-size="16" fill="#FFFFFF" font-weight="600" class="" text-anchor="middle">雅思</text>
+<rect x="138" y="104" width="114" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="195.0" y="131.0" font-size="16" fill="#925417" font-weight="600" class="" text-anchor="middle">托福</text>
+<rect x="260" y="104" width="114" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="317.0" y="131.0" font-size="16" fill="#355F8D" font-weight="600" class="" text-anchor="middle">计算机</text>
+<text x="16" y="190" font-size="24" fill="#203C32" font-weight="650" class="" text-anchor="start">雅思 · 表达与理解</text>
+<text x="16" y="227.0" font-size="16" fill="#53695F" font-weight="400" class="" text-anchor="start">选择已发布的主题与词族，从一小组开始。</text>
+<rect x="16" y="282" width="358" height="48" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="32" y="313" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">搜索单词、词根、主题</text>
+<rect x="16" y="350" width="83" height="28" rx="6" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="28" y="369" font-size="14" fill="#22634B" font-weight="500" class="" text-anchor="start">全部</text>
+<rect x="107" y="350" width="83" height="28" rx="6" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="119" y="369" font-size="14" fill="#22634B" font-weight="500" class="" text-anchor="start">词族</text>
+<rect x="198" y="350" width="83" height="28" rx="6" fill="#ECF2F9" stroke="none" stroke-width="1"/>
+<text x="210" y="369" font-size="14" fill="#355F8D" font-weight="500" class="" text-anchor="start">主题</text>
+<rect x="289" y="350" width="83" height="28" rx="6" fill="#FBF0DE" stroke="none" stroke-width="1"/>
+<text x="301" y="369" font-size="14" fill="#925417" font-weight="500" class="" text-anchor="start">对照</text>
+<rect x="16" y="400" width="358" height="96" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="32" y="435" font-size="21" fill="#203C32" font-weight="600" class="" text-anchor="start">行动与变化</text>
+<text x="32" y="467" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">act · action · active · react</text>
+<rect x="16" y="512" width="358" height="96" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="32" y="547" font-size="21" fill="#203C32" font-weight="600" class="" text-anchor="start">环境与可持续发展</text>
+<text x="32" y="579" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">话题搭配与语境</text>
+<rect x="16" y="624" width="358" height="96" rx="12" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="32" y="659" font-size="21" fill="#203C32" font-weight="600" class="" text-anchor="start">扩张与收缩</text>
+<text x="32" y="691" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">expand / contract</text>
+</svg>

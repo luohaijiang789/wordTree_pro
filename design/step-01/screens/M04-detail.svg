@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-labelledby="title desc">
+<title id="title">单词详情</title><desc id="desc">WordTree Pro 正式设计矢量线框，控件为静态示意，数字和课程为演示样例。</desc>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}.word{font-family:Georgia,"Times New Roman",serif}path,line{stroke-linecap:round;stroke-linejoin:round}</style>
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F4F7F5" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="390" height="84" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="18" y="22" font-size="12" fill="#203C32" font-weight="600" class="" text-anchor="start">9:41</text>
+<text x="309" y="22" font-size="12" fill="#53695F" font-weight="400" class="" text-anchor="start">设计示意</text>
+<text x="18" y="64" font-size="19" fill="#203C32" font-weight="650" class="" text-anchor="start">返回  /  单词详情</text>
+<text x="329" y="64" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">设置</text>
+<line x1="0" y1="84" x2="390" y2="84" stroke="#D6E1D9" stroke-width="1" stroke-dasharray=""/>
+<rect x="0" y="100" width="390" height="744" rx="20" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="16" y="116" width="196" height="28" rx="6" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="28" y="135" font-size="14" fill="#22634B" font-weight="500" class="" text-anchor="start">当前义项：采取行动</text>
+<rect x="16" y="160" width="358" height="146" rx="10" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<rect x="69.69999999999999" y="260.74" width="250.6" height="11.68" rx="3" fill="#B9D2C0" stroke="none" stroke-width="1"/>
+<circle cx="177.1" cy="200.88" r="13.139999999999999" fill="#22634B"/>
+<path d="M 177.1 216.94 L 177.1 244.68 M 177.1 225.7 L 248.70000000000002 218.4 M 177.1 244.68 L 137.72000000000003 262.2 M 177.1 244.68 L 223.64 262.2" stroke="#22634B" stroke-width="6.569999999999999" fill="none"/>
+<rect x="248.70000000000002" y="205.26" width="46.54" height="27.740000000000002" rx="3" fill="#8DB39B" stroke="none" stroke-width="1"/>
+<text x="16" y="352" font-size="36" fill="#22634B" font-weight="600" class="word" text-anchor="start">act</text>
+<text x="104" y="351" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">/ækt/</text>
+<rect x="282" y="318" width="92" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="328.0" y="345.0" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="middle">朗读</text>
+<text x="16" y="396" font-size="22" fill="#203C32" font-weight="650" class="" text-anchor="start">v. 采取行动</text>
+<rect x="16" y="420" width="358" height="70" rx="8" fill="#EAF2ED" stroke="none" stroke-width="1"/>
+<text x="32" y="447" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">搭配</text>
+<text x="32" y="473" font-size="17" fill="#22634B" font-weight="500" class="" text-anchor="start">take action · 采取行动</text>
+<text x="16" y="531" font-size="20" fill="#203C32" font-weight="400" class="" text-anchor="start">The city must act quickly to</text>
+<text x="16" y="563" font-size="20" fill="#203C32" font-weight="400" class="" text-anchor="start">protect residents.</text>
+<rect x="16" y="608" width="164" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="98.0" y="635.0" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="middle">揭晓中文</text>
+<text x="16" y="679" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">其他义项：演戏 · 法令</text>
+<line x1="16" y1="708" x2="374" y2="708" stroke="#D6E1D9" stroke-width="1" stroke-dasharray=""/>
+<rect x="16" y="730" width="110" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="71.0" y="757.0" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="middle">已熟悉</text>
+<rect x="138" y="730" width="110" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="193.0" y="757.0" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="middle">收藏</text>
+<rect x="260" y="730" width="114" height="44" rx="8" fill="#FFFFFF" stroke="#D6E1D9" stroke-width="1"/>
+<text x="317.0" y="757.0" font-size="16" fill="#22634B" font-weight="600" class="" text-anchor="middle">重点</text>
+<text x="16" y="815" font-size="14" fill="#53695F" font-weight="400" class="" text-anchor="start">组内切换：act / action / active / react</text>
+</svg>

@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-25",
+  "mode": "unauthenticated",
+  "browser": "Chromium",
+  "desktop_viewport": [
+    1440,
+    1000
+  ],
+  "narrow_viewport": [
+    390,
+    844
+  ],
+  "files": [
+    "specified-link-login.yml",
+    "old-map-actress.yml",
+    "matching-wrong-answer.yml",
+    "self-rating-all-words.yml",
+    "guest-reload-zero.yml",
+    "mindmap-preferences.yml",
+    "sound-preferences.yml",
+    "translation-preferences.yml",
+    "calendar-login-gate.yml",
+    "new-map-detail.yml",
+    "mobile-full-detail.yml",
+    "mobile-simple-detail.yml",
+    "reading-comic.yml",
+    "search-results.txt",
+    "reading-keyboard.txt",
+    "console-guest-public.log"
+  ]
+}

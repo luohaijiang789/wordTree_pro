@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "manuscript_only": true,
+  "review_status": "draft",
+  "scene": "kitchen",
+  "collection_id": "ielts",
+  "slug": "kitchen-map",
+  "title": "走进厨房：烹饪与收纳",
+  "license": "LicenseRef-WordTree-Original",
+  "author": "WordTree original teaching draft; SVG assisted by Claude Code / deepseek-v4.1-flash-1017",
+  "notes": "未发布审阅稿。释义/例句由主维护者重新编写，音标来自既有 ECDICT；音节/插画需进一步教学审校。尚未添加生产 kitchen renderer/layout，也没有发布 review 收据，不能直接传入发布 CLI。餐具为便于辨认而放大。 cupboard 上游音标已按 Cambridge 修正；drawer 选英式一音节参考。原始词典文件不改动，原记音保留在单独字段供审校。",
+  "words": [
+    {
+      "word": "refrigerator",
+      "pos": "noun",
+      "definition_zh": "冰箱",
+      "definition_en": "An appliance that keeps food and drinks cold.",
+      "phonetic": "ri'fridʒәreitә",
+      "syllables": [
+        "re",
+        "frig",
+        "er",
+        "a",
+        "tor"
+      ],
+      "example_en": "The milk is in the refrigerator.",
+      "example_zh": "牛奶放在冰箱里。",
+      "memory": "把 refrigerator 与冷藏保存食物的场景联系。",
+      "caution": "fridge 是常见的简短说法；本图不区分冷藏室与冷冻室。",
+      "evidence": [
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ],
+      "position": {
+        "x": 13,
+        "y": 47
+      }
+    },
+    {
+      "word": "sink",
+      "pos": "noun",
+      "definition_zh": "水槽；洗涤槽",
+      "definition_en": "A basin used for washing dishes or food.",
+      "phonetic": "siŋk",
+      "syllables": [
+        "sink"
+      ],
+      "example_en": "Rinse the plate in the sink.",
+      "example_zh": "在水槽里冲洗盘子。",
+      "memory": "想象餐后把盘子放入水槽冲洗。",
+      "caution": "这里选厨房用具名词义，不是“下沉”的动词义。",
+      "evidence": [
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ],
+      "position": {
+        "x": 32,
+        "y": 56
+      }
+    },
+    {
+      "word": "tap",
+      "pos": "noun",
+      "definition_zh": "水龙头（英式）",
+      "definition_en": "A device that controls the flow of water from a pipe.",
+      "phonetic": "'tæp",
+      "syllables": [
+        "tap"
+      ],
+      "example_en": "Turn off the tap after washing.",
+      "example_zh": "洗完后关掉水龙头。",
+      "memory": "把 tap 与手转开关、水流开始或停止的动作联系。",
+      "caution": "美式英语常用 faucet；本组只取水龙头义。",
+      "evidence": [
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ],
+      "position": {
+        "x": 40,
+        "y": 43
+      }
+    },
+    {
+      "word": "oven",
+      "pos": "noun",
+      "definition_zh": "烤箱",
+      "definition_en": "An enclosed chamber used for baking or roasting food.",
+      "phonetic": "'ʌvәn",
+      "syllables": [
+        "o",
+        "ven"
+      ],
+      "example_en": "Bake the bread in the oven.",
+      "example_zh": "把面包放进烤箱烘烤。",
+      "memory": "烤箱门打开，食物进入封闭的加热空间。",
+      "caution": "与上方炉灶区别：oven 强调封闭烘烤空间。",
+      "evidence": [
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ],
+      "position": {
+        "x": 52,
+        "y": 67
+      }
+    },
+    {
+      "word": "stove",
+      "pos": "noun",
+      "definition_zh": "炉灶；灶具",
+      "definition_en": "An appliance used for cooking food with heat.",
+      "phonetic": "stәuv",
+      "syllables": [
+        "stove"
+      ],
+      "example_en": "Put the pan on the stove.",
+      "example_zh": "把平底锅放到炉灶上。",
+      "memory": "看上方灶头与下方 oven 的位置区别。",
+      "caution": "本图标签指灶头区域；stove 可指包含烤箱的整套灶具，也有取暖炉义，此处只学烹饪义。",
+      "evidence": [
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ],
+      "position": {
+        "x": 52,
+        "y": 52
+      }
+    },
+    {
+      "word": "kettle",
+      "pos": "noun",
+      "definition_zh": "烧水壶",
+      "definition_en": "A container used for boiling water.",
+      "phonetic": "'ketl",
+      "syllables": [
+        "ket",
+        "tle"
+      ],
+      "example_en": "Fill the kettle with water.",
+      "example_zh": "往烧水壶里加水。",
+      "memory": "想象提起壶把、倒水，再把水烧开。",
+      "caution": "本图是传统水壶示意；不是用于泡茶的 teapot。",
+      "evidence": [
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ],
+      "position": {
+        "x": 70,
+        "y": 47
+      }
+    },
+    {
+      "word": "cupboard",
+      "pos": "noun",
+      "definition_zh": "橱柜；储物柜",
+      "definition_en": "A piece of furniture with doors and shelves for storage.",
+      "phonetic": "ˈkʌb.əd",
+      "syllables": [
+        "cup",
+        "board"
+      ],
+      "example_en": "The cups are in the cupboard.",
+      "example_zh": "杯子放在橱柜里。",
+      "memory": "把 cupboard 与柜门后收纳杯碟的空间联系；不要逐字硬读。",
+      "caution": "上游音标疑似按 cup 与 board 硬拼，已按 Cambridge 英式读法修正；p 不单独发音。音节划分不是词源断言。",
+      "evidence": [
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+        "https://dictionary.cambridge.org/pronunciation/english/cupboard"
+      ],
+      "position": {
+        "x": 84,
+        "y": 25
+      },
+      "upstream_phonetic": "'kʌpbɒ:d",
+      "phonetic_source": "Cambridge UK pronunciation; project correction of upstream transcription"
+    },
+    {
+      "word": "drawer",
+      "pos": "noun",
+      "definition_zh": "抽屉",
+      "definition_en": "A sliding storage compartment in a piece of furniture.",
+      "phonetic": "drɔː(r)",
+      "syllables": [
+        "drawer"
+      ],
+      "example_en": "Open the drawer to get a spoon.",
+      "example_zh": "打开抽屉拿一把勺子。",
+      "memory": "与 cupboard 的柜门转动对比：drawer 是向外滑出的收纳空间。",
+      "caution": "本条按英式一音节练习；末尾 r 是否发音随口音与连读变化，部分口音有双音节变体。不要把上游原记音视为统一标准。",
+      "evidence": [
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+        "https://dictionary.cambridge.org/pronunciation/english/drawer",
+        "https://dictionary.cambridge.org/dictionary/english/drawer"
+      ],
+      "position": {
+        "x": 88,
+        "y": 66
+      },
+      "upstream_phonetic": "'drɒ:ә",
+      "phonetic_source": "Cambridge UK one-syllable reference; parenthesized r is a teaching convention"
+    },
+    {
+      "word": "plate",
+      "pos": "noun",
+      "definition_zh": "盘子",
+      "definition_en": "A flat dish used for serving food.",
+      "phonetic": "pleit",
+      "syllables": [
+        "plate"
+      ],
+      "example_en": "Put the bread on a plate.",
+      "example_zh": "把面包放在盘子上。",
+      "memory": "把平盘上的一片面包作为位置线索。",
+      "caution": "本图仅表示餐盘义，不展开车牌等其他义项。",
+      "evidence": [
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ],
+      "position": {
+        "x": 57,
+        "y": 90
+      }
+    },
+    {
+      "word": "spoon",
+      "pos": "noun",
+      "definition_zh": "勺子",
+      "definition_en": "A utensil with a small bowl and a handle.",
+      "phonetic": "spu:n",
+      "syllables": [
+        "spoon"
+      ],
+      "example_en": "Stir the soup with a spoon.",
+      "example_zh": "用勺子搅拌汤。",
+      "memory": "看凹形勺头与长柄的形状，再联系喝汤的动作。",
+      "caution": "本图将餐具放大以便辨认，不表示它比柜门更大。",
+      "evidence": [
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ],
+      "position": {
+        "x": 84,
+        "y": 88
+      }
+    }
+  ]
+}

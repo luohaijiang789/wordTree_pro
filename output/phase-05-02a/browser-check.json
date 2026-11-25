@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "draft": true,
+  "labelCount": 10,
+  "labelOverlaps": 0,
+  "labelNavigation": true,
+  "pageErrors": [],
+  "widths": [
+    {
+      "width": 390,
+      "pageOverflow": false
+    },
+    {
+      "width": 768,
+      "pageOverflow": false
+    },
+    {
+      "width": 1440,
+      "pageOverflow": false
+    }
+  ]
+}

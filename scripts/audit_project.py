@@ -218,6 +218,12 @@ def main():
     release = json.loads((ROOT / 'output/phase-05-01/publication.json').read_text())
     require(digest(ROOT / 'data/editorial/learning-v2.json') == updated['bundle_sha256'] == release['bundle_sha256'], 'Layered learning source/review/release mismatch')
     print('PASS: historical starter and current layered-learning receipts, explicit review scope and Mermaid license')
+    kitchen = json.loads((ROOT / 'output/phase-05-02a/source-manifest.json').read_text())
+    require(kitchen['status'] == 'draft' and kitchen['published'] is False and kitchen.get('browser_checked') is True,
+            'Kitchen review manuscript must remain a checked, unpublished draft')
+    for name, expected in kitchen['files'].items():
+        require(digest(ROOT / name) == expected, f'Kitchen draft preview receipt mismatch: {name}')
+    print('PASS: unpublished kitchen manuscript, original SVG, local preview and current browser receipt')
     print('Audit complete. Secret-pattern checks are limited; browser results above are recorded evidence, not a new browser run.')
 
 

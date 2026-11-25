@@ -30,3 +30,5 @@ learning-v1.json 是当前 11 组 / 89 条跨主题词条的教学源稿，88 �
 发布入口 scripts/publish_learning.py；重复发布同一清单幂等，正文变化递增版本并重新核对。原始大词库不会因此整体批准。
 
 learning-v2.json 为第 5.1 子阶段的完整发布清单，仍 11 组 / 89 条。四组词根词缀图递增版本，act 加入 11 条带类型的现代构词关联，其余三组增加严格覆盖全部词条的记忆分区；未改旧正文。默认发布 CLI 已指向此版，旧版可显式指定 --bundle/--review/--output 验证幂等，不覆盖历史报告。
+
+kitchen-draft-v1.json 为第 5.2a 的独立未发布审阅手稿，10 个词条；不是生产 bundle，没有 review 发布收据。cupboard/drawer 原记音与词典校对分开保留。厨房 renderer、题目与版本化发布需在第 5.2b 补齐，不能把草稿直接发布。见 [验收](../../docs/stage-05-02a-audit.md)。

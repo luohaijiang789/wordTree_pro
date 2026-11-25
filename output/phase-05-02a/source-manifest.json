@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "published": false,
+  "word_count": 10,
+  "files": {
+    "data/editorial/kitchen-draft-v1.json": "e573bd4c68c6c9517b6a429e5733665eeece96800f8888e06f3da801fa170903",
+    "design/step-05/kitchen.svg": "ca95bf0fa7a3de0905f6855cc7ecbcda9ece51f3cb6551b520c185aa9d636e47",
+    "design/step-05/kitchen-artwork.tsx": "1c6912492e6a081543976749af668e90768a6453bd19d7362466afb758ec7ad8",
+    "scripts/render_kitchen_draft.py": "4c910a0c7092b7c35074781a6f48985c1afe66f829a424df9def5d54f843d75d",
+    "scripts/render_kitchen_svg.mjs": "74f7b576c8dce792a493767caea490301af0f288a5d52da4d55f135454141d26",
+    "output/phase-05-02a/kitchen-review.html": "11c374534818843338e01ae875792c648d692549c7fe91e4287bb5e95dcb9d8f",
+    "scripts/check_kitchen_draft.mjs": "d56b9db663dec89670b42d28c0cb46041bc24c3c4ba5dad5e1d9abb92d105080",
+    "output/phase-05-02a/browser-check.json": "da16b681307e9855f2e8f89c0338b1c865d565940f87184dc3c61c72a57a2446",
+    "output/phase-05-02a/kitchen-desktop.png": "ca69c8de64b47ffb59db07683aa8f85e49df5196197e83376b93df4183f8daf4",
+    "output/phase-05-02a/kitchen-mobile.png": "6cb35248d75864c8dd22fe1852fa77fa3350d46ea1abb457ae5055ae695d2a00"
+  },
+  "browser_checked": true
+}

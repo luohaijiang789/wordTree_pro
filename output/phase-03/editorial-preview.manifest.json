@@ -1,0 +1,8 @@
+{
+  "source": "data/editorial/starter-v1.json",
+  "source_sha256": "7c8e67d4cd44eef6aa0432c72f26bfee298be49a1434153fde1fb2018f922de3",
+  "renderer_sha256": "8491eea99c7a996290fde879136c7abc312ce65c96368eaacba1dbba15f67e15",
+  "html_sha256": "cfaf0efbfd16acaa873bc0c32fdef91c2bf42b671cfa5e258f1741df0825fb44",
+  "status": "draft",
+  "public": false
+}

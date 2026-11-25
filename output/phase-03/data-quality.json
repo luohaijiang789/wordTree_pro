@@ -1,0 +1,72 @@
+{
+  "raw_catalog": {
+    "schema_version": 1,
+    "import_id": "63ab3daea6fec3b4457a210564d137a246047c0bdac2b52f4bafb339951291a4",
+    "parser_version": "raw-catalog-v1",
+    "source_rows_scanned": {
+      "ecdict": 770611,
+      "cs-glossary": 51,
+      "wordtree-cs-http": 5
+    },
+    "selected_source_records": 9159,
+    "unique_imported_lexemes": 9155,
+    "collection_lexemes": {
+      "ielts": 5040,
+      "toefl": 6974,
+      "cs": 56
+    },
+    "missing_translation": {
+      "ielts": 0,
+      "toefl": 0,
+      "cs": 0
+    },
+    "missing_phonetic": {
+      "ielts": 246,
+      "toefl": 109,
+      "cs": 56
+    },
+    "duplicate_candidates": {},
+    "conflicting_translations": {},
+    "ielts_toefl_overlap": 2911,
+    "sources": [
+      {
+        "id": "c3b8155d-f770-54d7-8b97-8eed3cac1cac",
+        "source_id": "ecdict",
+        "repository": "skywind3000/ECDICT",
+        "revision": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+        "license": "MIT",
+        "checksum": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+        "priority": 2
+      },
+      {
+        "id": "51ead950-9553-5a43-8fa6-aa774bdd91a3",
+        "source_id": "cs-glossary",
+        "repository": "CompPsyUnion/translate-skill",
+        "revision": "88128882f47e89125303de497165cda7d99e2423",
+        "license": "MIT",
+        "checksum": "e61db0dcb1320297993f2bac1ec8ac9ec6e86d8b246f320296628ee23450086f",
+        "priority": 2
+      },
+      {
+        "id": "80957333-f541-54cd-8572-ac3a375b449f",
+        "source_id": "wordtree-cs-http",
+        "repository": "local:data/editorial/cs-http-v1.json",
+        "revision": "1",
+        "license": "LicenseRef-WordTree-Original",
+        "checksum": "1cd106ee424c58487f5bad0e0a41a33dd1f9c62c0a069a3e75bc9bd2be72fea1",
+        "priority": 0
+      }
+    ],
+    "publication": "imported only; no automatic sense parsing or course publication"
+  },
+  "editorial": {
+    "groups": 3,
+    "sense_revisions": 13,
+    "exercises": 13,
+    "diagrams": 3,
+    "release_id": "ef23c5f3ba4bbf42e838d12847c5443eff9e64d83ecd5133c69d2a1e5c552750",
+    "status": "draft",
+    "published": 0,
+    "source_sha256": "7c8e67d4cd44eef6aa0432c72f26bfee298be49a1434153fde1fb2018f922de3"
+  }
+}

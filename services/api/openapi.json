@@ -124,6 +124,135 @@
           }
         }
       }
+    },
+    "/api/v1/catalog/collections/{collection_id}/entries": {
+      "get": {
+        "tags": [
+          "catalog"
+        ],
+        "summary": "Entries",
+        "operationId": "list_imported_entries",
+        "parameters": [
+          {
+            "name": "collection_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "enum": [
+                "ielts",
+                "toefl",
+                "cs"
+              ],
+              "type": "string",
+              "title": "Collection Id"
+            }
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 80,
+              "default": "",
+              "title": "Q"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 10000,
+              "minimum": 1,
+              "default": 1,
+              "title": "Page"
+            }
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 50,
+              "minimum": 1,
+              "default": 20,
+              "title": "Page Size"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EntryPage"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/catalog/collections/{collection_id}/groups": {
+      "get": {
+        "tags": [
+          "catalog"
+        ],
+        "summary": "Groups",
+        "operationId": "list_published_groups",
+        "parameters": [
+          {
+            "name": "collection_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "enum": [
+                "ielts",
+                "toefl",
+                "cs"
+              ],
+              "type": "string",
+              "title": "Collection Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GroupList"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {
@@ -162,11 +291,21 @@
             "type": "array",
             "title": "Themes"
           },
+          "imported_lexemes": {
+            "type": "integer",
+            "title": "Imported Lexemes"
+          },
+          "published_groups": {
+            "type": "integer",
+            "title": "Published Groups"
+          },
           "publication_status": {
             "type": "string",
-            "const": "preparing",
-            "title": "Publication Status",
-            "default": "preparing"
+            "enum": [
+              "preparing",
+              "available"
+            ],
+            "title": "Publication Status"
           }
         },
         "type": "object",
@@ -176,7 +315,10 @@
           "english_name",
           "subtitle",
           "description",
-          "themes"
+          "themes",
+          "imported_lexemes",
+          "published_groups",
+          "publication_status"
         ],
         "title": "Collection"
       },
@@ -196,6 +338,64 @@
         ],
         "title": "CollectionList"
       },
+      "EntryPage": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/ImportedEntry"
+            },
+            "type": "array",
+            "title": "Items"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "page": {
+            "type": "integer",
+            "title": "Page"
+          },
+          "page_size": {
+            "type": "integer",
+            "title": "Page Size"
+          },
+          "review_status": {
+            "type": "string",
+            "const": "imported",
+            "title": "Review Status"
+          },
+          "notice": {
+            "type": "string",
+            "title": "Notice"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items",
+          "total",
+          "page",
+          "page_size",
+          "review_status",
+          "notice"
+        ],
+        "title": "EntryPage"
+      },
+      "GroupList": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/PublishedGroup"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "GroupList"
+      },
       "HTTPValidationError": {
         "properties": {
           "detail": {
@@ -208,6 +408,60 @@
         },
         "type": "object",
         "title": "HTTPValidationError"
+      },
+      "ImportedEntry": {
+        "properties": {
+          "lexeme_id": {
+            "type": "string",
+            "title": "Lexeme Id"
+          },
+          "word": {
+            "type": "string",
+            "title": "Word"
+          },
+          "translation": {
+            "type": "string",
+            "title": "Translation"
+          },
+          "phonetic": {
+            "type": "string",
+            "title": "Phonetic"
+          },
+          "review_status": {
+            "type": "string",
+            "const": "imported",
+            "title": "Review Status"
+          },
+          "source_id": {
+            "type": "string",
+            "title": "Source Id"
+          },
+          "source_revision": {
+            "type": "string",
+            "title": "Source Revision"
+          },
+          "license": {
+            "type": "string",
+            "title": "License"
+          },
+          "source_checksum": {
+            "type": "string",
+            "title": "Source Checksum"
+          }
+        },
+        "type": "object",
+        "required": [
+          "lexeme_id",
+          "word",
+          "translation",
+          "phonetic",
+          "review_status",
+          "source_id",
+          "source_revision",
+          "license",
+          "source_checksum"
+        ],
+        "title": "ImportedEntry"
       },
       "LiveStatus": {
         "properties": {
@@ -230,6 +484,29 @@
         },
         "type": "object",
         "title": "LiveStatus"
+      },
+      "PublishedGroup": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "version": {
+            "type": "integer",
+            "title": "Version"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "version"
+        ],
+        "title": "PublishedGroup"
       },
       "ReadyStatus": {
         "properties": {

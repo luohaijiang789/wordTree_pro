@@ -1,6 +1,6 @@
 # WordTree Pro 实现架构
 
-状态：第 2 步工程底座已落地：Web/API/PostgreSQL、健康探针、基础迁移与本机部署。本文描述完整目标架构，账号、内容模型、worker、FSRS 等仍待后续阶段；实际实现与运维以 [阶段验收](stage-02-audit.md) 和 [部署说明](deployment.md) 为准。
+状态：第 3 步数据与内容模型已落地并导入 PostgreSQL；模型和查询边界见 [content-model.md](content-model.md)，验收见 [stage-03-audit.md](stage-03-audit.md)。本文仍描述完整目标，账号、worker、FSRS 等尚待后续阶段。当前 HTTP 80 入口与运维以 [deployment.md](deployment.md) 为准。
 
 产品行为以 [正式产品规范](product-spec.md)、[功能矩阵](feature-matrix.md) 与 [关键决策](design-decisions.md) 为准；技术依据见 [调研记录](research.md)。后续依照分次执行计划逐步开发。
 
@@ -209,7 +209,7 @@ flowchart LR
 
 生产登录首选标准 OIDC，FastAPI 验证身份并建立服务端 session；浏览器使用同源、HttpOnly、Secure cookie，会话操作保护 CSRF。角色分 learner/editor/reviewer，编辑接口与普通学习接口共用权限中间件。生产环境不保留跳过身份检查的开发入口。
 
-本服务器实际采用 systemd 管理 Next standalone 与 FastAPI，PostgreSQL 原生运行，Web 监听 0.0.0.0:3000。约 1.6GB 内存且 80/443 已有其他服务，因此暂不引入 Docker 与新反向代理；保留现有端口。Docker Compose 留作未来便携部署方案，不维护两套未验收运行方式。API、数据库及将来的 worker 不直接暴露公网；媒体存储后续接适配层。首轮没有 Kubernetes、独立搜索集群或图数据库。
+本服务器实际采用 systemd 管理 Next standalone 与 FastAPI，PostgreSQL 原生运行，Web 监听 0.0.0.0:3000，用户测试入口已追加为现有 Apache 的独立 HTTP 80 vhost。约 1.6GB 内存且 80/443 已有其他服务，因此暂不引入 Docker 与新反向代理；保留现有端口。Docker Compose 留作未来便携部署方案，不维护两套未验收运行方式。API、数据库及将来的 worker 不直接暴露公网；媒体存储后续接适配层。首轮没有 Kubernetes、独立搜索集群或图数据库。
 
 数据库定时备份、对象存储版本/备份、部署前迁移检查、基础健康检查、结构化错误日志与 job 失败列表。从第一轮上线起做一次恢复演练。导入 CSV 不通过公开 Web 根目录暴露；公开内容与用户私有状态缓存分开，登出清除用户缓存。密钥只在服务端环境中使用。
 
@@ -259,4 +259,4 @@ docs/                      设计、ADR、调研、验收
 
 ## 10. 当前结论
 
-第 1 步正式设计与第 2 步工程底座均已交付。下一次按 [分次执行计划](execution-plan.md) 第 3 步建立数据与内容模型；先检查交接记录，不重复原站考察与词库下载。之后先建持久化学习闭环和少量高质量内容，再扩大图示生产。第一轮数据已可复现，但计算机术语只有 51 条，需按子领域扩充并审核；当前静态原型和本地生词记录不能直接视为生产架构已经实现。
+第 1–3 步设计、工程底座、内容模型与数据导入已交付。下一次按 [分次执行计划](execution-plan.md) 第 4 步建立账号与记录；先检查交接记录，不重复原站考察与词库下载。之后先建持久化学习闭环和少量高质量内容，再扩大图示生产。第一轮数据已可复现，但计算机术语只有 51 条，需按子领域扩充并审核；当前静态原型和本地生词记录不能直接视为生产架构已经实现。

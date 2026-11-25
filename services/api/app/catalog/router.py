@@ -1,6 +1,7 @@
 from typing import Literal
-from fastapi import APIRouter, Depends, HTTPException, Request
+from fastapi import APIRouter, Depends, HTTPException, Query, Request
 from pydantic import BaseModel
+from app.catalog import repository
 
 CollectionId = Literal['ielts', 'toefl', 'cs']
 router = APIRouter(prefix='/catalog', tags=['catalog'])
@@ -13,24 +14,44 @@ class Collection(BaseModel):
     subtitle: str
     description: str
     themes: list[str]
-    publication_status: Literal['preparing'] = 'preparing'
+    imported_lexemes: int
+    published_groups: int
+    publication_status: Literal['preparing', 'available']
 
 
 class CollectionList(BaseModel):
     items: list[Collection]
 
 
-COLLECTIONS = [
-    Collection(id='ielts', name='雅思', english_name='IELTS', subtitle='语言与世界',
-               description='连接词族、话题与搭配，为阅读理解和准确表达建立联系。',
-               themes=['环境与社会', '词根与词族', '表达与搭配']),
-    Collection(id='toefl', name='托福', english_name='TOEFL', subtitle='探索与学术',
-               description='在学术段落与过程图中理解概念，读懂因果、对比和论证。',
-               themes=['地球科学', '学术词族', '讲座与阅读']),
-    Collection(id='cs', name='计算机英语', english_name='Computer Science', subtitle='代码与思考',
-               description='把术语放进文档、流程与代码，理解专业含义和使用边界。',
-               themes=['网络与系统', '数据与算法', '工程与文档']),
-]
+class ImportedEntry(BaseModel):
+    lexeme_id: str
+    word: str
+    translation: str
+    phonetic: str
+    review_status: Literal['imported']
+    source_id: str
+    source_revision: str
+    license: str
+    source_checksum: str
+
+
+class EntryPage(BaseModel):
+    items: list[ImportedEntry]
+    total: int
+    page: int
+    page_size: int
+    review_status: Literal['imported']
+    notice: str
+
+
+class PublishedGroup(BaseModel):
+    id: str
+    title: str
+    version: int
+
+
+class GroupList(BaseModel):
+    items: list[PublishedGroup]
 
 
 def require_ready(request: Request):
@@ -39,11 +60,33 @@ def require_ready(request: Request):
         raise HTTPException(503, detail={'code': 'service_unavailable', 'message': '词库服务暂时不可用，请稍后重试。'})
 
 
-@router.get('/collections', response_model=CollectionList, dependencies=[Depends(require_ready)], operation_id='list_collections')
-def list_collections():
-    return CollectionList(items=COLLECTIONS)
+def engine(request: Request, _=Depends(require_ready)):
+    return request.app.state.database.engine
 
 
-@router.get('/collections/{collection_id}', response_model=Collection, dependencies=[Depends(require_ready)], operation_id='get_collection')
-def get_collection(collection_id: CollectionId):
-    return next(item for item in COLLECTIONS if item.id == collection_id)
+@router.get('/collections', response_model=CollectionList, operation_id='list_collections')
+def list_collections(db=Depends(engine)):
+    with db.connect() as connection:
+        return {'items': repository.list_collections(connection)}
+
+
+@router.get('/collections/{collection_id}', response_model=Collection, operation_id='get_collection')
+def get_collection(collection_id: CollectionId, db=Depends(engine)):
+    with db.connect() as connection:
+        item = next((item for item in repository.list_collections(connection) if item['id'] == collection_id), None)
+        if item is None:
+            raise HTTPException(404)
+        return item
+
+
+@router.get('/collections/{collection_id}/entries', response_model=EntryPage, operation_id='list_imported_entries')
+def entries(collection_id: CollectionId, q: str = Query(default='', max_length=80),
+            page: int = Query(default=1, ge=1, le=10000), page_size: int = Query(default=20, ge=1, le=50), db=Depends(engine)):
+    with db.connect() as connection:
+        return repository.list_entries(connection, collection_id, q.strip(), page, page_size)
+
+
+@router.get('/collections/{collection_id}/groups', response_model=GroupList, operation_id='list_published_groups')
+def groups(collection_id: CollectionId, db=Depends(engine)):
+    with db.connect() as connection:
+        return {'items': repository.published_groups(connection, collection_id)}

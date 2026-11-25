@@ -5,6 +5,7 @@ from uuid import uuid4
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 from starlette.exceptions import HTTPException as StarletteHTTPException
+from starlette.concurrency import run_in_threadpool
 
 from app.config import Settings, get_settings
 from app.database import DatabaseProbe, PostgresDatabase
@@ -20,6 +21,8 @@ def create_app(settings: Settings | None = None, database: DatabaseProbe | None 
 
     @asynccontextmanager
     async def lifespan(_app):
+        if isinstance(database, PostgresDatabase):
+            await run_in_threadpool(database.prime)
         yield
         database.close()
 

@@ -15,6 +15,9 @@ TimeoutStopSec=20
 NoNewPrivileges=true
 PrivateTmp=true
 UMask=0077
+MemoryAccounting=true
+MemoryLow=192M
+MemorySwapMax=0
 
 [Install]
 WantedBy=multi-user.target

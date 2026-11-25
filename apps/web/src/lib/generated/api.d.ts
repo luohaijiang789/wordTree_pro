@@ -72,6 +72,40 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/catalog/collections/{collection_id}/entries": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Entries */
+        get: operations["list_imported_entries"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/catalog/collections/{collection_id}/groups": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Groups */
+        get: operations["list_published_groups"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
 }
 export type webhooks = Record<string, never>;
 export interface components {
@@ -93,22 +127,72 @@ export interface components {
             description: string;
             /** Themes */
             themes: string[];
+            /** Imported Lexemes */
+            imported_lexemes: number;
+            /** Published Groups */
+            published_groups: number;
             /**
              * Publication Status
-             * @default preparing
-             * @constant
+             * @enum {string}
              */
-            publication_status: "preparing";
+            publication_status: "preparing" | "available";
         };
         /** CollectionList */
         CollectionList: {
             /** Items */
             items: components["schemas"]["Collection"][];
         };
+        /** EntryPage */
+        EntryPage: {
+            /** Items */
+            items: components["schemas"]["ImportedEntry"][];
+            /** Total */
+            total: number;
+            /** Page */
+            page: number;
+            /** Page Size */
+            page_size: number;
+            /**
+             * Review Status
+             * @constant
+             */
+            review_status: "imported";
+            /** Notice */
+            notice: string;
+        };
+        /** GroupList */
+        GroupList: {
+            /** Items */
+            items: components["schemas"]["PublishedGroup"][];
+        };
         /** HTTPValidationError */
         HTTPValidationError: {
             /** Detail */
             detail?: components["schemas"]["ValidationError"][];
+        };
+        /** ImportedEntry */
+        ImportedEntry: {
+            /** Lexeme Id */
+            lexeme_id: string;
+            /** Word */
+            word: string;
+            /** Translation */
+            translation: string;
+            /** Phonetic */
+            phonetic: string;
+            /**
+             * Review Status
+             * @constant
+             */
+            review_status: "imported";
+            /** Source Id */
+            source_id: string;
+            /** Source Revision */
+            source_revision: string;
+            /** License */
+            license: string;
+            /** Source Checksum */
+            source_checksum: string;
         };
         /** LiveStatus */
         LiveStatus: {
@@ -128,6 +212,15 @@ export interface components {
              * @default 0.2.0
              */
             version: string;
+        };
+        /** PublishedGroup */
+        PublishedGroup: {
+            /** Id */
+            id: string;
+            /** Title */
+            title: string;
+            /** Version */
+            version: number;
         };
         /** ReadyStatus */
         ReadyStatus: {
@@ -256,6 +349,72 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["Collection"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    list_imported_entries: {
+        parameters: {
+            query?: {
+                q?: string;
+                page?: number;
+                page_size?: number;
+            };
+            header?: never;
+            path: {
+                collection_id: "ielts" | "toefl" | "cs";
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["EntryPage"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    list_published_groups: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                collection_id: "ielts" | "toefl" | "cs";
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GroupList"];
                 };
             };
             /** @description Validation Error */

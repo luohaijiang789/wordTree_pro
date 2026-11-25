@@ -1,15 +1,15 @@
 # WordTree Pro
 
-专注雅思、托福、计算机专业英语。**第 2 步工程底座已落地并部署在本服务器**：Next.js + TypeScript + shadcn/ui，FastAPI + PostgreSQL，Alembic 迁移，systemd 常驻运行。网站监听 `0.0.0.0:3000`。
+专注雅思、托福、计算机专业英语。**第 3 步数据与内容模型已落地，并部署在本服务器**：Next.js + TypeScript + shadcn/ui，FastAPI + PostgreSQL，Alembic 迁移，systemd 常驻运行。测试入口为 **http://47.254.85.14/**（80 端口），Apache 代理到 Next :3000。
 
-当前可以浏览今日、词库探索、三方向介绍、复习/生词本空态、工作台与实时服务状态。课程、账号、个人记录、图示教学及 FSRS 尚未开放；原始词表不是已发布课程。
+当前可以浏览五个入口，并搜索/翻页查询 PostgreSQL 中的原始词表。三组、13 个义项的图示/例句/题目样板已经形成编辑草稿；仍无已发布课程、账号、个人记录或 FSRS。原始词表不等于学习课程。
 
 ## 开始与维护
 
 - [交接记录](docs/checkpoint.md)：当前可用内容、下一步唯一任务。
 - [分次计划](docs/execution-plan.md)：每次只做一个阶段，审计、验收并创建本地 Git 提交。
 - [服务器部署](docs/deployment.md)：初始化、构建、启停、日志、配置与恢复。
-- [本阶段验收](docs/stage-02-audit.md)：版本、检查结果与限制。
+- [本阶段验收](docs/stage-03-audit.md)：版本、检查结果与限制。
 
 ```sh
 npm ci
@@ -18,6 +18,7 @@ python3 -m venv .venv
 # 首次需要安装并启动 PostgreSQL，再创建私密配置与数据库
 .venv/bin/python scripts/bootstrap_database.py
 npm run db:upgrade
+.venv/bin/python scripts/import_catalog.py
 # 开发模式，与生产服务占用相同端口，先停本项目生产服务
 npm run dev
 ```
@@ -27,22 +28,23 @@ npm run dev
 ```sh
 NODE_OPTIONS=--max-old-space-size=1024 npm run build
 .venv/bin/python scripts/deploy.py
+.venv/bin/python scripts/install_http_proxy.py --host 47.254.85.14
 ```
 
-Web 绑定所有 IPv4 网卡的 3000 端口；API 与数据库只监听本机。浏览器使用服务器 IP 加 `:3000`。公网连通性边界见部署说明；不要把整个仓库作为公网静态目录托管。
+浏览器直接使用 http://47.254.85.14/（80），不加 :3000。Next 后端仍在 3000；API/数据库仅监听本机。其他 Apache 站点及 443 服务保留。不要把整个仓库公开托管。
 
 ## 项目结构
 
 ```text
 apps/web/                  正式 Next.js 应用、UI、自动生成 API 类型
-services/api/app/          配置、数据库探针、健康检查、词库方向 API
+services/api/app/          配置、版本化内容模型、健康检查、词库/检索 API
 services/api/migrations/   Alembic 迁移
 services/api/tests/        后端基础测试
-infra/systemd/            本项目两个服务模板
+infra/                    systemd 服务与 Apache :80 模板
 scripts/                  开发、构建、部署、导入与审计
 prototypes/early/          归档的早期零依赖学习原型
 design/step-01/            已验收的 SVG/PNG 设计稿与评审板
-data/                     来源锁、许可、目录；大词表忽略 Git
+data/                     来源锁、许可、原创样板；大词表忽略 Git
 docs/                     产品、架构、阶段验收与交接
 tests/e2e/                生产服务的浏览器测试
 .runtime/                 本地构建版本与配置，忽略 Git
@@ -72,8 +74,8 @@ python3 scripts/audit_project.py
 | --- | ---: | --- |
 | 雅思 | 5,040 | ECDICT ielts 标签，待义项与教学校对 |
 | 托福 | 6,974 | ECDICT toefl 标签，待义项与教学校对 |
-| 计算机英语 | 51 | translate-skill 术语种子，待扩源审核 |
+| 计算机英语 | 56 | translate-skill 51 条种子 + 项目 5 条网络术语补充，待审核 |
 
-见 [数据说明](data/README.md)、[来源锁](data/sources.lock.json) 与 [许可](data/licenses/)。雅思与托福重叠 2,911 个标准化词形，并非官方完整考试词表。已有快照保留在本地，不重复下载；`python3 scripts/import_vocabulary.py --offline` 可以重建忽略 Git 的 JSON 与 SQLite。第 3 步将建立正式 PostgreSQL 内容模型与可审核样板。
+见 [数据说明](data/README.md)、[来源锁](data/sources.lock.json) 与 [许可](data/licenses/)。雅思与托福重叠 2,911 个标准化词形，并非官方完整考试词表。已有快照保留在本地，不重复下载；`python3 scripts/import_vocabulary.py --offline` 可以重建忽略 Git 的 JSON 与 SQLite。正式 PostgreSQL 导入报告见 [质量报告](output/phase-03/data-quality.json)；原型目录仍保留原始 51 条 CS 种子基线。模型与事务规则见 [内容模型](docs/content-model.md)，原创课程样板可打开 [本地审阅板](output/phase-03/editorial-preview.html)。下一阶段仅做账号与记录。
 
 参考站：[wordtree.cn](https://wordtree.cn/)。已考察公开功能，登录后今日任务仍未核实。界面与教学样例为本项目重新设计，未导入原站付费词库或素材。shadcn 组件代码遵循随附 [MIT 许可](data/licenses/shadcn-ui.MIT.txt)。

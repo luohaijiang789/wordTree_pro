@@ -166,6 +166,21 @@ def main():
             actual = dict(connection.execute('SELECT course,count(*) FROM entries GROUP BY course'))
             require(actual == catalog['counts'], 'SQLite and catalog counts disagree')
     print('PASS: licenses, cached source provenance and available local collection/database checks')
+    preview_receipt = json.loads((ROOT / 'output/phase-03/editorial-preview.manifest.json').read_text())
+    require(digest(ROOT / preview_receipt['source']) == preview_receipt['source_sha256'], 'Editorial source receipt mismatch')
+    require(digest(ROOT / 'scripts/render_editorial.py') == preview_receipt['renderer_sha256'], 'Editorial renderer receipt mismatch')
+    require(digest(ROOT / 'output/phase-03/editorial-preview.html') == preview_receipt['html_sha256'], 'Editorial HTML receipt mismatch')
+    bundle = json.loads((ROOT / preview_receipt['source']).read_text())
+    report = json.loads((ROOT / 'output/phase-03/data-quality.json').read_text())
+    require(report['editorial']['source_sha256'] == preview_receipt['source_sha256'], 'Database import report and editorial preview source differ')
+    require(bundle['review_status'] == report['editorial']['status'] == 'draft' and report['editorial']['published'] == 0,
+            'Editorial drafts must not be represented as published lessons')
+    require(len(bundle['groups']) == report['editorial']['groups'] == 3, 'Editorial group count mismatch')
+    require(sum(len(g['senses']) for g in bundle['groups']) == report['editorial']['sense_revisions'], 'Editorial sense count mismatch')
+    for source in report['raw_catalog']['sources']:
+        if source['repository'].startswith('local:'):
+            require(digest(ROOT / source['repository'][6:]) == source['checksum'], 'Project CS source checksum mismatch')
+    print('PASS: current editorial source/renderer/HTML receipts, CS source checksum and draft/report boundaries')
     print('Audit complete. Secret-pattern checks are limited; browser results above are recorded evidence, not a new browser run.')
 
 

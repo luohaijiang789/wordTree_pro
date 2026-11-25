@@ -1,0 +1,24 @@
+# 原创内容样板与小规模专业补充
+
+`starter-v1.json` 是 3 组、13 个义项的编辑草稿，不是已审核课程。每个义项有明确领域、词性、中英文解释、原创例句、题目与参考判分，以及概念依据。版本从 1 开始，内容变化应递增组版本；导入器拒绝覆盖已有同版本正文。
+
+| 方向 | 样板 | 图示与审核重点 |
+| --- | --- | --- |
+| 雅思 | reduce / reuse / recycle / waste | 主题对照表；区分行动与废弃物，不推断共同词根 |
+| 托福 | evaporation / condensation / precipitation / runoff | 简化过程图；明确真实水循环存在更多路径 |
+| 计算机 | client / server / request / response / port | HTTP 角色与消息；port 绑定网络端点义项，不能误配港口图 |
+
+`cs-http-v1.json` 为项目原创的 5 条网络术语补充，扩充原来的 51 条种子至 56 个 CS 原始词形。它作为独立来源快照导入，状态是 imported；并非从官方术语表直接复制，也不宣称覆盖整个计算机学科。完整来源按文件 SHA-256 锁定在 PostgreSQL 和质量报告中，修改文件会产生新快照；旧快照保留。
+
+概念核验于 2026-11-25，说明与例句由项目重新表述，未复制第三方图像或长篇原文：
+
+- [EPA：What You Can Do](https://www.epa.gov/recycle/what-you-can-do)：减少、再用、回收的语境。
+- [NOAA：The water cycle](https://www.noaa.gov/education/resource-collections/freshwater/water-cycle)：水循环过程与简化模型的局限。
+- [MDN：Overview of HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview)：请求、响应及通信角色。
+- [MDN：Port](https://developer.mozilla.org/en-US/docs/Glossary/Port)：通信端点与端口数字。
+
+这些链接是概念依据，不是外部机构对课程的教学背书。原创文本/图示标记为 `LicenseRef-WordTree-Original`，表示项目自有内容、尚未授予外部分发许可；不把上游 MIT 数据许可套用于其他素材。词条补充不增加原站素材或付费内容。
+
+审阅板由 `.venv/bin/python scripts/render_editorial.py` 生成到 [本地 HTML](../../output/phase-03/editorial-preview.html)。它可以离线查看对照表、流程图、例句和折叠答案，不部署到公开网站；正文、渲染器和 HTML 的来源收据一并保存。
+
+仍需专业/教学审核：释义边界、英文表达和难度、题目是否存在其他合理答案、语境与词库目标是否吻合、图中简化是否误导。当前没有捏造审核人或批准时间。后续正式审核/发布流程在第 9 步实现；本阶段只完成可审核模型与样板。

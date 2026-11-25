@@ -37,11 +37,10 @@ test("production navigation, API readiness and three collection directions", asy
       "page",
     );
   }
-  await mkdir("output/phase-02", { recursive: true });
-  await page.screenshot({
-    path: "output/phase-02/today-desktop.png",
-    fullPage: true,
-  });
+  if (process.env.E2E_PROOF_DIRECTORY) {
+    await mkdir(process.env.E2E_PROOF_DIRECTORY, { recursive: true });
+    await page.screenshot({ path: `${process.env.E2E_PROOF_DIRECTORY}/today-desktop.png`, fullPage: true });
+  }
   for (const id of ["ielts", "toefl", "cs"]) {
     await page.goto(`/library/${id}`);
     await expect(
@@ -88,10 +87,10 @@ test("phone navigation and responsive pages do not overflow", async ({
   }
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/today");
-  await page.screenshot({
-    path: "output/phase-02/today-mobile.png",
-    fullPage: true,
-  });
+  if (process.env.E2E_PROOF_DIRECTORY) {
+    await mkdir(process.env.E2E_PROOF_DIRECTORY, { recursive: true });
+    await page.screenshot({ path: `${process.env.E2E_PROOF_DIRECTORY}/today-mobile.png`, fullPage: true });
+  }
   const nav = page.getByRole("navigation", { name: "手机导航" });
   await expect(nav.getByRole("link")).toHaveCount(4);
   await nav.getByRole("link", { name: "我的", exact: true }).click();

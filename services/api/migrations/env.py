@@ -3,6 +3,7 @@ from sqlalchemy import create_engine, pool
 
 from app.config import get_settings
 from app.database import Base
+from app.content import models  # register content metadata for autogeneration
 
 settings = get_settings()
 if settings.database_url is None:

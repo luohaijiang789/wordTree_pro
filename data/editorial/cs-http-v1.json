@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "source_id": "wordtree-cs-http",
+  "revision": "1",
+  "license": "LicenseRef-WordTree-Original",
+  "author": "WordTree editorial draft",
+  "review_status": "imported",
+  "entries": [
+    {
+      "word": "client",
+      "translation": "在一次通信中发起请求的一方。",
+      "definition": "A participant that initiates a request.",
+      "domain": "networking",
+      "pos": "noun",
+      "evidence": [
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"
+      ]
+    },
+    {
+      "word": "server",
+      "translation": "在一次通信中接收请求并提供响应的一方。",
+      "definition": "A participant that receives requests and supplies responses.",
+      "domain": "networking",
+      "pos": "noun",
+      "evidence": [
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"
+      ]
+    },
+    {
+      "word": "request",
+      "translation": "客户端发送给服务端、说明希望执行操作的消息。",
+      "definition": "A client message asking a server to perform an operation.",
+      "domain": "networking",
+      "pos": "noun",
+      "evidence": [
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"
+      ]
+    },
+    {
+      "word": "response",
+      "translation": "服务端针对请求返回的消息。",
+      "definition": "A server message sent in answer to a request.",
+      "domain": "networking",
+      "pos": "noun",
+      "evidence": [
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"
+      ]
+    },
+    {
+      "word": "port",
+      "translation": "与传输协议一起标识主机通信端点的数字。",
+      "definition": "A number used with a transport protocol to identify a host endpoint.",
+      "domain": "networking",
+      "pos": "noun",
+      "evidence": [
+        "https://developer.mozilla.org/en-US/docs/Glossary/Port"
+      ]
+    }
+  ]
+}

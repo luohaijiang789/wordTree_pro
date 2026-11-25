@@ -1,0 +1,41 @@
+{
+  "checked_at": "2026-11-25T12:58:54.609517+00:00",
+  "public_entry": "http://47.254.85.14/",
+  "test_port": 80,
+  "release": "RIrWV6EaAqv6SKotoFhq6",
+  "api_tests_passed": 13,
+  "browser_tests_passed": 4,
+  "browser_base_url": "http://47.254.85.14",
+  "readiness": {
+    "status": "ok",
+    "database": "connected",
+    "migrations": "current"
+  },
+  "collections": {
+    "ielts": {
+      "imported_lexemes": 5040,
+      "published_groups": 0
+    },
+    "toefl": {
+      "imported_lexemes": 6974,
+      "published_groups": 0
+    },
+    "cs": {
+      "imported_lexemes": 56,
+      "published_groups": 0
+    }
+  },
+  "recovery": {
+    "checkedAt": "2026-11-25T12:58:26.216Z",
+    "entry": "http://47.254.85.14",
+    "apiStopShowsError": true,
+    "apiRestartAndRetryRecovers": true
+  },
+  "migration_cycle": "disposable database fresh/upgrade/downgrade/upgrade passed; application database never downgraded",
+  "candidate_credentials": "actual password absent; .env private and ignored; Web has no DATABASE_URL; temporary fetch diagnostic hook removed",
+  "limitations": [
+    "editorial drafts require professional/teaching review",
+    "no accounts, learning sessions or FSRS",
+    "not a capacity or cold-start SLA benchmark"
+  ]
+}

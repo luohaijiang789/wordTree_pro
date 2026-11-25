@@ -28,7 +28,17 @@ def healthy():
                 if response.status == 200 and json.load(response)['status'] == 'ok':
                     with urlopen('http://127.0.0.1:3000/today', timeout=5) as page:
                         if page.status == 200 and '让词汇慢慢生根'.encode() in page.read():
-                            return True
+                            with urlopen('http://127.0.0.1:3000/api/v1/catalog/collections', timeout=5) as catalog:
+                                if {item['id'] for item in json.load(catalog)['items']} == {'ielts', 'toefl', 'cs'}:
+                                    complete = True
+                                    for collection in ('ielts', 'toefl', 'cs'):
+                                        with urlopen(f'http://127.0.0.1:3000/library/{collection}', timeout=10) as detail:
+                                            body = detail.read()
+                                            if detail.status != 200 or '查找词汇'.encode() not in body or '暂时无法加载内容'.encode() in body:
+                                                complete = False
+                                                break
+                                    if complete:
+                                        return True
         except (OSError, ValueError):
             pass
         time.sleep(1)

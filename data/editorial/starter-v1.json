@@ -1,0 +1,395 @@
+{
+  "schema_version": 1,
+  "author": "WordTree editorial draft",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "resource-actions",
+      "version": 1,
+      "title": "减少、再用与回收",
+      "kind": "contrast",
+      "learning_goal": "区分源头减量、物品再用与材料回收，避免把三者当作同义词。",
+      "senses": [
+        {
+          "word": "reduce",
+          "sense_key": "资源使用量减少",
+          "domain": "environment",
+          "pos": "verb",
+          "definition_zh": "减少资源或物品的使用量。",
+          "definition_en": "To make the amount used smaller.",
+          "evidence": [
+            "https://www.epa.gov/recycle/what-you-can-do"
+          ],
+          "example_en": "We reduce waste by buying only what we need.",
+          "example_zh": "只买需要的东西，可以减少废弃物。",
+          "prompt": "To use less packaging, we can ___ the amount we buy.",
+          "answer": [
+            "reduce"
+          ],
+          "rubric": "本样板只接受目标词形，忽略首尾空格和大小写；其他表达由后续教学审核评估。"
+        },
+        {
+          "word": "reuse",
+          "sense_key": "物品再次使用",
+          "domain": "environment",
+          "pos": "verb",
+          "definition_zh": "再次使用同一件物品，而不是立即丢弃。",
+          "definition_en": "To use an item again.",
+          "evidence": [
+            "https://www.epa.gov/recycle/what-you-can-do"
+          ],
+          "example_en": "We reuse the glass jar to store rice.",
+          "example_zh": "我们再次使用这个玻璃罐来装米。",
+          "prompt": "Instead of discarding this jar, we can ___ it.",
+          "answer": [
+            "reuse"
+          ],
+          "rubric": "本样板只接受目标词形，忽略首尾空格和大小写；其他表达由后续教学审核评估。"
+        },
+        {
+          "word": "recycle",
+          "sense_key": "废旧材料回收加工",
+          "domain": "environment",
+          "pos": "verb",
+          "definition_zh": "把废旧材料加工成可再次利用的材料或产品。",
+          "definition_en": "To process discarded materials for further use.",
+          "evidence": [
+            "https://www.epa.gov/recycle/what-you-can-do"
+          ],
+          "example_en": "The facility can recycle these metal cans.",
+          "example_zh": "这家设施能够回收加工这些金属罐。",
+          "prompt": "The plant will ___ the cans into usable metal.",
+          "answer": [
+            "recycle"
+          ],
+          "rubric": "本样板只接受目标词形，忽略首尾空格和大小写；其他表达由后续教学审核评估。"
+        },
+        {
+          "word": "waste",
+          "sense_key": "被丢弃材料",
+          "domain": "environment",
+          "pos": "noun",
+          "definition_zh": "不再需要而被丢弃的物品或材料。",
+          "definition_en": "Materials discarded because they are no longer wanted.",
+          "evidence": [
+            "https://www.epa.gov/recycle/what-you-can-do"
+          ],
+          "example_en": "The project measures how much waste the school produces.",
+          "example_zh": "这个项目测量学校产生多少废弃物。",
+          "prompt": "Discarded materials from the school are called ___.",
+          "answer": [
+            "waste"
+          ],
+          "rubric": "本样板只接受目标词形，忽略首尾空格和大小写；其他表达由后续教学审核评估。"
+        }
+      ],
+      "diagram": {
+        "kind": "table",
+        "title": "三种行动的区别",
+        "note": "主题对照，不宣称它们具有相同词根。",
+        "nodes": [
+          {
+            "word": "reduce",
+            "label": "减少资源或物品的使用量。"
+          },
+          {
+            "word": "reuse",
+            "label": "再次使用同一件物品，而不是立即丢弃。"
+          },
+          {
+            "word": "recycle",
+            "label": "把废旧材料加工成可再次利用的材料或产品。"
+          },
+          {
+            "word": "waste",
+            "label": "不再需要而被丢弃的物品或材料。"
+          }
+        ],
+        "edges": []
+      }
+    },
+    {
+      "collection_id": "toefl",
+      "slug": "water-cycle",
+      "version": 1,
+      "title": "水循环中的四个过程",
+      "kind": "topic",
+      "learning_goal": "结合物态与流动位置，区分水循环术语；图示是简化模型，并非完整水循环。",
+      "senses": [
+        {
+          "word": "evaporation",
+          "sense_key": "水蒸发",
+          "domain": "earth-science",
+          "pos": "noun",
+          "definition_zh": "液态水转变为水蒸气的过程。",
+          "definition_en": "The change of liquid water into water vapor.",
+          "evidence": [
+            "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle"
+          ],
+          "example_en": "Evaporation transfers water from the lake to the air.",
+          "example_zh": "蒸发把湖中的水输送到空气中。",
+          "prompt": "Liquid water becomes vapor through ___.",
+          "answer": [
+            "evaporation"
+          ],
+          "rubric": "本样板只接受目标词形，忽略首尾空格和大小写；其他表达由后续教学审核评估。"
+        },
+        {
+          "word": "condensation",
+          "sense_key": "水汽凝结",
+          "domain": "earth-science",
+          "pos": "noun",
+          "definition_zh": "水蒸气转变为液态水的过程。",
+          "definition_en": "The change of water vapor into liquid water.",
+          "evidence": [
+            "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle"
+          ],
+          "example_en": "Condensation produces small water droplets in the air.",
+          "example_zh": "凝结在空气中形成小水滴。",
+          "prompt": "Water vapor becomes liquid droplets through ___.",
+          "answer": [
+            "condensation"
+          ],
+          "rubric": "本样板只接受目标词形，忽略首尾空格和大小写；其他表达由后续教学审核评估。"
+        },
+        {
+          "word": "precipitation",
+          "sense_key": "大气降水",
+          "domain": "earth-science",
+          "pos": "noun",
+          "definition_zh": "雨、雪等形式的水从大气降至地表。",
+          "definition_en": "Water falling from the atmosphere as rain or snow.",
+          "evidence": [
+            "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle"
+          ],
+          "example_en": "Snow is one form of precipitation.",
+          "example_zh": "雪是降水的一种形式。",
+          "prompt": "Rain and snow are forms of ___.",
+          "answer": [
+            "precipitation"
+          ],
+          "rubric": "本样板只接受目标词形，忽略首尾空格和大小写；其他表达由后续教学审核评估。"
+        },
+        {
+          "word": "runoff",
+          "sense_key": "地表径流",
+          "domain": "earth-science",
+          "pos": "noun",
+          "definition_zh": "在地表流动并进入溪流、河流等的水。",
+          "definition_en": "Water moving over land into streams or rivers.",
+          "evidence": [
+            "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle"
+          ],
+          "example_en": "Runoff carries water from the hillside to the stream.",
+          "example_zh": "径流把山坡上的水带入溪流。",
+          "prompt": "Water flowing over the land into a stream is called ___.",
+          "answer": [
+            "runoff"
+          ],
+          "rubric": "本样板只接受目标词形，忽略首尾空格和大小写；其他表达由后续教学审核评估。"
+        }
+      ],
+      "diagram": {
+        "kind": "flow",
+        "title": "简化水循环",
+        "note": "实际水循环还有渗透、地下水、蒸腾等路径；箭头表示示意路径而非唯一顺序。",
+        "nodes": [
+          {
+            "word": "evaporation",
+            "label": "液态水转变为水蒸气的过程。"
+          },
+          {
+            "word": "condensation",
+            "label": "水蒸气转变为液态水的过程。"
+          },
+          {
+            "word": "precipitation",
+            "label": "雨、雪等形式的水从大气降至地表。"
+          },
+          {
+            "word": "runoff",
+            "label": "在地表流动并进入溪流、河流等的水。"
+          }
+        ],
+        "edges": [
+          {
+            "source": "evaporation",
+            "target": "condensation",
+            "label": "示意路径"
+          },
+          {
+            "source": "condensation",
+            "target": "precipitation",
+            "label": "示意路径"
+          },
+          {
+            "source": "precipitation",
+            "target": "runoff",
+            "label": "示意路径"
+          },
+          {
+            "source": "runoff",
+            "target": "evaporation",
+            "label": "示意路径"
+          }
+        ]
+      }
+    },
+    {
+      "collection_id": "cs",
+      "slug": "http-messages",
+      "version": 1,
+      "title": "HTTP 请求与响应",
+      "kind": "topic",
+      "learning_goal": "区分通信角色、消息及端口；port 仅使用网络端口义项，不绑定港口图片。",
+      "senses": [
+        {
+          "word": "client",
+          "sense_key": "network-client",
+          "domain": "networking",
+          "pos": "noun",
+          "definition_zh": "在一次通信中发起请求的一方。",
+          "definition_en": "A participant that initiates a request.",
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"
+          ],
+          "example_en": "The client sends a request for the document.",
+          "example_zh": "客户端发送获取文档的请求。",
+          "prompt": "The participant initiating this HTTP request is the ___.",
+          "answer": [
+            "client"
+          ],
+          "rubric": "本样板只接受目标词形，忽略首尾空格和大小写；其他表达由后续教学审核评估。"
+        },
+        {
+          "word": "server",
+          "sense_key": "network-server",
+          "domain": "networking",
+          "pos": "noun",
+          "definition_zh": "在一次通信中接收请求并提供响应的一方。",
+          "definition_en": "A participant that receives requests and supplies responses.",
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"
+          ],
+          "example_en": "The server returns the requested document.",
+          "example_zh": "服务端返回所请求的文档。",
+          "prompt": "The participant providing the HTTP response is the ___.",
+          "answer": [
+            "server"
+          ],
+          "rubric": "本样板只接受目标词形，忽略首尾空格和大小写；其他表达由后续教学审核评估。"
+        },
+        {
+          "word": "request",
+          "sense_key": "http-request",
+          "domain": "networking",
+          "pos": "noun",
+          "definition_zh": "客户端发送给服务端、说明希望执行操作的消息。",
+          "definition_en": "A client message asking a server to perform an operation.",
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"
+          ],
+          "example_en": "This request asks the server for an image.",
+          "example_zh": "这个请求要求服务端提供一张图片。",
+          "prompt": "The client message asking for a resource is a ___.",
+          "answer": [
+            "request"
+          ],
+          "rubric": "本样板只接受目标词形，忽略首尾空格和大小写；其他表达由后续教学审核评估。"
+        },
+        {
+          "word": "response",
+          "sense_key": "http-response",
+          "domain": "networking",
+          "pos": "noun",
+          "definition_zh": "服务端针对请求返回的消息。",
+          "definition_en": "A server message sent in answer to a request.",
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"
+          ],
+          "example_en": "The response contains a status code.",
+          "example_zh": "这个响应包含一个状态码。",
+          "prompt": "The server message answering a request is a ___.",
+          "answer": [
+            "response"
+          ],
+          "rubric": "本样板只接受目标词形，忽略首尾空格和大小写；其他表达由后续教学审核评估。"
+        },
+        {
+          "word": "port",
+          "sense_key": "network-port",
+          "domain": "networking",
+          "pos": "noun",
+          "definition_zh": "与传输协议一起标识主机通信端点的数字。",
+          "definition_en": "A number used with a transport protocol to identify a host endpoint.",
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Glossary/Port"
+          ],
+          "example_en": "The local web server listens on port 3000.",
+          "example_zh": "本地 Web 服务监听 3000 端口。",
+          "prompt": "In localhost:3000, the number identifies a network ___.",
+          "answer": [
+            "port"
+          ],
+          "rubric": "本样板只接受目标词形，忽略首尾空格和大小写；其他表达由后续教学审核评估。"
+        }
+      ],
+      "diagram": {
+        "kind": "flow",
+        "title": "一轮 HTTP 消息示意",
+        "note": "只描述消息与角色；不是 TCP 握手，也未画出代理或缓存。端口是端点标识，不是消息步骤。",
+        "nodes": [
+          {
+            "word": "client",
+            "label": "在一次通信中发起请求的一方。"
+          },
+          {
+            "word": "server",
+            "label": "在一次通信中接收请求并提供响应的一方。"
+          },
+          {
+            "word": "request",
+            "label": "客户端发送给服务端、说明希望执行操作的消息。"
+          },
+          {
+            "word": "response",
+            "label": "服务端针对请求返回的消息。"
+          },
+          {
+            "word": "port",
+            "label": "与传输协议一起标识主机通信端点的数字。"
+          }
+        ],
+        "edges": [
+          {
+            "source": "client",
+            "target": "request",
+            "label": "发出"
+          },
+          {
+            "source": "request",
+            "target": "server",
+            "label": "发送到"
+          },
+          {
+            "source": "server",
+            "target": "response",
+            "label": "生成"
+          },
+          {
+            "source": "response",
+            "target": "client",
+            "label": "返回"
+          },
+          {
+            "source": "port",
+            "target": "server",
+            "label": "标识端点"
+          }
+        ]
+      }
+    }
+  ]
+}

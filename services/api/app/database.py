@@ -1,4 +1,5 @@
 from dataclasses import dataclass
+from contextlib import ExitStack
 from typing import Protocol
 
 from alembic.script import ScriptDirectory
@@ -59,3 +60,21 @@ class PostgresDatabase:
     def close(self):
         if self.engine is not None:
             self.engine.dispose()
+
+    def prime(self) -> bool:
+        """Open the bounded pool before accepting traffic, not on a first visit.
+
+        Failure still permits liveness; readiness continues reporting 503.
+        No schema writes or imports happen here.
+        """
+        state = self.check()
+        if not (state.connected and state.migrated):
+            return False
+        try:
+            with ExitStack() as stack:
+                connections = [stack.enter_context(self.engine.connect()) for _ in range(3)]
+                for connection in connections:
+                    connection.execute(text('SELECT 1'))
+            return True
+        except SQLAlchemyError:
+            return False

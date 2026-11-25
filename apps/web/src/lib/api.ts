@@ -16,6 +16,14 @@ async function read<T>(path: string): Promise<T> {
 }
 export const getCollections = () =>
   read<CollectionList>("/catalog/collections");
+export const getImportedEntries = (
+  collectionId: Collection["id"],
+  q: string,
+  page: number,
+) =>
+  read<components["schemas"]["EntryPage"]>(
+    `/catalog/collections/${collectionId}/entries?${new URLSearchParams({ q, page: String(page), page_size: "20" })}`,
+  );
 export async function getReadiness(): Promise<ReadyStatus> {
   try {
     const response = await fetch(`${base}/api/v1/health/ready`, {

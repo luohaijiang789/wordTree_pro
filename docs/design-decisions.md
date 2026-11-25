@@ -1,5 +1,7 @@
 # 第 1 步关键决策
 
+第 2 步补记：技术方向已按锁文件实现。UI 与 API 类型先内聚 Web，不创建空共享包；本服务器约 1.6GB 内存且 80/443 已有服务，首次实际部署采用原生 PostgreSQL + systemd + standalone，公开端口 3000，API/DB 留在本机。Docker Compose 保留为未来便携方案，见 [部署说明](deployment.md)。
+
 状态：Design 1.0 的工程输入。依据 [原站考察](site-audit.md) 与 [正式产品设计](product-spec.md)。改变下列决策时记录原因和影响，不另起一套互不一致的界面与数据逻辑。
 
 | ID | 决策 | 原因与代价 | 对后续步骤的约束 |

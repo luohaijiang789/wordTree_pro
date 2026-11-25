@@ -1,6 +1,29 @@
 {
-  "name": "wordtree-pro-design",
-  "version": "0.1.0",
+  "name": "wordtree-pro",
+  "version": "0.2.0",
   "private": true,
-  "scripts": { "dev": "python3 -m http.server 5173 --bind 127.0.0.1", "check": "node --check app.js && node --check data.js" }
+  "license": "UNLICENSED",
+  "workspaces": [
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "npm run dev --workspace @wordtree/web",
+    "dev:api": ".venv/bin/python -m uvicorn app.main:app --app-dir services/api --host 127.0.0.1 --port 8100 --reload",
+    "build": "npm run build --workspace @wordtree/web && node scripts/prepare-standalone.mjs",
+    "start": "node scripts/start-web.mjs",
+    "typecheck": "npm run typecheck --workspace @wordtree/web",
+    "check": "npm run typecheck && python3 scripts/audit_project.py",
+    "test:api": ".venv/bin/python -m pytest -q services/api/tests",
+    "test:e2e": "playwright test",
+    "db:upgrade": ".venv/bin/python -m alembic -c services/api/alembic.ini upgrade head",
+    "api:types": ".venv/bin/python scripts/export_openapi.py && openapi-typescript services/api/openapi.json -o apps/web/src/lib/generated/api.d.ts",
+    "prototype": "python3 -m http.server 5173 --bind 127.0.0.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1"
+  }
 }

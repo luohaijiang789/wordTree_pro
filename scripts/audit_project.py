@@ -125,9 +125,9 @@ def main():
     with tempfile.TemporaryDirectory(prefix='wordtree-audit-') as temporary:
         script = Path(temporary) / 'review-board.js'
         script.write_text('\n'.join(page.scripts))
-        for path in [script, *[ROOT / p for p in ('app.js', 'data.js') if (ROOT / p).exists()]]:
+        for path in [script, *[ROOT / 'prototypes/early' / p for p in ('app.js', 'data.js')]]:
             subprocess.run(['node', '--check', str(path)], check=True, capture_output=True)
-    for path in [ROOT / 'scripts/import_vocabulary.py', BOARD / 'build_design.py', Path(__file__)]:
+    for path in [p for p in files if p.suffix == '.py']:
         ast.parse(path.read_text(), filename=str(path))
     print('PASS: board assets/anchors, JavaScript syntax and Python syntax')
 

@@ -1,0 +1,35 @@
+import "server-only";
+import type { components } from "@/lib/generated/api";
+
+export type Collection = components["schemas"]["Collection"];
+type CollectionList = components["schemas"]["CollectionList"];
+type ReadyStatus = components["schemas"]["ReadyStatus"];
+const base = process.env.INTERNAL_API_URL || "http://127.0.0.1:8100";
+
+async function read<T>(path: string): Promise<T> {
+  const response = await fetch(`${base}/api/v1${path}`, {
+    cache: "no-store",
+    signal: AbortSignal.timeout(5000),
+  });
+  if (!response.ok) throw new Error("词库服务暂时不可用");
+  return response.json() as Promise<T>;
+}
+export const getCollections = () =>
+  read<CollectionList>("/catalog/collections");
+export async function getReadiness(): Promise<ReadyStatus> {
+  try {
+    const response = await fetch(`${base}/api/v1/health/ready`, {
+      cache: "no-store",
+      signal: AbortSignal.timeout(5000),
+    });
+    if (response.status !== 200 && response.status !== 503)
+      throw new Error("Unexpected readiness response");
+    return (await response.json()) as ReadyStatus;
+  } catch {
+    return {
+      status: "unavailable",
+      database: "unavailable",
+      migrations: "unavailable",
+    };
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-11-25T11:16:07.890218+00:00",
+  "release": "6loeNOComy3NduBRm0FVl",
+  "apiTests": {
+    "passed": 6
+  },
+  "browserTests": {
+    "passed": 2,
+    "widths": [
+      1440,
+      768,
+      390
+    ],
+    "pageErrors": 0,
+    "invalidCollectionHTTP": 404
+  },
+  "postgresMigrationCycle": "fresh -> upgrade -> downgrade -> upgrade: passed; disposable database removed",
+  "readiness": {
+    "status": "ok",
+    "database": "connected",
+    "migrations": "current"
+  },
+  "outageRecovery": {
+    "checkedAt": "2026-11-25T11:14:36.699Z",
+    "apiStopShowsError": true,
+    "apiRestartAndRetryRecovers": true
+  },
+  "publicPortReachability": "not verified: connection to egress public IP port 3000 timed out",
+  "scope": "engineering foundation; no published vocabulary lessons, accounts, learning records or FSRS"
+}

@@ -1,70 +1,79 @@
 # WordTree Pro
 
-专注雅思、托福、计算机专业英语。当前交付是**本地词库底座 + 可点击教学设计原型**，还不是完整学习产品。
+专注雅思、托福、计算机专业英语。**第 2 步工程底座已落地并部署在本服务器**：Next.js + TypeScript + shadcn/ui，FastAPI + PostgreSQL，Alembic 迁移，systemd 常驻运行。网站监听 `0.0.0.0:3000`。
 
-当前先做方案评审，按以下顺序阅读：
+当前可以浏览今日、词库探索、三方向介绍、复习/生词本空态、工作台与实时服务状态。课程、账号、个人记录、图示教学及 FSRS 尚未开放；原始词表不是已发布课程。
 
-**第 1 步正式设计已完成。** 可以先打开 [设计评审板](design/step-01/index.html) 或 [桌面/手机预览](design/step-01/preview.png)。正式产品规范见 [product-spec.md](docs/product-spec.md)，复刻范围见 [44 项功能矩阵](docs/feature-matrix.md)。
+## 开始与维护
 
-1. [产品与教学设计](docs/design.md)：高效学习的流程、页面和教学形式。
-2. [实现架构](docs/architecture.md)：模块、数据模型、接口、复习一致性、部署和开发阶段。
-3. [技术与技能调研](docs/research.md)：技术依据、前端/UI skill 是否需要安装、已知缺口。
-
-补充：[原站逐项考察与截图](docs/site-audit.md)。已实际操作公开旧/新导图、词条详情、两种练习、精读/漫画阅读与工作台设置；用户指定的登录后今日学习流程仍待核实。现有静态原型尚未达到完整复刻基线。
-
-正式开发采用 Next.js + TypeScript + shadcn/ui、FastAPI、PostgreSQL、FSRS；当前静态页面仅为交互草稿，正式服务尚未实现。
-
-## 分次执行
-
-后续每次只执行一个步骤，完成并验收后交付。顺序、范围及可复制指令见 [分次执行计划](docs/execution-plan.md)，当前进度与下一任务见 [交接记录](docs/checkpoint.md)。第 1 步已交付并完成设计阶段检查；下一步是第 2 步工程底座，尚未自动开始。
-
-每阶段须完成审计、验收、交接和本地 Git 提交。执行约定见 [AGENTS.md](AGENTS.md)，首轮阶段审计见 [stage-01-audit.md](docs/stage-01-audit.md)。基线检查命令为 `python3 scripts/audit_project.py`，不下载数据或修改项目文件。
-
-## 本地查看
-
-环境：Python 3.10+、Node.js 18+；无第三方依赖。
+- [交接记录](docs/checkpoint.md)：当前可用内容、下一步唯一任务。
+- [分次计划](docs/execution-plan.md)：每次只做一个阶段，审计、验收并创建本地 Git 提交。
+- [服务器部署](docs/deployment.md)：初始化、构建、启停、日志、配置与恢复。
+- [本阶段验收](docs/stage-02-audit.md)：版本、检查结果与限制。
 
 ```sh
-python3 scripts/import_vocabulary.py
+npm ci
+python3 -m venv .venv
+.venv/bin/python -m pip install -r services/api/requirements.lock
+# 首次需要安装并启动 PostgreSQL，再创建私密配置与数据库
+.venv/bin/python scripts/bootstrap_database.py
+npm run db:upgrade
+# 开发模式，与生产服务占用相同端口，先停本项目生产服务
 npm run dev
 ```
 
-浏览器访问 `http://127.0.0.1:5173`。首次导入需要网络；下载后可以断网重建：
+生产部署：
 
 ```sh
-python3 scripts/import_vocabulary.py --offline
-npm run check
+NODE_OPTIONS=--max-old-space-size=1024 npm run build
+.venv/bin/python scripts/deploy.py
 ```
 
-静态服务仅用于本地设计评审，勿直接用于生产托管整个仓库。直接双击 HTML 可体验示例课程，但浏览器一般会阻止本地词库 JSON 请求。
+Web 绑定所有 IPv4 网卡的 3000 端口；API 与数据库只监听本机。浏览器使用服务器 IP 加 `:3000`。公网连通性边界见部署说明；不要把整个仓库作为公网静态目录托管。
 
-## 已落地
+## 项目结构
 
-| 词库 | 去重后条目 | 来源 | 当前定位 |
-| --- | ---: | --- | --- |
-| 雅思 | 5,040 | ECDICT 的 `ielts` 标签 | 初始考试词表，待教学校对 |
-| 托福 | 6,974 | ECDICT 的 `toefl` 标签 | 初始考试词表，待教学校对 |
-| 计算机英语 | 51 | translate-skill 的 CS 术语表 | 双语术语种子集，待扩充 |
+```text
+apps/web/                  正式 Next.js 应用、UI、自动生成 API 类型
+services/api/app/          配置、数据库探针、健康检查、词库方向 API
+services/api/migrations/   Alembic 迁移
+services/api/tests/        后端基础测试
+infra/systemd/            本项目两个服务模板
+scripts/                  开发、构建、部署、导入与审计
+prototypes/early/          归档的早期零依赖学习原型
+design/step-01/            已验收的 SVG/PNG 设计稿与评审板
+data/                     来源锁、许可、目录；大词表忽略 Git
+docs/                     产品、架构、阶段验收与交接
+tests/e2e/                生产服务的浏览器测试
+.runtime/                 本地构建版本与配置，忽略 Git
+```
 
-数字来自本地导入结果，详见 [数据目录](data/catalog.json)。雅思与托福重叠 2,911 个标准化词形。它们不是官方完整考试词表。计算机术语不是完整学科词库。
+## 检查
 
-原型提供三个方向切换、词根地图/列表、示例分组筛选、词条解释、浏览器朗读、生词收藏、主动回想、重练队列，以及可搜索、分页的完整本地导入词表。教学工作室提供网络流程图、概念对照表、叶片结构插图。教学内容是人工编写样例，与未审核的批量导入数据分开。
+```sh
+npm run typecheck
+npm run test:api
+.venv/bin/python scripts/verify_database.py
+npm run test:e2e
+python3 scripts/audit_project.py
+```
 
-学习自评与收藏保存在 `localStorage`。未实现账号、云端同步、考试日期计划、正式间隔复习、全词库关系图、实物照片库或自动内容生成。自评“想起来了”不代表长期掌握。
+浏览器测试需要先运行生产服务和 Chromium；默认复用本机缓存。数据库升降级验证只作用于随机新建的临时测试库，需要本机 sudo postgres 权限。审计脚本只读，不下载或改动项目。测试边界与证据见阶段验收。
 
-## 文件
+## 产品与设计依据
 
-- [设计方案](docs/design.md)：产品结构、图示选择、内容生产、学习闭环与分阶段路线。
-- [数据说明](data/README.md)：字段、来源、许可、质量和重建方法。
-- `data/raw/`：本地原始快照，忽略 Git。
-- `data/processed/`：三类 JSON 和 SQLite，本地生成，忽略 Git。
-- [sources.lock.json](data/sources.lock.json)：固定提交、原始文件大小和 SHA-256；重建会校验。
-- [licenses/](data/licenses/)：保留两份上游 MIT 许可。
-- `data.js`：人工编写教学样例，不冒充完整词库。
-- `index.html`、`app.js`、`styles.css`、`studio.css`：零依赖设计原型。
+[正式设计板](design/step-01/index.html) · [预览](design/step-01/preview.png) · [产品规范](docs/product-spec.md) · [44 项功能矩阵](docs/feature-matrix.md) · [实现架构](docs/architecture.md) · [原站考察](docs/site-audit.md)。
 
-## 验证
+早期原型可运行 `npm run prototype`，本机打开 `http://127.0.0.1:5173/prototypes/early/`；设计板在 `/design/step-01/`。它们是历史设计依据，原型 localStorage 与样例进度不迁作生产记录。手机与桌面正式导航在本阶段已落地；完整学习交互分阶段继续实现。
 
-已运行 JavaScript 语法检查、离线词库重建、来源哈希验证与 SQLite 完整性检查。后续已用 Chromium 真实考察原站并保存桌面/窄屏截图，但自建静态原型尚未完成浏览器验收；两者不可混为一谈。正式开发仍需做本项目自身的桌面及手机验收。
+## 词表来源与边界
 
-参考站：[wordtree.cn](https://wordtree.cn/)。保留其分组学习思路，界面与教学样例为此项目重新设计，未导入原站付费词库或素材。
+| 方向 | 本地导入条目 | 来源与定位 |
+| --- | ---: | --- |
+| 雅思 | 5,040 | ECDICT ielts 标签，待义项与教学校对 |
+| 托福 | 6,974 | ECDICT toefl 标签，待义项与教学校对 |
+| 计算机英语 | 51 | translate-skill 术语种子，待扩源审核 |
+
+见 [数据说明](data/README.md)、[来源锁](data/sources.lock.json) 与 [许可](data/licenses/)。雅思与托福重叠 2,911 个标准化词形，并非官方完整考试词表。已有快照保留在本地，不重复下载；`python3 scripts/import_vocabulary.py --offline` 可以重建忽略 Git 的 JSON 与 SQLite。第 3 步将建立正式 PostgreSQL 内容模型与可审核样板。
+
+参考站：[wordtree.cn](https://wordtree.cn/)。已考察公开功能，登录后今日任务仍未核实。界面与教学样例为本项目重新设计，未导入原站付费词库或素材。shadcn 组件代码遵循随附 [MIT 许可](data/licenses/shadcn-ui.MIT.txt)。

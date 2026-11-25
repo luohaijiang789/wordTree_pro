@@ -3,9 +3,9 @@
   "date": "2026-11-25",
   "hash": "sha256",
   "files": {
-    ".gitignore": "85e69235877aa1cb1212ad28fe0a79dccaa81216485f0a019c12e6a352296f56",
-    "AGENTS.md": "7c93b2ce5da344700d3dadea86c3ff6f1e57fc74769808dbaa7c4000aaee0ee6",
-    "README.md": "2823fb430dfaf23c0ae5712205a5b44a5268639338f7c873c6c7e318a20ab477",
+    ".gitignore": "4db5867fe137d66effbc4556e6528229d127ffe949708cfd7bbb72202ab8366f",
+    "AGENTS.md": "a70fbcfefa3483bb71e1dd607a37fdcc276422305426ff8ce21f45ee956a9bd2",
+    "README.md": "37c22b14e9eb065e397e8015ce305bf6ccdb555c050cffbf3844df7055673d8e",
     "design/step-01/D01-today.png": "1b630fab6def569453427b0ba4e590801ce3b9043a92a779ef53595ab0f7cfb6",
     "design/step-01/D03-study.png": "9ad35665a2197f445057d22bc9ebdc7adccc6ace9ce49a63278c3bdb1d7d4fbb",
     "design/step-01/D04-practice.png": "1906308b88e82552bff1d928745a1cec4a3d218b811425182237937ad04de84e",
@@ -40,16 +40,17 @@
     "design/step-01/screens/T01-course-templates.svg": "f01f1136dfa9d803bd1cd722c0eda59d08721939f1e2f358ca2c4dfc75ed78c6",
     "design/step-01/screens/T02-group-layouts.svg": "f1dc5229a5b4ff886d945996756ec9bc6c502b5806162867bfd8647a99cc5bb6",
     "design/step-01/validation.md": "02c1d54f55cd2b80637be15f0df1314cf6615288d0504c81ce37c699b7d5520e",
-    "docs/architecture.md": "b2943fd3ffd78e1882f329988f75e25c924fdb9a17aa574a708540c35f317c10",
-    "docs/checkpoint.md": "362c2ac08d736d23657dfea28c2f9188df714250b6142292d401f68f96a93ed2",
-    "docs/design-decisions.md": "43b99f93e7a49a8b977bde6e8c0d17a81087981dc0b29486b49bfb6b6513b980",
+    "docs/architecture.md": "a94d3c1d5ca79904ca7a3ea90849c60897c558174939ed18d0dad38330518773",
+    "docs/checkpoint.md": "61bfc86177582eacd5914bcf38af4db2edccb3b070746bc58bc3e54f474a9945",
+    "docs/design-decisions.md": "466f61352cee4e1b366f8f82324e0b121c375d012e273f2a9352cd81f3f6eedf",
     "docs/design.md": "40db8e6e7873043ab55a4718b0bbdd5e0c99363ba7921daf45dded42be731791",
-    "docs/execution-plan.md": "32e7934b93dd1862c5c19a1b57055e983cabfb06039e81531e5079324f46d059",
+    "docs/execution-plan.md": "d80a3d099b8b3cd0762773178ebe6945e4ad83b98952c0256b3a0552657b15d1",
     "docs/feature-matrix.md": "8e055c91aa827c316d07729aa642ea821324d9a7201223db9feba64441473be4",
     "docs/product-spec.md": "b51149a07bf8525ef1114e7849d8188458483047a2640e97dfbe6904811e91f5",
-    "docs/research.md": "e462958560cd8394078e0d4d04b8f8d62fa630598d049c64f93adb181af608b3",
+    "docs/research.md": "a127d4a9034300a82558e6a572b9509cbf9c886ed7a0d937e57a99d4eb451309",
     "docs/site-audit.md": "c168d82397bf8e4b8f1ccbf0bf89dd26e88b38479ca4d374ebc4ea847ada597d",
     "docs/stage-01-audit.md": "924b44a7d7ded1f6a0291b0e11d8b22fb5a76f66baa774c8ef02a3c6bafc088c",
-    "scripts/audit_project.py": "df555eaf2df8e371324bee5cf6ea73af3061f86804f6ce600c17a99c2b850707"
-  }
+    "scripts/audit_project.py": "699e171be755b1834787d31ec0f65454c46725e92368558dce286da27684c4d5"
+  },
+  "maintenance_note": "Stage 02: design SVG/PNG unchanged; refresh hashes of engineering documentation and audit tooling updated in this phase."
 }

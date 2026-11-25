@@ -1,0 +1,20 @@
+[Unit]
+Description=WordTree Web
+After=network.target wordtree-api.service
+Wants=wordtree-api.service
+
+[Service]
+Type=simple
+User=@USER@
+WorkingDirectory=@ROOT@
+EnvironmentFile=@ROOT@/.runtime/web.env
+ExecStart=@NODE@ @ROOT@/scripts/start-web.mjs
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=20
+NoNewPrivileges=true
+PrivateTmp=true
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

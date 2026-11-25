@@ -85,7 +85,7 @@ async function loadLibrary(){
   $('#other-page').innerHTML='<div class="empty">正在读取本地词库…</div>';
   try{
     if(!catalog)throw new Error('catalog');
-    const response=await fetch(catalog.files[courseId]);if(!response.ok)throw new Error('data');
+    const response=await fetch('../../' + catalog.files[courseId]);if(!response.ok)throw new Error('data');
     const rows=await response.json();
     if(request!==libraryRequest||page()!=='library'||courseId!==course.id)return;
     libraryRows=rows;renderLibrary();
@@ -138,4 +138,4 @@ window.addEventListener('hashchange',render);
 window.addEventListener('keydown',e=>{if(e.key==='/'&&page()==='learn'&&!document.querySelector('dialog[open]')&&!['INPUT','TEXTAREA'].includes(document.activeElement.tagName)){e.preventDefault();$('#search').focus();}});
 render();
 renderStudio();
-fetch('data/catalog.json').then(r=>{if(!r.ok)throw new Error('catalog');return r.json();}).then(data=>{catalog=data;renderTabs();if(page()==='library')loadLibrary();}).catch(()=>{/* Sample lessons remain usable without downloaded collections. */});
+fetch('../../data/catalog.json').then(r=>{if(!r.ok)throw new Error('catalog');return r.json();}).then(data=>{catalog=data;renderTabs();if(page()==='library')loadLibrary();}).catch(()=>{/* Sample lessons remain usable without downloaded collections. */});

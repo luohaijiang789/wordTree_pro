@@ -65,10 +65,17 @@ class OriginNote(StrictModel):
     evidence: list[HttpUrl] = Field(min_length=1)
 
 
+class DiagramCluster(StrictModel):
+    id: str = Field(pattern=r'^[a-z][a-z0-9-]{0,39}$')
+    label: str = Field(min_length=1, max_length=100)
+    words: list[str] = Field(min_length=1, max_length=40)
+
+
 class DiagramEdge(StrictModel):
     source: str
     target: str
     label: str
+    kind: Literal['word_family', 'contrast', 'topic', 'process'] | None = None
 
 
 class DiagramDraft(StrictModel):
@@ -76,7 +83,8 @@ class DiagramDraft(StrictModel):
     title: str
     note: str
     nodes: list[DiagramNode] = Field(min_length=1, max_length=40)
-    edges: list[DiagramEdge]
+    edges: list[DiagramEdge] = Field(max_length=100)
+    clusters: list[DiagramCluster] | None = Field(default=None, max_length=10)
     layout: Literal['act', 're', 'able', 'bio', 'water-cycle', 'http', 'digital-neighborhood', 'resources', 'room', 'mall'] | None = None
     focus: str | None = None
     teaching: dict[str, TeachingNote] | None = None
@@ -101,7 +109,12 @@ class GroupDraft(StrictModel):
             raise ValueError('Diagram nodes must uniquely reference exactly the group senses')
         if any(normalize(e.source) not in nodes or normalize(e.target) not in nodes for e in self.diagram.edges):
             raise ValueError('Dangling diagram edge')
-        if self.diagram.kind == 'anatomy' and any(n.x is None or n.y is None or n.label_y is None or n.side is None for n in self.diagram.nodes):
+        if self.diagram.clusters:
+            cluster_ids = [cluster.id for cluster in self.diagram.clusters]
+            clustered = [normalize(word) for cluster in self.diagram.clusters for word in cluster.words]
+            if len(cluster_ids) != len(set(cluster_ids)) or len(clustered) != len(set(clustered)) or set(clustered) != words:
+                raise ValueError('Clusters must uniquely partition all group words')
+        if self.diagram.kind == 'anatomy'  and any(n.x is None or n.y is None or n.label_y is None or n.side is None for n in self.diagram.nodes):
             raise ValueError('Anatomy labels require bounded positions and a side')
         if self.diagram.layout in ('room', 'mall', 'digital-neighborhood') and any(n.x is None or n.y is None for n in self.diagram.nodes):
             raise ValueError('Picture scenes require a bounded position for every label')
@@ -208,7 +221,7 @@ def apply_editorial(connection, bundle):
         insert_chunks(connection, t.sense_assets, [dict(revision_id=rid, asset_id=aid) for rid, _ in pinned])
         for index, edge in enumerate(doc['edges']):
             immutable_insert(connection, t.relations, dict(id=stable_id('relation', f'{did}:{index}'),
-                from_revision_id=edge['source_revision_id'], to_revision_id=edge['target_revision_id'], kind='process' if group.collection_id == 'toefl' else 'topic',
+                from_revision_id=edge['source_revision_id'], to_revision_id=edge['target_revision_id'], kind=edge.get('kind') or ('process' if group.collection_id == 'toefl' else 'topic'),
                 evidence=group.diagram.note + ' / ' + edge['label'], review_status='draft'))
         group_ids.append(gid)
         diagram_ids.append(did)

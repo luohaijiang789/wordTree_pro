@@ -176,6 +176,15 @@ export interface components {
             /** Items */
             items: components["schemas"]["Collection"][];
         };
+        /** DiagramCluster */
+        DiagramCluster: {
+            /** Id */
+            id: string;
+            /** Label */
+            label: string;
+            /** Words */
+            words: string[];
+        };
         /** DiagramDraft */
         DiagramDraft: {
             /**
@@ -191,6 +200,8 @@ export interface components {
             nodes: components["schemas"]["DiagramNode"][];
             /** Edges */
             edges: components["schemas"]["DiagramEdge"][];
+            /** Clusters */
+            clusters?: components["schemas"]["DiagramCluster"][] | null;
             /** Layout */
             layout?: ("act" | "re" | "able" | "bio" | "water-cycle" | "http" | "digital-neighborhood" | "resources" | "room" | "mall") | null;
             /** Focus */
@@ -209,6 +220,8 @@ export interface components {
             target: string;
             /** Label */
             label: string;
+            /** Kind */
+            kind?: ("word_family" | "contrast" | "topic" | "process") | null;
         };
         /** DiagramNode */
         DiagramNode: {

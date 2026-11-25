@@ -53,7 +53,7 @@ test("actual Mermaid root map, word detail, keyboard selection and recall", asyn
   page.on("pageerror", (e) => errors.push(e.message));
   await page.goto("/explore/ielts/act-family");
   const map = page.locator(".mermaid-map");
-  await expect(map.locator("g.node")).toHaveCount(13, { timeout: 15000 });
+  await expect(map.locator("g.node")).toHaveCount(12, { timeout: 15000 });
   const reaction = map.getByRole("button", {
     name: "选择 reaction",
     exact: true,
@@ -66,6 +66,14 @@ test("actual Mermaid root map, word detail, keyboard selection and recall", asyn
   await expect(
     page.getByRole("heading", { name: "这些词从哪里来？" }),
   ).toBeVisible();
+  await page
+    .getByRole("button", { name: "沿构词路径查看 react", exact: true })
+    .click();
+  await expect(page.locator(".word-detail h2")).toHaveText("react");
+  await page
+    .getByRole("button", { name: "沿构词路径查看 reaction", exact: true })
+    .click();
+  await page.getByRole("button", { name: "适应全图", exact: true }).click();
   await page.getByRole("button", { name: "放大导图", exact: true }).click();
   await page.getByRole("button", { name: "恢复导图大小", exact: true }).click();
   await page.getByRole("button", { name: "遮住中文", exact: true }).click();
@@ -76,7 +84,9 @@ test("actual Mermaid root map, word detail, keyboard selection and recall", asyn
   await expect(
     map.getByRole("button", { name: "选择 reaction", exact: true }),
   ).toContainText("反应");
-  await expect(map.getByRole("button", {name: "选择 reaction", exact: true})).toHaveAttribute("aria-pressed", "true");
+  await expect(
+    map.getByRole("button", { name: "选择 reaction", exact: true }),
+  ).toHaveAttribute("aria-pressed", "true");
   await proof(page, "act-family");
   await page.getByRole("button", { name: "遮挡回想", exact: true }).click();
   await expect(map).toHaveCount(0);
@@ -110,6 +120,12 @@ test("flow diagrams and responsive study pages, including genuine 404", async ({
         await expect(page.locator(".mermaid-map g.node").first()).toBeVisible({
           timeout: 15000,
         });
+        await page.getByRole("button", {name:"适应全图", exact:true}).click();
+        await expect.poll(async () => page.locator(".map-viewport").evaluate((element) => {
+          const drawing = element.firstElementChild!.getBoundingClientRect();
+          return drawing.width <= element.clientWidth + 1 && drawing.height <= element.clientHeight + 1;
+        })).toBe(true);
+
       }
       expect(
         await page.evaluate(
@@ -121,4 +137,21 @@ test("flow diagrams and responsive study pages, including genuine 404", async ({
   }
   const response = await page.goto("/explore/ielts/missing");
   expect(response?.status()).toBe(404);
+});
+
+test("affix map groups show distinct memory branches and remain selectable", async ({
+  page,
+}) => {
+  await page.goto("/explore/ielts/re-prefix");
+  await expect(page.locator(".mermaid-map .cluster")).toHaveCount(3, {
+    timeout: 15000,
+  });
+  await expect(page.locator(".mermaid-map g.node")).toHaveCount(13);
+  await page
+    .locator(".mermaid-map")
+    .getByRole("button", { name: "选择 reconnect", exact: true })
+    .click();
+  await expect(page.locator(".word-detail h2")).toHaveText("reconnect");
+  await page.getByRole("button", { name: "适应全图", exact: true }).click();
+  await proof(page, "re-prefix-clusters");
 });

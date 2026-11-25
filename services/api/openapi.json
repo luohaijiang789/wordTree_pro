@@ -415,6 +415,38 @@
         ],
         "title": "CollectionList"
       },
+      "DiagramCluster": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]{0,39}$",
+            "title": "Id"
+          },
+          "label": {
+            "type": "string",
+            "maxLength": 100,
+            "minLength": 1,
+            "title": "Label"
+          },
+          "words": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "maxItems": 40,
+            "minItems": 1,
+            "title": "Words"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "words"
+        ],
+        "title": "DiagramCluster"
+      },
       "DiagramDraft": {
         "properties": {
           "kind": {
@@ -450,7 +482,23 @@
               "$ref": "#/components/schemas/DiagramEdge"
             },
             "type": "array",
+            "maxItems": 100,
             "title": "Edges"
+          },
+          "clusters": {
+            "anyOf": [
+              {
+                "items": {
+                  "$ref": "#/components/schemas/DiagramCluster"
+                },
+                "type": "array",
+                "maxItems": 10
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Clusters"
           },
           "layout": {
             "anyOf": [
@@ -535,6 +583,23 @@
           "label": {
             "type": "string",
             "title": "Label"
+          },
+          "kind": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "word_family",
+                  "contrast",
+                  "topic",
+                  "process"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Kind"
           }
         },
         "additionalProperties": false,

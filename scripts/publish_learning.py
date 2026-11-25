@@ -1,4 +1,5 @@
 """Publish ONLY the explicitly source-checked starter file, never raw imports."""
+import argparse
 import json
 from pathlib import Path
 import sys
@@ -11,13 +12,18 @@ from app.content.learning import publish_starter
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--bundle', type=Path, default=ROOT / 'data/editorial/learning-v2.json')
+    parser.add_argument('--review', type=Path, default=ROOT / 'data/editorial/learning-v2.review.json')
+    parser.add_argument('--output', type=Path, default=ROOT / 'output/phase-05-01')
+    args = parser.parse_args()
     database = PostgresDatabase(Settings())
     try:
         if not database.check().migrated:
             raise SystemExit('Apply database migrations before publication.')
         with database.engine.begin() as connection:
-            report = publish_starter(connection, ROOT / 'data/editorial/learning-v1.json', ROOT / 'data/editorial/learning-v1.review.json')
-        out = ROOT / 'output/content-first-01'
+            report = publish_starter(connection, args.bundle, args.review)
+        out = args.output
         out.mkdir(parents=True, exist_ok=True)
         (out / 'publication.json').write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n')
         print(json.dumps(report, ensure_ascii=False))

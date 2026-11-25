@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useId, useRef, useState } from "react";
-import { Minus, Plus, RotateCcw } from "lucide-react";
+import { Minus, Plus, RotateCcw, Scan } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import type { Lesson } from "@/lib/api";
@@ -45,8 +45,13 @@ function getMermaid() {
 function graphSource(lesson: Lesson, hideChinese: boolean) {
   const branch = lesson.diagram.kind === "branches";
   const lines = ["flowchart LR"];
-  if (branch)
-    lines.push(`hub(("${escape(lesson.diagram.focus || lesson.title)}"))`);
+  const clustered = Boolean(lesson.diagram.clusters?.length);
+  const layered = branch && lesson.diagram.edges.length > 0;
+  const focus = lesson.diagram.focus || lesson.title;
+  if (branch && !layered)
+    lines.push(
+      `hub(("${escape(hideChinese ? focus.split(" · ")[0] : focus)}"))`,
+    );
   lesson.words.forEach((word, index) => {
     const note = lesson.diagram.teaching?.[word.word.toLowerCase()];
     const label = [
@@ -59,24 +64,36 @@ function graphSource(lesson: Lesson, hideChinese: boolean) {
       .map(escape)
       .join("<br/>");
     lines.push(`w${index}["${label}"]`);
-    if (branch)
+    if (branch && !layered && !clustered)
       lines.push(
         index < Math.ceil(lesson.words.length / 2)
           ? `w${index} --- hub`
           : `hub --- w${index}`,
       );
   });
-  if (!branch)
-    lesson.diagram.edges.forEach((edge) => {
-      const source = lesson.words.findIndex(
-        (w) => w.word.toLowerCase() === edge.source.toLowerCase(),
+  lesson.diagram.clusters?.forEach((cluster) => {
+    const clusterId = `cluster_${cluster.id.replaceAll("-", "_")}`;
+    const title = hideChinese ? cluster.label.split(" · ")[0] : cluster.label;
+    lines.push(`subgraph ${clusterId}["${escape(title)}"]`, "direction TB");
+    cluster.words.forEach((word) => {
+      const index = lesson.words.findIndex(
+        (w) => w.word.toLowerCase() === word.toLowerCase(),
       );
-      const target = lesson.words.findIndex(
-        (w) => w.word.toLowerCase() === edge.target.toLowerCase(),
-      );
-      if (source >= 0 && target >= 0)
-        lines.push(`w${source} -->|"${escape(edge.label)}"| w${target}`);
+      if (index >= 0) lines.push(`w${index}`);
     });
+    lines.push("end");
+    if (branch && !layered) lines.push(`hub --- ${clusterId}`);
+  });
+  lesson.diagram.edges.forEach((edge) => {
+    const source = lesson.words.findIndex(
+      (w) => w.word.toLowerCase() === edge.source.toLowerCase(),
+    );
+    const target = lesson.words.findIndex(
+      (w) => w.word.toLowerCase() === edge.target.toLowerCase(),
+    );
+    if (source >= 0 && target >= 0)
+      lines.push(`w${source} -->|"${escape(edge.label)}"| w${target}`);
+  });
   lines.push(
     "classDef word fill:#ffffff,stroke:#a9beb1,color:#203c32,rx:12,ry:12;",
   );
@@ -104,6 +121,7 @@ export function MermaidMap({
   onSelectRef.current = onSelect;
   const [size, setSize] = useState({ width: 900, height: 600 });
   const [zoom, setZoom] = useState(1);
+  const [drawVersion, setDrawVersion] = useState(0);
   const [state, setState] = useState<"loading" | "ready" | "error">("loading");
   useEffect(() => {
     let cancelled = false;
@@ -134,7 +152,29 @@ export function MermaidMap({
             node.setAttribute("tabindex", "0");
             node.setAttribute("aria-label", `选择 ${lesson.words[index].word}`);
             node.dataset.wordIndex = String(index);
-            node.setAttribute("aria-pressed", String(index === selectedRef.current));
+            const parts =
+              lesson.diagram.teaching?.[lesson.words[index].word.toLowerCase()]
+                ?.parts;
+            const modifier =
+              parts?.[0]?.kind === "prefix"
+                ? "prefix"
+                : parts?.at(-1)?.kind === "suffix"
+                  ? "suffix"
+                  : null;
+            if (modifier) {
+              node.classList.add(modifier);
+              node
+                .querySelector("rect")
+                ?.style.setProperty(
+                  "fill",
+                  `var(--part-${modifier}-bg)`,
+                  "important",
+                );
+            }
+            node.setAttribute(
+              "aria-pressed",
+              String(index === selectedRef.current),
+            );
             node.addEventListener("click", () => onSelectRef.current(index));
             node.addEventListener("keydown", (e) => {
               if (e.key === "Enter" || e.key === " ") {
@@ -144,18 +184,7 @@ export function MermaidMap({
             });
           });
         setState("ready");
-        requestAnimationFrame(() => {
-          if (viewport.current) {
-            viewport.current.scrollLeft = Math.max(
-              0,
-              (box.width - viewport.current.clientWidth) / 2,
-            );
-            viewport.current.scrollTop = Math.max(
-              0,
-              (box.height - viewport.current.clientHeight) / 2,
-            );
-          }
-        });
+        setDrawVersion((version) => version + 1);
       } catch {
         if (!cancelled) setState("error");
       }
@@ -174,17 +203,54 @@ export function MermaidMap({
           String(Number(node.dataset.wordIndex) === selected),
         ),
       );
-  }, [selected, state]);
+    const frame = requestAnimationFrame(() => {
+      const panel = viewport.current;
+      const node = drawing.current?.querySelector<SVGGElement>(
+        `[data-word-index="${selected}"]`,
+      );
+      if (!panel || !node || state !== "ready") return;
+      const area = panel.getBoundingClientRect();
+      const box = node.getBoundingClientRect();
+      if (
+        box.left < area.left + 8 ||
+        box.right > area.right - 8 ||
+        box.top < area.top + 8 ||
+        box.bottom > area.bottom - 8
+      ) {
+        panel.scrollTo({
+          left: Math.max(
+            0,
+            panel.scrollLeft +
+              box.left -
+              area.left +
+              (box.width - panel.clientWidth) / 2,
+          ),
+          top: Math.max(
+            0,
+            panel.scrollTop +
+              box.top -
+              area.top +
+              (box.height - panel.clientHeight) / 2,
+          ),
+        });
+      }
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [selected, state, drawVersion, zoom]);
   return (
     <div className="mermaid-map">
       <div className="map-tools">
-        <span>点击词条展开解释 · 可滚动查看全图</span>
+        <span>
+          {lesson.diagram.kind === "branches" && lesson.diagram.edges.length
+            ? "沿箭头理解构词变化 · 可滚动查看"
+            : "点击词条展开解释 · 可滚动查看全图"}
+        </span>
         <div className="flex gap-1">
           <Button
             variant="ghost"
             size="icon"
             aria-label="缩小导图"
-            onClick={() => setZoom((v) => Math.max(0.65, v - 0.15))}
+            onClick={() => setZoom((v) => Math.max(0.03, v / 1.2))}
           >
             <Minus />
           </Button>
@@ -199,13 +265,39 @@ export function MermaidMap({
           <Button
             variant="ghost"
             size="icon"
+            aria-label="适应全图"
+            onClick={() => {
+              if (!viewport.current) return;
+              const next = Math.max(
+                0.01,
+                Math.min(
+                  1,
+                  (viewport.current.clientWidth - 24) / size.width,
+                  (viewport.current.clientHeight - 24) / size.height,
+                ),
+              );
+              setZoom(next);
+              viewport.current.scrollTo({ left: 0, top: 0 });
+            }}
+          >
+            <Scan />
+          </Button>
+          <Button
+            variant="ghost"
+            size="icon"
             aria-label="放大导图"
-            onClick={() => setZoom((v) => Math.min(1.6, v + 0.15))}
+            onClick={() => setZoom((v) => Math.min(1.6, v * 1.2))}
           >
             <Plus />
           </Button>
         </div>
       </div>
+      {state === "ready" && (
+        <p className="map-legend">
+          <span>{Math.round(zoom * 100)}%</span> 蓝色：前缀变化 · 紫色：后缀形式
+          · 连线表示图中注明的关系
+        </p>
+      )}
       {state === "loading" && <Skeleton className="m-6 h-80" />}
       {state === "error" && (
         <p role="status" className="p-6">

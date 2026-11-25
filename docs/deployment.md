@@ -83,6 +83,6 @@ NODE_OPTIONS=--max-old-space-size=1024 npm run build
 E2E_BASE_URL=http://lhj.bbroot.com E2E_PROOF_DIRECTORY=output/content-first-01 npm run test:e2e
 ```
 
-发布脚本校验 data/editorial/learning-v1.review.json 与源稿哈希、组版本清单及检查项目，事务失败回滚。不要为了让校验通过而自动刷新审核收据；须先核对正文与来源。修改已发布内容须递增相关版本并重新核对，保留历史版本。渲染器样式调整不改变正文版本。当前 release 状态表示项目来源核对，不是独立专家审核。
+发布脚本默认校验 data/editorial/learning-v2.review.json 与源稿哈希、组版本清单及检查项目（历史版可显式指定 --bundle/--review/--output），事务失败回滚。不要为了让校验通过而自动刷新审核收据；须先核对正文与来源。修改已发布内容须递增相关版本并重新核对，保留历史版本。渲染器样式调整不改变正文版本。当前 release 状态表示项目来源核对，不是独立专家审核。
 
-发布报告位于 output/content-first-01/publication.json；运行时真实备份只在忽略 Git 的 .runtime/backups。顺序完成发布/部署后再跑浏览器，不并发改变服务状态。API/词表的原超时边界保留；Mermaid 仅在浏览器延迟加载，不阻塞只读 API。
+当前发布报告位于 output/phase-05-01/publication.json；output/content-first-01 是历史首版报告；运行时真实备份只在忽略 Git 的 .runtime/backups。顺序完成发布/部署后再跑浏览器，不并发改变服务状态。API/词表的原超时边界保留；Mermaid 仅在浏览器延迟加载，不阻塞只读 API。

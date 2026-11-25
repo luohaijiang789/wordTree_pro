@@ -206,8 +206,18 @@ def main():
     require('Permission is hereby granted' in license_text and 'Knut Sveidqvist' in license_text, 'Missing Mermaid license')
     proof = json.loads((ROOT / 'output/content-first-01/preview-manifest.json').read_text())
     for name, expected in proof['files'].items():
-        require(digest(ROOT / name) == expected, f'Learning preview receipt mismatch: {name}')
-    print('PASS: 11 learning themes, 89 entries, explicit review/release scope, Mermaid license and current preview receipts')
+        actual = digest(ROOT / name)
+        if actual != expected and proof.get('historical'):
+            blob = subprocess.run(['git', 'show', f"{proof['source_commit']}:{name}"], cwd=ROOT, capture_output=True, check=True).stdout
+            actual = hashlib.sha256(blob).hexdigest()
+        require(actual == expected, f'Historical learning preview receipt mismatch: {name}')
+    current = json.loads((ROOT / 'output/phase-05-01/preview-manifest.json').read_text())
+    for name, expected in current['files'].items():
+        require(digest(ROOT / name) == expected, f'Current learning preview receipt mismatch: {name}')
+    updated = json.loads((ROOT / 'data/editorial/learning-v2.review.json').read_text())
+    release = json.loads((ROOT / 'output/phase-05-01/publication.json').read_text())
+    require(digest(ROOT / 'data/editorial/learning-v2.json') == updated['bundle_sha256'] == release['bundle_sha256'], 'Layered learning source/review/release mismatch')
+    print('PASS: historical starter and current layered-learning receipts, explicit review scope and Mermaid license')
     print('Audit complete. Secret-pattern checks are limited; browser results above are recorded evidence, not a new browser run.')
 
 

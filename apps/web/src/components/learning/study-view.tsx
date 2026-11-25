@@ -320,6 +320,49 @@ export function StudyView({ lesson }: { lesson: Lesson }) {
                       </p>
                     </section>
                   )}
+                  {lesson.diagram.kind === "branches" &&
+                    lesson.diagram.edges.some(
+                      (edge) =>
+                        edge.source === word.word || edge.target === word.word,
+                    ) && (
+                      <section className="word-paths">
+                        <h3>沿构词路径理解</h3>
+                        <p>形式与意义的联系；历史借入路线另看词源依据。</p>
+                        <div className="flex flex-col gap-2">
+                          {lesson.diagram.edges
+                            .filter(
+                              (edge) =>
+                                edge.source === word.word ||
+                                edge.target === word.word,
+                            )
+                            .map((edge) => {
+                              const other =
+                                edge.source === word.word
+                                  ? edge.target
+                                  : edge.source;
+                              return (
+                                <Button
+                                  key={`${edge.source}-${edge.target}`}
+                                  variant="outline"
+                                  aria-label={`沿构词路径查看 ${other}`}
+                                  onClick={() =>
+                                    select(
+                                      lesson.words.findIndex(
+                                        (item) => item.word === other,
+                                      ),
+                                    )
+                                  }
+                                >
+                                  <span lang="en">
+                                    {edge.source} → {edge.target}
+                                  </span>
+                                  <span>{edge.label}</span>
+                                </Button>
+                              );
+                            })}
+                        </div>
+                      </section>
+                    )}
                   <div className="example-box">
                     <strong>放回语境</strong>
                     <p lang="en">{word.example_en}</p>

@@ -23,7 +23,7 @@ THRESHOLD = 95  # used percentage; leaves approximately 5% remaining
 PROMPT = (
     '额度等待已结束。先运行 python3 scripts/codex_quota.py status 确认真实额度，'
     '再读取 docs/checkpoint.md、检查 Git，继续当前未完成的内容深化任务。'
-    '仅做看图、词根词缀和概念学习内容，不做账号，不派生代理。'
+    '仅做看图、词根词缀和概念学习内容，不做账号。可按用户授权使用一个本机 Claude Code 协作者，不新增 Codex 代理。'
     '每个子阶段审计、测试、更新交接并本地 Git 提交。'
     '剩余约 10% 时准备收尾，约 5% 时提交后 arm 并启动配额等待服务，再结束当前回合。'
     '不因本消息扩大到其他未授权阶段；用户最新指令优先。'

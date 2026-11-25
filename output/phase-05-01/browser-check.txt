@@ -1,0 +1,17 @@
+npm notice run wordtree-pro@0.2.0 test:e2e
+npm notice run playwright test
+
+Running 8 tests using 1 worker
+
+(node:409935) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/catalog.spec.ts:6:1 › raw catalog search, paging, provenance and empty-result recovery (19.0s)
+  ✓  2 tests/e2e/catalog.spec.ts:66:1 › local editorial review board is clearly a draft with inspectable answers (4.9s)
+  ✓  3 tests/e2e/foundation.spec.ts:4:1 › production navigation, API readiness and three collection directions (10.5s)
+  ✓  4 tests/e2e/foundation.spec.ts:64:1 › phone navigation and responsive pages do not overflow (7.7s)
+  ✓  5 tests/e2e/learning.spec.ts:13:1 › three learning modules and multiple picture scenes are available without login (10.5s)
+  ✓  6 tests/e2e/learning.spec.ts:49:1 › actual Mermaid root map, word detail, keyboard selection and recall (12.7s)
+  ✓  7 tests/e2e/learning.spec.ts:104:1 › flow diagrams and responsive study pages, including genuine 404 (22.0s)
+  ✓  8 tests/e2e/learning.spec.ts:142:1 › affix map groups show distinct memory branches and remain selectable (9.0s)
+
+  8 passed (1.9m)

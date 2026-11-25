@@ -1,3 +1,4 @@
+from copy import deepcopy
 import json
 import os
 import subprocess
@@ -114,3 +115,37 @@ def test_learning_release_hides_unapproved_groups_and_revisions(catalog_db):
             assert list_learning(connection) == []
         finally:
             transaction.rollback()
+
+
+def test_layered_release_retains_previous_versions_and_types_relations(learning_db):
+    from app.content.learning import get_learning
+    with learning_db.engine.connect() as connection:
+        transaction = connection.begin()
+        try:
+            previous = get_learning(connection, 'ielts', 'act-family')
+            document = deepcopy(previous['diagram'])
+            report = publish_starter(connection, ROOT / 'data/editorial/learning-v2.json', ROOT / 'data/editorial/learning-v2.review.json')
+            assert report['groups'] == 11 and report['entries'] == 89
+            current = get_learning(connection, 'ielts', 'act-family')
+            assert current['version'] == 2
+            edges = current['diagram']['edges']
+            assert ('active', 'activate') in {(e['source'], e['target']) for e in edges}
+            assert ('activate', 'activation') in {(e['source'], e['target']) for e in edges}
+            assert all(e['kind'] == 'word_family' for e in edges)
+            assert connection.scalar(sa.select(t.diagrams.c.document).where(t.diagrams.c.id == connection.scalar(
+                sa.select(t.groups.c.diagram_id).where(t.groups.c.id == previous['id'])))) == document
+            ids = [node['revision_id'] for node in current['diagram']['nodes']]
+            assert connection.scalar(sa.select(sa.func.count()).select_from(t.relations).where(
+                t.relations.c.from_revision_id.in_(ids), t.relations.c.kind == 'word_family')) == 11
+            assert len(list_learning(connection)) == 11
+            assert len(get_learning(connection, 'ielts', 're-prefix')['diagram']['clusters']) == 3
+        finally:
+            transaction.rollback()
+
+
+def test_memory_clusters_must_partition_the_selected_words():
+    source = json.loads((ROOT / 'data/editorial/learning-v2.json').read_text())
+    group = next(g for g in source['groups'] if g['slug'] == 're-prefix')
+    group['diagram']['clusters'][0]['words'].append('restart')
+    with pytest.raises(ValidationError, match='partition'):
+        EditorialBundle.model_validate(source)

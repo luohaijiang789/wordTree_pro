@@ -1,52 +1,63 @@
-# 词根词缀课程与 Claude Code 生产模板 v1
+# able 规则树模板 v2
 
-用户 2026-11-26 要求优先完成词根模块：覆盖有代表性的完整词群、整页导图、两行卡片。当前按一个主题核对与发布，不把大量模型输出直接变成课程。
+当前只完善 able，其他词根不扩充。用户要求以一个核心词出发，按可解释的构词规律逐层展开；七个有联系的词比一堆任意分区更重要。
 
-## 课程结构
+## 结构与阅读
 
-每课首先声明唯一的构词核心：一个经核对的词根及其异形、一个词缀，或一个明确词基的现代词族。不同源的同形形式、仅意思接近的词族必须分课，不为数量拼盘。覆盖量随真实词群决定；常见大主题可以逐步扩到 20–40 个有教学价值的词，小词族有 5–8 个也成立，不能硬凑。超过 40 个先分相关子族，不放宽现有模型边界。例外和其他核心只放说明/跨课对照，不混进本课图节点。
+起点为 able。六条边构成一棵树：
 
-图有两层阅读：全页总览看分区，点击分区聚焦可读的词群。每节点严格两行：单词；词性缩写＋核心中文。发音、音节和完整释义放详情。连线必须标明形式对应、前缀/后缀变化或历史关联，不把记忆联想画成真实派生，不把同形词硬连。
+```mermaid
+flowchart LR
+  able["able<br/>adj. 能够的"]
+  ability["ability<br/>n. 能力；本领"]
+  inability["inability<br/>n. 缺乏能力"]
+  unable["unable<br/>adj. 不能的"]
+  enable["enable<br/>v. 使能够"]
+  disable["disable<br/>v. 禁用；使失效"]
+  disabled["disabled<br/>adj. 已禁用的"]
+  able -->|"名词形式：abil- + -ity"| ability
+  ability -->|"in- 否定"| inability
+  able -->|"un- 否定"| unable
+  able -->|"en- 使能够"| enable
+  able -->|"dis- 使失去功能"| disable
+  disable -->|"以 e 结尾，加 -d"| disabled
+```
 
-able 示例用于检验边界，不照抄成一课：后缀 -able、独立词 able/habil- 能力词族、possible 词族分别成课。独立词 able 与后缀 -able 不同源，rehabilitate 不是现代 re+ability 拼接；possible 的拼写与来源另讲。每课分区只细化同一构词核心，不把不同核心换个分区标题又混进去。
+节点只保留两行：单词；词性缩写与核心中文。规则写在连线上，完整解释随节点选择展示。选择 inability 能读到 able→ability→inability 两步，并在图中突出这一路径；不用任意分类框代替规则。全页保留总览、缩放、中文遮挡、键盘选词与退出；本轮聚焦桌面布局和美观，手机专项设计暂缓。
 
-## 交给 Claude 的任务正文
+义项须连续。本课 disable 选功能禁用，disabled 选已禁用的功能状态；描述人的“有残疾的”义放说明区区分。ability 使用 abil- + -ity 的拼写对照，不写成 able 直接加 -ity。现代词形对应和历史借词路线分别说明，箭头不是历史时间线。rehabilitate 仅在历史说明中提及，不作为主树节点；-able 后缀与 possible 族不混进主树。
 
-以下内容填入唯一隔离目录内的 brief.txt，另提供 input.json，包含已有词表引用、已发布词与候选顺序。允许多个互不重叠目录的 Claude 任务；使用本机既有模型配置，只开放必要的 Read/Write/Edit，不改全局配置，不读取 .env/会话，不下载重复词表，不操作服务/数据库/Git。
+## 可验证的数据契约
 
-> 只读本任务 input.json/brief.txt，只写 draft.json、diagram.mmd、review-notes.md。先检查 input.words 是否都属于本课唯一核心；不同核心移入 review-notes 的拆课建议，不为凑数收进节点。对合格词按顺序逐词给出独立词性和单一核心义项、原创英中释义/例句、记忆线索、边界、填空回想和参考词。不要扩成无关义项大杂烩。所有 source_candidates 必须 url + verified=false，不能声称已经联网核验。词源没有可靠依据就空白，联想单列。教学音节必须拼接还原单词，不能用音节冒充构词。图卡只要单词与词性中文两行，不放音标/音节。真实关系和例外在 review-notes 标清。顶层 status=draft/published=false，完成不等于发布。不要输出推理。
-
-建议 draft.json 字段：
+生产数据使用 `diagram.root_word = "able"`，七个 senses/nodes、六条 edges、无 clusters。每条边须是 word_family，并有简明 label 和完整 explanation。模型拒绝缺少父节点、重复父节点、不可达词、循环和没有解释的关系。词根图显示的是结构化关系，不接收用户任意 Mermaid 脚本。
 
 ```json
 {
-  "status": "draft",
-  "published": false,
-  "entries": [{
-    "word": "washable",
-    "pos": "adjective",
-    "definition_zh": "可清洗的",
-    "definition_en": "Suitable for washing without damage.",
-    "example_en": "Choose a washable cover for the chair.",
-    "example_zh": "给椅子选一个可清洗的罩子。",
-    "memory": "想象罩子取下清洗，再装回椅子。",
-    "caution": "washable 描述可清洗，不保证所有清洗方式都适用。",
-    "prompt": "The cover can be washed safely. It is ___.",
-    "answer": ["washable"],
-    "syllables": ["wash", "a", "ble"],
-    "source_candidates": [{"url": "https://dictionary.cambridge.org/dictionary/english/washable", "verified": false}]
+  "root_word": "able",
+  "edges": [{
+    "source": "disable",
+    "target": "disabled",
+    "kind": "word_family",
+    "label": "加 -d · 分词/形容词",
+    "explanation": "disable 以 e 结尾，加 -d 得 disabled，不再多加一个 e。本课从禁用动作对应到已禁用的功能状态。"
   }]
 }
 ```
 
-## 主维护者准入检查
+这是单条规则示例，不是完整可发布课程。完整节点、义项、例句、练习、来源与六条关系仍须精确匹配；发布使用独立的源稿哈希和版本白名单。
 
-1. 核对模型实际输出、工具路径与任务范围；日志私有。逐词核对义项/词性、例句和来源，修订不当措辞，不把旧译法原封照搬。原始词库与许可/版本保持不变。
-2. 把候选拆分为真实的能力族、后缀、历史词基、对照/例外。建立精确分区与有标签关系；未核实的关系不发布。每词须有正文、例句、记忆边界与可用回想题。
-3. 先隔离渲染和审阅，再转换成 GroupDraft/SenseDraft。已发布正文不可覆盖，递增组版本；词形/义项/原词库归属仍分离。
-4. 真正核对后才能生成精确 SHA-256 review 与组版本白名单；不自动把 candidate.verified 改 true。无专家审校时明确 project-source-check。
-5. API、生产构建、HTTP 80 全页/分区/窄屏/键盘/退出回归及截图验收，审计、交接、本地 Git 提交。每次只验收当前主题，不把后台数量等同于完成质量。
+## Claude Code 按固定模板生产
 
-低内存服务器上，构建/服务变更与浏览器验收优先；后台 Claude 与浏览器争用资源时，维护者记录本项目 PID，临时暂停仍在运行的本项目任务，验收后恢复，不影响无关进程。不得通过放宽业务/测试超时掩盖资源问题。
+用户最新决定：主维护者先把桌面 able 版本的结构与美观做好，手机暂缓。Claude Code 用于按确定的模板生产内容，不拆成大量零散、宽泛的复核任务；避免重复上下文、长输出和等待。当前不扩充其他词根。
 
-后台任务结束后由维护者读取状态并接着审阅；它不是自动发布服务。已有 port/spect/编译三组草稿保留，当前优先 able 扩容，不启动它们的正式发布。
+生产任务只读自身 input.json/brief.txt，只写隔离目录的 draft.json、diagram.mmd、review-notes.md。提供已经确定的七词、六条关系、每词单一义项和字段样例；不读取配置、会话或 .env，不改生产源码、数据库、Git、服务或认证/模型设置。主维护者最后统一审阅与发布。
+
+> 按输入的 able 模板生产内容，不改变七词清单、起点或六条关系。逐词输出 word、pos、definition_zh、definition_en、原创短双语例句、memory、caution、英文填空 prompt 与 answer。保持 disable/disabled 的功能状态语境。每词一条记忆线索，句子简短具体，不生成长篇教研报告。所有 source_candidates 为 url+verified=false；词源没有核对则不添加。顶层 status=draft/published=false。diagram.mmd 使用给定规则与两行词卡，不重新分组、不加其他词根。先写 JSON，再写图与不超过200字的待核对说明。不要输出推理。
+
+当前桌面模板必须先验收；本段是生产约定，不代表已启动下一批课程。已完成/取消的复核任务如实存档，不把进程完成状态冒充内容合格。
+
+## 准入与收尾
+
+逐项核对七个义项、六条解释、原创例句与练习、词源依据和记忆边界；更新内容必须建立新版本，不覆盖已发布数据。先检查结构与本地渲染，再来源核对和生产构建、备份/部署、显式发布，最后运行浏览器。API 与浏览器测试须包含拒绝堆词结构、节点/边精确对应、逐层路径、两行卡片、语义连续和桌面全页/键盘。历史失败记录保留，不提高原超时来掩盖问题。
+
+低内存服务器按序构建、变更服务、运行浏览器；必要时待本项目 Claude 任务结束，保留其他进程。最后完成审计、来源/截图哈希、交接、本地提交。当前模板完成后结束，不自动转去其他词根。

@@ -247,3 +247,46 @@ def test_one_morphological_core_per_lesson(learning_db):
             assert sum(g['word_count'] for g in list_learning(connection)) == 132
         finally:
             transaction.rollback()
+
+
+def test_able_rule_tree_has_a_single_root_and_explained_continuous_senses(learning_db):
+    from app.content.learning import get_learning
+    with learning_db.engine.connect() as connection:
+        transaction = connection.begin()
+        try:
+            report = publish_starter(connection, ROOT / 'data/editorial/learning-v8.json', ROOT / 'data/editorial/learning-v8.review.json')
+            assert (report['groups'], report['entries']) == (15, 131)
+            lesson = get_learning(connection, 'ielts', 'able-family')
+            diagram = lesson['diagram']
+            assert diagram['root_word'] == 'able' and not diagram.get('clusters')
+            assert len(lesson['words']) == 7 and len(diagram['edges']) == 6
+            assert {(e['source'], e['target']) for e in diagram['edges']} == {
+                ('able','ability'), ('ability','inability'), ('able','unable'),
+                ('able','enable'), ('able','disable'), ('disable','disabled')}
+            assert all(e['explanation'] for e in diagram['edges'])
+            words = {w['word']:w for w in lesson['words']}
+            assert 'rehabilitate' not in words and 'possible' not in words
+            assert words['disabled']['definition_zh'] == '已禁用的'
+            assert words['disabled']['domain'] == words['disable']['domain'] == 'ability-device-state'
+            assert len(get_learning(connection,'ielts','able-suffix')['words']) == 16
+        finally:
+            transaction.rollback()
+
+
+@pytest.mark.parametrize('broken', ['clusters', 'missing_rule', 'two_parents', 'cycle', 'no_explanation'])
+def test_rule_tree_rejects_piles_and_unexplained_relations(broken):
+    from app.content.editorial import GroupDraft
+    group = deepcopy(next(g for g in json.loads((ROOT / 'data/editorial/learning-v8.json').read_text())['groups'] if g['slug']=='able-family'))
+    diagram = group['diagram']
+    if broken == 'clusters':
+        diagram['clusters']=[{'id':'pile','label':'unrelated pile','words':[w['word'] for w in group['senses']]}]
+    elif broken == 'missing_rule':
+        diagram['edges'].pop()
+    elif broken == 'two_parents':
+        diagram['edges'][-1]['target']='ability'
+    elif broken == 'cycle':
+        diagram['edges'][0]['source']='inability'
+    else:
+        diagram['edges'][0].pop('explanation')
+    with pytest.raises(ValidationError):
+        GroupDraft.model_validate(group)

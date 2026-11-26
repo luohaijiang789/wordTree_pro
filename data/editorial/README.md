@@ -41,4 +41,6 @@ content-batch-draft-v1.json 是第 5.4a 的 3 组 / 24 条初审手稿（port-�
 
 learning-v5.json 是第 5.5 的已取代中间清单：13 主题 / 132 条、129 个不同拼写，able-suffix v3 为 29 词，其他主题正文/版本不变。四类关系与来源边界经项目核对后另建发布收据；用户 20 词顺序保留，新增 able 后接原有八词。原始 Claude 生成稿隔离保存，主维护者修正了单义选择、记法和词源混用，未直接批准模型原稿。
 
-learning-v6/v7 根据用户纠正拆课；当前为 learning-v7：15 主题/132 条、129 个不同拼写，-able 后缀 16、able/habil- 能力族 8、possible 族 5，各自独立。v5 混合课与 v6 初次拆分保留不可覆盖的发布记录，当前两词族明确为 word_family，后缀为 affix。中间版本报告在 output/phase-05-05/superseded-v*-publication.json；没有把中间截图当作最终版。
+learning-v6/v7 根据用户纠正拆课；第5.5时为 learning-v7：15 主题/132 条、129 个不同拼写，-able 后缀 16、able/habil- 能力族 8、possible 族 5，各自独立。v5 混合课与 v6 初次拆分保留不可覆盖的发布记录，当前两词族明确为 word_family，后缀为 affix。中间版本报告在 output/phase-05-05/superseded-v*-publication.json；没有把中间截图当作最终版。
+
+当前 learning-v8：15主题/131条、128个不同拼写，仅 able-family 更新至 v4，7词6规则，无 clusters。rehabilitate 退出主树、历史正文保留；disable/disabled 功能状态为独立义项。其他14主题原样保留。新增 root_word/explanation 为JSON的可选字段，不迁移数据库结构。v3修订标识已被早期过渡版使用，本次不复用，发布至 v4。当前验收与源码/截图收据在 output/phase-05-06。

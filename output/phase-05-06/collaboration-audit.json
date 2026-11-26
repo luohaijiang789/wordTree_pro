@@ -1,0 +1,89 @@
+{
+  "jobs": [
+    {
+      "job": "able-content-review",
+      "status": "needs_attention",
+      "exit_code": 1,
+      "model": "deepseek-v4.1-flash-1017",
+      "result": "success",
+      "tool_counts": {
+        "Read": 2,
+        "Write": 0,
+        "Edit": 0
+      },
+      "scope_checked": true,
+      "input_sha256": "0e0057e65e317c0dff9ba3e76f4f1e5494d40141e3a01c31021354de0c4b1435",
+      "draft_sha256": null,
+      "findings": null
+    },
+    {
+      "job": "able-ui-review",
+      "status": "needs_attention",
+      "exit_code": 143,
+      "model": "deepseek-v4.1-flash-1017",
+      "result": null,
+      "tool_counts": {
+        "Read": 2,
+        "Write": 0,
+        "Edit": 0
+      },
+      "scope_checked": true,
+      "input_sha256": "922a7cd1dfaf11d60d7887c9490e223f18fe3ad5a57b585be6be3203ba3fef14",
+      "draft_sha256": null,
+      "findings": null
+    },
+    {
+      "job": "able-rules-check",
+      "status": "completed_unreviewed",
+      "exit_code": 0,
+      "model": "deepseek-v4.1-flash-1017",
+      "result": "success",
+      "tool_counts": {
+        "Read": 2,
+        "Write": 3,
+        "Edit": 0
+      },
+      "scope_checked": true,
+      "input_sha256": "24b1462af7f4fb605d74706a3a9b191644dc13aea411f11db196d47462572e8a",
+      "draft_sha256": "7c01d6dc9690f1a798a9476103e19d94dd6b4851172c2ec5434df6d6af10b36e",
+      "findings": []
+    },
+    {
+      "job": "able-path-check",
+      "status": "completed_unreviewed",
+      "exit_code": 0,
+      "model": "deepseek-v4.1-flash-1017",
+      "result": "success",
+      "tool_counts": {
+        "Read": 2,
+        "Write": 3,
+        "Edit": 0
+      },
+      "scope_checked": true,
+      "input_sha256": "7c2b3d825faeff59ddbe3df76efdb39c0ca7ef6620d69c42c520abaa9bc29bbf",
+      "draft_sha256": "eae25da91ca1db646861f13ae3853c5dfc3649953850241696db7735d42007fb",
+      "findings": []
+    },
+    {
+      "job": "able-resize-check",
+      "status": "completed_unreviewed",
+      "exit_code": 0,
+      "model": "deepseek-v4.1-flash-1017",
+      "result": "success",
+      "tool_counts": {
+        "Read": 2,
+        "Write": 3,
+        "Edit": 0
+      },
+      "scope_checked": true,
+      "input_sha256": "bd29e1a00ebb374751073a129e4e09c3b7cfe600a63a53c34aa82593da08a1be",
+      "draft_sha256": "eae25da91ca1db646861f13ae3853c5dfc3649953850241696db7735d42007fb",
+      "findings": []
+    }
+  ],
+  "global_model_or_auth_changed": false,
+  "runtime_retry_output_cap": 64000,
+  "scope": "able only",
+  "resolution": "broad content review exceeded output cap; broad UI review cancelled; three focused reports contain no new findings. User then requested desktop polish and settled-template content production, so no further review tasks started. Findings are project assistance, not expert certification.",
+  "active_project_claude_jobs": 0
+}

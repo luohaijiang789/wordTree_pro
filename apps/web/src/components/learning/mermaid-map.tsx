@@ -4,6 +4,7 @@ import { Minus, Plus, RotateCcw, Scan } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import type { Lesson } from "@/lib/api";
+import { rulePath } from "./rule-path";
 
 const escape = (text: string) =>
   text
@@ -203,6 +204,24 @@ export function MermaidMap({
             node.setAttribute("tabindex", "0");
             node.setAttribute("aria-label", `选择 ${lesson.words[index].word}`);
             node.dataset.wordIndex = String(index);
+            if (
+              lesson.diagram.root_word?.toLowerCase() ===
+              lesson.words[index].word.toLowerCase()
+            ) {
+              node.dataset.root = "true";
+              node
+                .querySelector("rect")
+                ?.style.setProperty("fill", "var(--primary)", "important");
+              node
+                .querySelectorAll<HTMLElement>(".nodeLabel, .nodeLabel *")
+                .forEach((label) => {
+                  label.style.setProperty(
+                    "color",
+                    "var(--primary-foreground)",
+                    "important",
+                  );
+                });
+            }
             const parts =
               lesson.diagram.teaching?.[lesson.words[index].word.toLowerCase()]
                 ?.parts;
@@ -246,48 +265,99 @@ export function MermaidMap({
     };
   }, [id, lesson, hideChinese, overview]);
   useEffect(() => {
+    const path = rulePath(lesson, lesson.words[selected].word);
+    const ancestors = new Set(
+      path.flatMap((edge) => [
+        edge.source.toLowerCase(),
+        edge.target.toLowerCase(),
+      ]),
+    );
     drawing.current
       ?.querySelectorAll<SVGGElement>("[data-word-index]")
-      .forEach((node) =>
+      .forEach((node) => {
         node.setAttribute(
           "aria-pressed",
           String(Number(node.dataset.wordIndex) === selected),
+        );
+        node.dataset.onPath = String(
+          ancestors.has(
+            lesson.words[Number(node.dataset.wordIndex)].word.toLowerCase(),
+          ),
+        );
+        if (lesson.diagram.root_word) {
+          const active =
+            Number(node.dataset.wordIndex) === selected ||
+            node.dataset.onPath === "true" ||
+            node.dataset.root === "true";
+          node
+            .querySelector("rect")
+            ?.style.setProperty(
+              "stroke",
+              active ? "var(--primary)" : "#a9beb1",
+              "important",
+            );
+        }
+      });
+    if (lesson.diagram.root_word) {
+      const links = new Set(
+        path.map(
+          (edge) => `${edge.source.toLowerCase()}:${edge.target.toLowerCase()}`,
         ),
       );
-    const frame = requestAnimationFrame(() => {
-      const panel = viewport.current;
-      const node = drawing.current?.querySelector<SVGGElement>(
-        `[data-word-index="${selected}"]`,
-      );
-      if (!panel || !node || state !== "ready") return;
-      const area = panel.getBoundingClientRect();
-      const box = node.getBoundingClientRect();
-      if (
-        box.left < area.left + 8 ||
-        box.right > area.right - 8 ||
-        box.top < area.top + 8 ||
-        box.bottom > area.bottom - 8
-      ) {
-        panel.scrollTo({
-          left: Math.max(
-            0,
-            panel.scrollLeft +
-              box.left -
-              area.left +
-              (box.width - panel.clientWidth) / 2,
-          ),
-          top: Math.max(
-            0,
-            panel.scrollTop +
-              box.top -
-              area.top +
-              (box.height - panel.clientHeight) / 2,
-          ),
+      drawing.current
+        ?.querySelectorAll<SVGPathElement>("path[data-edge='true']")
+        .forEach((edge) => {
+          const match = edge.dataset.id?.match(/^L_w(\d+)_w(\d+)_/);
+          if (!match) return;
+          const a = lesson.words[Number(match[1])]?.word.toLowerCase();
+          const b = lesson.words[Number(match[2])]?.word.toLowerCase();
+          edge.dataset.onPath = String(links.has(`${a}:${b}`));
         });
-      }
-    });
-    return () => cancelAnimationFrame(frame);
-  }, [selected, state, drawVersion, zoom]);
+    }
+    let frame = 0;
+    const panel = viewport.current;
+    const revealSelected = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        const node = drawing.current?.querySelector<SVGGElement>(
+          `[data-word-index="${selected}"]`,
+        );
+        if (!panel || !node || state !== "ready") return;
+        const area = panel.getBoundingClientRect();
+        const box = node.getBoundingClientRect();
+        if (
+          box.left < area.left + 8 ||
+          box.right > area.right - 8 ||
+          box.top < area.top + 8 ||
+          box.bottom > area.bottom - 8
+        ) {
+          panel.scrollTo({
+            left: Math.max(
+              0,
+              panel.scrollLeft +
+                box.left -
+                area.left +
+                (box.width - panel.clientWidth) / 2,
+            ),
+            top: Math.max(
+              0,
+              panel.scrollTop +
+                box.top -
+                area.top +
+                (box.height - panel.clientHeight) / 2,
+            ),
+          });
+        }
+      });
+    };
+    const observer = new ResizeObserver(revealSelected);
+    if (panel) observer.observe(panel);
+    revealSelected();
+    return () => {
+      cancelAnimationFrame(frame);
+      observer.disconnect();
+    };
+  }, [selected, state, drawVersion, zoom, lesson]);
   return (
     <div className="mermaid-map">
       <div className="map-tools">
@@ -345,8 +415,23 @@ export function MermaidMap({
       </div>
       {state === "ready" && (
         <p className="map-legend">
-          <span>{Math.round(zoom * 100)}%</span> 蓝色：前缀变化 · 紫色：后缀形式
-          · 连线表示图中注明的关系
+          <span>{Math.round(zoom * 100)}%</span>
+          {lesson.diagram.root_word ? (
+            <>
+              <span className="rule-color-key" data-part="root">
+                起点
+              </span>
+              <span className="rule-color-key" data-part="prefix">
+                前缀变化
+              </span>
+              <span className="rule-color-key" data-part="suffix">
+                词尾变化
+              </span>
+              <small>沿箭头读规则</small>
+            </>
+          ) : (
+            <> 蓝色：前缀变化 · 紫色：后缀形式 · 连线表示图中注明的关系</>
+          )}
         </p>
       )}
       {state === "loading" && <Skeleton className="m-6 h-80" />}
@@ -357,6 +442,7 @@ export function MermaidMap({
       )}
       <div
         className="map-viewport"
+        data-rule-tree={Boolean(lesson.diagram.root_word)}
         ref={viewport}
         tabIndex={0}
         aria-label="可滚动的词汇关系图"

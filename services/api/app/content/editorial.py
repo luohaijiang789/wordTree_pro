@@ -73,6 +73,7 @@ class DiagramCluster(StrictModel):
 
 
 class DiagramEdge(StrictModel):
+    explanation: str | None = Field(default=None, max_length=800)
     source: str
     target: str
     label: str
@@ -80,6 +81,7 @@ class DiagramEdge(StrictModel):
 
 
 class DiagramDraft(StrictModel):
+    root_word: str | None = Field(default=None, min_length=1, max_length=120)
     kind: Literal['table', 'flow', 'anatomy', 'branches', 'scene']
     title: str
     note: str
@@ -115,6 +117,21 @@ class GroupDraft(StrictModel):
             clustered = [normalize(word) for cluster in self.diagram.clusters for word in cluster.words]
             if len(cluster_ids) != len(set(cluster_ids)) or len(clustered) != len(set(clustered)) or set(clustered) != words:
                 raise ValueError('Clusters must uniquely partition all group words')
+        if self.diagram.root_word:
+            root = normalize(self.diagram.root_word)
+            edges = self.diagram.edges
+            if self.diagram.kind != 'branches' or root not in words or self.diagram.clusters:
+                raise ValueError('A rule tree needs one word root and no arbitrary clusters')
+            if len(edges) != len(words) - 1 or any(e.kind != 'word_family' or not e.label or not e.explanation for e in edges):
+                raise ValueError('Every rule-tree link needs a word-family rule and explanation')
+            parents = [normalize(e.target) for e in edges]
+            if len(set(parents)) != len(parents) or set(parents) != words - {root}:
+                raise ValueError('Every non-root word needs exactly one parent')
+            reached = {root}
+            for _ in words:
+                reached.update(normalize(e.target) for e in edges if normalize(e.source) in reached)
+            if reached != words:
+                raise ValueError('Every rule-tree word must be reachable from the root')
         if self.diagram.kind == 'anatomy'  and any(n.x is None or n.y is None or n.label_y is None or n.side is None for n in self.diagram.nodes):
             raise ValueError('Anatomy labels require bounded positions and a side')
         if self.diagram.layout in ('room', 'mall', 'kitchen', 'airport', 'digital-neighborhood') and any(n.x is None or n.y is None for n in self.diagram.nodes):

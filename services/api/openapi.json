@@ -449,6 +449,19 @@
       },
       "DiagramDraft": {
         "properties": {
+          "root_word": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 120,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Root Word"
+          },
           "kind": {
             "type": "string",
             "enum": [
@@ -574,6 +587,18 @@
       },
       "DiagramEdge": {
         "properties": {
+          "explanation": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 800
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Explanation"
+          },
           "source": {
             "type": "string",
             "title": "Source"

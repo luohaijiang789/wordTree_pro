@@ -1,0 +1,43 @@
+{
+  "checked_at": "2026-11-26T06:28:09.638Z",
+  "scope": "Read-only check of six existing desktop root pages; no other root content changed.",
+  "pages": [
+    {
+      "slug": "act-family",
+      "url": "http://lhj.bbroot.com/explore/ielts/act-family?view=map",
+      "words": 12,
+      "diagram_present": true
+    },
+    {
+      "slug": "re-prefix",
+      "url": "http://lhj.bbroot.com/explore/ielts/re-prefix?view=map",
+      "words": 12,
+      "diagram_present": true
+    },
+    {
+      "slug": "able-suffix",
+      "url": "http://lhj.bbroot.com/explore/ielts/able-suffix?view=map",
+      "words": 16,
+      "diagram_present": true
+    },
+    {
+      "slug": "bio-family",
+      "url": "http://lhj.bbroot.com/explore/toefl/bio-family?view=map",
+      "words": 8,
+      "diagram_present": true
+    },
+    {
+      "slug": "able-family",
+      "url": "http://lhj.bbroot.com/explore/ielts/able-family?view=map",
+      "words": 7,
+      "diagram_present": true
+    },
+    {
+      "slug": "possible-family",
+      "url": "http://lhj.bbroot.com/explore/ielts/possible-family?view=map",
+      "words": 5,
+      "diagram_present": true
+    }
+  ],
+  "errors": []
+}

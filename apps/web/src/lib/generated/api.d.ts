@@ -187,6 +187,8 @@ export interface components {
         };
         /** DiagramDraft */
         DiagramDraft: {
+            /** Root Word */
+            root_word?: string | null;
             /**
              * Kind
              * @enum {string}
@@ -214,6 +216,8 @@ export interface components {
         };
         /** DiagramEdge */
         DiagramEdge: {
+            /** Explanation */
+            explanation?: string | null;
             /** Source */
             source: string;
             /** Target */

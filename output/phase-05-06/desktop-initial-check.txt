@@ -1,0 +1,47 @@
+npm notice run wordtree-pro@0.2.0 npx
+npm notice run 'playwright' test tests/e2e/learning.spec.ts -g able is a connected
+
+Running 1 test using 1 worker
+
+(node:491448) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 tests/e2e/learning.spec.ts:411:1 › able is a connected readable rule tree with explained selectable paths (13.5s)
+
+
+  1) tests/e2e/learning.spec.ts:411:1 › able is a connected readable rule tree with explained selectable paths
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('dialog').locator('.word-rule-path')
+    Expected substring: "in- 否定"
+    Received string:    "这一步怎样变化？ableability1名词化 · abil- + -ity把“能够的”对应为“能力”。拼写为 abil- + -ity，不是 able 直接加 -ity；这是现代词形对应，不声称历史直接派生。abilityinability2in- · 否定能力在 ability 前加否定形式 in-：能力 → 缺乏能力；常接 to do，指不能做某件具体的事。"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByRole('dialog').locator('.word-rule-path') with timeout 5000ms
+      - waiting for getByRole('dialog').locator('.word-rule-path')
+        14 × locator resolved to <section aria-label="构词规则路径" class="word-rule-path">…</section>
+           - unexpected value "这一步怎样变化？ableability1名词化 · abil- + -ity把“能够的”对应为“能力”。拼写为 abil- + -ity，不是 able 直接加 -ity；这是现代词形对应，不声称历史直接派生。abilityinability2in- · 否定能力在 ability 前加否定形式 in-：能力 → 缺乏能力；常接 to do，指不能做某件具体的事。"
+
+
+      524 |   await expect(dialog.locator(".word-rule-path li")).toHaveCount(2);
+      525 |   await expect(dialog.locator(".word-rule-path")).toContainText("abil- + -ity");
+    > 526 |   await expect(dialog.locator(".word-rule-path")).toContainText("in- 否定");
+          |                                                   ^
+      527 |   await expect(graph.locator("g[data-on-path='true']")).toHaveCount(3);
+      528 |   await expect(graph.locator("path[data-on-path='true']")).toHaveCount(2);
+      529 |   await proof(page, "able-inability-path");
+        at /home/admin/code/wordTree_pro/tests/e2e/learning.spec.ts:526:51
+
+    Error Context: test-results/learning-able-is-a-connect-79cef--explained-selectable-paths/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/learning-able-is-a-connect-79cef--explained-selectable-paths/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/learning-able-is-a-connect-79cef--explained-selectable-paths/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    tests/e2e/learning.spec.ts:411:1 › able is a connected readable rule tree with explained selectable paths

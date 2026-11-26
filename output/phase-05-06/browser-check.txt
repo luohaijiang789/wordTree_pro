@@ -1,0 +1,19 @@
+
+Running 12 tests using 1 worker
+
+(node:493637) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/e2e/catalog.spec.ts:6:1 › raw catalog search, paging, provenance and empty-result recovery (11.9s)
+  ✓   2 tests/e2e/catalog.spec.ts:66:1 › local editorial review board is clearly a draft with inspectable answers (1.5s)
+  ✓   3 tests/e2e/foundation.spec.ts:4:1 › production navigation, API readiness and three collection directions (9.1s)
+  ✓   4 tests/e2e/foundation.spec.ts:64:1 › phone navigation and responsive pages do not overflow (8.6s)
+  ✓   5 tests/e2e/learning.spec.ts:17:1 › three learning modules and multiple picture scenes are available without login (6.2s)
+  ✓   6 tests/e2e/learning.spec.ts:53:1 › actual Mermaid root map, word detail, keyboard selection and recall (6.4s)
+  ✓   7 tests/e2e/learning.spec.ts:128:1 › flow diagrams and responsive study pages, including genuine 404 (18.2s)
+  ✓   8 tests/e2e/learning.spec.ts:175:1 › affix map groups show distinct memory branches and remain selectable (3.6s)
+  ✓   9 tests/e2e/learning.spec.ts:192:1 › kitchen picture, checked pronunciation and cloze recall form a usable lesson (3.0s)
+  ✓  10 tests/e2e/learning.spec.ts:265:1 › airport scene keeps objects, travel documents and ground areas distinct (3.1s)
+  ✓  11 tests/e2e/learning.spec.ts:331:1 › root workspace fills the viewport and keeps suffix and independent families separate (10.6s)
+  ✓  12 tests/e2e/learning.spec.ts:411:1 › able is a connected readable rule tree with explained selectable paths (4.4s)
+
+  12 passed (1.5m)

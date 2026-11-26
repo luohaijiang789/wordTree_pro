@@ -4,7 +4,7 @@
   "status": "incomplete-user-requested-able-rule-tree",
   "api_tests": 24,
   "browser_result": "10 passed / 1 timeout; focused catalog retry failed; not accepted",
-  "note": "Intermediate separated lessons and full-page UI only. No final able-rule-tree implementation or accepted screenshot. catalog-search.png is from an earlier successful unchanged raw-catalog page and is not proof that the final catalog test passed. Superseded v5/v6 have publication receipts only, no claimed independent preview validation.",
+  "note": "Intermediate separated lessons and full-page UI only. No final able-rule-tree implementation or accepted screenshot. catalog-search.png is from an earlier successful unchanged raw-catalog page and is not proof that the final catalog test passed. Superseded v5/v6 have publication receipts only, no claimed independent preview validation. Archived at 74b9285; remains incomplete and unaccepted, not final able-tree evidence.",
   "files": {
     "apps/web/package.json": "569b34d8f7b7cd1d385f387d548f85cb449ccd37de91fbe47c17eff7b1855a51",
     "apps/web/src/app/concepts/page.tsx": "f65ed485fca608d36ee207dd1efe8e01bb34d7181b63d488df0306bd54a916ed",
@@ -91,5 +91,7 @@
     "package-lock.json": "fccb8fa7a26e2342df227d347b82b8574980c3cd29dd91de2fa3d61829682a80",
     "scripts/publish_learning.py": "bdbff690ff67520882dc14ab1ab5bbe0fa3e60318568deff33f01fc98e47520b",
     "tests/e2e/learning.spec.ts": "4ee9ec0bf9854b9d7aa76b78c2d825eeb214960a50cff423a3f86c74f838cd0d"
-  }
+  },
+  "historical": true,
+  "source_commit": "74b9285"
 }

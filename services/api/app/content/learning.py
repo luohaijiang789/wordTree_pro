@@ -71,11 +71,17 @@ def published_rows(connection, metadata_only=False, directory_only=False):
             sa.func.jsonb_build_object('aliases', sa.func.coalesce(
                 t.diagrams.c.document['aliases'], sa.literal([], type_=JSONB))).label('document'))
     elif directory_only:
+        # The directory needs four preview words and the root branch labels, not
+        # every teaching note and rule explanation. Extract only those fields in
+        # SQL so a directory request never transfers every published tree.
         doc = t.diagrams.c.document
-        summary = sa.func.jsonb_build_object('nodes', doc['nodes'], 'kind', doc['kind'],
+        summary = sa.func.jsonb_build_object('kind', doc['kind'],
             'layout', doc['layout'], 'focus', doc['focus'],
             'aliases', sa.func.coalesce(doc['aliases'], sa.literal([], type_=JSONB)),
-            'tree', sa.func.coalesce(doc['tree'], sa.literal({}, type_=JSONB))).label('document')
+            'word_count', sa.func.jsonb_array_length(doc['nodes']),
+            'preview_words', sa.func.jsonb_path_query_array(doc, sa.literal_column("'$.nodes[0 to 3].word'")),
+            'branch_labels', sa.func.jsonb_path_query_array(doc, sa.literal_column(
+                "'$.tree.edges[*] ? (@.source == $.tree.root_id).label'"))).label('document')
         query = query.with_only_columns(t.groups.c.id, t.groups.c.collection_id,
             t.groups.c.slug, t.groups.c.title, t.groups.c.kind, t.groups.c.version,
             t.groups.c.learning_goal, summary)
@@ -92,10 +98,10 @@ def list_learning(connection):
     items = []
     for row in published_rows(connection, directory_only=True):
         items.append({key: row[key] for key in ('id', 'collection_id', 'slug', 'title', 'kind', 'version', 'learning_goal')} | {
-            'category': category(row['document']), 'word_count': len(row['document']['nodes']),
-            'preview_words': [node['word'] for node in row['document']['nodes'][:4]],
+            'category': category(row['document']), 'word_count': row['document']['word_count'],
+            'preview_words': row['document']['preview_words'][:4],
             'focus': row['document'].get('focus') or row['title'],
-            'branch_labels': [edge['label'] for edge in row['document'].get('tree', {}).get('edges', []) if edge['source'] == row['document'].get('tree', {}).get('root_id')][:4],
+            'branch_labels': row['document']['branch_labels'][:4],
             'layout': row['document'].get('layout'), 'diagram_kind': row['document']['kind']})
     return items
 

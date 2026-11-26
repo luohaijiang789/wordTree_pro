@@ -17,14 +17,18 @@ async function proof(page: import("@playwright/test").Page, name: string) {
 
 test("three learning modules and multiple picture scenes are available without login", async ({
   page,
+  request,
 }) => {
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
-  for (const [route, count] of [
-    ["pictures", 5],
-    ["roots", 5],
-    ["concepts", 4],
-  ] as const) {
+  const published = (
+    await (await request.get("/api/v1/learning/lessons")).json()
+  ).items;
+  for (const route of ["pictures", "roots", "concepts"]) {
+    const total = published.filter(
+      (item: { category: string }) => item.category === route,
+    ).length;
+    const count = route === "roots" ? Math.min(total, 12) : total;
     await page.goto(`/${route}`);
     await expect(page.getByRole("link", { name: "开始理解" })).toHaveCount(
       count,
@@ -253,6 +257,9 @@ test("kitchen picture, checked pronunciation and cloze recall form a usable less
   await expect(page.locator(".recall-prompt")).not.toContainText("cupboard");
   await page.getByRole("button", { name: "揭晓参考词", exact: true }).click();
   await expect(page.locator(".recall-answer h3")).toHaveText("cupboard");
+  const publishedLessons = (
+    await (await request.get("/api/v1/learning/lessons")).json()
+  ).items;
   const collections = (
     await (await request.get("/api/v1/catalog/collections")).json()
   ).items;
@@ -263,7 +270,16 @@ test("kitchen picture, checked pronunciation and cloze recall form a usable less
         c.published_groups,
       ]),
     ),
-  ).toEqual({ ielts: 10, toefl: 2, cs: 2 });
+  ).toEqual(
+    Object.fromEntries(
+      ["ielts", "toefl", "cs"].map((id) => [
+        id,
+        publishedLessons.filter(
+          (item: { collection_id: string }) => item.collection_id === id,
+        ).length,
+      ]),
+    ),
+  );
   expect(errors).toEqual([]);
 });
 
@@ -336,9 +352,8 @@ test("airport scene keeps objects, travel documents and ground areas distinct", 
 test("able is one directory tree, including its suffix branch and old link alias", async ({
   page,
 }) => {
-  await page.goto("/roots");
+  await page.goto("/roots?q=able-family");
   const cards = page.locator(".lesson-card");
-  await expect(cards).toHaveCount(5);
   await expect(
     cards.filter({ hasText: "able：能力词族与后缀用法" }),
   ).toHaveCount(1);
@@ -582,6 +597,7 @@ for (const fixture of rootFixtures) {
     const dialog = page.getByRole("dialog");
     await expect(dialog).toHaveAttribute("data-rule-tree", "true");
     const graph = dialog.locator(".map-viewport");
+    await expect(page.locator(".mermaid-map")).toHaveCount(1);
     await expect(
       dialog.locator(".root-workspace-eyebrow, .rule-tree-guide, .map-legend"),
     ).toHaveCount(0);
@@ -650,3 +666,106 @@ for (const fixture of rootFixtures) {
     expect(errors).toEqual([]);
   });
 }
+
+test("root directory searches non-preview meanings and keeps filters in the URL", async ({
+  page,
+  request,
+}) => {
+  const current = await (
+    await request.get("/api/v1/learning/directory?category=roots")
+  ).json();
+  await page.goto("/roots");
+  await expect(page.locator(".lesson-card")).toHaveCount(current.items.length);
+  const search = page.getByRole("searchbox", { name: "搜索词根、单词或中文" });
+  await search.fill("禁用");
+  await page.getByRole("button", { name: "搜索", exact: true }).click();
+  await expect(page).toHaveURL(/q=/);
+  await expect(
+    page
+      .locator(".lesson-card h2")
+      .filter({ hasText: "able：能力词族与后缀用法" }),
+  ).toBeVisible();
+  await proof(page, "roots-directory-search");
+  await search.fill("zzznomatchx42");
+  await page.getByRole("button", { name: "搜索", exact: true }).click();
+  await page
+    .getByRole("navigation", { name: "学习方向筛选" })
+    .getByRole("link", { name: "托福", exact: true })
+    .click();
+  await expect(
+    page.getByText("没有找到匹配主题", { exact: true }),
+  ).toBeVisible();
+  await expect(search).toHaveValue("zzznomatchx42");
+  await page.getByRole("link", { name: "查看全部主题" }).click();
+  await expect(page.locator(".lesson-card")).toHaveCount(current.items.length);
+  await proof(page, "roots-directory-empty-recovery");
+});
+
+test("root directory direction filters preserve navigation and normalize stale pages", async ({
+  page,
+  request,
+}) => {
+  const current = await (
+    await request.get("/api/v1/learning/directory?category=roots")
+  ).json();
+  const toefl = await (
+    await request.get(
+      "/api/v1/learning/directory?category=roots&collection_id=toefl",
+    )
+  ).json();
+  await page.goto("/roots");
+  await page
+    .getByRole("navigation", { name: "学习方向筛选" })
+    .getByRole("link", { name: "托福", exact: true })
+    .click();
+  await expect(page.locator(".lesson-card")).toHaveCount(toefl.items.length);
+  await page.goBack();
+  await expect(page.locator(".lesson-card")).toHaveCount(current.items.length);
+  await page.goto("/roots?page=99&collection=toefl");
+  await expect(page).toHaveURL(/\/roots\?collection=toefl$/);
+  await expect(page.locator(".lesson-card")).toHaveCount(toefl.items.length);
+  await proof(page, "roots-directory-filter");
+});
+
+test("tree word search jumps across branches without changing the two-line cards", async ({
+  page,
+}) => {
+  const errors: string[] = [];
+  page.on("pageerror", (error) => errors.push(error.message));
+  await page.goto("/explore/ielts/able-family?view=map");
+  const dialog = page.getByRole("dialog");
+  await expect(dialog.locator("g[data-word-index]")).toHaveCount(23, {
+    timeout: 15000,
+  });
+  await dialog
+    .getByRole("button", { name: "独立词 · 能够", exact: true })
+    .click();
+  await expect(dialog.locator("g[data-word-index]")).toHaveCount(7);
+  const search = dialog.getByRole("searchbox", { name: "查找本课单词" });
+  await search.fill("可靠");
+  await expect(dialog.getByRole("status")).toHaveText("1 个匹配");
+  await dialog
+    .locator(".root-workspace-words")
+    .getByRole("button", { name: "reliable", exact: true })
+    .click();
+  await expect(dialog.locator(".root-workspace-detail h2")).toHaveText(
+    "reliable",
+  );
+  await expect(dialog.locator("g[data-word-index]")).toHaveCount(23, {
+    timeout: 15000,
+  });
+  await expect(dialog.locator(".word-rule-path")).toContainText("y → i");
+  await expect(
+    dialog
+      .getByRole("button", { name: "选择 reliable", exact: true })
+      .locator("br"),
+  ).toHaveCount(1);
+  await proof(page, "tree-cross-branch-search");
+  await search.fill("zzznomatch");
+  await expect(dialog.getByRole("status")).toHaveText("没有匹配的单词");
+  await search.fill("");
+  await expect(dialog.locator(".root-workspace-words button")).toHaveCount(23);
+  await page.keyboard.press("Escape");
+  await expect(dialog).toHaveCount(0);
+  expect(errors).toEqual([]);
+});

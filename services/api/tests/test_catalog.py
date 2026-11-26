@@ -137,3 +137,8 @@ def test_reused_prepared_catalog_queries_remain_bounded(catalog_db):
         for _ in range(8):
             assert {row['id']: row['imported_lexemes'] for row in list_collections(connection)} == {'ielts': 5040, 'toefl': 6974, 'cs': 56}
             assert list_entries(connection, 'cs', 'port', 1, 20)['total'] == 1
+
+
+def test_active_catalog_pointer_has_statistics_for_bounded_lookups(catalog_db):
+    with catalog_db.engine.connect() as connection:
+        assert connection.scalar(sa.text("SELECT count(*) FROM pg_stats WHERE schemaname='public' AND tablename='catalog_state' AND attname='run_id'")) == 1

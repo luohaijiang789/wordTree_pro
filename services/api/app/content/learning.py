@@ -11,7 +11,8 @@ from app.content.editorial import apply_editorial, load_bundle
 from app.content.normalization import checksum, stable_id
 
 
-def publish_starter(connection, bundle_path, review_path):
+def checked_package(bundle_path, review_path):
+    """Validate a package and its exact review without touching a database."""
     bundle = load_bundle(bundle_path)
     review = json.loads(review_path.read_text())
     digest = hashlib.sha256(bundle_path.read_bytes()).hexdigest()
@@ -23,6 +24,22 @@ def publish_starter(connection, bundle_path, review_path):
         raise ValueError('Incomplete source-check receipt')
     if review.get('method') != 'project-source-check' or not review.get('reviewer_ref'):
         raise ValueError('A truthful project source-check record is required')
+    urls = set()
+    for group in bundle.groups:
+        urls.update(str(url) for sense in group.senses for url in sense.evidence)
+        if group.diagram.origin:
+            urls.update(map(str, group.diagram.origin.evidence))
+        for note in (group.diagram.teaching or {}).values():
+            urls.update(map(str, note.origin_evidence or []))
+        if group.diagram.tree:
+            urls.update(str(url) for edge in group.diagram.tree.edges for url in (edge.evidence or []))
+    if not urls <= set(review.get('source_urls', [])):
+        raise ValueError('The review source index does not cover this package')
+    return bundle, review, digest
+
+
+def publish_starter(connection, bundle_path, review_path):
+    bundle, review, digest = checked_package(bundle_path, review_path)
     connection.execute(sa.text('SELECT pg_advisory_xact_lock(730031)'))
     result = apply_editorial(connection, bundle)
     release_id = result['release_id']
@@ -62,6 +79,18 @@ def published_query():
         t.groups.c.review_status == 'approved', release_id.is_not(None), ~invalid)
 
 
+def directory_document():
+    """Shared SQL projection: count/preview/labels, never the full teaching tree."""
+    doc = t.diagrams.c.document
+    return sa.func.jsonb_build_object('kind', doc['kind'],
+            'layout', doc['layout'], 'focus', doc['focus'],
+            'aliases', sa.func.coalesce(doc['aliases'], sa.literal([], type_=JSONB)),
+            'word_count', sa.func.jsonb_array_length(doc['nodes']),
+            'preview_words', sa.func.jsonb_path_query_array(doc, sa.literal_column("'$.nodes[0 to 3].word'")),
+            'branch_labels', sa.func.jsonb_path_query_array(doc, sa.literal_column(
+                "'$.tree.edges[*] ? (@.source == $.tree.root_id).label'"))).cast(JSONB).label('document')
+
+
 def published_rows(connection, metadata_only=False, directory_only=False):
     query = published_query()
     if metadata_only:
@@ -74,14 +103,7 @@ def published_rows(connection, metadata_only=False, directory_only=False):
         # The directory needs four preview words and the root branch labels, not
         # every teaching note and rule explanation. Extract only those fields in
         # SQL so a directory request never transfers every published tree.
-        doc = t.diagrams.c.document
-        summary = sa.func.jsonb_build_object('kind', doc['kind'],
-            'layout', doc['layout'], 'focus', doc['focus'],
-            'aliases', sa.func.coalesce(doc['aliases'], sa.literal([], type_=JSONB)),
-            'word_count', sa.func.jsonb_array_length(doc['nodes']),
-            'preview_words', sa.func.jsonb_path_query_array(doc, sa.literal_column("'$.nodes[0 to 3].word'")),
-            'branch_labels', sa.func.jsonb_path_query_array(doc, sa.literal_column(
-                "'$.tree.edges[*] ? (@.source == $.tree.root_id).label'"))).label('document')
+        summary = directory_document()
         query = query.with_only_columns(t.groups.c.id, t.groups.c.collection_id,
             t.groups.c.slug, t.groups.c.title, t.groups.c.kind, t.groups.c.version,
             t.groups.c.learning_goal, summary)
@@ -104,6 +126,54 @@ def list_learning(connection):
             'branch_labels': row['document']['branch_labels'][:4],
             'layout': row['document'].get('layout'), 'diagram_kind': row['document']['kind']})
     return items
+
+
+def paged_learning(connection, category_filter='roots', collection_id=None, q='', page=1, page_size=12):
+    """Filter/paginate current visible summaries in SQL, including non-preview words."""
+    doc = t.diagrams.c.document
+    # Count/filter only lightweight identity fields. Build card previews after LIMIT.
+    latest = published_query().with_only_columns(t.groups.c.id, t.groups.c.collection_id,
+        t.groups.c.slug, t.groups.c.title, t.groups.c.kind, t.groups.c.version,
+        t.groups.c.learning_goal, t.groups.c.diagram_id,
+        doc['kind'].astext.label('diagram_kind'), doc['layout'].astext.label('layout'),
+        doc['focus'].astext.label('focus'), sa.func.coalesce(doc['aliases'], sa.literal([],type_=JSONB)).label('aliases')
+    ).ext(distinct_on(t.groups.c.collection_id,t.groups.c.slug)).order_by(
+        t.groups.c.collection_id,t.groups.c.slug,t.groups.c.version.desc()).cte('latest_lessons')
+    owner = latest.alias('alias_owner')
+    aliases = sa.select(owner.c.collection_id,
+        sa.func.jsonb_array_elements_text(owner.c.aliases).label('slug')).cte('course_aliases')
+    hidden = sa.exists(sa.select(1).select_from(aliases).where(aliases.c.collection_id == latest.c.collection_id,
+        aliases.c.slug == latest.c.slug))
+    category_column = sa.case((latest.c.diagram_kind == 'branches', 'roots'),
+        (sa.or_(latest.c.diagram_kind == 'anatomy', latest.c.layout.in_(['room','mall','kitchen','airport'])), 'pictures'),
+        else_='concepts')
+    query = sa.select(latest, category_column.label('category')).where(~hidden)
+    if category_filter:
+        query = query.where(category_column == category_filter)
+    if collection_id:
+        query = query.where(latest.c.collection_id == collection_id)
+    if q:
+        # Memberships pin the exact published revisions. Search beyond the four cover words.
+        matches_word = sa.exists(sa.select(1).select_from(t.group_members.join(t.revisions).join(
+            t.senses).join(t.lexemes)).where(t.group_members.c.group_id == latest.c.id,
+                sa.or_(t.lexemes.c.normalized_key.contains((q.strip('-') or q).lower(), autoescape=True),
+                       t.revisions.c.definition_zh.contains(q, autoescape=True))))
+        query = query.where(sa.or_(latest.c.title.contains(q, autoescape=True),
+            latest.c.slug.contains(q.lower(), autoescape=True),
+            latest.c.focus.contains(q, autoescape=True), matches_word))
+    total = connection.scalar(sa.select(sa.func.count()).select_from(query.subquery()))
+    selected = query.order_by(latest.c.collection_id, latest.c.slug).offset(
+        (page - 1) * page_size).limit(page_size).cte('directory_page')
+    rows = connection.execute(sa.select(selected, directory_document()).select_from(
+        selected.join(t.diagrams,selected.c.diagram_id == t.diagrams.c.id)).order_by(selected.c.collection_id,selected.c.slug)).mappings()
+    items = []
+    for row in rows:
+        data = row['document']
+        items.append({key:row[key] for key in ('id','collection_id','slug','title','kind','version','learning_goal','category')} | {
+            'word_count':data['word_count'], 'preview_words':data['preview_words'],
+            'focus':data.get('focus') or row['title'], 'branch_labels':data['branch_labels'][:4],
+            'layout':data.get('layout'), 'diagram_kind':data['kind']})
+    return dict(items=items, total=total, page=page, page_size=page_size)
 
 
 def get_learning(connection, collection_id, slug):

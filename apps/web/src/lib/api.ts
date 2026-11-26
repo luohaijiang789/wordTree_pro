@@ -20,6 +20,20 @@ export const getCollections = () =>
   read<CollectionList>("/catalog/collections");
 export const getLessons = () =>
   read<components["schemas"]["LessonList"]>("/learning/lessons");
+export const getDirectory = (
+  options: { q?: string; collection?: string; page?: number } = {},
+) => {
+  const query = new URLSearchParams({
+    category: "roots",
+    page: String(options.page || 1),
+    page_size: "12",
+  });
+  if (options.q) query.set("q", options.q);
+  if (options.collection) query.set("collection_id", options.collection);
+  return read<components["schemas"]["LessonPage"]>(
+    `/learning/directory?${query}`,
+  );
+};
 export async function getLesson(
   collection: string,
   slug: string,

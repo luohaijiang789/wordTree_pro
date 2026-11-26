@@ -74,6 +74,9 @@ export function StudyView({
   mapOpen?: boolean;
 }) {
   const [selected, setSelected] = useState(0);
+  const [workspaceOpen, setWorkspaceOpen] = useState(
+    mapOpen && lesson.category === "roots",
+  );
   const [hideChinese, setHideChinese] = useState(false);
   const [recall, setRecall] = useState(false);
   const [revealed, setRevealed] = useState(false);
@@ -135,7 +138,8 @@ export function StudyView({
             lesson={lesson}
             selected={selected}
             onSelect={select}
-            defaultOpen={mapOpen}
+            open={workspaceOpen}
+            onOpenChange={setWorkspaceOpen}
           />
         </div>
       )}
@@ -274,12 +278,14 @@ export function StudyView({
                   ))}
                 </div>
               ) : (
-                <MermaidMap
-                  hideChinese={hideChinese}
-                  lesson={lesson}
-                  selected={selected}
-                  onSelect={select}
-                />
+                !workspaceOpen && (
+                  <MermaidMap
+                    hideChinese={hideChinese}
+                    lesson={lesson}
+                    selected={selected}
+                    onSelect={select}
+                  />
+                )
               )}
               <p className="diagram-footnote">{lesson.diagram.note}</p>
               <div

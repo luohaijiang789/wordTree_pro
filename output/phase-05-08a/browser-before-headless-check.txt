@@ -1,0 +1,270 @@
+
+Running 20 tests using 1 worker
+
+(node:614145) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   1 tests/e2e/catalog.spec.ts:6:1 › raw catalog search, paging, provenance and empty-result recovery (34.5s)
+(node:614554) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   2 tests/e2e/catalog.spec.ts:66:1 › local editorial review board is clearly a draft with inspectable answers (23.4s)
+  ✘   3 tests/e2e/foundation.spec.ts:4:1 › production navigation, API readiness and three collection directions (25.8s)
+(node:615148) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   4 tests/e2e/foundation.spec.ts:64:1 › phone navigation and responsive pages do not overflow (27.3s)
+  ✓   5 tests/e2e/learning.spec.ts:18:1 › three learning modules and multiple picture scenes are available without login (32.3s)
+  ✘   6 tests/e2e/learning.spec.ts:58:1 › actual Mermaid root map, word detail, keyboard selection and recall (42.4s)
+(node:616116) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   7 tests/e2e/learning.spec.ts:133:1 › flow diagrams and responsive study pages, including genuine 404 (23.3s)
+(node:616421) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   8 tests/e2e/learning.spec.ts:180:1 › affix tree has explicit rules and remains selectable (35.0s)
+(node:616819) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   9 tests/e2e/learning.spec.ts:201:1 › kitchen picture, checked pronunciation and cloze recall form a usable lesson (31.8s)
+(node:617153) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  10 tests/e2e/learning.spec.ts:286:1 › airport scene keeps objects, travel documents and ground areas distinct (36.3s)
+
+
+  1) tests/e2e/catalog.spec.ts:6:1 › raw catalog search, paging, provenance and empty-result recovery
+
+    Test timeout of 30000ms exceeded.
+
+    Error: apiRequestContext.get: Target page, context or browser has been closed
+
+      59 |     ),
+      60 |   ).toBe(true);
+    > 61 |   const groups = await request.get("/api/v1/catalog/collections/cs/groups");
+         |                                ^
+      62 |   expect((await groups.json()).items).toHaveLength(2);
+      63 |   expect(errors).toEqual([]);
+      64 | });
+        at /home/admin/code/wordTree_pro/tests/e2e/catalog.spec.ts:61:32
+
+    Error Context: test-results/catalog-raw-catalog-search-f36bc-e-and-empty-result-recovery/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/catalog-raw-catalog-search-f36bc-e-and-empty-result-recovery/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/catalog-raw-catalog-search-f36bc-e-and-empty-result-recovery/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/e2e/foundation.spec.ts:4:1 › production navigation, API readiness and three collection directions
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('heading', { level: 1 })
+    Expected substring: "让词汇慢慢生根"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toContainText" getByRole('heading', { level: 1 }) with timeout 5000ms
+      - waiting for getByRole('heading', { level: 1 })
+
+
+      18 |   await page.goto("/");
+      19 |   await expect(page).toHaveURL(/\/today$/);
+    > 20 |   await expect(page.getByRole("heading", { level: 1 })).toContainText(
+         |                                                         ^
+      21 |     "让词汇慢慢生根",
+      22 |   );
+      23 |   await expect(page.getByRole("link", { name: "了解方向" })).toHaveCount(3);
+        at /home/admin/code/wordTree_pro/tests/e2e/foundation.spec.ts:20:57
+
+    Error Context: test-results/foundation-production-navi-5d5a5-three-collection-directions/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/foundation-production-navi-5d5a5-three-collection-directions/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/foundation-production-navi-5d5a5-three-collection-directions/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) tests/e2e/learning.spec.ts:58:1 › actual Mermaid root map, word detail, keyboard selection and recall
+
+    Test timeout of 30000ms exceeded.
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('.mermaid-map').getByRole('button', { name: '选择 reaction', exact: true })
+    Expected substring: "n."
+    Error: Test timeout of 30000ms exceeded.
+
+    Call log:
+      - Expect "toContainText" locator('.mermaid-map').getByRole('button', { name: '选择 reaction', exact: true }) with timeout 5000ms
+      - waiting for locator('.mermaid-map').getByRole('button', { name: '选择 reaction', exact: true })
+
+
+      109 |   await expect(
+      110 |     map.getByRole("button", { name: "选择 reaction", exact: true }),
+    > 111 |   ).toContainText("n.");
+          |     ^
+      112 |   await page.getByRole("button", { name: "显示中文", exact: true }).click();
+      113 |   await expect(
+      114 |     map.getByRole("button", { name: "选择 reaction", exact: true }),
+        at /home/admin/code/wordTree_pro/tests/e2e/learning.spec.ts:111:5
+
+    Error Context: test-results/learning-actual-Mermaid-ro-c071f-yboard-selection-and-recall/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/learning-actual-Mermaid-ro-c071f-yboard-selection-and-recall/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/learning-actual-Mermaid-ro-c071f-yboard-selection-and-recall/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) tests/e2e/learning.spec.ts:133:1 › flow diagrams and responsive study pages, including genuine 404
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { level: 1 })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { level: 1 }) with timeout 5000ms
+      - waiting for getByRole('heading', { level: 1 })
+
+
+      145 |     ]) {
+      146 |       await page.goto(path);
+    > 147 |       await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+          |                                                             ^
+      148 |       if (path.includes("act-family") || path.includes("http-messages")) {
+      149 |         await expect(page.locator(".mermaid-map g.node").first()).toBeVisible({
+      150 |           timeout: 15000,
+        at /home/admin/code/wordTree_pro/tests/e2e/learning.spec.ts:147:61
+
+    Error Context: test-results/learning-flow-diagrams-and-82945-pages-including-genuine-404/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/learning-flow-diagrams-and-82945-pages-including-genuine-404/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/learning-flow-diagrams-and-82945-pages-including-genuine-404/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) tests/e2e/learning.spec.ts:180:1 › affix tree has explicit rules and remains selectable ───────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('.mermaid-map g.node')
+    Expected: 13
+    Received: 0
+    Timeout:  15000ms
+
+    Call log:
+      - Expect "toHaveCount" locator('.mermaid-map g.node') with timeout 15000ms
+      - waiting for locator('.mermaid-map g.node')
+        31 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      182 | }) => {
+      183 |   await page.goto("/explore/ielts/re-prefix");
+    > 184 |   await expect(page.locator(".mermaid-map g.node")).toHaveCount(13, {
+          |                                                     ^
+      185 |     timeout: 15000,
+      186 |   });
+      187 |   await expect(page.locator(".mermaid-map .cluster")).toHaveCount(0);
+        at /home/admin/code/wordTree_pro/tests/e2e/learning.spec.ts:184:53
+
+    Error Context: test-results/learning-affix-tree-has-ex-dac11-ules-and-remains-selectable/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/learning-affix-tree-has-ex-dac11-ules-and-remains-selectable/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/learning-affix-tree-has-ex-dac11-ules-and-remains-selectable/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) tests/e2e/learning.spec.ts:201:1 › kitchen picture, checked pronunciation and cloze recall form a usable lesson
+
+    Test timeout of 30000ms exceeded.
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: getByRole('heading', { level: 1 })
+    Expected: "走进厨房：烹饪与收纳"
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveText" getByRole('heading', { level: 1 }) with timeout 5000ms
+      - waiting for getByRole('heading', { level: 1 })
+      - Test timeout of 30000ms exceeded.
+
+
+      206 |   page.on("pageerror", (e) => errors.push(e.message));
+      207 |   await page.goto("/explore/ielts/kitchen-map");
+    > 208 |   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+          |                                                         ^
+      209 |     "走进厨房：烹饪与收纳",
+      210 |   );
+      211 |   const labels = page.locator(".picture-scroll .scene-label");
+        at /home/admin/code/wordTree_pro/tests/e2e/learning.spec.ts:208:57
+
+    Error Context: test-results/learning-kitchen-picture-c-c2b62-recall-form-a-usable-lesson/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/learning-kitchen-picture-c-c2b62-recall-form-a-usable-lesson/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/learning-kitchen-picture-c-c2b62-recall-form-a-usable-lesson/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7) tests/e2e/learning.spec.ts:286:1 › airport scene keeps objects, travel documents and ground areas distinct
+
+    Test timeout of 30000ms exceeded.
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: getByRole('heading', { level: 1 })
+    Expected: "走进机场：从行李到登机口"
+    Error: Test timeout of 30000ms exceeded.
+
+    Call log:
+      - Expect "toHaveText" getByRole('heading', { level: 1 }) with timeout 5000ms
+      - waiting for getByRole('heading', { level: 1 })
+
+
+      290 |   page.on("pageerror", (e) => errors.push(e.message));
+      291 |   await page.goto("/explore/ielts/airport-map");
+    > 292 |   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+          |                                                         ^
+      293 |     "走进机场：从行李到登机口",
+      294 |   );
+      295 |   await expect(page.locator('svg[data-scene="airport"]')).toHaveCount(1);
+        at /home/admin/code/wordTree_pro/tests/e2e/learning.spec.ts:292:57
+
+    Error Context: test-results/learning-airport-scene-kee-e19b3-s-and-ground-areas-distinct/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/learning-airport-scene-kee-e19b3-s-and-ground-areas-distinct/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/learning-airport-scene-kee-e19b3-s-and-ground-areas-distinct/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7 failed
+    tests/e2e/catalog.spec.ts:6:1 › raw catalog search, paging, provenance and empty-result recovery
+    tests/e2e/foundation.spec.ts:4:1 › production navigation, API readiness and three collection directions
+    tests/e2e/learning.spec.ts:58:1 › actual Mermaid root map, word detail, keyboard selection and recall
+    tests/e2e/learning.spec.ts:133:1 › flow diagrams and responsive study pages, including genuine 404
+    tests/e2e/learning.spec.ts:180:1 › affix tree has explicit rules and remains selectable ────────
+    tests/e2e/learning.spec.ts:201:1 › kitchen picture, checked pronunciation and cloze recall form a usable lesson
+    tests/e2e/learning.spec.ts:286:1 › airport scene keeps objects, travel documents and ground areas distinct
+  10 did not run
+  3 passed (7.4m)

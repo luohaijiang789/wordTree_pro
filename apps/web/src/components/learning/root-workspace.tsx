@@ -3,6 +3,8 @@ import { useMemo, useState } from "react";
 import { ArrowRight, Expand, Eye, EyeOff, PanelRight, X } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Field, FieldGroup, FieldLabel } from "@/components/ui/field";
 import {
   Dialog,
   DialogClose,
@@ -25,14 +27,15 @@ export function RootWorkspace({
   lesson,
   selected,
   onSelect,
-  defaultOpen = false,
+  open,
+  onOpenChange,
 }: {
   lesson: Lesson;
   selected: number;
   onSelect: (index: number) => void;
-  defaultOpen?: boolean;
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
 }) {
-  const [open, setOpen] = useState(defaultOpen);
   const [cluster, setCluster] = useState("");
   const [branch, setBranch] = useState("");
   const tree = lessonTree(lesson);
@@ -42,6 +45,7 @@ export function RootWorkspace({
   const rootMeaning = rootWord?.definition_zh || rootNode?.meaning;
   const [hideChinese, setHideChinese] = useState(false);
   const [details, setDetails] = useState(false);
+  const [search, setSearch] = useState("");
   const scoped = useMemo(() => {
     if (tree && branch) return treeScope(lesson, branch);
     const group = lesson.diagram.clusters?.find((item) => item.id === cluster);
@@ -69,6 +73,22 @@ export function RootWorkspace({
   const word = lesson.words[selected];
   const path = rulePath(lesson, word.word);
   const note = lesson.diagram.teaching?.[word.word.toLowerCase()];
+  const query = search.trim().toLowerCase();
+  const navigableWords = query
+    ? lesson.words.filter(
+        (item) =>
+          item.word.toLowerCase().includes(query) ||
+          item.definition_zh.includes(query),
+      )
+    : scoped.words;
+  function selectFromNavigation(id: string) {
+    if (!scoped.words.some((item) => item.id === id)) {
+      setBranch("");
+      setCluster("");
+    }
+    setDetails(true);
+    onSelect(lesson.words.findIndex((item) => item.id === id));
+  }
   function selectWord(index: number) {
     setDetails(true);
     onSelect(
@@ -88,7 +108,7 @@ export function RootWorkspace({
     if (first) onSelect(lesson.words.findIndex((item) => item.id === first.id));
   }
   return (
-    <Dialog open={open} onOpenChange={setOpen}>
+    <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogTrigger asChild>
         <Button variant="outline">
           <Expand data-icon="inline-start" />
@@ -327,17 +347,40 @@ export function RootWorkspace({
           )}
         </div>
         <div className="root-workspace-words" aria-label="全页词条列表">
+          <FieldGroup className="root-word-search">
+            <Field orientation="horizontal">
+              <FieldLabel htmlFor="tree-word-query" className="sr-only">
+                查找本课单词
+              </FieldLabel>
+              <Input
+                id="tree-word-query"
+                className="h-8"
+                type="search"
+                value={search}
+                maxLength={80}
+                onChange={(event) => setSearch(event.target.value)}
+                placeholder="查找单词或中文"
+              />
+            </Field>
+          </FieldGroup>
           {root && <span className="root-word-nav-label">词条导航</span>}
-          {scoped.words.map((item, index) => (
+          {navigableWords.map((item) => (
             <Button
               key={item.id}
               variant={word.id === item.id ? "secondary" : "ghost"}
               aria-pressed={word.id === item.id}
-              onClick={() => selectWord(index)}
+              onClick={() => selectFromNavigation(item.id)}
             >
               {item.word}
             </Button>
           ))}
+          {query && (
+            <span role="status" className="root-search-result">
+              {navigableWords.length
+                ? `${navigableWords.length} 个匹配`
+                : "没有匹配的单词"}
+            </span>
+          )}
         </div>
       </DialogContent>
     </Dialog>

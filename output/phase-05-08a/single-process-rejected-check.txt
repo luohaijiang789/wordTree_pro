@@ -1,0 +1,40 @@
+
+Running 2 tests using 1 worker
+
+(node:624528) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/catalog.spec.ts:6:1 › raw catalog lazy opening, search, paging and provenance (19.5s)
+  ✘  2 tests/e2e/catalog.spec.ts:47:1 › raw catalog empty recovery and phone layout keep the word list available (3.9s)
+
+
+  1) tests/e2e/catalog.spec.ts:47:1 › raw catalog empty recovery and phone layout keep the word list available
+
+    Error: browserContext.newPage: Target page, context or browser has been closed
+    Browser logs:
+
+    <launching> /home/admin/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --renderer-process-limit=1 --disable-gpu --single-process --no-zygote --user-data-dir=/tmp/playwright_chromiumdev_profile-xIMuXz --remote-debugging-pipe --no-startup-window
+    <launched> pid=624541
+    [pid=624541][err] [624541:624541:1126/200948.948343:ERROR:chrome/browser/net/system_network_context_manager.cc:1020] Cannot use V8 Proxy resolver in single process mode.
+    [pid=624541][err] [624541:624541:1126/200949.061736:ERROR:chrome/browser/net/system_network_context_manager.cc:1020] Cannot use V8 Proxy resolver in single process mode.
+    [pid=624541][err] [624541:624541:1126/200950.673194:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.Properties.GetAll: object_path= /org/freedesktop/UPower/devices/DisplayDevice: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.UPower was not provided by any .service files
+    [pid=624541][err] [624541:624541:1126/200950.730018:ERROR:chrome/browser/net/system_network_context_manager.cc:1020] Cannot use V8 Proxy resolver in single process mode.
+    [pid=624541][err] [624541:624646:1126/200953.946968:ERROR:third_party/blink/renderer/platform/fonts/linux/font_unique_name_lookup_linux.cc:21] @font-face src: local() instantiation only available when connected to browser process.
+    [pid=624541][err] [624541:624646:1126/200953.947013:ERROR:third_party/blink/renderer/platform/fonts/linux/font_unique_name_lookup_linux.cc:21] @font-face src: local() instantiation only available when connected to browser process.
+    [pid=624541][err] [624541:624541:1126/201006.816909:ERROR:mojo/public/cpp/bindings/lib/interface_endpoint_client.cc:647] Message 5 rejected by interface blink.mojom.WidgetHost
+    [pid=624541][err] [624541:624541:1126/201011.192700:ERROR:chrome/browser/net/system_network_context_manager.cc:1020] Cannot use V8 Proxy resolver in single process mode.
+    [pid=624541][err] [1126/201011.944113:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:146] open /sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq: No such file or directory (2)
+    [pid=624541][err] [1126/201012.074518:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:146] open /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq: No such file or directory (2)
+
+    Error Context: test-results/catalog-raw-catalog-empty--e8db3-eep-the-word-list-available/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/catalog-raw-catalog-empty--e8db3-eep-the-word-list-available/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/catalog-raw-catalog-empty--e8db3-eep-the-word-list-available/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    tests/e2e/catalog.spec.ts:47:1 › raw catalog empty recovery and phone layout keep the word list available
+  1 passed (37.9s)

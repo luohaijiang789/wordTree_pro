@@ -114,7 +114,10 @@ export async function ImportedEntries({
                       "上游未提供释义"}
                   </p>
                   <p className="mt-2 break-words text-sm text-muted-foreground">
-                      来源：{sourceNames[item.source_id] || item.source_id} · {item.license === "LicenseRef-WordTree-Original" ? "项目原创" : item.license}
+                    来源：{sourceNames[item.source_id] || item.source_id} ·{" "}
+                    {item.license === "LicenseRef-WordTree-Original"
+                      ? "项目原创"
+                      : item.license}
                   </p>
                 </li>
               ))}

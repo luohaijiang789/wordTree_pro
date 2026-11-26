@@ -34,7 +34,7 @@ def healthy():
                                     for collection in ('ielts', 'toefl', 'cs'):
                                         with urlopen(f'http://127.0.0.1:3000/library/{collection}', timeout=10) as detail:
                                             body = detail.read()
-                                            if detail.status != 200 or '查找词汇'.encode() not in body or '暂时无法加载内容'.encode() in body:
+                                            if detail.status != 200 or '开始理解'.encode() not in body or '暂时无法加载内容'.encode() in body:
                                                 complete = False
                                                 break
                                     if complete:

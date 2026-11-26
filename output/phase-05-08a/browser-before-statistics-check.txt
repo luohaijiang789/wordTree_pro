@@ -1,0 +1,222 @@
+
+Running 20 tests using 1 worker
+
+(node:609331) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   1 tests/e2e/catalog.spec.ts:6:1 › raw catalog search, paging, provenance and empty-result recovery (31.8s)
+(node:609690) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   2 tests/e2e/catalog.spec.ts:66:1 › local editorial review board is clearly a draft with inspectable answers (7.8s)
+  ✘   3 tests/e2e/foundation.spec.ts:4:1 › production navigation, API readiness and three collection directions (38.7s)
+(node:610240) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   4 tests/e2e/foundation.spec.ts:64:1 › phone navigation and responsive pages do not overflow (17.2s)
+(node:610545) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   5 tests/e2e/learning.spec.ts:18:1 › three learning modules and multiple picture scenes are available without login (15.4s)
+(node:610813) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   6 tests/e2e/learning.spec.ts:58:1 › actual Mermaid root map, word detail, keyboard selection and recall (33.2s)
+(node:611233) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   7 tests/e2e/learning.spec.ts:133:1 › flow diagrams and responsive study pages, including genuine 404 (31.6s)
+
+
+  1) tests/e2e/catalog.spec.ts:6:1 › raw catalog search, paging, provenance and empty-result recovery
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('summary').filter({ hasText: '原始词表查询' })
+
+
+      11 |   page.on("pageerror", (error) => errors.push(error.message));
+      12 |   await page.goto("/library/cs");
+    > 13 |   await page.locator("summary").filter({ hasText: "原始词表查询" }).click();
+         |                                                               ^
+      14 |   const raw = page.getByRole("region", { name: "原始词表" });
+      15 |   await expect(raw.getByRole("status")).toContainText("56 条");
+      16 |   const firstWord = await raw
+        at /home/admin/code/wordTree_pro/tests/e2e/catalog.spec.ts:13:63
+
+    Error Context: test-results/catalog-raw-catalog-search-f36bc-e-and-empty-result-recovery/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/catalog-raw-catalog-search-f36bc-e-and-empty-result-recovery/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/catalog-raw-catalog-search-f36bc-e-and-empty-result-recovery/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/e2e/foundation.spec.ts:4:1 › production navigation, API readiness and three collection directions
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('link', { name: '开始理解' }).first()
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('link', { name: '开始理解' }).first() with timeout 5000ms
+      - waiting for getByRole('link', { name: '开始理解' }).first()
+
+
+      48 |     await expect(
+      49 |       page.getByRole("link", { name: "开始理解" }).first(),
+    > 50 |     ).toBeVisible();
+         |       ^
+      51 |     await page.getByRole("link", { name: "全部学习方向" }).click();
+      52 |     await expect(page).toHaveURL(/\/library$/);
+      53 |   }
+        at /home/admin/code/wordTree_pro/tests/e2e/foundation.spec.ts:50:7
+
+    Error Context: test-results/foundation-production-navi-5d5a5-three-collection-directions/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/foundation-production-navi-5d5a5-three-collection-directions/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/foundation-production-navi-5d5a5-three-collection-directions/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) tests/e2e/foundation.spec.ts:64:1 › phone navigation and responsive pages do not overflow ─────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { level: 1 })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { level: 1 }) with timeout 5000ms
+      - waiting for getByRole('heading', { level: 1 })
+
+
+      77 |     ]) {
+      78 |       await page.goto(path);
+    > 79 |       await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+         |                                                             ^
+      80 |       expect(
+      81 |         await page.evaluate(
+      82 |           () => document.documentElement.scrollWidth <= innerWidth,
+        at /home/admin/code/wordTree_pro/tests/e2e/foundation.spec.ts:79:61
+
+    Error Context: test-results/foundation-phone-navigatio-e5f26-nsive-pages-do-not-overflow/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/foundation-phone-navigatio-e5f26-nsive-pages-do-not-overflow/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/foundation-phone-navigatio-e5f26-nsive-pages-do-not-overflow/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) tests/e2e/learning.spec.ts:18:1 › three learning modules and multiple picture scenes are available without login
+
+    TypeError: Cannot read properties of undefined (reading 'filter')
+
+      26 |   ).items;
+      27 |   for (const route of ["pictures", "roots", "concepts"]) {
+    > 28 |     const total = published.filter(
+         |                             ^
+      29 |       (item: { category: string }) => item.category === route,
+      30 |     ).length;
+      31 |     const count = route === "roots" ? Math.min(total, 12) : total;
+        at /home/admin/code/wordTree_pro/tests/e2e/learning.spec.ts:28:29
+
+    Error Context: test-results/learning-three-learning-mo-79572-are-available-without-login/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/learning-three-learning-mo-79572-are-available-without-login/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/learning-three-learning-mo-79572-are-available-without-login/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) tests/e2e/learning.spec.ts:58:1 › actual Mermaid root map, word detail, keyboard selection and recall
+
+    Test timeout of 30000ms exceeded.
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('.mermaid-map').locator('g.node')
+    Expected: 12
+    Received: 0
+    Timeout:  15000ms
+
+    Call log:
+      - Expect "toHaveCount" locator('.mermaid-map').locator('g.node') with timeout 15000ms
+      - waiting for locator('.mermaid-map').locator('g.node')
+        32 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      63 |   await page.goto("/explore/ielts/act-family");
+      64 |   const map = page.locator(".mermaid-map");
+    > 65 |   await expect(map.locator("g.node")).toHaveCount(12, { timeout: 15000 });
+         |                                       ^
+      66 |   const reaction = map.getByRole("button", {
+      67 |     name: "选择 reaction",
+      68 |     exact: true,
+        at /home/admin/code/wordTree_pro/tests/e2e/learning.spec.ts:65:39
+
+    Error Context: test-results/learning-actual-Mermaid-ro-c071f-yboard-selection-and-recall/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/learning-actual-Mermaid-ro-c071f-yboard-selection-and-recall/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/learning-actual-Mermaid-ro-c071f-yboard-selection-and-recall/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) tests/e2e/learning.spec.ts:133:1 › flow diagrams and responsive study pages, including genuine 404
+
+    Test timeout of 30000ms exceeded.
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('.mermaid-map g.node').first()
+    Expected: visible
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" locator('.mermaid-map g.node').first() with timeout 15000ms
+      - waiting for locator('.mermaid-map g.node').first()
+      - Test timeout of 30000ms exceeded.
+
+
+      147 |       await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      148 |       if (path.includes("act-family") || path.includes("http-messages")) {
+    > 149 |         await expect(page.locator(".mermaid-map g.node").first()).toBeVisible({
+          |                                                                   ^
+      150 |           timeout: 15000,
+      151 |         });
+      152 |         await page
+        at /home/admin/code/wordTree_pro/tests/e2e/learning.spec.ts:149:67
+
+    Error Context: test-results/learning-flow-diagrams-and-82945-pages-including-genuine-404/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/learning-flow-diagrams-and-82945-pages-including-genuine-404/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/learning-flow-diagrams-and-82945-pages-including-genuine-404/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6 failed
+    tests/e2e/catalog.spec.ts:6:1 › raw catalog search, paging, provenance and empty-result recovery
+    tests/e2e/foundation.spec.ts:4:1 › production navigation, API readiness and three collection directions
+    tests/e2e/foundation.spec.ts:64:1 › phone navigation and responsive pages do not overflow ──────
+    tests/e2e/learning.spec.ts:18:1 › three learning modules and multiple picture scenes are available without login
+    tests/e2e/learning.spec.ts:58:1 › actual Mermaid root map, word detail, keyboard selection and recall
+    tests/e2e/learning.spec.ts:133:1 › flow diagrams and responsive study pages, including genuine 404
+  13 did not run
+  1 passed (4.2m)

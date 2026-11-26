@@ -340,3 +340,101 @@ def test_generic_tree_rejects_invalid_node_edge_data(broken):
         tree['edges'].append({'source':tree['root_id'],'target':'empty-rule','label':'empty','explanation':'empty','basis':'grouping'})
     else: tree['nodes'][0]['word'] = 'madeup'
     with pytest.raises(ValidationError): GroupDraft.model_validate(group)
+
+
+def package_file(tmp_path, group, name):
+    import hashlib
+    source = json.loads((ROOT / 'data/editorial/learning-v9.json').read_text())
+    source['groups'] = [deepcopy(group)]
+    bundle_path = tmp_path / (name + '.v1.json')
+    review_path = bundle_path.with_suffix('.review.json')
+    bundle_path.write_text(json.dumps(source, ensure_ascii=False))
+    review = json.loads((ROOT / 'data/editorial/learning-v9.review.json').read_text())
+    review.update(bundle_sha256=hashlib.sha256(bundle_path.read_bytes()).hexdigest(),
+                  reviewer_ref='isolated-test-only', group_keys=[f"{group['collection_id']}/{group['slug']}/v{group['version']}"])
+    review_path.write_text(json.dumps(review))
+    return bundle_path, review_path
+
+
+def test_directory_pages_current_courses_and_searches_words_outside_preview(learning_db):
+    from app.content.learning import paged_learning
+    with learning_db.engine.connect() as connection:
+        transaction = connection.begin()
+        try:
+            publish_starter(connection, ROOT / 'data/editorial/learning-v9.json', ROOT / 'data/editorial/learning-v9.review.json')
+            pages = [paged_learning(connection, page=n, page_size=2) for n in [1,2,3]]
+            assert all(p['total']==5 for p in pages)
+            assert [len(p['items']) for p in pages]==[2,2,1]
+            assert len({item['slug'] for p in pages for item in p['items']})==5
+            assert not any(item['slug']=='able-suffix' for p in pages for item in p['items'])
+            for query in ['DISABLED', '禁用']:
+                found = paged_learning(connection, q=query)
+                assert found['total']==1 and found['items'][0]['slug']=='able-family'
+                assert 'disabled' not in found['items'][0]['preview_words']
+            assert paged_learning(connection, collection_id='toefl')['total']==1
+            assert paged_learning(connection, category_filter='pictures')['total']==5
+            assert paged_learning(connection, category_filter='concepts', collection_id='cs')['total']==2
+            assert 'able-family' in {item['slug'] for item in paged_learning(connection,q='-able')['items']}
+            assert paged_learning(connection, q='%')['total']==0
+            assert paged_learning(connection, q='_')['total']==0
+            assert paged_learning(connection, page=100)['items']==[]
+        finally:
+            transaction.rollback()
+    with TestClient(create_app(Settings(app_env='test'), learning_db)) as client:
+        for suffix in ['page=0','page_size=49','q='+'a'*81,'collection_id=other','category=other']:
+            assert client.get('/api/v1/learning/directory?'+suffix).status_code==422
+        assert client.get('/api/v1/learning/directory').json()['total']==4
+
+
+def test_independent_packages_preflight_and_atomic_incremental_publication(learning_db, tmp_path):
+    from app.content.packages import package_paths, check_packages, publish_packages
+    from app.content.learning import get_learning
+    groups={g['slug']:g for g in json.loads((ROOT/'data/editorial/learning-v9.json').read_text())['groups']}
+    one=package_file(tmp_path, groups['able-family'], 'able')
+    two=package_file(tmp_path, groups['possible-family'], 'possible')
+    paths=package_paths(directory=tmp_path)
+    assert len(check_packages(paths))==2
+    with learning_db.engine.connect() as connection:
+        transaction=connection.begin()
+        try:
+            reports=publish_packages(connection, paths)
+            assert [r['groups'] for r in reports]==[1,1]
+            assert len(get_learning(connection,'ielts','able-family')['words'])==23
+            assert len(get_learning(connection,'ielts','possible-family')['words'])==5
+            assert publish_packages(connection, paths)==reports
+        finally:
+            transaction.rollback()
+    with pytest.raises(ValueError): check_packages([one,one])
+    # A later immutable-version conflict must undo the earlier valid publication.
+    bad=deepcopy(groups['act-family']);bad['version']=1;bad['senses'][0]['definition_zh']='测试冲突，不用于生产'
+    bad_path=package_file(tmp_path,bad,'conflict')
+    with learning_db.engine.begin() as connection:
+        with pytest.raises(ValueError):
+            publish_packages(connection,[two,bad_path])
+        assert get_learning(connection,'ielts','possible-family') is None
+    with learning_db.engine.connect() as connection:
+        assert get_learning(connection,'ielts','possible-family') is None
+    review=json.loads(two[1].read_text());review['source_urls']=[];two[1].write_text(json.dumps(review))
+    with pytest.raises(ValueError, match='source index'): check_packages([two])
+
+
+def test_directory_defaults_remain_bounded_when_courses_exceed_a_page(learning_db, tmp_path):
+    from app.content.packages import publish_packages
+    from app.content.learning import paged_learning
+    template=next(g for g in json.loads((ROOT/'data/editorial/learning-v9.json').read_text())['groups'] if g['slug']=='possible-family')
+    paths=[]
+    for index in range(13):
+        group=deepcopy(template);group['slug']=f'directory-fixture-{index:02d}'
+        paths.append(package_file(tmp_path,group,group['slug']))
+    with learning_db.engine.connect() as connection:
+        transaction=connection.begin()
+        try:
+            publish_packages(connection,paths)
+            first=paged_learning(connection);second=paged_learning(connection,page=2)
+            assert first['total']==second['total']==17
+            assert [len(first['items']),len(second['items'])]==[12,5]
+            assert len({item['id'] for item in first['items']+second['items']})==17
+            assert all(len(item['preview_words'])<=4 and 'diagram' not in item and 'words' not in item for item in first['items'])
+            assert len(json.dumps(first['items'],ensure_ascii=False))<20000
+        finally:
+            transaction.rollback()

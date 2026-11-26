@@ -1,0 +1,79 @@
+
+Running 2 tests using 1 worker
+
+(node:603044) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 tests/e2e/learning.spec.ts:654:1 › root directory searches non-preview meanings and keeps filters in the URL (29.3s)
+(node:603302) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  2 tests/e2e/learning.spec.ts:690:1 › tree word search jumps across branches without changing the two-line cards (35.3s)
+
+
+  1) tests/e2e/learning.spec.ts:654:1 › root directory searches non-preview meanings and keeps filters in the URL
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('.lesson-card')
+    Expected: 5
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" locator('.lesson-card') with timeout 5000ms
+      - waiting for locator('.lesson-card')
+        13 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      656 | }) => {
+      657 |   await page.goto("/roots");
+    > 658 |   await expect(page.locator(".lesson-card")).toHaveCount(5);
+          |                                              ^
+      659 |   const search = page.getByRole("searchbox", { name: "搜索词根、单词或中文" });
+      660 |   await search.fill("禁用");
+      661 |   await page.getByRole("button", { name: "搜索", exact: true }).click();
+        at /home/admin/code/wordTree_pro/tests/e2e/learning.spec.ts:658:46
+
+    Error Context: test-results/learning-root-directory-se-16327-nd-keeps-filters-in-the-URL/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/learning-root-directory-se-16327-nd-keeps-filters-in-the-URL/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/learning-root-directory-se-16327-nd-keeps-filters-in-the-URL/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/e2e/learning.spec.ts:690:1 › tree word search jumps across branches without changing the two-line cards
+
+    Test timeout of 30000ms exceeded.
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('dialog').locator('g[data-word-index]')
+    Expected: 7
+    Received: undefined
+
+
+      701 |     .getByRole("button", { name: "独立词 · 能够", exact: true })
+      702 |     .click();
+    > 703 |   await expect(dialog.locator("g[data-word-index]")).toHaveCount(7);
+          |                                                      ^
+      704 |   const search = dialog.getByRole("searchbox", { name: "查找本课单词" });
+      705 |   await search.fill("可靠");
+      706 |   await expect(dialog.getByRole("status")).toHaveText("1 个匹配");
+        at /home/admin/code/wordTree_pro/tests/e2e/learning.spec.ts:703:54
+
+    Error Context: test-results/learning-tree-word-search--48531-changing-the-two-line-cards/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/learning-tree-word-search--48531-changing-the-two-line-cards/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/learning-tree-word-search--48531-changing-the-two-line-cards/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    tests/e2e/learning.spec.ts:654:1 › root directory searches non-preview meanings and keeps filters in the URL
+    tests/e2e/learning.spec.ts:690:1 › tree word search jumps across branches without changing the two-line cards

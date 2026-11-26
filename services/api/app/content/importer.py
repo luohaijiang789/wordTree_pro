@@ -137,4 +137,8 @@ def apply_import(connection, plan):
     insert_chunks(connection, t.import_memberships, plan['memberships'])
     stmt = insert(t.catalog_state).values(id=1, run_id=plan['run_id'])
     connection.execute(stmt.on_conflict_do_update(index_elements=['id'], set_={'run_id': stmt.excluded.run_id}))
+    # This singleton never reaches normal auto-analyze thresholds. Without its
+    # run_id statistics PostgreSQL estimated 25 matches instead of 5,040 and
+    # chose thousands of random record lookups on the small production host.
+    connection.exec_driver_sql('ANALYZE catalog_state')
     return plan['report']

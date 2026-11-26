@@ -1,10 +1,10 @@
 from typing import Literal
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel
 
 from app.catalog.router import engine, CollectionId
 from app.content.editorial import DiagramDraft
-from app.content.learning import list_learning, get_learning
+from app.content.learning import list_learning, get_learning, paged_learning
 
 router = APIRouter(prefix='/learning', tags=['learning-content'])
 
@@ -28,6 +28,12 @@ class LessonSummary(BaseModel):
 
 class LessonList(BaseModel):
     items: list[LessonSummary]
+
+
+class LessonPage(LessonList):
+    total: int
+    page: int
+    page_size: int
 
 
 class LearningWord(BaseModel):
@@ -64,6 +70,15 @@ class LessonDetail(BaseModel):
 def lessons(db=Depends(engine)):
     with db.connect() as connection:
         return {'items': list_learning(connection)}
+
+
+@router.get('/directory', response_model=LessonPage, operation_id='page_learning_directory')
+def directory(category: Literal['roots','pictures','concepts'] | None = 'roots',
+              collection_id: CollectionId | None = None, q: str = Query('', max_length=80),
+              page: int = Query(1, ge=1, le=10000), page_size: int = Query(12, ge=1, le=48),
+              db=Depends(engine)):
+    with db.connect() as connection:
+        return paged_learning(connection, category, collection_id, q.strip(), page, page_size)
 
 
 @router.get('/lessons/{collection_id}/{slug}', response_model=LessonDetail, operation_id='get_learning_lesson')

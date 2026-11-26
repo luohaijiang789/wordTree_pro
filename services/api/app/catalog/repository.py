@@ -25,9 +25,11 @@ def list_collections(connection):
     report = connection.scalar(sa.select(t.runs.c.report).select_from(t.runs.join(
         t.catalog_state, t.runs.c.id == t.catalog_state.c.run_id)).where(t.catalog_state.c.id == 1))
     counts = report['collection_lexemes'] if report else {}
+    from app.content.learning import published_rows
+    visible = published_rows(connection, metadata_only=True)
     for item in connection.execute(sa.select(t.collections).order_by(sa.case((t.collections.c.id == 'ielts', 0), (t.collections.c.id == 'toefl', 1), else_=2))).mappings():
         imported = counts.get(item['id'], 0)
-        published = len(published_groups(connection, item['id']))
+        published = sum(row['collection_id'] == item['id'] for row in visible)
         result.append(dict(item, imported_lexemes=imported, published_groups=published, publication_status='available' if published else 'preparing'))
     return result
 

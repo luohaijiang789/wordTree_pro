@@ -3,13 +3,14 @@ import { mkdir } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
 import path from "node:path";
 
-test("raw catalog search, paging, provenance and empty-result recovery", async ({
+test("raw catalog lazy opening, search, paging and provenance", async ({
   page,
   request,
 }) => {
   const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(error.message));
   await page.goto("/library/cs");
+  await expect(page.locator('section[aria-label="原始词表"]')).toHaveCount(0);
   await page.locator("summary").filter({ hasText: "原始词表查询" }).click();
   const raw = page.getByRole("region", { name: "原始词表" });
   await expect(raw.getByRole("status")).toContainText("56 条");
@@ -40,6 +41,17 @@ test("raw catalog search, paging, provenance and empty-result recovery", async (
       fullPage: true,
     });
   }
+  expect(errors).toEqual([]);
+});
+
+test("raw catalog empty recovery and phone layout keep the word list available", async ({
+  page,
+  request,
+}) => {
+  const errors: string[] = [];
+  page.on("pageerror", (error) => errors.push(error.message));
+  await page.goto("/library/cs?q=port");
+  const raw = page.getByRole("region", { name: "原始词表" });
   await page
     .getByLabel("单词或中文释义", { exact: true })
     .fill("zz-no-match-zz");
@@ -59,7 +71,13 @@ test("raw catalog search, paging, provenance and empty-result recovery", async (
     ),
   ).toBe(true);
   const groups = await request.get("/api/v1/catalog/collections/cs/groups");
-  expect((await groups.json()).items).toHaveLength(2);
+  const collections = (
+    await (await request.get("/api/v1/catalog/collections")).json()
+  ).items;
+  expect((await groups.json()).items).toHaveLength(
+    collections.find((item: { id: string }) => item.id === "cs")
+      .published_groups,
+  );
   expect(errors).toEqual([]);
 });
 
@@ -85,11 +103,9 @@ test("local editorial review board is clearly a draft with inspectable answers",
       path: `${process.env.E2E_PROOF_DIRECTORY}/editorial-review.png`,
     });
     for (const id of ["ielts", "toefl", "cs"]) {
-      await page
-        .locator(`#${id} figure`)
-        .screenshot({
-          path: `${process.env.E2E_PROOF_DIRECTORY}/diagram-${id}.png`,
-        });
+      await page.locator(`#${id} figure`).screenshot({
+        path: `${process.env.E2E_PROOF_DIRECTORY}/diagram-${id}.png`,
+      });
     }
   }
 });

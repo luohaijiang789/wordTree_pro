@@ -1,0 +1,12 @@
+{
+  "status": "validated-not-published",
+  "packages": [
+    {
+      "bundle": "/home/admin/code/wordTree_pro/data/editorial/learning-v9.json",
+      "review": "/home/admin/code/wordTree_pro/data/editorial/learning-v9.review.json",
+      "bundle_sha256": "abb505dd32e77f341506770d08a5ab8baf7e5fa94c79adab0f6a6aa1c117890f",
+      "groups": 14,
+      "entries": 131
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+npm notice run wordtree-pro@0.2.0 build
+npm notice run npm run build --workspace @wordtree/web && node scripts/prepare-standalone.mjs
+npm notice run @wordtree/web@0.2.0 build
+npm notice run next build --webpack
+▲ Next.js 16.4.6 (webpack)
+✓ Running next.config.ts took 190ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 88s
+  Running TypeScript ...
+  Finished TypeScript in 7.9s ...
+  Collecting page data using 1 worker ...
+  Generating static pages using 1 worker (0/7) ...
+  Generating static pages using 1 worker (1/7)
+  Generating static pages using 1 worker (3/7)
+  Generating static pages using 1 worker (5/7)
+✓ Generating static pages using 1 worker (7/7) in 7.4s
+  Finalizing page optimization ...
+  Collecting build traces ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /concepts
+├ ƒ /explore/[collectionId]/[slug]
+├ ○ /icon.svg
+├ ƒ /library
+├ ƒ /library/[collectionId]
+├ ○ /notebook
+├ ƒ /pictures
+├ ○ /review
+├ ƒ /roots
+├ ƒ /status
+├ ƒ /today
+└ ○ /workbench
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+Standalone release prepared: zVpK1BeOY5QgAmlM3DoCi. Activate with scripts/deploy.py.

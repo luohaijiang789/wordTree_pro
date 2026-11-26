@@ -271,7 +271,16 @@ def main():
         tree = group['diagram']['tree']
         require(not group['diagram']['edges'] and not group['diagram'].get('clusters') and not group['diagram'].get('root_word'), 'New trees must not mix legacy layout data')
         require(len(tree['edges']) == len(tree['nodes']) - 1 and all(e['explanation'] for e in tree['edges']), 'Incomplete generic tree')
-    print('PASS: versioned learning sources/review scopes, historical artifacts and current production preview')
+    architecture = verify_preview_receipt(ROOT / 'output/phase-05-08a/preview-manifest.json')
+    require(architecture['status'] == 'verified-architecture-and-interface', 'Architecture preview not accepted')
+    require(architecture['api_tests'] == 44 and architecture['maintenance_tests'] == 14 and architecture['browser_tests'] == 21,
+            'Unexpected architecture acceptance scope')
+    schema = json.loads((ROOT / 'data/schemas/editorial-package.schema.json').read_text())
+    require(schema['$schema'] == 'https://json-schema.org/draft/2020-12/schema' and 'groups' in schema['properties'],
+            'Missing editorial package contract')
+    require('44 passed' in (ROOT / 'output/phase-05-08a/api-check.txt').read_text() and
+            '21 passed' in (ROOT / 'output/phase-05-08a/browser-check.txt').read_text(), 'Missing acceptance logs')
+    print('PASS: versioned learning sources/review scopes, historical artifacts and current architecture preview')
     kitchen = json.loads((ROOT / 'output/phase-05-02a/source-manifest.json').read_text())
     require(kitchen['status'] == 'draft' and kitchen['published'] is False and kitchen.get('browser_checked') is True,
             'Kitchen review manuscript must remain a checked, unpublished draft')

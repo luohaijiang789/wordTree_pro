@@ -1,0 +1,48 @@
+{
+  "recorded_at_utc": "2026-11-26T12:17:24.076131+00:00",
+  "base_url": "http://lhj.bbroot.com",
+  "root_total": 6,
+  "all_topics": 15,
+  "all_entries": 145,
+  "directory_matches_legacy": true,
+  "roots": [
+    {
+      "collection_id": "ielts",
+      "slug": "able-family",
+      "version": 5,
+      "word_count": 23
+    },
+    {
+      "collection_id": "ielts",
+      "slug": "act-family",
+      "version": 5,
+      "word_count": 12
+    },
+    {
+      "collection_id": "ielts",
+      "slug": "port-family",
+      "version": 1,
+      "word_count": 14
+    },
+    {
+      "collection_id": "ielts",
+      "slug": "possible-family",
+      "version": 5,
+      "word_count": 5
+    },
+    {
+      "collection_id": "ielts",
+      "slug": "re-prefix",
+      "version": 5,
+      "word_count": 12
+    },
+    {
+      "collection_id": "toefl",
+      "slug": "bio-family",
+      "version": 5,
+      "word_count": 8
+    }
+  ],
+  "seconds": 0.384,
+  "note": "Read-only live snapshot; collaborator courses are not this phase content delivery."
+}

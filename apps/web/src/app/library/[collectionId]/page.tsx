@@ -8,24 +8,29 @@ import { getCollections, getLessons } from "@/lib/api";
 import { LessonCards } from "@/components/learning/directory";
 import { collectionIds } from "@/lib/collections";
 import { ImportedEntries } from "@/components/imported-entries";
+import { RawCatalogDisclosure } from "@/components/raw-catalog-disclosure";
 export const dynamic = "force-dynamic";
 export default async function CollectionPage({
   params,
   searchParams,
 }: {
   params: Promise<{ collectionId: string }>;
-  searchParams: Promise<{ q?: string; page?: string }>;
+  searchParams: Promise<{ q?: string; page?: string; raw?: string }>;
 }) {
   const { collectionId } = await params;
   if (!collectionIds.some((id) => id === collectionId)) notFound();
-  const { items } = await getCollections();
+  const [{ items }, { items: allLessons }] = await Promise.all([
+    getCollections(),
+    getLessons(),
+  ]);
   const item = items.find((item) => item.id === collectionId);
   if (!item) notFound();
-  const { items: allLessons } = await getLessons();
   const lessons = allLessons.filter(
     (lesson) => lesson.collection_id === item.id,
   );
   const query = await searchParams;
+  const rawOpen =
+    query.raw === "1" || query.q !== undefined || query.page !== undefined;
   const q = typeof query.q === "string" ? query.q.trim() : "";
   const rawPage = typeof query.page === "string" ? Number(query.page) : 1;
   const page =
@@ -55,13 +60,11 @@ export default async function CollectionPage({
         </div>
       </div>
       {lessons.length > 0 && <LessonCards lessons={lessons} />}
-      <details
-        className="raw-catalog-section"
-        open={query.q !== undefined || query.page !== undefined}
-      >
-        <summary>原始词表查询（尚未教学审核）</summary>
-        <ImportedEntries collectionId={item.id} q={q} page={page} />
-      </details>
+      <RawCatalogDisclosure loaded={rawOpen}>
+        {rawOpen && (
+          <ImportedEntries collectionId={item.id} q={q} page={page} />
+        )}
+      </RawCatalogDisclosure>
     </>
   );
 }

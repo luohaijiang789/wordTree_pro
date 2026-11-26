@@ -1,0 +1,9 @@
+
+Running 2 tests using 1 worker
+
+(node:625857) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/catalog.spec.ts:6:1 › raw catalog lazy opening, search, paging and provenance (9.1s)
+  ✓  2 tests/e2e/catalog.spec.ts:47:1 › raw catalog empty recovery and phone layout keep the word list available (6.8s)
+
+  2 passed (19.6s)

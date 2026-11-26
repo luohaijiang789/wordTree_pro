@@ -1,0 +1,70 @@
+
+Running 2 tests using 1 worker
+
+(node:620344) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 tests/e2e/catalog.spec.ts:6:1 › raw catalog lazy opening, search, paging and provenance (33.0s)
+(node:620761) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  2 tests/e2e/catalog.spec.ts:47:1 › raw catalog empty recovery and phone layout keep the word list available (46.1s)
+
+
+  1) tests/e2e/catalog.spec.ts:6:1 › raw catalog lazy opening, search, paging and provenance ───────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('summary').filter({ hasText: '原始词表查询' })
+
+
+      12 |   await page.goto("/library/cs");
+      13 |   await expect(page.locator('section[aria-label="原始词表"]')).toHaveCount(0);
+    > 14 |   await page.locator("summary").filter({ hasText: "原始词表查询" }).click();
+         |                                                               ^
+      15 |   const raw = page.getByRole("region", { name: "原始词表" });
+      16 |   await expect(raw.getByRole("status")).toContainText("56 条");
+      17 |   const firstWord = await raw
+        at /home/admin/code/wordTree_pro/tests/e2e/catalog.spec.ts:14:63
+
+    Error Context: test-results/catalog-raw-catalog-lazy-o-e85dd-earch-paging-and-provenance/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/catalog-raw-catalog-lazy-o-e85dd-earch-paging-and-provenance/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/catalog-raw-catalog-lazy-o-e85dd-earch-paging-and-provenance/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/e2e/catalog.spec.ts:47:1 › raw catalog empty recovery and phone layout keep the word list available
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for getByLabel('单词或中文释义', { exact: true })
+
+
+      55 |   await page
+      56 |     .getByLabel("单词或中文释义", { exact: true })
+    > 57 |     .fill("zz-no-match-zz");
+         |      ^
+      58 |   await page.getByRole("button", { name: "搜索", exact: true }).click();
+      59 |   await expect(
+      60 |     raw.getByText("没有找到匹配的词汇", { exact: true }),
+        at /home/admin/code/wordTree_pro/tests/e2e/catalog.spec.ts:57:6
+
+    Error Context: test-results/catalog-raw-catalog-empty--e8db3-eep-the-word-list-available/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/catalog-raw-catalog-empty--e8db3-eep-the-word-list-available/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/catalog-raw-catalog-empty--e8db3-eep-the-word-list-available/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    tests/e2e/catalog.spec.ts:6:1 › raw catalog lazy opening, search, paging and provenance ────────
+    tests/e2e/catalog.spec.ts:47:1 › raw catalog empty recovery and phone layout keep the word list available

@@ -96,10 +96,15 @@ function treeGraph(lesson: Lesson, hideChinese: boolean) {
   return lines.join("\n");
 }
 
-function graphSource(lesson: Lesson, hideChinese: boolean, overview = false) {
+function graphSource(
+  lesson: Lesson,
+  hideChinese: boolean,
+  overview = false,
+  compact = false,
+) {
   if (lessonTree(lesson)) return treeGraph(lesson, hideChinese);
   const branch = lesson.diagram.kind === "branches";
-  const lines = ["flowchart LR"];
+  const lines = [compact ? "flowchart TB" : "flowchart LR"];
   const clustered = Boolean(lesson.diagram.clusters?.length);
   const layered = branch && lesson.diagram.edges.length > 0;
   const focus = lesson.diagram.focus || lesson.title;
@@ -109,24 +114,25 @@ function graphSource(lesson: Lesson, hideChinese: boolean, overview = false) {
     );
   lesson.words.forEach((word, index) => {
     const note = lesson.diagram.teaching?.[word.word.toLowerCase()];
-    const label = branch
-      ? `<strong>${escape(word.word)}</strong><br/><span>${escape(
-          [
-            partOfSpeech[word.pos] || word.pos,
-            hideChinese ? "" : word.definition_zh.split(/[，。]/)[0],
+    const label =
+      branch || compact
+        ? `<strong>${escape(word.word)}</strong><br/><span>${escape(
+            [
+              partOfSpeech[word.pos] || word.pos,
+              hideChinese ? "" : word.definition_zh.split(/[，。]/)[0],
+            ]
+              .filter(Boolean)
+              .join(" "),
+          )}</span>`
+        : [
+            word.word,
+            note?.phonetic ? `/${note.phonetic}/` : "",
+            note?.syllables?.join(" · ") || "",
+            hideChinese ? "" : word.definition_zh,
           ]
             .filter(Boolean)
-            .join(" "),
-        )}</span>`
-      : [
-          word.word,
-          note?.phonetic ? `/${note.phonetic}/` : "",
-          note?.syllables?.join(" · ") || "",
-          hideChinese ? "" : word.definition_zh,
-        ]
-          .filter(Boolean)
-          .map(escape)
-          .join("<br/>");
+            .map(escape)
+            .join("<br/>");
     lines.push(`w${index}["${label}"]`);
     if (branch && !layered && !clustered)
       lines.push(
@@ -182,12 +188,14 @@ export function MermaidMap({
   onSelect,
   overview = false,
   onBranch,
+  compact = false,
 }: {
   lesson: Lesson;
   selected: number;
   hideChinese: boolean;
   onSelect: (index: number) => void;
   overview?: boolean;
+  compact?: boolean;
   onBranch?: (id: string) => void;
 }) {
   const tree = lessonTree(lesson);
@@ -228,7 +236,7 @@ export function MermaidMap({
         const mermaid = (await getMermaid()).default;
         const result = await mermaid.render(
           id,
-          graphSource(lesson, hideChinese, overview),
+          graphSource(lesson, hideChinese, overview, compact),
         );
         if (cancelled || !drawing.current) return;
         drawing.current.innerHTML = result.svg; // Mermaid strict mode sanitizes labels; no user-entered diagram source.
@@ -309,8 +317,9 @@ export function MermaidMap({
             const parts =
               lesson.diagram.teaching?.[lesson.words[index].word.toLowerCase()]
                 ?.parts;
-            const modifier =
-              parts?.[0]?.kind === "prefix"
+            const modifier = compact
+              ? null
+              : parts?.[0]?.kind === "prefix"
                 ? "prefix"
                 : parts?.at(-1)?.kind === "suffix"
                   ? "suffix"
@@ -347,7 +356,7 @@ export function MermaidMap({
     return () => {
       cancelled = true;
     };
-  }, [id, lesson, hideChinese, overview]);
+  }, [id, lesson, hideChinese, overview, compact]);
   useEffect(() => {
     const path = rulePath(lesson, lesson.words[selected].word);
     const ancestors = new Set(
@@ -457,7 +466,7 @@ export function MermaidMap({
     <div className="mermaid-map">
       <div className="map-tools">
         <span>
-          {overview && tree
+          {compact || (overview && tree)
             ? `${Math.round(zoom * 100)}%`
             : lesson.diagram.kind === "branches" &&
                 (tree || lesson.diagram.edges.length)
@@ -511,7 +520,7 @@ export function MermaidMap({
           </Button>
         </div>
       </div>
-      {state === "ready" && !(overview && tree) && (
+      {state === "ready" && !compact && !(overview && tree) && (
         <p className="map-legend">
           <span>{Math.round(zoom * 100)}%</span>
           {tree ? (

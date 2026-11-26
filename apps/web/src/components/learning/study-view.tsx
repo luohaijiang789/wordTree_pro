@@ -24,6 +24,7 @@ import type { Lesson } from "@/lib/api";
 import { MermaidMap } from "./mermaid-map";
 import { PictureMap } from "./picture-map";
 import { RootWorkspace } from "./root-workspace";
+import { VisualWorkspace } from "./visual-workspace";
 import { lessonTree, treeWord } from "./rule-path";
 
 function SpeechButton({ word }: { word: string }) {
@@ -103,6 +104,7 @@ export function StudyView({
     setRevealed(false);
     setHint(false);
   }
+  if (lesson.category !== "roots") return <VisualWorkspace lesson={lesson} />;
   return (
     <>
       <div className="study-navigation">

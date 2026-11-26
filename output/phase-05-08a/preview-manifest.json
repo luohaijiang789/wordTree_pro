@@ -104,5 +104,8 @@
     "tests/e2e/learning.spec.ts": "6ed0d7c340f656aafd64b171817b90f89a8b5226ef8cfb20163bde515be2d4fb",
     "tests/maintenance/test_package_cli.py": "b1981438beaa1f784cea65c64021c09be7ca4fcf20cf3ed07b9f19f067d02494"
   },
-  "log_format": "Captured output with trailing line whitespace removed; raw runs retained privately."
+  "log_format": "Captured output with trailing line whitespace removed; raw runs retained privately.",
+  "historical": true,
+  "source_commit": "dadcf2f",
+  "historical_note": "第5.8a验收绑定原提交；第5.8b看图/概念全页预览另见output/phase-05-08b。旧截图原字节保留。"
 }

@@ -1,0 +1,11 @@
+npm notice run wordtree-pro@0.2.0 npx
+npm notice run 'playwright' test tests/e2e/learning.spec.ts -g able is one directory|flow diagrams and responsive
+
+Running 2 tests using 1 worker
+
+(node:726759) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/learning.spec.ts:133:1 › flow diagrams and responsive study pages, including genuine 404 (26.1s)
+  ✓  2 tests/e2e/learning.spec.ts:352:1 › able is one directory tree, including its suffix branch and old link alias (7.9s)
+
+  2 passed (35.6s)

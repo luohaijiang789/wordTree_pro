@@ -280,7 +280,13 @@ def main():
             'Missing editorial package contract')
     require('44 passed' in (ROOT / 'output/phase-05-08a/api-check.txt').read_text() and
             '21 passed' in (ROOT / 'output/phase-05-08a/browser-check.txt').read_text(), 'Missing acceptance logs')
-    print('PASS: versioned learning sources/review scopes, historical artifacts and current architecture preview')
+    print('PASS: versioned learning sources/review scopes and historical architecture preview')
+    visual = verify_preview_receipt(ROOT / 'output/phase-05-08b/preview-manifest.json')
+    require(visual['status'] == 'verified-picture-concept-full-page' and visual['root_template_unchanged'] is True,
+            'Missing full-page picture/concept acceptance')
+    require('3 passed' in (ROOT / 'output/phase-05-08b/visual-check.txt').read_text(),
+            'Missing full-page business regression evidence')
+    print('PASS: picture/concept full-page source and browser evidence')
     kitchen = json.loads((ROOT / 'output/phase-05-02a/source-manifest.json').read_text())
     require(kitchen['status'] == 'draft' and kitchen['published'] is False and kitchen.get('browser_checked') is True,
             'Kitchen review manuscript must remain a checked, unpublished draft')

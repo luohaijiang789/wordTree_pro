@@ -1957,3 +1957,281 @@
 .root-word-nav-label {
   flex-shrink: 0;
 }
+
+/* Picture and concept lessons follow the established full-page learning layout.
+   Selectors are isolated from the existing root workspace. */
+[data-slot="dialog-content"].visual-workspace {
+  inset: 0;
+  transform: none;
+  translate: none;
+  width: 100vw;
+  max-width: none;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: var(--background);
+}
+.visual-workspace-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--border);
+  background: var(--card);
+  flex-shrink: 0;
+}
+.visual-workspace-heading,
+.visual-workspace-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.visual-workspace-heading h1 {
+  font-size: 20px;
+  line-height: 1.4;
+}
+.visual-word-count {
+  color: var(--muted-foreground);
+  white-space: nowrap;
+  font-size: 14px;
+}
+.visual-workspace-actions {
+  flex-shrink: 0;
+  gap: 4px;
+}
+.visual-workspace-body {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  padding: 16px;
+  gap: 16px;
+}
+.visual-workspace-canvas {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--card);
+}
+.visual-scene,
+.visual-workspace-canvas > .mermaid-map {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+}
+.visual-workspace .map-tools {
+  flex-shrink: 0;
+  background: var(--card);
+  padding: 4px 12px;
+  border-bottom: 1px solid var(--border);
+  min-height: 40px;
+}
+.visual-workspace .map-viewport {
+  flex: 1;
+  height: auto;
+  min-height: 0;
+}
+.visual-scene-viewport {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 16px;
+  background: var(--background);
+}
+.visual-scene-frame {
+  position: relative;
+  margin: auto;
+}
+.visual-picture-stage {
+  transform-origin: top left;
+}
+.visual-picture-stage .picture-scroll {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.visual-picture-stage .anatomy-canvas,
+.visual-picture-stage .scene-canvas {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+}
+.visual-workspace .comparison-grid {
+  flex: 1;
+  overflow: auto;
+  align-content: center;
+  padding: 32px;
+  gap: 20px;
+}
+.visual-workspace .comparison-tile {
+  justify-content: center;
+}
+.visual-workspace .visual-word-detail {
+  position: static;
+  top: auto;
+  width: 360px;
+  flex-shrink: 0;
+  min-height: 0;
+  overflow: auto;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  font-size: 16px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.visual-detail-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.visual-word-detail h2 {
+  font:
+    700 32px Georgia,
+    serif;
+  color: var(--primary);
+}
+.visual-word-detail h3 {
+  margin-bottom: 8px;
+}
+.visual-word-detail .source-details,
+.visual-topic-note {
+  font-size: 14px;
+  color: var(--muted-foreground);
+}
+.visual-topic-note summary {
+  cursor: pointer;
+  color: var(--primary);
+}
+.visual-topic-note p {
+  margin-top: 12px;
+}
+.visual-workspace-words {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 12px;
+  padding: 10px 20px;
+  border-top: 1px solid var(--border);
+  background: var(--card);
+  flex-shrink: 0;
+}
+.visual-word-search {
+  width: 210px;
+  flex-shrink: 0;
+}
+.visual-word-buttons {
+  display: flex;
+  gap: 4px;
+  overflow: auto;
+  min-width: 0;
+}
+.visual-workspace-words > [role="status"] {
+  font-size: 14px;
+  white-space: nowrap;
+}
+.visual-recall {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  display: grid;
+  align-items: center;
+  padding: 32px;
+}
+.visual-recall .recall-card {
+  width: min(100%, 760px);
+  margin: auto;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--card);
+}
+.visual-recall h2 {
+  font-size: 24px;
+  font-weight: 600;
+}
+@media (max-width: 1000px) {
+  .visual-workspace-header {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 10px 12px;
+  }
+  .visual-workspace-heading {
+    width: 100%;
+  }
+  .visual-workspace-heading h1 {
+    font-size: 18px;
+    flex: 1;
+  }
+  .visual-workspace-actions {
+    align-self: flex-end;
+  }
+  .visual-workspace .visual-word-detail {
+    width: 300px;
+    padding: 18px;
+  }
+}
+@media (max-width: 640px) {
+  .visual-workspace-body {
+    padding: 8px;
+    gap: 8px;
+  }
+  .visual-workspace-body[data-details="true"] {
+    flex-direction: column;
+  }
+  .visual-workspace .visual-word-detail {
+    width: 100%;
+    max-height: 40%;
+    padding: 16px;
+  }
+  .visual-workspace-words {
+    align-items: stretch;
+    flex-wrap: wrap;
+    padding: 8px;
+    gap: 6px;
+  }
+  .visual-word-search {
+    width: 100%;
+  }
+  .visual-word-buttons {
+    width: 100%;
+  }
+  .visual-workspace .comparison-grid {
+    padding: 12px;
+    gap: 10px;
+    align-content: start;
+  }
+  .visual-workspace .comparison-tile {
+    min-height: 150px;
+    padding: 12px;
+  }
+  .visual-recall {
+    padding: 12px;
+  }
+  .visual-recall .recall-card {
+    padding: 20px;
+  }
+}
+
+.visual-workspace .map-viewport { display: grid; }
+.visual-workspace .map-viewport[hidden] { display: none; }
+.visual-workspace .map-viewport > div { margin-block: auto; }

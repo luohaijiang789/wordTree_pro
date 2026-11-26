@@ -1,0 +1,12 @@
+npm notice run wordtree-pro@0.2.0 npx
+npm notice run 'playwright' test tests/e2e/visual-workspace.spec.ts
+
+Running 3 tests using 1 worker
+
+(node:723696) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/visual-workspace.spec.ts:12:1 › all picture and concept lessons open as a single full-page workspace (26.6s)
+  ✓  2 tests/e2e/visual-workspace.spec.ts:68:1 › picture search, complete details, zoom, recall and return keep learning usable (10.3s)
+  ✓  3 tests/e2e/visual-workspace.spec.ts:129:1 › flow keyboard selection and comparison details retain their own meanings (13.3s)
+
+  3 passed (54.4s)

@@ -1,0 +1,489 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "trans-prefix",
+      "version": 1,
+      "title": "trans-：跨越与转变前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 trans-：核心是拉丁前缀“跨越、穿过”，与表示携带、送、形式、显现的词根结合，形成运输、转移、传输、转变、翻译和透明；同时分清拉丁词干与现代英语单词，避免把 -late、-parent 误读成现代词。",
+      "senses": [
+        {
+          "word": "transport",
+          "pos": "verb / noun",
+          "definition_zh": "把人或货物从一处运到另一处；运输",
+          "definition_en": "To carry people or goods from one place to another.",
+          "example_en": "Trains transport thousands of commuters into the city every morning.",
+          "example_zh": "每天早上，火车把数千名通勤者运进城里。",
+          "prompt": "Trains ___ thousands of commuters into the city every morning.",
+          "answer": [
+            "transport"
+          ],
+          "sense_key": "transport-trans-prefix-network",
+          "domain": "trans-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/transport"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "translate",
+          "pos": "verb",
+          "definition_zh": "把一种语言表达的内容转换成另一种语言；翻译",
+          "definition_en": "To express words or text in a different language while keeping the meaning.",
+          "example_en": "She translates scientific articles from English into Chinese.",
+          "example_zh": "她把科学文章从英语翻译成中文。",
+          "prompt": "She ___ scientific articles from English into Chinese.",
+          "answer": [
+            "translate"
+          ],
+          "sense_key": "translate-trans-prefix-network",
+          "domain": "trans-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/translate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "transform",
+          "pos": "verb",
+          "definition_zh": "使某物在形式、外观或性质上发生根本改变；使转变",
+          "definition_en": "To change something completely in form, appearance, or nature.",
+          "example_en": "The renovation will transform the old factory into a bright studio.",
+          "example_zh": "这次翻修将把旧工厂变成明亮的工作室。",
+          "prompt": "The renovation will ___ the old factory into a bright studio.",
+          "answer": [
+            "transform"
+          ],
+          "sense_key": "transform-trans-prefix-network",
+          "domain": "trans-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/transform"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "transfer",
+          "pos": "verb / noun",
+          "definition_zh": "把人员、资金或物品从一处移到另一处；转移",
+          "definition_en": "To move someone or something from one place, position, or job to another.",
+          "example_en": "The company will transfer the files to a secure server.",
+          "example_zh": "公司将把文件转移到安全的服务器上。",
+          "prompt": "The company will ___ the files to a secure server.",
+          "answer": [
+            "transfer"
+          ],
+          "sense_key": "transfer-trans-prefix-network",
+          "domain": "trans-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/transfer"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "transmit",
+          "pos": "verb",
+          "definition_zh": "把信号、信息或疾病等从一处传到另一处；传输、传播",
+          "definition_en": "To send signals or pass information, diseases, or energy from one place or person to another.",
+          "example_en": "The tower transmits the radio signal across the valley.",
+          "example_zh": "这座塔把无线电信号传输到山谷各处。",
+          "prompt": "The tower ___ the radio signal across the valley.",
+          "answer": [
+            "transmit"
+          ],
+          "sense_key": "transmit-trans-prefix-network",
+          "domain": "trans-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/transmit"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "transparent",
+          "pos": "adjective",
+          "definition_zh": "光线能穿过、可清楚看到后面的；透明的；也指清楚易懂的",
+          "definition_en": "Allowing light to pass through so that things behind can be seen clearly.",
+          "example_en": "The tank is made of transparent glass, so the fish are easy to see.",
+          "example_zh": "这个水缸由透明玻璃制成，所以鱼很容易看见。",
+          "prompt": "The tank is made of ___ glass, so the fish are easy to see.",
+          "answer": [
+            "transparent"
+          ],
+          "sense_key": "transparent-trans-prefix-network",
+          "domain": "trans-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/transparent"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "trans-：跨越与转变前缀",
+        "focus": "trans-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：trans- 的核心是“跨越、穿过”，与携带、送、形式、显现等词根结合，分别得到运输、传送、转变、翻译和透明；词源细节在 teaching 中按词标注。",
+        "nodes": [
+          {
+            "word": "transport",
+            "label": "运输"
+          },
+          {
+            "word": "translate",
+            "label": "翻译"
+          },
+          {
+            "word": "transform",
+            "label": "转变"
+          },
+          {
+            "word": "transfer",
+            "label": "转移"
+          },
+          {
+            "word": "transmit",
+            "label": "传输；传播"
+          },
+          {
+            "word": "transparent",
+            "label": "透明的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "transport": {
+            "memory": "trans-（跨越）+ port（携带）：把人和物带过一段距离 → 运输。",
+            "caution": "transport 也可作名词；英式英语中名词 transport 很常见，美式英语常用 transportation。本课取“运输”这一核心义。",
+            "syllables": [
+              "trans",
+              "port"
+            ],
+            "phonetic": "træns'pɒ:t",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "trans",
+                "kind": "prefix",
+                "meaning": "跨越"
+              },
+              {
+                "text": "port",
+                "kind": "root",
+                "meaning": "携带"
+              }
+            ],
+            "origin_note": "来自拉丁 transportare，由 trans-“跨越”和 portare“携带”构成；英语经古法语 transporter 借入。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/transport"
+            ]
+          },
+          "translate": {
+            "memory": "trans-（跨越）+ -late（拉丁 latus“被携带”）：把意思带过语言边界 → 翻译。",
+            "caution": "translate 的 -late 来自拉丁 latus“被携带”，与英语单词 late“迟的”没有关系；不要按现代英语 late 去理解。translate 也可表示“转化”，本课取翻译义。",
+            "syllables": [
+              "trans",
+              "late"
+            ],
+            "phonetic": "træns'leit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "trans",
+                "kind": "prefix",
+                "meaning": "跨越"
+              },
+              {
+                "text": "late",
+                "kind": "base",
+                "meaning": "拉丁 latus“被携带”的借入形式"
+              }
+            ],
+            "origin_note": "来自中古英语 translaten，经古法语 translater 追溯到拉丁 translatus，即 transferre“带过去”的过去分词；trans-“跨越”+ latus“被携带”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/translate"
+            ]
+          },
+          "transform": {
+            "memory": "trans-（跨越）+ form（形式）：跨到另一种形式 → 转变。",
+            "caution": "transform 强调形式或性质的明显改变，不只是轻微调整；拼写是 trans + form，注意不要写成 from。",
+            "syllables": [
+              "trans",
+              "form"
+            ],
+            "phonetic": "træns'fɒ:m",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "trans",
+                "kind": "prefix",
+                "meaning": "跨越"
+              },
+              {
+                "text": "form",
+                "kind": "root",
+                "meaning": "形式"
+              }
+            ],
+            "origin_note": "来自拉丁 transformare，trans-“跨越”+ forma“形式”；英语经古法语 transformer 借入。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/transform"
+            ]
+          },
+          "transfer": {
+            "memory": "trans-（跨越）+ fer（携带）：把东西带到另一边 → 转移。",
+            "caution": "transfer 作名词时重音常移到第一音节，动词重读第二音节；拼写是 trans + fer，不要与 fair 混淆。",
+            "syllables": [
+              "trans",
+              "fer"
+            ],
+            "phonetic": "træns'fә:",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。transfer 的 ECDICT 记音条目呈截断形式，这里按原样保留，未擅自补全。",
+            "parts": [
+              {
+                "text": "trans",
+                "kind": "prefix",
+                "meaning": "跨越"
+              },
+              {
+                "text": "fer",
+                "kind": "root",
+                "meaning": "携带"
+              }
+            ],
+            "origin_note": "来自拉丁 transferre，trans-“跨越”+ ferre“携带”；英语经古法语 transferer 借入。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/transfer"
+            ]
+          },
+          "transmit": {
+            "memory": "trans-（跨越）+ mit（送）：把信号送过去 → 传输、传播。",
+            "caution": "transmit 的过去式和过去分词是 transmitted，要双写 t；对象常是信号、信息或疾病，运送实物更常用 transport。",
+            "syllables": [
+              "trans",
+              "mit"
+            ],
+            "phonetic": "træns'mit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "trans",
+                "kind": "prefix",
+                "meaning": "跨越"
+              },
+              {
+                "text": "mit",
+                "kind": "root",
+                "meaning": "送；放出"
+              }
+            ],
+            "origin_note": "来自拉丁 transmittere，trans-“跨越”+ mittere“送、放出”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/transmit"
+            ]
+          },
+          "transparent": {
+            "memory": "trans-（穿过）+ par（显现）+ -ent（形容词）：光穿过去而显现 → 透明的。",
+            "caution": "transparent 里的 -parent 与英语 parent“父母”无关；-par- 来自拉丁 parere“显现”。",
+            "syllables": [
+              "trans",
+              "par",
+              "ent"
+            ],
+            "phonetic": "træns'pærәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "trans",
+                "kind": "prefix",
+                "meaning": "穿过"
+              },
+              {
+                "text": "par",
+                "kind": "root",
+                "meaning": "显现"
+              },
+              {
+                "text": "ent",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ],
+            "origin_note": "来自中世纪拉丁 transparens，由 trans-“穿过”和 parere“显现”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/transparent"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "trans-root",
+          "nodes": [
+            {
+              "id": "trans-root",
+              "kind": "root",
+              "title": "trans-",
+              "meaning": "跨越；穿过 · 拉丁 trans"
+            },
+            {
+              "id": "carry-rule",
+              "kind": "rule",
+              "title": "携带 · 运送",
+              "meaning": "trans- + port / fer：把人或物带过某处"
+            },
+            {
+              "id": "send-rule",
+              "kind": "rule",
+              "title": "送出 · 传播",
+              "meaning": "trans- + mit：把信号或信息送出去"
+            },
+            {
+              "id": "change-rule",
+              "kind": "rule",
+              "title": "转变 · 转换",
+              "meaning": "trans- + form / lat：变成另一种形式或语言"
+            },
+            {
+              "id": "through-rule",
+              "kind": "rule",
+              "title": "穿过 · 透显",
+              "meaning": "trans- + par：光穿过而显现"
+            },
+            {
+              "id": "transport",
+              "kind": "word",
+              "word": "transport"
+            },
+            {
+              "id": "transfer",
+              "kind": "word",
+              "word": "transfer"
+            },
+            {
+              "id": "transmit",
+              "kind": "word",
+              "word": "transmit"
+            },
+            {
+              "id": "transform",
+              "kind": "word",
+              "word": "transform"
+            },
+            {
+              "id": "translate",
+              "kind": "word",
+              "word": "translate"
+            },
+            {
+              "id": "transparent",
+              "kind": "word",
+              "word": "transparent"
+            }
+          ],
+          "edges": [
+            {
+              "source": "trans-root",
+              "target": "carry-rule",
+              "label": "跨越 · 携带",
+              "explanation": "trans- 表示“跨越、越过”。与表示“携带”的词根结合，强调把人或物带到另一处。",
+              "basis": "grouping"
+            },
+            {
+              "source": "trans-root",
+              "target": "send-rule",
+              "label": "跨越 · 送出",
+              "explanation": "trans- 表示“跨越”。与表示“送”的词根结合，强调把信号或信息送到远处。",
+              "basis": "grouping"
+            },
+            {
+              "source": "trans-root",
+              "target": "change-rule",
+              "label": "跨越 · 转变",
+              "explanation": "trans- 表示跨到另一边。跨过原有形式或语言的边界，就形成“转变、转换”的意义。",
+              "basis": "grouping"
+            },
+            {
+              "source": "trans-root",
+              "target": "through-rule",
+              "label": "穿过 · 透显",
+              "explanation": "trans- 也可表示“穿过”。光线穿过物体而让后面的东西显现，就是透明。",
+              "basis": "grouping"
+            },
+            {
+              "source": "carry-rule",
+              "target": "transport",
+              "label": "trans- + port",
+              "explanation": "trans-“跨越”+ port“携带”，把人或物从一处运到另一处。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "carry-rule",
+              "target": "transfer",
+              "label": "trans- + fer",
+              "explanation": "trans-“跨越”+ fer“携带”，把人员、资金或物品转移到另一处。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "send-rule",
+              "target": "transmit",
+              "label": "trans- + mit",
+              "explanation": "trans-“跨越”+ mit“送”，把信号、信息或疾病传到别处。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "change-rule",
+              "target": "transform",
+              "label": "trans- + form",
+              "explanation": "trans-“跨越”+ form“形式”，跨到另一种形式，即彻底转变。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "change-rule",
+              "target": "translate",
+              "label": "trans- + late（拉丁 latus）",
+              "explanation": "trans-“跨越”+ -late（来自拉丁 latus“被携带”），把意思带过语言边界，即翻译；-late 不是现代英语的 late。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "through-rule",
+              "target": "transparent",
+              "label": "trans- + par + -ent",
+              "explanation": "trans-“穿过”+ par“显现”+ -ent 形容词后缀，光线穿过而让后面的东西显现。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "trans- 是来自拉丁语的介词和前缀 trans“跨越、穿过、在另一边”。本课六个词都保留这一核心方向：transport、transfer 表示把人或物带过某处，transmit 表示把信号送过去，transform 表示转变成另一种形式，translate 表示把意思带过语言边界，transparent 表示光穿过物体而显现。现代英语中这些词多是整体借入，箭头表示现代学习分支，不表示英语内部逐级派生。",
+          "stages": [
+            {
+              "label": "拉丁 trans",
+              "meaning": "跨越；穿过；在另一边"
+            },
+            {
+              "label": "拉丁复合词",
+              "meaning": "transportare、transferre、transmittere、transformare、transparere 等"
+            },
+            {
+              "label": "英语借入",
+              "meaning": "经法语或直接借入，形成现代词形"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/trans-",
+            "https://en.wiktionary.org/wiki/transport",
+            "https://en.wiktionary.org/wiki/translate",
+            "https://en.wiktionary.org/wiki/transparent"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "auto-prefix",
+      "version": 1,
+      "title": "auto-：自己与自动前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 auto-：核心是希腊 autos“自己”。先分清“自己运转、自己移动”的 automatic、automobile、autopilot，再理解以自己为对象的 autobiography 和 autonomy；不要把 auto- 一律理解成“汽车”，也不把 automatic 当成现代英语随意拼接的新词。",
+      "senses": [
+        {
+          "word": "automatic",
+          "pos": "adjective",
+          "definition_zh": "自动的；无需人工操作而自行运行的",
+          "definition_en": "Working by itself without needing a person to operate it.",
+          "example_en": "The office doors are automatic and open when someone approaches.",
+          "example_zh": "办公室的门是自动的，有人走近就会打开。",
+          "prompt": "The office doors are ___ and open when someone approaches.",
+          "answer": [
+            "automatic"
+          ],
+          "sense_key": "automatic-auto-prefix-network",
+          "domain": "auto-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/automatic"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "automobile",
+          "pos": "noun",
+          "definition_zh": "汽车；机动车",
+          "definition_en": "A road vehicle with an engine, especially a car.",
+          "example_en": "He keeps an old automobile in the garage and drives it on weekends.",
+          "example_zh": "他把一辆旧汽车停在车库里，周末开它出去。",
+          "prompt": "He keeps an old ___ in the garage and drives it on weekends.",
+          "answer": [
+            "automobile"
+          ],
+          "sense_key": "automobile-auto-prefix-network",
+          "domain": "auto-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/automobile"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "autobiography",
+          "pos": "noun",
+          "definition_zh": "自传；由本人讲述自己一生的书",
+          "definition_en": "The story of a person's life written by that person.",
+          "example_en": "She published an autobiography about her years as a young scientist.",
+          "example_zh": "她出版了一部自传，讲述自己年轻时当科学家的岁月。",
+          "prompt": "She published an ___ about her years as a young scientist.",
+          "answer": [
+            "autobiography"
+          ],
+          "sense_key": "autobiography-auto-prefix-network",
+          "domain": "auto-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/autobiography"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "autonomy",
+          "pos": "noun",
+          "definition_zh": "自治；自主权",
+          "definition_en": "The right or ability of a person or group to govern itself.",
+          "example_en": "The region has enjoyed a high degree of autonomy since the agreement.",
+          "example_zh": "自协议签署以来，该地区享有高度自治。",
+          "prompt": "The region has enjoyed a high degree of ___ since the agreement.",
+          "answer": [
+            "autonomy"
+          ],
+          "sense_key": "autonomy-auto-prefix-network",
+          "domain": "auto-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/autonomy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "autopilot",
+          "pos": "noun",
+          "definition_zh": "自动驾驶仪；自动导航装置",
+          "definition_en": "A device that keeps a vehicle or aircraft on a set course without a person steering.",
+          "example_en": "The pilot switched on the autopilot once the plane reached cruising altitude.",
+          "example_zh": "飞机到达巡航高度后，飞行员打开了自动驾驶仪。",
+          "prompt": "The pilot switched on the ___ once the plane reached cruising altitude.",
+          "answer": [
+            "autopilot"
+          ],
+          "sense_key": "autopilot-auto-prefix-network",
+          "domain": "auto-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/autopilot"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "auto-：自己与自动前缀",
+        "focus": "auto-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；automatic 的历史借入单独标注，不把每个含 auto- 的词都当成现代英语新造词。",
+        "nodes": [
+          {
+            "word": "automatic",
+            "label": "自动的"
+          },
+          {
+            "word": "automobile",
+            "label": "汽车"
+          },
+          {
+            "word": "autobiography",
+            "label": "自传"
+          },
+          {
+            "word": "autonomy",
+            "label": "自治；自主权"
+          },
+          {
+            "word": "autopilot",
+            "label": "自动驾驶仪"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "automatic": {
+            "memory": "auto-（自己）+ -matic（自动运动）：自己会动的 → 自动的。",
+            "caution": "automatic 经法语 automatique 来自希腊 automatos“自行运动的”；-matic 不是现代英语可自由组合的后缀，本课把它当整体词基。",
+            "syllables": [
+              "au",
+              "to",
+              "mat",
+              "ic"
+            ],
+            "phonetic": ".ɒ:tә'mætik",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "auto",
+                "kind": "prefix",
+                "meaning": "自己"
+              },
+              {
+                "text": "matic",
+                "kind": "base",
+                "meaning": "希腊 automatos 的后半部分，整体词基"
+              }
+            ],
+            "origin_note": "automatic 经法语 automatique 来自希腊 automatos“自行运动的”，由 autos“自己”与词尾 -matos 构成；不是现代英语用 auto- 随意新造。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/automatic"
+            ]
+          },
+          "automobile": {
+            "memory": "auto-（自己）+ mobile（可移动的）：自己会移动 → 汽车。",
+            "caution": "automobile 是 19 世纪法语用希腊前缀 auto- 加拉丁词根 mobile 造出的混合词，不是古希腊语原词；日常英语更常说 car。",
+            "syllables": [
+              "au",
+              "to",
+              "mo",
+              "bile"
+            ],
+            "phonetic": "'ɒ:tәmәbi:l",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "auto",
+                "kind": "prefix",
+                "meaning": "自己"
+              },
+              {
+                "text": "mobile",
+                "kind": "base",
+                "meaning": "可移动的（拉丁 mobilis）"
+              }
+            ],
+            "origin_note": "automobile 借自法语 automobile，是 auto-“自己”（希腊语）与 mobile“可移动的”（拉丁语）的现代混合构词，19 世纪末进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/automobile"
+            ]
+          },
+          "autobiography": {
+            "memory": "auto-（自己）+ biography（传记）：写自己的传记。",
+            "caution": "autobiography 是自己写的自传；biography 是他人写的传记。auto- 在这里是“自己”，不是“汽车”。",
+            "syllables": [
+              "au",
+              "to",
+              "bi",
+              "og",
+              "ra",
+              "phy"
+            ],
+            "phonetic": ".ɒ:tәubai'ɒgrәfi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "auto",
+                "kind": "prefix",
+                "meaning": "自己"
+              },
+              {
+                "text": "biography",
+                "kind": "base",
+                "meaning": "传记（希腊 bios 生命 + graphein 书写）"
+              }
+            ],
+            "origin_note": "由 auto-“自己”加 biography 构成；biography 源自希腊 bios“生命”与 graphein“书写”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/autobiography"
+            ]
+          },
+          "autonomy": {
+            "memory": "auto-（自己）+ -nomy（法则、管理）：自己管理自己 → 自治。",
+            "caution": "autonomy 是群体或个人的自主权，不是“自动运行”；不要与 automatic 混淆。",
+            "syllables": [
+              "au",
+              "ton",
+              "o",
+              "my"
+            ],
+            "phonetic": "ɒ:'tɒnәmi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "auto",
+                "kind": "prefix",
+                "meaning": "自己"
+              },
+              {
+                "text": "nomy",
+                "kind": "root",
+                "meaning": "法则；管理（希腊 nomos）"
+              }
+            ],
+            "origin_note": "来自希腊 autonomia，autos“自己”+ nomos“法则、管理”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/autonomy"
+            ]
+          },
+          "autopilot": {
+            "memory": "auto-（自己）+ pilot（驾驶）：自己驾驶 → 自动驾驶仪。",
+            "caution": "autopilot 是 20 世纪英语复合词；on autopilot 还可比喻“不假思索地按惯例做事”，本课取装置本义。",
+            "syllables": [
+              "au",
+              "to",
+              "pi",
+              "lot"
+            ],
+            "phonetic": "'ɔ:tәpailәt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "auto",
+                "kind": "prefix",
+                "meaning": "自己"
+              },
+              {
+                "text": "pilot",
+                "kind": "base",
+                "meaning": "驾驶；驾驶员"
+              }
+            ],
+            "origin_note": "由 auto-“自己”与 pilot“驾驶”构成的现代英语复合词，不是希腊或拉丁原词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/autopilot"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "auto-root",
+          "nodes": [
+            {
+              "id": "auto-root",
+              "kind": "root",
+              "title": "auto-",
+              "meaning": "自己 · 希腊 autos"
+            },
+            {
+              "id": "self-acting-rule",
+              "kind": "rule",
+              "title": "自动运转",
+              "meaning": "自己运转的装置或状态"
+            },
+            {
+              "id": "self-moving-rule",
+              "kind": "rule",
+              "title": "自行移动",
+              "meaning": "auto- + mobile：自己会移动"
+            },
+            {
+              "id": "self-directed-rule",
+              "kind": "rule",
+              "title": "自我书写 · 自我管理",
+              "meaning": "auto- + biography / -nomy：以自己为对象"
+            },
+            {
+              "id": "automatic",
+              "kind": "word",
+              "word": "automatic"
+            },
+            {
+              "id": "automobile",
+              "kind": "word",
+              "word": "automobile"
+            },
+            {
+              "id": "autobiography",
+              "kind": "word",
+              "word": "autobiography"
+            },
+            {
+              "id": "autonomy",
+              "kind": "word",
+              "word": "autonomy"
+            },
+            {
+              "id": "autopilot",
+              "kind": "word",
+              "word": "autopilot"
+            }
+          ],
+          "edges": [
+            {
+              "source": "auto-root",
+              "target": "self-acting-rule",
+              "label": "自己运转",
+              "explanation": "auto- 表示“自己”。这一支看不需要人操作、自己运转的装置或状态。",
+              "basis": "grouping"
+            },
+            {
+              "source": "auto-root",
+              "target": "self-moving-rule",
+              "label": "自己移动",
+              "explanation": "auto- 与 mobile“可移动的”组合，指自己会移动的交通工具。",
+              "basis": "grouping"
+            },
+            {
+              "source": "auto-root",
+              "target": "self-directed-rule",
+              "label": "以自己为对象",
+              "explanation": "auto- 也可以把“自己”作为动作的对象：书写自己、管理自己。",
+              "basis": "grouping"
+            },
+            {
+              "source": "self-acting-rule",
+              "target": "automatic",
+              "label": "希腊 automatos 借入",
+              "explanation": "automatic 经法语 automatique 来自希腊 automatos“自行运动的”，不是现代英语用 auto- 新造；auto-“自己”仍可识别，-matic 不宜当作现代自由后缀。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/automatic"
+              ]
+            },
+            {
+              "source": "self-acting-rule",
+              "target": "autopilot",
+              "label": "auto- + pilot",
+              "explanation": "auto-“自己”+ pilot“驾驶”，指自己保持航向、无需人持续操纵的装置。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "self-moving-rule",
+              "target": "automobile",
+              "label": "auto- + mobile",
+              "explanation": "19 世纪法语把 auto-“自己”与 mobile“可移动的”组合成 automobile，英语借来表示汽车；现代仍可按“自己会移动”理解。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "self-directed-rule",
+              "target": "autobiography",
+              "label": "auto- + biography",
+              "explanation": "auto-“自己”+ biography“传记”，即本人讲述自己一生的书。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "self-directed-rule",
+              "target": "autonomy",
+              "label": "auto- + -nomy",
+              "explanation": "auto-“自己”+ -nomy“法则、管理”，即自己管理自己的权利。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "auto- 词族的核心是希腊 autos“自己”。automatic 经法语 automatique 来自希腊 automatos，autonomy 来自希腊 autonomia；autobiography 是后世用 auto- 加 biography 构成的新词；automobile 是 19 世纪法语用希腊前缀加拉丁词根造成的混合词；autopilot 则是现代英语复合词。",
+          "stages": [
+            {
+              "label": "希腊 autos",
+              "meaning": "自己；automatic、autonomy 的词源起点"
+            },
+            {
+              "label": "近代新构词",
+              "meaning": "autobiography、automobile 等以 auto- 构成新词"
+            },
+            {
+              "label": "现代英语复合",
+              "meaning": "autopilot 等继续以 auto- 造词"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/auto-",
+            "https://en.wiktionary.org/wiki/automatic",
+            "https://en.wiktionary.org/wiki/automobile",
+            "https://en.wiktionary.org/wiki/autonomy"
+          ]
+        }
+      }
+    }
+  ]
+}

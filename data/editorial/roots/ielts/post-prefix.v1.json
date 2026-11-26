@@ -1,0 +1,414 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "post-prefix",
+      "version": 1,
+      "title": "post-：在……之后的前缀词族",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 post-：核心是拉丁 post“在后、之后”。postwar、postgraduate、postnatal 是 post- 加在时间相关词前的现代组合；postscript 是拉丁 postscriptum“写在后面”的整体借入；postpone 来自拉丁 postponere“放到后面”，虽可拆成 post- + pōnere“放置”，但不是现代自由组合。注意邮政义的 post 与本前缀同形不同源，不并入本族。",
+      "senses": [
+        {
+          "word": "postpone",
+          "pos": "verb",
+          "definition_zh": "把已安排的事情改到以后进行；推迟，延期",
+          "definition_en": "To arrange for something to happen at a later time than planned.",
+          "example_en": "Heavy rain forced the organisers to postpone the match.",
+          "example_zh": "大雨迫使组织者推迟了比赛。",
+          "prompt": "Heavy rain forced the organisers to ___ the match.",
+          "answer": [
+            "postpone"
+          ],
+          "sense_key": "postpone-post-prefix-network",
+          "domain": "post-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/postpone"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "postwar",
+          "pos": "adjective",
+          "definition_zh": "战争结束之后的；战后的",
+          "definition_en": "Happening or existing after a war.",
+          "example_en": "The city was rebuilt quickly in the postwar years.",
+          "example_zh": "这座城市在战后岁月里迅速重建。",
+          "prompt": "The city was rebuilt quickly in the ___ years.",
+          "answer": [
+            "postwar"
+          ],
+          "sense_key": "postwar-post-prefix-network",
+          "domain": "post-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/postwar"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "postgraduate",
+          "pos": "adjective / noun",
+          "definition_zh": "本科毕业之后继续深造的；研究生",
+          "definition_en": "Relating to study done after a first university degree; a student doing such study.",
+          "example_en": "She began postgraduate studies in biology after graduation.",
+          "example_zh": "毕业后，她开始攻读生物学研究生课程。",
+          "prompt": "She began ___ studies in biology after graduation.",
+          "answer": [
+            "postgraduate"
+          ],
+          "sense_key": "postgraduate-post-prefix-network",
+          "domain": "post-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/postgraduate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "postscript",
+          "pos": "noun",
+          "definition_zh": "信件签名之后补写的附言；补充说明",
+          "definition_en": "An extra message added at the end of a letter after the signature.",
+          "example_en": "He added a postscript to the letter asking for a reply.",
+          "example_zh": "他在信末加了一段附言，请对方回复。",
+          "prompt": "He added a ___ to the letter asking for a reply.",
+          "answer": [
+            "postscript"
+          ],
+          "sense_key": "postscript-post-prefix-network",
+          "domain": "post-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/postscript"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "postnatal",
+          "pos": "adjective",
+          "definition_zh": "婴儿出生之后的；产后的",
+          "definition_en": "Relating to the period after a baby is born.",
+          "example_en": "The clinic offers postnatal care to new mothers.",
+          "example_zh": "这家诊所为新妈妈提供产后护理。",
+          "prompt": "The clinic offers ___ care to new mothers.",
+          "answer": [
+            "postnatal"
+          ],
+          "sense_key": "postnatal-post-prefix-network",
+          "domain": "post-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/postnatal"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "post-：在……之后的前缀词族",
+        "focus": "post-",
+        "note": "从左向右沿规则学习。箭头表示现代学习拆分：post- 加在表示事件或阶段的词前表示“之后”；postscript 与 postpone 分别保留“写在后面”“放到后面”的历史构词。不把邮政义的 post 或同形词混入本族。",
+        "nodes": [
+          {
+            "word": "postpone",
+            "label": "推迟；延期"
+          },
+          {
+            "word": "postwar",
+            "label": "战后的"
+          },
+          {
+            "word": "postgraduate",
+            "label": "研究生（的）"
+          },
+          {
+            "word": "postscript",
+            "label": "附言"
+          },
+          {
+            "word": "postnatal",
+            "label": "产后的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "postpone": {
+            "memory": "post-（在后）+ pone（放置）：把安排放到后面 → 推迟。",
+            "caution": "postpone 通常指主动把安排改到以后，后接名词或动名词（postpone doing sth），不说 postpone to do sth；本词虽含 post-，但它是拉丁借词，不要当作现代 post- + pone 的自由造词。",
+            "syllables": [
+              "post",
+              "pone"
+            ],
+            "phonetic": "pәust'pәun",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "post",
+                "kind": "prefix",
+                "meaning": "在后；之后"
+              },
+              {
+                "text": "pone",
+                "kind": "root",
+                "meaning": "放置（拉丁 pōnere）"
+              }
+            ],
+            "origin_note": "postpone 源自拉丁 postponere“放到后面”：post-“在后”+ pōnere“放置”；16 世纪进入英语，现代义为把事项推迟到以后。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/postpone"
+            ]
+          },
+          "postwar": {
+            "memory": "post-（在……之后）+ war（战争）：战争之后的。",
+            "caution": "postwar 常作定语修饰 years、period 等；反义是 prewar（战前的）。美式英语多不加连字符，英式英语也常见 postwar 写法。",
+            "syllables": [
+              "post",
+              "war"
+            ],
+            "phonetic": "'pәust'wɒ:",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "post",
+                "kind": "prefix",
+                "meaning": "在……之后"
+              },
+              {
+                "text": "war",
+                "kind": "root",
+                "meaning": "战争"
+              }
+            ],
+            "origin_note": "postwar 由 post-“之后”加 war“战争”在现代英语中构成，指战争结束之后的时期或事物。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/postwar"
+            ]
+          },
+          "postgraduate": {
+            "memory": "post-（在……之后）+ graduate（毕业生）：本科毕业之后继续学习 → 研究生阶段的。",
+            "caution": "英式英语 postgraduate 指本科毕业后的研究生阶段；美式英语更常说 graduate student、graduate studies。不要与 postdoctoral（博士后的）混淆。",
+            "syllables": [
+              "post",
+              "grad",
+              "u",
+              "ate"
+            ],
+            "phonetic": "'pәust'^rædjuit, 'pәust'^rædʒuit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "post",
+                "kind": "prefix",
+                "meaning": "在……之后"
+              },
+              {
+                "text": "graduate",
+                "kind": "root",
+                "meaning": "毕业生；毕业"
+              }
+            ],
+            "origin_note": "postgraduate 由 post-“之后”加 graduate“毕业生”构成，指本科毕业之后的学习或学生；graduate 可追溯到拉丁 gradus“步、等级”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/postgraduate"
+            ]
+          },
+          "postscript": {
+            "memory": "post-（在后）+ script（写）：在正文和签名之后写的 → 附言。",
+            "caution": "postscript 指信末附言，常缩写为 P.S.；大写 PostScript 是另一种页面描述语言的名称，属于技术专名，不是本课义项。",
+            "syllables": [
+              "post",
+              "script"
+            ],
+            "phonetic": "'pәustskript",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "post",
+                "kind": "prefix",
+                "meaning": "在后；之后"
+              },
+              {
+                "text": "script",
+                "kind": "root",
+                "meaning": "写；文字（拉丁 scrībere）"
+              }
+            ],
+            "origin_note": "postscript 借自拉丁 postscriptum“写在后面的话”，由 post-“在后”+ scrībere“写”的过去分词构成；现代书信中常缩写为 P.S.。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/postscript"
+            ]
+          },
+          "postnatal": {
+            "memory": "post-（在……之后）+ natal（出生的）：出生之后的 → 产后的。",
+            "caution": "postnatal 是医学和正式用语，日常英语也常说 after the birth；美式医学英语常用 postpartum。反义是 prenatal（产前的）。",
+            "syllables": [
+              "post",
+              "na",
+              "tal"
+            ],
+            "phonetic": "pәust'neitl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "post",
+                "kind": "prefix",
+                "meaning": "在……之后"
+              },
+              {
+                "text": "natal",
+                "kind": "root",
+                "meaning": "出生的（拉丁 nātālis）"
+              }
+            ],
+            "origin_note": "postnatal 由 post-“之后”加拉丁 nātālis“出生的”构成，是近代医学英语中的术语；反义为 prenatal（产前的）。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/postnatal"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "post-root",
+          "nodes": [
+            {
+              "id": "post-root",
+              "kind": "root",
+              "title": "post-",
+              "meaning": "在后；之后 · 拉丁 post"
+            },
+            {
+              "id": "time-after-rule",
+              "kind": "rule",
+              "title": "时间在后",
+              "meaning": "post- + war / graduate / natal：事件或阶段之后"
+            },
+            {
+              "id": "write-after-rule",
+              "kind": "rule",
+              "title": "写在后面",
+              "meaning": "post- + script：正文和签名之后补写"
+            },
+            {
+              "id": "put-after-rule",
+              "kind": "rule",
+              "title": "放到后面",
+              "meaning": "post- + pone：把事项往后放，引申为推迟"
+            },
+            {
+              "id": "postpone",
+              "kind": "word",
+              "word": "postpone"
+            },
+            {
+              "id": "postwar",
+              "kind": "word",
+              "word": "postwar"
+            },
+            {
+              "id": "postgraduate",
+              "kind": "word",
+              "word": "postgraduate"
+            },
+            {
+              "id": "postscript",
+              "kind": "word",
+              "word": "postscript"
+            },
+            {
+              "id": "postnatal",
+              "kind": "word",
+              "word": "postnatal"
+            }
+          ],
+          "edges": [
+            {
+              "source": "post-root",
+              "target": "time-after-rule",
+              "label": "时间在后",
+              "explanation": "post- 放在表示事件或人生阶段的词前，表示该事件结束之后：war → postwar、graduate → postgraduate、natal → postnatal。",
+              "basis": "grouping"
+            },
+            {
+              "source": "post-root",
+              "target": "write-after-rule",
+              "label": "写在后面",
+              "explanation": "post- 放在 script 前，指正文和签名之后补写的内容。",
+              "basis": "grouping"
+            },
+            {
+              "source": "post-root",
+              "target": "put-after-rule",
+              "label": "放到后面",
+              "explanation": "postpone 来自拉丁 postponere，把事项放到后面，引申为推迟。",
+              "basis": "grouping"
+            },
+            {
+              "source": "time-after-rule",
+              "target": "postwar",
+              "label": "post- + war",
+              "explanation": "post-“之后”+ war“战争”，得到战后的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "time-after-rule",
+              "target": "postgraduate",
+              "label": "post- + graduate",
+              "explanation": "post-“之后”+ graduate“毕业生”，得到本科毕业之后的、研究生阶段的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "time-after-rule",
+              "target": "postnatal",
+              "label": "post- + natal",
+              "explanation": "post-“之后”+ natal“出生的”，得到出生之后的、产后的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "write-after-rule",
+              "target": "postscript",
+              "label": "post- + script（写）",
+              "explanation": "post-“在后”+ script“写”，得到写在正文之后的附言；词源上 postscript 是拉丁 postscriptum 的整体借入。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "put-after-rule",
+              "target": "postpone",
+              "label": "post- + pone（放置）",
+              "explanation": "post-“在后”+ pone（拉丁 pōnere“放置”），把事项放到后面就是推迟；postpone 是拉丁借词，不是现代自由组合。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "post- 来自拉丁 post“在后、之后”。postwar、postgraduate、postnatal 是现代英语中 post- 加在时间相关词前构成的组合；postscript 是拉丁 postscriptum“写在后面”的整体借入；postpone 来自拉丁 postponere“放到后面”，虽可分析为 post- + pōnere“放置”，但它是历史借词，不是现代自由组合。另注意：英语单词 post（邮政、柱子）与这个前缀同形不同源，不并入本课。",
+          "stages": [
+            {
+              "label": "拉丁 post",
+              "meaning": "在后；之后"
+            },
+            {
+              "label": "拉丁复合词",
+              "meaning": "postscriptum“写在后面”、postponere“放到后面”等形成"
+            },
+            {
+              "label": "现代英语组合",
+              "meaning": "postwar、postgraduate、postnatal 由 post- 加词构成"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/post-",
+            "https://en.wiktionary.org/wiki/postpone",
+            "https://en.wiktionary.org/wiki/postwar",
+            "https://en.wiktionary.org/wiki/postgraduate",
+            "https://en.wiktionary.org/wiki/postscript",
+            "https://en.wiktionary.org/wiki/postnatal"
+          ]
+        }
+      }
+    }
+  ]
+}

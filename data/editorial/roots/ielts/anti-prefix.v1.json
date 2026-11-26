@@ -1,0 +1,408 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "anti-prefix",
+      "version": 1,
+      "title": "anti-：反对与对抗前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 anti-：核心是希腊语“反对、对抗”。医学术语里 anti- 对抗病原、毒素或外来物（antibiotic、antibody、antidote）；社会议题里直接表示反对某种现象（antisocial、antiwar）。本课区分透明现代构词与历史借入，不把 antidote 硬拆成现代 anti- + dote。",
+      "senses": [
+        {
+          "word": "antibiotic",
+          "pos": "noun / adjective",
+          "definition_zh": "抗生素；能抑制或杀死细菌的物质（作形容词时指抗生的）",
+          "definition_en": "A substance that stops bacteria from growing or kills them; (as an adjective) able to do this.",
+          "example_en": "The doctor prescribed an antibiotic for the throat infection.",
+          "example_zh": "医生为喉部感染开了抗生素。",
+          "prompt": "The doctor prescribed an ___ for the throat infection.",
+          "answer": [
+            "antibiotic"
+          ],
+          "sense_key": "antibiotic-anti-prefix-network",
+          "domain": "anti-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/antibiotic"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "antisocial",
+          "pos": "adjective",
+          "definition_zh": "不爱社交的；有意避开与他人交往的",
+          "definition_en": "Not wanting to spend time with other people; avoiding social contact.",
+          "example_en": "He became antisocial after moving to a new city and rarely left his flat.",
+          "example_zh": "搬到新城市后，他变得不爱社交，很少离开公寓。",
+          "prompt": "He became ___ after moving to a new city and rarely left his flat.",
+          "answer": [
+            "antisocial"
+          ],
+          "sense_key": "antisocial-anti-prefix-network",
+          "domain": "anti-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/antisocial"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "antidote",
+          "pos": "noun",
+          "definition_zh": "解毒剂；解毒药",
+          "definition_en": "A medicine that counteracts a poison or venom.",
+          "example_en": "The hospital keeps an antidote for snake bites.",
+          "example_zh": "这家医院备有用于蛇咬伤的解毒剂。",
+          "prompt": "The hospital keeps an ___ for snake bites.",
+          "answer": [
+            "antidote"
+          ],
+          "sense_key": "antidote-anti-prefix-network",
+          "domain": "anti-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/antidote"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "antibody",
+          "pos": "noun",
+          "definition_zh": "抗体；免疫系统产生的、能识别并结合特定抗原的蛋白质",
+          "definition_en": "A protein produced by the immune system that recognizes and binds to a specific antigen.",
+          "example_en": "The vaccine helps the body produce a protective antibody against the virus.",
+          "example_zh": "疫苗帮助身体产生针对该病毒的保护性抗体。",
+          "prompt": "The vaccine helps the body produce a protective ___ against the virus.",
+          "answer": [
+            "antibody"
+          ],
+          "sense_key": "antibody-anti-prefix-network",
+          "domain": "anti-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/antibody"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "antiwar",
+          "pos": "adjective",
+          "definition_zh": "反对战争的；反战的",
+          "definition_en": "Opposed to war.",
+          "example_en": "The antiwar protesters gathered outside the government building.",
+          "example_zh": "反战抗议者聚集在政府大楼外。",
+          "prompt": "The ___ protesters gathered outside the government building.",
+          "answer": [
+            "antiwar"
+          ],
+          "sense_key": "antiwar-anti-prefix-network",
+          "domain": "anti-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/antiwar"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "anti-：反对与对抗前缀",
+        "focus": "anti-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或历史借入：anti- 在医学术语中对抗病原、毒素或外来物，在社会议题中直接表示“反对”；antidote 是历史借入，不按现代 anti- + dote 自由拆分。",
+        "nodes": [
+          {
+            "word": "antibiotic",
+            "label": "抗生素"
+          },
+          {
+            "word": "antisocial",
+            "label": "不爱社交的"
+          },
+          {
+            "word": "antidote",
+            "label": "解毒剂"
+          },
+          {
+            "word": "antibody",
+            "label": "抗体"
+          },
+          {
+            "word": "antiwar",
+            "label": "反战的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "antibiotic": {
+            "memory": "anti-（反对；对抗）+ biotic（生命的）：对抗生命体 → 杀死或抑制细菌的抗生素。",
+            "caution": "抗生素只对细菌等微生物有效，对普通病毒性感冒无效；不要把所有“消炎药”都叫 antibiotic。",
+            "syllables": [
+              "an",
+              "ti",
+              "bi",
+              "ot",
+              "ic"
+            ],
+            "phonetic": ".æntibai'ɒtik",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "anti",
+                "kind": "prefix",
+                "meaning": "反对；对抗"
+              },
+              {
+                "text": "biotic",
+                "kind": "base",
+                "meaning": "生命的"
+              }
+            ],
+            "origin_note": "antibiotic 经法语 antibiotique 进入英语，由 anti-“反对”与希腊语 bios“生命”相关的 biotic 成分构成；现代义指抑制或杀死细菌的物质。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/antibiotic"
+            ]
+          },
+          "antisocial": {
+            "memory": "anti-（反对；对抗）+ social（社交的）：抗拒社交 → 不爱社交的。",
+            "caution": "antisocial 既可指“不爱社交的”，也可指“反社会的、危害社会的”；本课取“不爱社交”义，阅读时按语境判断。",
+            "syllables": [
+              "an",
+              "ti",
+              "so",
+              "cial"
+            ],
+            "phonetic": ".ænti'sәuʃәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "anti",
+                "kind": "prefix",
+                "meaning": "反对；对抗"
+              },
+              {
+                "text": "social",
+                "kind": "base",
+                "meaning": "社会的；社交的"
+              }
+            ],
+            "origin_note": "由 anti-（反对；对抗）加 social（社会的、社交的）构成，是透明的现代英语构词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/antisocial"
+            ]
+          },
+          "antidote": {
+            "memory": "anti-（对抗）+ 希腊语“给予”：针对中毒而给出的东西 → 解毒剂。",
+            "caution": "antidote 还可引申为“缓解某问题的方法”，如 an antidote to boredom；本课取本义的解毒剂。",
+            "syllables": [
+              "an",
+              "ti",
+              "dote"
+            ],
+            "phonetic": "'æntidәut",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "anti",
+                "kind": "prefix",
+                "meaning": "反对；对抗"
+              },
+              {
+                "text": "dote",
+                "kind": "base",
+                "meaning": "希腊语“给予”成分的演变"
+              }
+            ],
+            "origin_note": "经拉丁 antidotum 借自希腊 antidoton，原意“given against”，由 anti-“反对”与 didonai“给予”构成；现代拼写中第二成分不再是独立英语词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/antidote"
+            ]
+          },
+          "antibody": {
+            "memory": "anti-（对抗）+ body（身体）：身体里用来对抗外来物的蛋白质 → 抗体。",
+            "caution": "抗体是免疫系统产生的蛋白质，抗原 antigen 是触发免疫反应的外来物质；两者相对，不要混淆。",
+            "syllables": [
+              "an",
+              "ti",
+              "bod",
+              "y"
+            ],
+            "phonetic": "'æntibɒdi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "anti",
+                "kind": "prefix",
+                "meaning": "反对；对抗"
+              },
+              {
+                "text": "body",
+                "kind": "base",
+                "meaning": "身体；物质"
+              }
+            ],
+            "origin_note": "按德语 Antikörper 仿译（calque）而成，字面由 anti-（对抗）与 body（身体）组成；现代指免疫系统中识别并结合抗原的蛋白质。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/antibody"
+            ]
+          },
+          "antiwar": {
+            "memory": "anti-（反对）+ war（战争）：反对战争的。",
+            "caution": "antiwar 常作定语，如 antiwar movement；也可写作 anti-war，本课按词单的连写形式教学。",
+            "syllables": [
+              "an",
+              "ti",
+              "war"
+            ],
+            "phonetic": "'ænti'wɔ:",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "anti",
+                "kind": "prefix",
+                "meaning": "反对；对抗"
+              },
+              {
+                "text": "war",
+                "kind": "base",
+                "meaning": "战争"
+              }
+            ],
+            "origin_note": "由 anti-（反对）加 war（战争）构成，是透明的现代英语复合形容词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/antiwar"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "anti-root",
+          "nodes": [
+            {
+              "id": "anti-root",
+              "kind": "root",
+              "title": "anti-",
+              "meaning": "反对；对抗 · 希腊语 anti"
+            },
+            {
+              "id": "bio-rule",
+              "kind": "rule",
+              "title": "对抗病原与毒素",
+              "meaning": "anti- + 生命/身体/给予相关成分"
+            },
+            {
+              "id": "oppose-rule",
+              "kind": "rule",
+              "title": "反对社会现象与战争",
+              "meaning": "anti- + social / war"
+            },
+            {
+              "id": "antibiotic",
+              "kind": "word",
+              "word": "antibiotic"
+            },
+            {
+              "id": "antisocial",
+              "kind": "word",
+              "word": "antisocial"
+            },
+            {
+              "id": "antidote",
+              "kind": "word",
+              "word": "antidote"
+            },
+            {
+              "id": "antibody",
+              "kind": "word",
+              "word": "antibody"
+            },
+            {
+              "id": "antiwar",
+              "kind": "word",
+              "word": "antiwar"
+            }
+          ],
+          "edges": [
+            {
+              "source": "anti-root",
+              "target": "bio-rule",
+              "label": "医学 · 免疫 · 解毒",
+              "explanation": "anti- 表示“反对、对抗”，在医学和生物学术语中常用于对抗细菌、毒素或外来抗原。",
+              "basis": "grouping"
+            },
+            {
+              "source": "anti-root",
+              "target": "oppose-rule",
+              "label": "社会 · 战争",
+              "explanation": "anti- 直接加在社会议题相关词前，表示反对某种现象或做法。",
+              "basis": "grouping"
+            },
+            {
+              "source": "bio-rule",
+              "target": "antibiotic",
+              "label": "anti- + biotic",
+              "explanation": "anti-“对抗”+ biotic“生命的”，得到“抗生的”；名词指抑制或杀死细菌的抗生素。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "bio-rule",
+              "target": "antibody",
+              "label": "anti- + body",
+              "explanation": "anti-“对抗”+ body“身体”，仿译德语 Antikörper；现代指免疫系统中识别并结合抗原的蛋白质。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "bio-rule",
+              "target": "antidote",
+              "label": "希腊语 anti- + “给予”",
+              "explanation": "antidote 经拉丁语借自希腊语 antidoton“given against”，由 anti-“反对”和 didonai“给予”构成；现代拼写中的 dote 不是独立英语词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/antidote"
+              ]
+            },
+            {
+              "source": "oppose-rule",
+              "target": "antisocial",
+              "label": "anti- + social",
+              "explanation": "anti-“反对/抗拒”+ social“社交的”，表示不爱社交的；也可指反社会的，需按语境区分。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "oppose-rule",
+              "target": "antiwar",
+              "label": "anti- + war",
+              "explanation": "anti-“反对”+ war“战争”，表示反战的。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "anti- 源自希腊语 anti“反对、对抗”，经拉丁语和法语进入英语，成为能产前缀。antibiotic、antidote 经法语或拉丁语借入，antibody 是仿译德语的科学术语；antisocial、antiwar 是现代英语中透明的 anti- 构词。",
+          "stages": [
+            {
+              "label": "希腊语 anti",
+              "meaning": "反对；对抗；代替"
+            },
+            {
+              "label": "科学术语借入",
+              "meaning": "antibiotic、antidote、antibody 等经法语、拉丁语或仿译进入英语"
+            },
+            {
+              "label": "现代构词",
+              "meaning": "anti- 加 social、war 等词，表示反对某现象"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/anti-",
+            "https://en.wiktionary.org/wiki/antibiotic",
+            "https://en.wiktionary.org/wiki/antidote",
+            "https://en.wiktionary.org/wiki/antiwar"
+          ]
+        }
+      }
+    }
+  ]
+}

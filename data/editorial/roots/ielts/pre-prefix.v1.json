@@ -1,0 +1,485 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "pre-prefix",
+      "version": 1,
+      "title": "pre-：在……之前的前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 pre-：核心含义是“在……之前”；分清预先判断与观看、提前准备、挡在前面、时间顺序在前四类关系，并注意 preview、prehistoric 是英语内部较晚构成的词，而 predict、prepare、prevent、precede 是经法语或拉丁语整体借入的词。",
+      "senses": [
+        {
+          "word": "predict",
+          "pos": "verb",
+          "definition_zh": "根据已有知识或证据判断将来会发生什么；预测、预言",
+          "definition_en": "To say or estimate what will happen in the future, based on knowledge or evidence.",
+          "example_en": "Scientists use computer models to predict how a storm will move.",
+          "example_zh": "科学家用计算机模型预测风暴会如何移动。",
+          "prompt": "Scientists use computer models to ___ how a storm will move.",
+          "answer": [
+            "predict"
+          ],
+          "sense_key": "predict-pre-prefix-network",
+          "domain": "pre-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/predict"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "prepare",
+          "pos": "verb",
+          "definition_zh": "为将要发生的事或要做的事提前做好准备",
+          "definition_en": "To make someone or something ready for a future event or task.",
+          "example_en": "Good teachers help students prepare for exams instead of just memorising facts.",
+          "example_zh": "好老师帮助学生为考试做准备，而不只是背诵事实。",
+          "prompt": "Good teachers help students ___ for exams instead of just memorising facts.",
+          "answer": [
+            "prepare"
+          ],
+          "sense_key": "prepare-pre-prefix-network",
+          "domain": "pre-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/prepare"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "preview",
+          "pos": "noun / verb",
+          "definition_zh": "影片、展览等正式公开前的观看机会；预先观看、预览",
+          "definition_en": "A chance to see a film, exhibition, or product before it is shown to the public; to see something in advance.",
+          "example_en": "The film had a special preview for journalists on Thursday.",
+          "example_zh": "这部电影周四为记者举行了一场特别预览。",
+          "prompt": "The film had a special ___ for journalists on Thursday.",
+          "answer": [
+            "preview"
+          ],
+          "sense_key": "preview-pre-prefix-network",
+          "domain": "pre-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/preview"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "prevent",
+          "pos": "verb",
+          "definition_zh": "阻止某事发生，尤其指预防有害的事",
+          "definition_en": "To stop something from happening, especially something harmful.",
+          "example_en": "Regular exercise can help prevent heart disease.",
+          "example_zh": "经常锻炼有助于预防心脏病。",
+          "prompt": "Regular exercise can help ___ heart disease.",
+          "answer": [
+            "prevent"
+          ],
+          "sense_key": "prevent-pre-prefix-network",
+          "domain": "pre-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/prevent"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "prehistoric",
+          "pos": "adjective",
+          "definition_zh": "属于有文字记录以前时代的；史前的",
+          "definition_en": "Relating to the time before written history.",
+          "example_en": "The cave contains prehistoric paintings made thousands of years ago.",
+          "example_zh": "这个洞穴里有数千年前绘制的史前壁画。",
+          "prompt": "The cave contains ___ paintings made thousands of years ago.",
+          "answer": [
+            "prehistoric"
+          ],
+          "sense_key": "prehistoric-pre-prefix-network",
+          "domain": "pre-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/prehistoric"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "precede",
+          "pos": "verb",
+          "definition_zh": "在时间或顺序上先于某事或某人发生；在……之前",
+          "definition_en": "To happen or come before something or someone in time or order.",
+          "example_en": "At the ceremony, short speeches precede the award presentation.",
+          "example_zh": "在典礼上，简短的致辞先于颁奖环节。",
+          "prompt": "At the ceremony, short speeches ___ the award presentation.",
+          "answer": [
+            "precede"
+          ],
+          "sense_key": "precede-pre-prefix-network",
+          "domain": "pre-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/precede"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "pre-：在……之前的前缀",
+        "focus": "pre-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：pre- 与不同词基组合，可表示预先判断、提前准备、挡在前面或时间顺序在前；词基的历史来源与拼写变化在 teaching 中说明。",
+        "nodes": [
+          {
+            "word": "predict",
+            "label": "预测"
+          },
+          {
+            "word": "prepare",
+            "label": "准备"
+          },
+          {
+            "word": "preview",
+            "label": "预览"
+          },
+          {
+            "word": "prevent",
+            "label": "阻止；预防"
+          },
+          {
+            "word": "prehistoric",
+            "label": "史前的"
+          },
+          {
+            "word": "precede",
+            "label": "先于；在……之前"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "predict": {
+            "memory": "pre-（在前）+ dict（说）：事情发生前先说出来 → 预测。",
+            "caution": "predict 强调依据知识或证据判断未来，不是随意猜测；不要把它与语气更随意的 guess 等同。",
+            "syllables": [
+              "pre",
+              "dict"
+            ],
+            "phonetic": "pri'dikt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pre",
+                "kind": "prefix",
+                "meaning": "在……之前"
+              },
+              {
+                "text": "dict",
+                "kind": "root",
+                "meaning": "说（拉丁 dicere）"
+              }
+            ],
+            "origin_note": "predict 借自拉丁语，源自拉丁 praedīcere“预先说出、预言”：prae-“在前”+ dīcere“说”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/predict"
+            ]
+          },
+          "prepare": {
+            "memory": "pre-（在前）+ pare（准备）：在需要之前先备好 → 准备。",
+            "caution": "prepare 里的 pare 是拉丁 parare“准备”的历史词根，不是现代英语单词 pare“削皮”；整词经法语进入英语。",
+            "syllables": [
+              "pre",
+              "pare"
+            ],
+            "phonetic": "pri'pєә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pre",
+                "kind": "prefix",
+                "meaning": "在……之前"
+              },
+              {
+                "text": "pare",
+                "kind": "root",
+                "meaning": "准备；使就绪（拉丁 parare）"
+              }
+            ],
+            "origin_note": "prepare 来自中古法语 préparer，可追溯到拉丁 praeparāre：prae-“在前”+ parāre“准备”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/prepare"
+            ]
+          },
+          "preview": {
+            "memory": "pre-（在前）+ view（看）：正式公开前先看 → 预览。",
+            "caution": "preview 是英语内部由 pre- + view 构成的现代词，view 本身是英语单词；不要把它说成某个拉丁动词的直接派生。",
+            "syllables": [
+              "pre",
+              "view"
+            ],
+            "phonetic": "'pri:vju:",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pre",
+                "kind": "prefix",
+                "meaning": "在……之前"
+              },
+              {
+                "text": "view",
+                "kind": "base",
+                "meaning": "看；景象"
+              }
+            ],
+            "origin_note": "preview 由英语内部的 pre-“在前”+ view“看”构成，是较晚出现的现代复合词；pre- 与拉丁 prae- 同源。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/preview"
+            ]
+          },
+          "prevent": {
+            "memory": "pre-（在前）+ vent（来）：先一步来到前面挡住 → 阻止、预防。",
+            "caution": "prevent 的 vent 来自拉丁 venire“来”（词干 vent-），不是现代英语 vent“通风口；排放”；“阻止”义由“先到、挡在前面”引申而来。",
+            "syllables": [
+              "pre",
+              "vent"
+            ],
+            "phonetic": "pri'vent",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pre",
+                "kind": "prefix",
+                "meaning": "在……之前"
+              },
+              {
+                "text": "vent",
+                "kind": "root",
+                "meaning": "来（拉丁 venire）"
+              }
+            ],
+            "origin_note": "prevent 经中古英语进入，源自拉丁 praevenīre：prae-“在前”+ venīre“来”，本义“先来”，后引申为阻止、预防。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/prevent"
+            ]
+          },
+          "prehistoric": {
+            "memory": "pre-（在前）+ historic（历史的）：有历史之前 → 史前的。",
+            "caution": "prehistoric 指有文字记录以前的人类时期；不要与 ancient“古代的”完全等同，后者常包括已有文字和文明的时期。该词由英语内部 pre- + historic 构成。",
+            "syllables": [
+              "pre",
+              "his",
+              "tor",
+              "ic"
+            ],
+            "phonetic": "'pri:his'tɔrik",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pre",
+                "kind": "prefix",
+                "meaning": "在……之前"
+              },
+              {
+                "text": "historic",
+                "kind": "base",
+                "meaning": "历史的"
+              }
+            ],
+            "origin_note": "prehistoric 由英语内部的 pre-“在前”+ historic“历史的”构成，19 世纪开始使用。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/prehistoric"
+            ]
+          },
+          "precede": {
+            "memory": "pre-（在前）+ cede（走）：走在前面 → 先于、在……之前发生。",
+            "caution": "precede 与 proceed 形近但不同：precede 是“在……之前”，proceed 是“继续进行”；cede 在这里也不是现代英语 cede“割让”的意思。",
+            "syllables": [
+              "pre",
+              "cede"
+            ],
+            "phonetic": ".pri:'si:d",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pre",
+                "kind": "prefix",
+                "meaning": "在……之前"
+              },
+              {
+                "text": "cede",
+                "kind": "root",
+                "meaning": "走；行进（拉丁 cedere）"
+              }
+            ],
+            "origin_note": "precede 经古法语 preceder 进入英语，源自拉丁 praecēdere：prae-“在前”+ cēdere“走”，字面是“走在前面”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/precede"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "pre-root",
+          "nodes": [
+            {
+              "id": "pre-root",
+              "kind": "root",
+              "title": "pre-",
+              "meaning": "在……之前 · 拉丁 prae-"
+            },
+            {
+              "id": "foresee-rule",
+              "kind": "rule",
+              "title": "预先判断与观看",
+              "meaning": "pre- + dict / view：事情发生前先说出或先看到"
+            },
+            {
+              "id": "prepare-rule",
+              "kind": "rule",
+              "title": "提前准备",
+              "meaning": "pre- + parare：在需要之前使就绪"
+            },
+            {
+              "id": "prevent-rule",
+              "kind": "rule",
+              "title": "挡在前面",
+              "meaning": "pre- + venire：先到一步，引申为阻止"
+            },
+            {
+              "id": "order-rule",
+              "kind": "rule",
+              "title": "时间与顺序在前",
+              "meaning": "pre- + historic / cedere：先于某个时间或走在前面"
+            },
+            {
+              "id": "predict",
+              "kind": "word",
+              "word": "predict"
+            },
+            {
+              "id": "prepare",
+              "kind": "word",
+              "word": "prepare"
+            },
+            {
+              "id": "preview",
+              "kind": "word",
+              "word": "preview"
+            },
+            {
+              "id": "prevent",
+              "kind": "word",
+              "word": "prevent"
+            },
+            {
+              "id": "prehistoric",
+              "kind": "word",
+              "word": "prehistoric"
+            },
+            {
+              "id": "precede",
+              "kind": "word",
+              "word": "precede"
+            }
+          ],
+          "edges": [
+            {
+              "source": "pre-root",
+              "target": "foresee-rule",
+              "label": "预先说 · 预先看",
+              "explanation": "pre- 表示“在……之前”。把“说”或“看”放在事情发生前，形成预测和预览。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pre-root",
+              "target": "prepare-rule",
+              "label": "提前准备",
+              "explanation": "pre- 表示“在……之前”。在需要之前把事物准备好，就是 prepare 的核心意象。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pre-root",
+              "target": "prevent-rule",
+              "label": "先到前面 · 阻挡",
+              "explanation": "pre- 表示“在前”。先一步来到前面挡住，引申为阻止事情发生。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pre-root",
+              "target": "order-rule",
+              "label": "时间之前 · 走在前面",
+              "explanation": "pre- 还表示时间或顺序上的“先于”：先于有文字历史的时代，或走在别人前面。",
+              "basis": "grouping"
+            },
+            {
+              "source": "foresee-rule",
+              "target": "predict",
+              "label": "pre- + dict（说）",
+              "explanation": "pre-“在前”+ dict“说”，事情发生前先说出来，就是预测、预言；dict 是拉丁 dicere 的词根，不是自由单词。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "foresee-rule",
+              "target": "preview",
+              "label": "pre- + view（看）",
+              "explanation": "pre-“在前”+ view“看”，正式公开前先看，就是预览；preview 是英语内部构成的现代词。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "prepare-rule",
+              "target": "prepare",
+              "label": "pre- + pare（准备）",
+              "explanation": "pre-“在前”+ pare（拉丁 parare“准备”），在需要之前先备好，就是准备。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "prevent-rule",
+              "target": "prevent",
+              "label": "pre- + vent（来）",
+              "explanation": "pre-“在前”+ vent（拉丁 venire“来”），先一步来到前面挡住，引申为阻止、预防。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "order-rule",
+              "target": "prehistoric",
+              "label": "pre- + historic",
+              "explanation": "pre-“在前”+ historic“历史的”，有文字历史之前就是史前的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "order-rule",
+              "target": "precede",
+              "label": "pre- + cede（走）",
+              "explanation": "pre-“在前”+ cede（拉丁 cedere“走”），走在前面就是先于、在……之前发生。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "pre- 来自拉丁 prae-“在……之前”。predict、prepare、prevent、precede 经法语或拉丁语整体进入英语，preview、prehistoric 是英语内部较晚构成的词；现代学习都可以按 pre- + 词基理解，但 pare、vent、cede 是历史词根，不是可以单独使用的现代英语单词。",
+          "stages": [
+            {
+              "label": "拉丁 prae-",
+              "meaning": "在……之前"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "predict、prepare、prevent、precede 等进入英语"
+            },
+            {
+              "label": "英语内部构成",
+              "meaning": "preview、prehistoric 等现代词形成"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/pre-",
+            "https://en.wiktionary.org/wiki/predict",
+            "https://en.wiktionary.org/wiki/prepare",
+            "https://en.wiktionary.org/wiki/prevent"
+          ]
+        }
+      }
+    }
+  ]
+}

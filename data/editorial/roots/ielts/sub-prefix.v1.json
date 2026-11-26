@@ -1,0 +1,472 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "sub-prefix",
+      "version": 1,
+      "title": "sub-：在下与次级前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 sub-：核心义是拉丁语 sub“在下”，在 support、suspend 中分别拼作 sup-、sus-；再分清空间位置的“在下”（submarine、subway）、承托与悬停（support、suspend）和等级从属的“次级”（subset、submit）。三条分支是学习组织，不把所有词当成同一条历史派生链。",
+      "senses": [
+        {
+          "word": "submarine",
+          "pos": "noun",
+          "definition_zh": "能在海面之下航行和作业的舰艇；潜水艇",
+          "definition_en": "A vessel built to travel and operate beneath the surface of the sea.",
+          "example_en": "The research submarine mapped the seafloor near the island.",
+          "example_zh": "这艘科研潜艇绘制了岛屿附近的海底地形。",
+          "prompt": "The research ___ mapped the seafloor near the island.",
+          "answer": [
+            "submarine"
+          ],
+          "sense_key": "submarine-sub-prefix-network",
+          "domain": "sub-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/submarine"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "subway",
+          "pos": "noun",
+          "definition_zh": "城市中在地下运行的地铁系统；（英式）地下人行通道",
+          "definition_en": "An underground railway system in a city, or an underground passage for pedestrians.",
+          "example_en": "She takes the subway to work every morning.",
+          "example_zh": "她每天早上乘地铁上班。",
+          "prompt": "She takes the ___ to work every morning.",
+          "answer": [
+            "subway"
+          ],
+          "sense_key": "subway-sub-prefix-network",
+          "domain": "sub-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/subway"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "subset",
+          "pos": "noun",
+          "definition_zh": "全部元素都属于另一集合的集合；子集",
+          "definition_en": "A set in which every member also belongs to a larger set.",
+          "example_en": "Every element in this subset also belongs to the larger set.",
+          "example_zh": "这个子集中的每个元素也都属于更大的集合。",
+          "prompt": "Every element in this ___ also belongs to the larger set.",
+          "answer": [
+            "subset"
+          ],
+          "sense_key": "subset-sub-prefix-network",
+          "domain": "sub-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/subset"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "submit",
+          "pos": "verb",
+          "definition_zh": "把文件、申请或作品正式交给有关方面审阅；提交",
+          "definition_en": "To hand in a document, application, or proposal for official consideration.",
+          "example_en": "Students must submit their essays by Friday afternoon.",
+          "example_zh": "学生必须在周五下午之前提交论文。",
+          "prompt": "Students must ___ their essays by Friday afternoon.",
+          "answer": [
+            "submit"
+          ],
+          "sense_key": "submit-sub-prefix-network",
+          "domain": "sub-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/submit"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "support",
+          "pos": "verb / noun",
+          "definition_zh": "帮助某人或某事物维持、成功；从下方承托",
+          "definition_en": "To help a person or thing continue or succeed; to hold something up from below.",
+          "example_en": "Many countries support small businesses through tax breaks.",
+          "example_zh": "许多国家通过税收减免支持小企业。",
+          "prompt": "Many countries ___ small businesses through tax breaks.",
+          "answer": [
+            "support"
+          ],
+          "sense_key": "support-sub-prefix-network",
+          "domain": "sub-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/support"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "suspend",
+          "pos": "verb",
+          "definition_zh": "使活动、决定或服务暂时停止；暂停",
+          "definition_en": "To stop an activity, decision, or service for a period of time.",
+          "example_en": "Airlines often suspend flights to the island during storms.",
+          "example_zh": "暴风雨期间，航空公司常常暂停飞往该岛的航班。",
+          "prompt": "Airlines often ___ flights to the island during storms.",
+          "answer": [
+            "suspend"
+          ],
+          "sense_key": "suspend-sub-prefix-network",
+          "domain": "sub-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/suspend"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "sub-：在下与次级前缀",
+        "focus": "sub-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：sub- 的空间“在下”、承托/悬停和等级“次级”分开呈现；support、suspend 中的 sup-/sus- 是拼写变体，不是另一套词根。",
+        "nodes": [
+          {
+            "word": "submarine",
+            "label": "潜水艇"
+          },
+          {
+            "word": "subway",
+            "label": "地铁"
+          },
+          {
+            "word": "subset",
+            "label": "子集"
+          },
+          {
+            "word": "submit",
+            "label": "提交"
+          },
+          {
+            "word": "support",
+            "label": "支持"
+          },
+          {
+            "word": "suspend",
+            "label": "暂停"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "submarine": {
+            "memory": "sub-（在下）+ marine（海的）：在海面之下航行的舰艇。",
+            "caution": "submarine 也可作形容词，表示“海底的、水下的”；本课取名词“潜水艇”义。marine 是借入的“海的”词基，不要把它再拆成现代英语的自由语素。",
+            "syllables": [
+              "sub",
+              "ma",
+              "rine"
+            ],
+            "phonetic": "'sʌbmәri:n",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sub",
+                "kind": "prefix",
+                "meaning": "在下"
+              },
+              {
+                "text": "marine",
+                "kind": "base",
+                "meaning": "海的；海洋"
+              }
+            ],
+            "origin_note": "submarine 由 sub-“在下”加 marine“海的”构成；marine 经法语进入英语，可追溯到拉丁 marinus，与 mare“海”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/submarine"
+            ]
+          },
+          "subway": {
+            "memory": "sub-（在下）+ way（道路）：在地下的道路 → 地铁。",
+            "caution": "美式英语常用 subway 指地铁；英式英语更常说 underground 或 tube。subway 在英式英语中还可指地下人行通道。",
+            "syllables": [
+              "sub",
+              "way"
+            ],
+            "phonetic": "'sʌbwei",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sub",
+                "kind": "prefix",
+                "meaning": "在下"
+              },
+              {
+                "text": "way",
+                "kind": "base",
+                "meaning": "道路"
+              }
+            ],
+            "origin_note": "subway 由 sub-“在下”加 way“道路”构成，最初可指地下通道，后来也指地下铁路。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/subway"
+            ]
+          },
+          "subset": {
+            "memory": "sub-（次级）+ set（集合）：从属于更大集合的那一部分。",
+            "caution": "subset 是数学与逻辑术语，强调集合之间的包含关系；不要用它泛指任何“一部分”。",
+            "syllables": [
+              "sub",
+              "set"
+            ],
+            "phonetic": "'sʌbset",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sub",
+                "kind": "prefix",
+                "meaning": "在下；次级"
+              },
+              {
+                "text": "set",
+                "kind": "base",
+                "meaning": "集合"
+              }
+            ],
+            "origin_note": "subset 是现代英语术语，由 sub-“在下、次级”加 set“集合”构成，表示被包含在另一集合中的集合。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/subset"
+            ]
+          },
+          "submit": {
+            "memory": "sub-（在下）+ mit（送）：把材料送到上位者手中 → 提交。",
+            "caution": "submit 还可表示“屈服、服从”（submit to），来自“把自己置于下方”的意象；本课取“提交”义。",
+            "syllables": [
+              "sub",
+              "mit"
+            ],
+            "phonetic": "sәb'mit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sub",
+                "kind": "prefix",
+                "meaning": "在下"
+              },
+              {
+                "text": "mit",
+                "kind": "root",
+                "meaning": "送；放出"
+              }
+            ],
+            "origin_note": "submit 经中古英语 submitten 来自拉丁 submittere，由 sub-“在下”加 mittere“送、放出”构成；原义有“置于下方、屈服”，后来也用于“提交”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/submit"
+            ]
+          },
+          "support": {
+            "memory": "sup-（sub- 的变体，在下）+ port（携带）：从下面托住 → 支持。",
+            "caution": "sup- 是 sub- 在 p 前的拼写变体，不是 super-；support 不是“超级携带”。本课取支持、支撑义，不取“忍受”等旧义。",
+            "syllables": [
+              "sup",
+              "port"
+            ],
+            "phonetic": "sә'pɒ:t",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sup",
+                "kind": "prefix",
+                "meaning": "sub- 的拼写变体，在下方"
+              },
+              {
+                "text": "port",
+                "kind": "root",
+                "meaning": "携带"
+              }
+            ],
+            "origin_note": "support 经古法语 supporter 来自拉丁 supportare，由 sub-“在下”加 portare“携带”构成，有“从下面托住”的意象。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/support"
+            ]
+          },
+          "suspend": {
+            "memory": "sus-（sub- 的变体，在下）+ pend（悬挂）：被悬着、停在半空 → 暂停。",
+            "caution": "suspend 还可指字面的“悬挂、悬吊”和“停职、停学”；本课取“暂停、中止”义。sus- 是 sub- 的一种拼写变体。",
+            "syllables": [
+              "sus",
+              "pend"
+            ],
+            "phonetic": "sә'spend",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sus",
+                "kind": "prefix",
+                "meaning": "sub- 的拼写变体，在下"
+              },
+              {
+                "text": "pend",
+                "kind": "root",
+                "meaning": "悬挂"
+              }
+            ],
+            "origin_note": "suspend 经古法语 suspendre 来自拉丁 suspendere，由 sub-“在下、从下”加 pendere“悬挂”构成；原义与悬挂、使停住有关，“暂停”是引申义。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/suspend"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "sub-root",
+          "nodes": [
+            {
+              "id": "sub-root",
+              "kind": "root",
+              "title": "sub-",
+              "meaning": "在下；次级 · 拉丁 sub"
+            },
+            {
+              "id": "under-place",
+              "kind": "rule",
+              "title": "位置在下",
+              "meaning": "sub- + 词基：在海面或地面之下"
+            },
+            {
+              "id": "hold-up",
+              "kind": "rule",
+              "title": "承托与悬停",
+              "meaning": "sup- / sus- + 词根：从下托住或悬住"
+            },
+            {
+              "id": "rank-down",
+              "kind": "rule",
+              "title": "等级与从属",
+              "meaning": "sub- + 词干：次级、置于更低一层"
+            },
+            {
+              "id": "submarine",
+              "kind": "word",
+              "word": "submarine"
+            },
+            {
+              "id": "subway",
+              "kind": "word",
+              "word": "subway"
+            },
+            {
+              "id": "subset",
+              "kind": "word",
+              "word": "subset"
+            },
+            {
+              "id": "submit",
+              "kind": "word",
+              "word": "submit"
+            },
+            {
+              "id": "support",
+              "kind": "word",
+              "word": "support"
+            },
+            {
+              "id": "suspend",
+              "kind": "word",
+              "word": "suspend"
+            }
+          ],
+          "edges": [
+            {
+              "source": "sub-root",
+              "target": "under-place",
+              "label": "在下 · 空间位置",
+              "explanation": "sub- 的核心义是“在下”。这条分支看物体位于海面或地面之下。",
+              "basis": "grouping"
+            },
+            {
+              "source": "sub-root",
+              "target": "hold-up",
+              "label": "从下托住 · 悬住",
+              "explanation": "sub- 也有“从下”的意象；在 sup-、sus- 等拼写变体中，带出承托、悬住的含义。",
+              "basis": "grouping"
+            },
+            {
+              "source": "sub-root",
+              "target": "rank-down",
+              "label": "次级 · 从属",
+              "explanation": "sub- 还可表示等级上的“次级、从属”，把事物放在更低一层。",
+              "basis": "grouping"
+            },
+            {
+              "source": "under-place",
+              "target": "submarine",
+              "label": "sub- + marine",
+              "explanation": "sub-“在下”+ marine“海的”，得到在海面之下航行的潜水艇。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "under-place",
+              "target": "subway",
+              "label": "sub- + way",
+              "explanation": "sub-“在下”+ way“道路”，得到在地下的道路，即地铁或地下通道。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "hold-up",
+              "target": "support",
+              "label": "sup- + port",
+              "explanation": "sup- 是 sub- 在 p 前的拼写变体，“在下”+ port“携带”，得到从下面托住、支持。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "hold-up",
+              "target": "suspend",
+              "label": "sus- + pend",
+              "explanation": "sus- 是 sub- 的拼写变体，“在下、从下”+ pend“悬挂”，得到悬住、使暂停。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "rank-down",
+              "target": "subset",
+              "label": "sub- + set",
+              "explanation": "sub-“次级”+ set“集合”，得到从属于更大集合的子集。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "rank-down",
+              "target": "submit",
+              "label": "sub- + mit",
+              "explanation": "sub-“在下”+ mit“送”，把材料送到上位者手中，得到提交。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "sub- 来自拉丁语 sub“在下”，在部分词中拼作 sup-（support）或 sus-（suspend）。submarine、subway、subset 是现代英语构成，submit、support、suspend 是经法语或拉丁语进入英语的整词；三条学习分支不等于同一条历史派生链。",
+          "stages": [
+            {
+              "label": "拉丁 sub",
+              "meaning": "在下；从下"
+            },
+            {
+              "label": "同化拼写",
+              "meaning": "sup-（support）、sus-（suspend）"
+            },
+            {
+              "label": "现代构成与借入",
+              "meaning": "submarine、subway、subset 为现代构词；submit、support、suspend 经法语或拉丁语整词进入英语"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/sub-",
+            "https://en.wiktionary.org/wiki/submarine",
+            "https://en.wiktionary.org/wiki/submit",
+            "https://en.wiktionary.org/wiki/support",
+            "https://en.wiktionary.org/wiki/suspend"
+          ]
+        }
+      }
+    }
+  ]
+}

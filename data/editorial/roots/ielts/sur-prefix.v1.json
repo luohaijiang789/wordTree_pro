@@ -1,0 +1,430 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "sur-prefix",
+      "version": 1,
+      "title": "sur-：在上与超过前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 sur-：核心是“在上、超过”，经古法语和拉丁 super 进入英语。surface 取“覆于表面”，surpass 与 surplus 取“越过、超出”，surround 由“漫过”发展出“环绕”，survey 由“从上方看”发展出“调查”；不要把所有词都按现代 sur + 英语单词硬拆。",
+      "senses": [
+        {
+          "word": "surface",
+          "pos": "noun",
+          "definition_zh": "物体的最外层或顶部；表面",
+          "definition_en": "The outer or top layer of an object or material.",
+          "example_en": "The surface of the lake was calm in the early morning.",
+          "example_zh": "清晨湖面很平静。",
+          "prompt": "The ___ of the lake was calm in the early morning.",
+          "answer": [
+            "surface"
+          ],
+          "sense_key": "surface-sur-prefix-network",
+          "domain": "sur-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/surface"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "surpass",
+          "pos": "verb",
+          "definition_zh": "超过；胜过（某人或某事物）",
+          "definition_en": "To be or do better than someone or something.",
+          "example_en": "The results surpass everyone's expectations.",
+          "example_zh": "这些结果超出了所有人的预期。",
+          "prompt": "The results ___ everyone's expectations.",
+          "answer": [
+            "surpass"
+          ],
+          "sense_key": "surpass-sur-prefix-network",
+          "domain": "sur-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/surpass"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "surround",
+          "pos": "verb",
+          "definition_zh": "包围；环绕在四周",
+          "definition_en": "To be or go around something on every side.",
+          "example_en": "Tall trees surround the old house.",
+          "example_zh": "高大的树木环绕着这座老房子。",
+          "prompt": "Tall trees ___ the old house.",
+          "answer": [
+            "surround"
+          ],
+          "sense_key": "surround-sur-prefix-network",
+          "domain": "sur-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/surround"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "surplus",
+          "pos": "noun",
+          "definition_zh": "剩余；盈余（超出需要的数量）",
+          "definition_en": "An amount that is more than what is needed or used.",
+          "example_en": "The country produced a trade surplus last year.",
+          "example_zh": "该国去年产生了贸易顺差。",
+          "prompt": "The country produced a trade ___ last year.",
+          "answer": [
+            "surplus"
+          ],
+          "sense_key": "surplus-sur-prefix-network",
+          "domain": "sur-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/surplus"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "survey",
+          "pos": "noun / verb",
+          "definition_zh": "调查；对一群人、地区或情况进行的系统了解",
+          "definition_en": "A systematic study of a group, area, or situation, often by asking questions.",
+          "example_en": "The survey found that most residents support the new park.",
+          "example_zh": "这项调查发现，大多数居民支持新公园。",
+          "prompt": "The ___ found that most residents support the new park.",
+          "answer": [
+            "survey"
+          ],
+          "sense_key": "survey-sur-prefix-network",
+          "domain": "sur-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/survey"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "sur-：在上与超过前缀",
+        "focus": "sur-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；surround 与 survey 的第二部分不是现代英语自由词根：surround 可追溯到拉丁 undō“波浪”，survey 的第二部分来自古法语 veoir“看”，因此按历史关系标注。",
+        "nodes": [
+          {
+            "word": "surface",
+            "label": "表面"
+          },
+          {
+            "word": "surpass",
+            "label": "超越"
+          },
+          {
+            "word": "surround",
+            "label": "环绕"
+          },
+          {
+            "word": "surplus",
+            "label": "剩余；盈余"
+          },
+          {
+            "word": "survey",
+            "label": "调查"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "surface": {
+            "memory": "sur-（在上）+ face（面）：位于最上面的一层 → 表面。",
+            "caution": "本课取名词“表面”；surface 还可作形容词或动词（如“浮出水面”），注意词性变化。",
+            "syllables": [
+              "sur",
+              "face"
+            ],
+            "phonetic": "'sә:fis",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sur",
+                "kind": "prefix",
+                "meaning": "在上"
+              },
+              {
+                "text": "face",
+                "kind": "base",
+                "meaning": "面；外表"
+              }
+            ],
+            "origin_note": "surface 借自中古法语 surface，可分析为 sur-“在上”+ face“面”，指物体最外的一层；法语词是对拉丁 superficiēs 的仿译。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/surface"
+            ]
+          },
+          "surpass": {
+            "memory": "sur-（超过）+ pass（通过）：从上面越过去 → 超越。",
+            "caution": "surpass 是及物动词，直接接宾语；不要说 surpass than，比较对象直接用 surpass something。",
+            "syllables": [
+              "sur",
+              "pass"
+            ],
+            "phonetic": "sә'pɑ:s",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sur",
+                "kind": "prefix",
+                "meaning": "超过；越过"
+              },
+              {
+                "text": "pass",
+                "kind": "base",
+                "meaning": "通过；经过"
+              }
+            ],
+            "origin_note": "surpass 经中古法语 surpasser 进入英语，sur-“超过”+ passer“通过”，原意是越过、超过。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/surpass"
+            ]
+          },
+          "surround": {
+            "memory": "sur-（在上）+ 拉丁 undō（涌起波浪）：水漫过来把四周包住 → 环绕。",
+            "caution": "surround 不是 sur + round“圆”：第二部分可追溯到拉丁 undō“涌起波浪”。名词 surroundings 表示“周围环境”。",
+            "syllables": [
+              "sur",
+              "round"
+            ],
+            "phonetic": "sә'raund",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sur",
+                "kind": "prefix",
+                "meaning": "在上（古法语 sur-）"
+              },
+              {
+                "text": "round",
+                "kind": "base",
+                "meaning": "由拉丁 undō“涌起波浪”演变，不取 round“圆”义"
+              }
+            ],
+            "origin_note": "surround 来自中古英语 surrounden“淹没、漫过”，经中古法语 souronder/suronder 追溯到晚期拉丁 superundō，由 super-“在上”+ undō“涌起波浪”构成（unda“波浪”）；“环绕”义是后来发展出来的。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/surround"
+            ]
+          },
+          "surplus": {
+            "memory": "sur-（超过）+ plus（更多）：超出所需的部分 → 剩余。",
+            "caution": "surplus 可作名词“盈余”或形容词“剩余的”；本课取名词，注意 a trade surplus 的搭配。",
+            "syllables": [
+              "sur",
+              "plus"
+            ],
+            "phonetic": "'sә:plәs",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sur",
+                "kind": "prefix",
+                "meaning": "超过"
+              },
+              {
+                "text": "plus",
+                "kind": "base",
+                "meaning": "更多（拉丁 plus）"
+              }
+            ],
+            "origin_note": "surplus 经中古英语借自中古法语 surplus，可分析为 sur-“超过”+ plus“更多”，指超出所需的数量；古法语形式为 sorplus。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/surplus"
+            ]
+          },
+          "survey": {
+            "memory": "sur-（在上）+ 古法语 veoir（看）：从上方看一遍 → 调查、纵览。",
+            "caution": "本课取名词“调查”；survey 作动词时重音常后移，还可表示“测量土地、审视”。音标沿用 ECDICT 快照，未区分名词与动词重音。",
+            "syllables": [
+              "sur",
+              "vey"
+            ],
+            "phonetic": "sә'vei",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sur",
+                "kind": "prefix",
+                "meaning": "在上"
+              },
+              {
+                "text": "vey",
+                "kind": "base",
+                "meaning": "看（古法语 veoir，与 view 同源）"
+              }
+            ],
+            "origin_note": "survey 来自中古英语 surveyen，经古法语 sourveoir/surveer“监督、察看”，由 sur-“在上”+ veoir“看”构成，可追溯到拉丁 videre“看”；“调查”义是后来的发展。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/survey"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "sur-root",
+          "nodes": [
+            {
+              "id": "sur-root",
+              "kind": "root",
+              "title": "sur-",
+              "meaning": "在上；超过 · 古法语/拉丁 super"
+            },
+            {
+              "id": "above-face",
+              "kind": "rule",
+              "title": "覆于表面",
+              "meaning": "sur- + face：位于最外层"
+            },
+            {
+              "id": "beyond-rule",
+              "kind": "rule",
+              "title": "越过 · 超出",
+              "meaning": "sur- + pass / plus：超过与剩余"
+            },
+            {
+              "id": "cover-rule",
+              "kind": "rule",
+              "title": "漫过 · 环绕",
+              "meaning": "sur- + 拉丁 undō：从上方漫过"
+            },
+            {
+              "id": "look-over",
+              "kind": "rule",
+              "title": "从上察看",
+              "meaning": "sur- + 古法语 veoir：纵览、调查"
+            },
+            {
+              "id": "surface",
+              "kind": "word",
+              "word": "surface"
+            },
+            {
+              "id": "surpass",
+              "kind": "word",
+              "word": "surpass"
+            },
+            {
+              "id": "surround",
+              "kind": "word",
+              "word": "surround"
+            },
+            {
+              "id": "surplus",
+              "kind": "word",
+              "word": "surplus"
+            },
+            {
+              "id": "survey",
+              "kind": "word",
+              "word": "survey"
+            }
+          ],
+          "edges": [
+            {
+              "source": "sur-root",
+              "target": "above-face",
+              "label": "在上 · 覆于表面",
+              "explanation": "sur- 表示“在上”。surface 的 sur- 加在 face“面”前，指位于最外面的那一层。",
+              "basis": "grouping"
+            },
+            {
+              "source": "sur-root",
+              "target": "beyond-rule",
+              "label": "超过 · 越过",
+              "explanation": "sur- 还可表示“超过、越过”。越过后形成“胜过”，多出来的部分则是“剩余”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "sur-root",
+              "target": "cover-rule",
+              "label": "从上方漫过",
+              "explanation": "sur- 的“在上”意象可以发展成从上方覆盖、漫过，再引申为环绕。",
+              "basis": "grouping"
+            },
+            {
+              "source": "sur-root",
+              "target": "look-over",
+              "label": "从上往下看",
+              "explanation": "sur- 表示“在上”，与“看”结合就是从上方察看、纵览。",
+              "basis": "grouping"
+            },
+            {
+              "source": "above-face",
+              "target": "surface",
+              "label": "sur- + face",
+              "explanation": "sur-“在上”+ face“面”，指物体最外的一层，即表面。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "beyond-rule",
+              "target": "surpass",
+              "label": "sur- + pass",
+              "explanation": "sur-“超过”+ pass“通过”，越过某条界线就是超越、胜过。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "beyond-rule",
+              "target": "surplus",
+              "label": "sur- + plus",
+              "explanation": "sur-“超过”+ plus“更多”，超过所需的部分就是剩余、盈余。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "cover-rule",
+              "target": "surround",
+              "label": "sur- + 拉丁 undō",
+              "explanation": "sur-“在上”+ undō“涌起波浪”，原意是水漫过；后来发展出“包围、环绕”义。现代拼写中的 round 不表示“圆”。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/surround"
+              ]
+            },
+            {
+              "source": "look-over",
+              "target": "survey",
+              "label": "sur- + 古法语 veoir",
+              "explanation": "sur-“在上”+ veoir“看”，原意是从上方察看；现代英语中 survey 指系统调查。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/survey"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "sur- 经古法语进入英语，来自拉丁 super“在上、超过”。surface 的 sur- 加 face“面”表示外表面；surpass、surplus 表示越过与超出；surround 由“漫过”发展出“环绕”；survey 由“从上方看”发展出“调查”。现代英语中这些词多按整体词形学习，不宜一律按 sur + 现代英语单词自由拆分。",
+          "stages": [
+            {
+              "label": "拉丁 super",
+              "meaning": "在上；超过"
+            },
+            {
+              "label": "古法语 sur-",
+              "meaning": "surface、surpass、surplus、surround、survey 经法语进入英语"
+            },
+            {
+              "label": "现代英语词形",
+              "meaning": "部分词仍可按 sur- + 词干理解，部分已整体借入"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/sur-",
+            "https://en.wiktionary.org/wiki/surface",
+            "https://en.wiktionary.org/wiki/surpass",
+            "https://en.wiktionary.org/wiki/surround",
+            "https://en.wiktionary.org/wiki/surplus",
+            "https://en.wiktionary.org/wiki/survey"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "co-con-com-prefix",
+      "version": 1,
+      "title": "co- / con- / com-：共同与一起的前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 co-/con-/com-：核心是“共同、一起”；co- 是 com- 在元音前的形式，con-、col- 是依后接辅音发生的同化拼写（如 n 前 con-、l 前 col-），com- 出现在 b/p/m 等唇音前；再分清一起做事、绑在一起、聚在一起/共有、压在一起四类关系。这些词多经法语或拉丁语整体借入，现代拆分是学习用的形式分析，不代表英语内部新造。",
+      "senses": [
+        {
+          "word": "cooperate",
+          "pos": "verb",
+          "definition_zh": "为共同的目标一起工作；合作、协力",
+          "definition_en": "To work together with other people toward a shared goal.",
+          "example_en": "The two universities cooperate on a joint research project.",
+          "example_zh": "两所大学在一个联合研究项目上合作。",
+          "prompt": "The two universities ___ on a joint research project.",
+          "answer": [
+            "cooperate"
+          ],
+          "sense_key": "cooperate-co-con-com-prefix-network",
+          "domain": "co-con-com-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/cooperate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "connect",
+          "pos": "verb",
+          "definition_zh": "把两个或多个事物连在一起，或使它们建立联系",
+          "definition_en": "To join two or more things together or establish a link between them.",
+          "example_en": "These cables connect the computer to the printer.",
+          "example_zh": "这些线缆把电脑和打印机连接起来。",
+          "prompt": "These cables ___ the computer to the printer.",
+          "answer": [
+            "connect"
+          ],
+          "sense_key": "connect-co-con-com-prefix-network",
+          "domain": "co-con-com-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/connect"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "combine",
+          "pos": "verb",
+          "definition_zh": "把不同的事物放在一起，形成一个整体；结合",
+          "definition_en": "To join or mix different things so that they form one whole.",
+          "example_en": "These two approaches combine theory with practice.",
+          "example_zh": "这两种方法把理论与实践结合起来。",
+          "prompt": "These two approaches ___ theory with practice.",
+          "answer": [
+            "combine"
+          ],
+          "sense_key": "combine-co-con-com-prefix-network",
+          "domain": "co-con-com-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/combine"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "collect",
+          "pos": "verb",
+          "definition_zh": "把分散的物品、信息等集中到一起；收集",
+          "definition_en": "To bring scattered things or information together in one place.",
+          "example_en": "Volunteers collect used books for the school library.",
+          "example_zh": "志愿者为学校图书馆收集旧书。",
+          "prompt": "Volunteers ___ used books for the school library.",
+          "answer": [
+            "collect"
+          ],
+          "sense_key": "collect-co-con-com-prefix-network",
+          "domain": "co-con-com-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/collect"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "community",
+          "pos": "noun",
+          "definition_zh": "同住一个地区或有共同利益的一群人；社区、共同体",
+          "definition_en": "A group of people who live in the same area or share common interests.",
+          "example_en": "The report shows that the local community supports the new park.",
+          "example_zh": "报告显示，当地社区支持这座新公园。",
+          "prompt": "The report shows that the local ___ supports the new park.",
+          "answer": [
+            "community"
+          ],
+          "sense_key": "community-co-con-com-prefix-network",
+          "domain": "co-con-com-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/community"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "compress",
+          "pos": "verb",
+          "definition_zh": "把某物压紧，或把数据、文件等压缩得更小",
+          "definition_en": "To press something tightly together or make a computer file smaller.",
+          "example_en": "You can compress the photos before sending them by email.",
+          "example_zh": "你可以先把照片压缩，再用电子邮件发送。",
+          "prompt": "You can ___ the photos before sending them by email.",
+          "answer": [
+            "compress"
+          ],
+          "sense_key": "compress-co-con-com-prefix-network",
+          "domain": "co-con-com-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/compress"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "co- / con- / com-：共同与一起的前缀",
+        "focus": "co- / con- / com-",
+        "note": "从左向右沿规则学习。箭头表示现代形式分析与学习分支：com- 在元音前写作 co-，并依后接辅音同化为 con-、col- 等拼写；这些词多经法语或拉丁语整体借入，历史来源与拼写变化在 teaching 中说明。",
+        "nodes": [
+          {
+            "word": "cooperate",
+            "label": "合作"
+          },
+          {
+            "word": "connect",
+            "label": "连接"
+          },
+          {
+            "word": "combine",
+            "label": "结合"
+          },
+          {
+            "word": "collect",
+            "label": "收集"
+          },
+          {
+            "word": "community",
+            "label": "社区；共同体"
+          },
+          {
+            "word": "compress",
+            "label": "压缩"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "cooperate": {
+            "memory": "co-（共同）+ operate（工作、操作）：一起工作 → 合作。",
+            "caution": "co- 是 com- 在元音前的拼写形式；英式英语中也常见 co-operate 的带连字符拼写。",
+            "syllables": [
+              "co",
+              "op",
+              "er",
+              "ate"
+            ],
+            "phonetic": "kәu'ɒpәreit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "co",
+                "kind": "prefix",
+                "meaning": "共同；一起（com- 在元音前的形式）"
+              },
+              {
+                "text": "operate",
+                "kind": "base",
+                "meaning": "工作；操作（拉丁 operari）"
+              }
+            ],
+            "origin_note": "cooperate 经拉丁 cooperari 进入英语：co-“一起”+ operari“工作”。现代英语可再按 co- + operate 理解。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/cooperate"
+            ]
+          },
+          "connect": {
+            "memory": "con-（一起）+ nect（绑）：把东西绑在一起 → 连接。",
+            "caution": "nect 是拉丁词根，不能单独作现代英语单词使用；不要把它与 net 混为一谈。",
+            "syllables": [
+              "con",
+              "nect"
+            ],
+            "phonetic": "kә'nekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "con",
+                "kind": "prefix",
+                "meaning": "共同；一起（com- 在 n 前的拼写变体）"
+              },
+              {
+                "text": "nect",
+                "kind": "root",
+                "meaning": "绑；系（拉丁 nectere）"
+              }
+            ],
+            "origin_note": "connect 源自拉丁 connectere：con-“一起”+ nectere“绑、系”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/connect"
+            ]
+          },
+          "combine": {
+            "memory": "com-（一起）+ bine（两个一组）：把两两的东西合到一起 → 结合。",
+            "caution": "combine 也可作名词，表示联合体或联合收割机；本课只取动词“结合”义。",
+            "syllables": [
+              "com",
+              "bine"
+            ],
+            "phonetic": "kәm'bain",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "com",
+                "kind": "prefix",
+                "meaning": "共同；一起"
+              },
+              {
+                "text": "bine",
+                "kind": "root",
+                "meaning": "两个一组（拉丁 bini）"
+              }
+            ],
+            "origin_note": "combine 经中古法语 combiner 进入英语，源自晚期拉丁 combinare：com-“一起”+ bini“两个一组”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/combine"
+            ]
+          },
+          "collect": {
+            "memory": "col-（一起）+ lect（收集、挑选）：把东西收拢到一起 → 收集。",
+            "caution": "col- 不是独立前缀，而是 com- 在 l 前的拼写变体；collect 还可指“领取、接走”，本课取收集义。",
+            "syllables": [
+              "col",
+              "lect"
+            ],
+            "phonetic": "kә'lekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "col",
+                "kind": "prefix",
+                "meaning": "共同；一起（com- 在 l 前的拼写变体）"
+              },
+              {
+                "text": "lect",
+                "kind": "root",
+                "meaning": "收集；挑选（拉丁 legere 的分词词干）"
+              }
+            ],
+            "origin_note": "collect 经古法语 collecter 进入英语，源自拉丁 colligere 的分词 collectus：com-“一起”（在 l 前写作 col-）+ legere“收集、挑选”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/collect"
+            ]
+          },
+          "community": {
+            "memory": "commun-（共同的）+ -ity（名词）：共同生活的人群 → 社区、共同体。",
+            "caution": "commun- 不宜硬拆成现代英语的 com + mun；本课把 commun 作为拉丁 communis 的词干整体处理。",
+            "syllables": [
+              "com",
+              "mu",
+              "ni",
+              "ty"
+            ],
+            "phonetic": "kә'mju:niti",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "commun",
+                "kind": "base",
+                "meaning": "共同的；公共的（拉丁 communis 词干）"
+              },
+              {
+                "text": "ity",
+                "kind": "suffix",
+                "meaning": "名词后缀"
+              }
+            ],
+            "origin_note": "community 经古法语 communité 进入英语，源自拉丁 communitas，来自 communis“共同的、公共的”；其中 com- 表示“一起”，第二成分的更深来源有不同解释，不宜硬拆。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/community"
+            ]
+          },
+          "compress": {
+            "memory": "com-（一起）+ press（压）：朝一起压 → 压缩、压紧。",
+            "caution": "compress 作名词时可指医疗敷布，重音在前；本课取动词“压缩”义，记音也是动词读音。",
+            "syllables": [
+              "com",
+              "press"
+            ],
+            "phonetic": "kәm'pres",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "com",
+                "kind": "prefix",
+                "meaning": "共同；一起"
+              },
+              {
+                "text": "press",
+                "kind": "root",
+                "meaning": "压（拉丁 premere 的分词词干 press-）"
+              }
+            ],
+            "origin_note": "compress 经古法语 compresser 进入英语，源自拉丁 comprimere 的分词 compressus：com-“一起”+ premere“压”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/compress"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "co-root",
+          "nodes": [
+            {
+              "id": "co-root",
+              "kind": "root",
+              "title": "co- / con- / com-",
+              "meaning": "共同；一起 · 拉丁 com-"
+            },
+            {
+              "id": "act-rule",
+              "kind": "rule",
+              "title": "一起做事",
+              "meaning": "co- + operari（工作）：为共同目标一起做"
+            },
+            {
+              "id": "bind-rule",
+              "kind": "rule",
+              "title": "绑在一起 · 合二为一",
+              "meaning": "con- / com- + nectere（绑）、bini（两个一组）"
+            },
+            {
+              "id": "gather-rule",
+              "kind": "rule",
+              "title": "聚在一起 · 共有",
+              "meaning": "col- / com- + legere（收集）；communis（共同的）"
+            },
+            {
+              "id": "press-rule",
+              "kind": "rule",
+              "title": "压在一起",
+              "meaning": "com- + premere（压）"
+            },
+            {
+              "id": "cooperate",
+              "kind": "word",
+              "word": "cooperate"
+            },
+            {
+              "id": "connect",
+              "kind": "word",
+              "word": "connect"
+            },
+            {
+              "id": "combine",
+              "kind": "word",
+              "word": "combine"
+            },
+            {
+              "id": "collect",
+              "kind": "word",
+              "word": "collect"
+            },
+            {
+              "id": "community",
+              "kind": "word",
+              "word": "community"
+            },
+            {
+              "id": "compress",
+              "kind": "word",
+              "word": "compress"
+            }
+          ],
+          "edges": [
+            {
+              "source": "co-root",
+              "target": "act-rule",
+              "label": "一起做 · 合作",
+              "explanation": "com- 表示“共同、一起”；co- 是它在元音前的形式。把事情放在一起做，指向合作。",
+              "basis": "grouping"
+            },
+            {
+              "source": "co-root",
+              "target": "bind-rule",
+              "label": "绑在一起 · 结合",
+              "explanation": "con-、com- 是 com- 依后接音变化的拼写；把两物绑在一起或合二为一，形成连接与结合。",
+              "basis": "grouping"
+            },
+            {
+              "source": "co-root",
+              "target": "gather-rule",
+              "label": "聚在一起 · 共有",
+              "explanation": "把分散的东西收到一起，或让一群人共同拥有，形成收集与共同体。",
+              "basis": "grouping"
+            },
+            {
+              "source": "co-root",
+              "target": "press-rule",
+              "label": "压在一起",
+              "explanation": "com- 表示“一起”；把东西朝一起压，得到压缩、压紧。",
+              "basis": "grouping"
+            },
+            {
+              "source": "act-rule",
+              "target": "cooperate",
+              "label": "co- + operate",
+              "explanation": "co-“一起”+ operate“工作、操作”，表示一起工作、合作；该词历史上经拉丁 cooperari 进入英语。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "bind-rule",
+              "target": "connect",
+              "label": "con- + nect（绑）",
+              "explanation": "con-“一起”+ nect（拉丁 nectere“绑”），把事物绑在一起，就是连接。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "bind-rule",
+              "target": "combine",
+              "label": "com- + bine（两个一组）",
+              "explanation": "com-“一起”+ bine（拉丁 bini“两个一组”），把事物合在一起，就是结合。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "gather-rule",
+              "target": "collect",
+              "label": "col- + lect（收集）",
+              "explanation": "col- 是 com- 在 l 前的拼写变体；lect 来自拉丁 legere“收集、挑选”，把东西收到一起就是收集。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "gather-rule",
+              "target": "community",
+              "label": "commun- + -ity",
+              "explanation": "commun- 来自拉丁 communis“共同的、公共的”，加 -ity 构成“共同体、社区”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "press-rule",
+              "target": "compress",
+              "label": "com- + press（压）",
+              "explanation": "com-“一起”+ press（拉丁 premere“压”），压到一起就是压缩。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "co-/con-/com- 的核心是拉丁 com-“共同、一起”。它在元音前写作 co-，并依后接辅音同化为 con-、col- 等拼写。cooperate、connect、combine、collect、community、compress 都是经法语或拉丁语进入英语的词，现代按前缀 + 词基理解是学习上的形式分析，不是英语内部新造。",
+          "stages": [
+            {
+              "label": "拉丁 com-",
+              "meaning": "共同；一起"
+            },
+            {
+              "label": "拼写同化",
+              "meaning": "元音前 co-、n 前 con-、l 前 col-、唇音前 com-"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "cooperate、connect、combine、collect、community、compress 等进入英语"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/co-",
+            "https://en.wiktionary.org/wiki/cooperate",
+            "https://en.wiktionary.org/wiki/connect",
+            "https://en.wiktionary.org/wiki/combine"
+          ]
+        }
+      }
+    }
+  ]
+}

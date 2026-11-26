@@ -9,9 +9,9 @@
     "suffix": 45,
     "root": 179,
     "by_status": {
-      "inventory": 268,
+      "draft": 20,
       "published": 5,
-      "draft": 7
+      "inventory": 255
     }
   },
   "entries": [
@@ -84,8 +84,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/pre-prefix.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "pro-",
@@ -108,8 +108,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/pro-prefix.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "post-",
@@ -131,8 +131,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/post-prefix.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "inter-",
@@ -155,8 +155,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/inter-prefix.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "intra-",
@@ -201,8 +201,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/trans-prefix.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "sub-",
@@ -225,8 +225,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/sub-prefix.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "super-",
@@ -248,8 +248,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/super-prefix.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "sur-",
@@ -271,8 +271,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/sur-prefix.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "anti-",
@@ -294,8 +294,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/anti-prefix.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "auto-",
@@ -317,8 +317,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/auto-prefix.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "co-/con-/com-",
@@ -341,8 +341,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/co-con-com-prefix.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "de-",
@@ -365,8 +365,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/de-prefix.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "dis-",

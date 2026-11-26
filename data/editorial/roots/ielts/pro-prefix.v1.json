@@ -1,0 +1,473 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "pro-prefix",
+      "version": 1,
+      "title": "pro-：向前与前缀词族",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 pro-：核心是拉丁 prō-“向前、在前”，再分清向前行进与提升（progress、promote）、向前投出/提出/引出（project、propose、produce）和在前遮盖（protect）；pro- 另有“赞成、支持”义，但本课六个词都不取此义，不能把 protect 讲成“支持”。这些词都是历史借词，词根 gress、mote、ject、pose、tect、duce 不能当作现代英语自由单词。",
+      "senses": [
+        {
+          "word": "progress",
+          "pos": "noun / verb",
+          "definition_zh": "向前发展或变得更好；进步，进展",
+          "definition_en": "Movement toward a better or more developed state; to move forward or improve.",
+          "example_en": "The research team made steady progress on the new battery design.",
+          "example_zh": "研究团队在新电池设计上取得了稳步进展。",
+          "prompt": "The research team made steady ___ on the new battery design.",
+          "answer": [
+            "progress"
+          ],
+          "sense_key": "progress-pro-prefix-network",
+          "domain": "pro-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/progress"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "promote",
+          "pos": "verb",
+          "definition_zh": "推动事物发展，或使某人获得更高职位；促进、晋升",
+          "definition_en": "To help something develop or succeed, or to move someone to a higher position or rank.",
+          "example_en": "The campaign aims to promote healthier eating habits among teenagers.",
+          "example_zh": "这项活动旨在促进青少年养成更健康的饮食习惯。",
+          "prompt": "The campaign aims to ___ healthier eating habits among teenagers.",
+          "answer": [
+            "promote"
+          ],
+          "sense_key": "promote-pro-prefix-network",
+          "domain": "pro-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/promote"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "project",
+          "pos": "noun",
+          "definition_zh": "为达成目标而计划并实施的一项工作；项目，工程",
+          "definition_en": "A planned piece of work that has a particular purpose and is completed over a period of time.",
+          "example_en": "The city launched a project to restore the old railway station.",
+          "example_zh": "这座城市启动了一个修复老火车站的项目。",
+          "prompt": "The city launched a ___ to restore the old railway station.",
+          "answer": [
+            "project"
+          ],
+          "sense_key": "project-pro-prefix-network",
+          "domain": "pro-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/project"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "propose",
+          "pos": "verb",
+          "definition_zh": "提出计划、想法或建议供他人考虑；提议、建议",
+          "definition_en": "To put forward a plan, idea, or suggestion for others to consider.",
+          "example_en": "The committee proposed a new rule to reduce plastic waste.",
+          "example_zh": "委员会提出了一项减少塑料垃圾的新规定。",
+          "prompt": "The committee ___ a new rule to reduce plastic waste.",
+          "answer": [
+            "propose"
+          ],
+          "sense_key": "propose-pro-prefix-network",
+          "domain": "pro-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/propose"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "protect",
+          "pos": "verb",
+          "definition_zh": "保护某人或某物免受伤害、损失或危险",
+          "definition_en": "To keep someone or something safe from harm, damage, or danger.",
+          "example_en": "The new law protects workers from unsafe conditions.",
+          "example_zh": "这项新法律保护工人免受不安全工作条件的伤害。",
+          "prompt": "The new law ___ workers from unsafe conditions.",
+          "answer": [
+            "protect"
+          ],
+          "sense_key": "protect-pro-prefix-network",
+          "domain": "pro-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/protect"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "produce",
+          "pos": "verb",
+          "definition_zh": "制造、生长或产生某物；生产，产生",
+          "definition_en": "To make, grow, or create something.",
+          "example_en": "The factory produces parts for electric buses.",
+          "example_zh": "这家工厂生产电动公交车的零件。",
+          "prompt": "The factory ___ parts for electric buses.",
+          "answer": [
+            "produce"
+          ],
+          "sense_key": "produce-pro-prefix-network",
+          "domain": "pro-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/produce"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "pro-：向前与前缀词族",
+        "focus": "pro-",
+        "note": "从左向右沿规则学习。箭头表示现代学习拆分或构词关系：pro- 与拉丁词根组合，分别表示向前行进、向前投出/提出/引出、在前遮盖；历史借入与词根变化在 teaching 中说明，不把同形词硬套成同一条现代英语构词规则。",
+        "nodes": [
+          {
+            "word": "progress",
+            "label": "进步；进展"
+          },
+          {
+            "word": "promote",
+            "label": "促进；晋升"
+          },
+          {
+            "word": "project",
+            "label": "项目；工程"
+          },
+          {
+            "word": "propose",
+            "label": "提议；建议"
+          },
+          {
+            "word": "protect",
+            "label": "保护"
+          },
+          {
+            "word": "produce",
+            "label": "生产；产生"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "progress": {
+            "memory": "pro-（向前）+ gress（走）：向前走 → 前进、进步。",
+            "caution": "progress 作名词时通常不可数，常用 make progress；作动词时重音移到第二音节（prə-GRES）。",
+            "syllables": [
+              "pro",
+              "gress"
+            ],
+            "phonetic": "'prәugres",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pro",
+                "kind": "prefix",
+                "meaning": "向前"
+              },
+              {
+                "text": "gress",
+                "kind": "root",
+                "meaning": "走；迈步（拉丁 gradī）"
+              }
+            ],
+            "origin_note": "progress 经中古英语和古法语进入英语，源自拉丁 prōgressus，来自 prōgredī“向前走”：prō-“向前”+ gradī“走、迈步”；gress 是 gradī 的词干变化。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/progress"
+            ]
+          },
+          "promote": {
+            "memory": "pro-（向前）+ mote（移动）：向前移动 → 推动、促进、晋升。",
+            "caution": "promote 不只有“促销”义：本课取“促进、推动”和“晋升”这一组核心义；mote 是拉丁 movēre 的词干变化，不是现代英语单词 mote。",
+            "syllables": [
+              "pro",
+              "mote"
+            ],
+            "phonetic": "prәu'mәut",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pro",
+                "kind": "prefix",
+                "meaning": "向前"
+              },
+              {
+                "text": "mote",
+                "kind": "root",
+                "meaning": "移动（拉丁 movēre）"
+              }
+            ],
+            "origin_note": "promote 源自拉丁 prōmōtus，是 prōmovēre 的过去分词：prō-“向前”+ movēre“移动”，本义“向前移动、推进”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/promote"
+            ]
+          },
+          "project": {
+            "memory": "pro-（向前）+ ject（投掷）：把计划向前投出、摆到眼前 → 项目、工程。",
+            "caution": "project 作名词时重音在第一音节；作动词“投射、预计”时重音移到第二音节。本课只取名词“项目/工程”义；ject 来自拉丁 iacere“投掷”，不是现代英语单词。",
+            "syllables": [
+              "pro",
+              "ject"
+            ],
+            "phonetic": "'prɒdʒekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pro",
+                "kind": "prefix",
+                "meaning": "向前"
+              },
+              {
+                "text": "ject",
+                "kind": "root",
+                "meaning": "投掷（拉丁 iacere）"
+              }
+            ],
+            "origin_note": "project 源自拉丁 prōiectus，是 prōicere 的过去分词：prō-“向前”+ iacere“投掷”，本义与“向前投出”有关；现代名词指计划、项目。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/project"
+            ]
+          },
+          "propose": {
+            "memory": "pro-（向前）+ pose（放置）：把想法放到大家面前 → 提议。",
+            "caution": "propose 可指提出建议，也可指求婚；本课取“提议、建议”义。pose 与拉丁 pōnere“放置”及法语 poser 有关，不是现代英语 pose“摆姿势”的直接组合。",
+            "syllables": [
+              "pro",
+              "pose"
+            ],
+            "phonetic": "prә'pәuz",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pro",
+                "kind": "prefix",
+                "meaning": "向前"
+              },
+              {
+                "text": "pose",
+                "kind": "root",
+                "meaning": "放置（拉丁 pōnere，经法语 poser）"
+              }
+            ],
+            "origin_note": "propose 经中古英语 proposen、盎格鲁-诺曼法语 proposer 进入英语，可追溯到拉丁 prōpōnere“提出、摆出”：prō-“向前”+ pōnere“放置”；后来拼写和变位受法语 poser 影响。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/propose"
+            ]
+          },
+          "protect": {
+            "memory": "pro-（在前）+ tect（遮盖）：在前面遮住 → 保护。",
+            "caution": "protect 里的 pro- 取“在前”，不是“赞成/支持”；tect 来自拉丁 tegere“遮盖”，不是现代英语单词。常用结构是 protect sb/sth from sth。",
+            "syllables": [
+              "pro",
+              "tect"
+            ],
+            "phonetic": "prә'tekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pro",
+                "kind": "prefix",
+                "meaning": "在前"
+              },
+              {
+                "text": "tect",
+                "kind": "root",
+                "meaning": "遮盖（拉丁 tegere）"
+              }
+            ],
+            "origin_note": "protect 自 16 世纪进入英语，源自拉丁 prōtēctus，是 prōtegere 的过去分词：prō-“在前”+ tegere“遮盖”，本义“在前面遮住”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/protect"
+            ]
+          },
+          "produce": {
+            "memory": "pro-（向前）+ duce（引导）：把东西引出来 → 生产、产生。",
+            "caution": "produce 作动词时重音在第二音节；作名词“农产品”时重音在第一音节且读音不同。本课取动词“生产、产生”义；duce 来自拉丁 dūcere“引导”，不是现代英语单词。",
+            "syllables": [
+              "pro",
+              "duce"
+            ],
+            "phonetic": "prә'dju:s",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pro",
+                "kind": "prefix",
+                "meaning": "向前"
+              },
+              {
+                "text": "duce",
+                "kind": "root",
+                "meaning": "引导（拉丁 dūcere）"
+              }
+            ],
+            "origin_note": "produce 经中古英语进入英语，源自拉丁 prōdūcere“引出、带出”：prō-“向前”+ dūcere“引导、带领”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/produce"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "pro-root",
+          "nodes": [
+            {
+              "id": "pro-root",
+              "kind": "root",
+              "title": "pro-",
+              "meaning": "向前；在前 · 拉丁 prō-"
+            },
+            {
+              "id": "forward-move-rule",
+              "kind": "rule",
+              "title": "向前行进与提升",
+              "meaning": "pro- + gress / mote：向前走、向前移动"
+            },
+            {
+              "id": "put-forth-rule",
+              "kind": "rule",
+              "title": "向前送出与提出",
+              "meaning": "pro- + ject / pose / duce：投出、放置、引出"
+            },
+            {
+              "id": "front-cover-rule",
+              "kind": "rule",
+              "title": "在前遮盖",
+              "meaning": "pro- + tect：在前面遮住，引申为保护"
+            },
+            {
+              "id": "progress",
+              "kind": "word",
+              "word": "progress"
+            },
+            {
+              "id": "promote",
+              "kind": "word",
+              "word": "promote"
+            },
+            {
+              "id": "project",
+              "kind": "word",
+              "word": "project"
+            },
+            {
+              "id": "propose",
+              "kind": "word",
+              "word": "propose"
+            },
+            {
+              "id": "protect",
+              "kind": "word",
+              "word": "protect"
+            },
+            {
+              "id": "produce",
+              "kind": "word",
+              "word": "produce"
+            }
+          ],
+          "edges": [
+            {
+              "source": "pro-root",
+              "target": "forward-move-rule",
+              "label": "向前走 · 向前移动",
+              "explanation": "pro- 表示“向前”。把“走”或“移动”的方向指向前方，形成前进、推动和职位提升。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pro-root",
+              "target": "put-forth-rule",
+              "label": "投出 · 提出 · 引出",
+              "explanation": "pro- 表示“向前、向外”。把计划、想法或产物向前送出，形成项目、提议和生产。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pro-root",
+              "target": "front-cover-rule",
+              "label": "在前遮盖",
+              "explanation": "pro- 还表示“在前”。在前面遮住、挡住，引申为保护。",
+              "basis": "grouping"
+            },
+            {
+              "source": "forward-move-rule",
+              "target": "progress",
+              "label": "pro- + gress（走）",
+              "explanation": "pro-“向前”+ gress（拉丁 gradī“走”），向前走就是前进、进步；gress 是词干形式，不是自由单词。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "forward-move-rule",
+              "target": "promote",
+              "label": "pro- + mote（移动）",
+              "explanation": "pro-“向前”+ mote（拉丁 movēre“移动”），向前移动引申为推动、促进和晋升。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "put-forth-rule",
+              "target": "project",
+              "label": "pro- + ject（投掷）",
+              "explanation": "pro-“向前”+ ject（拉丁 iacere“投掷”），把计划投向前方、摆到眼前，就是项目、工程。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "put-forth-rule",
+              "target": "propose",
+              "label": "pro- + pose（放置）",
+              "explanation": "pro-“向前”+ pose（拉丁 pōnere“放置”），把想法放到大家面前，就是提出、提议。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "put-forth-rule",
+              "target": "produce",
+              "label": "pro- + duce（引导）",
+              "explanation": "pro-“向前”+ duce（拉丁 dūcere“引导”），把东西引出来，就是生产、产生。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "front-cover-rule",
+              "target": "protect",
+              "label": "pro- + tect（遮盖）",
+              "explanation": "pro-“在前”+ tect（拉丁 tegere“遮盖”），在前面遮住就是保护；这里的 pro- 不表示“支持”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "本课六个词都是经法语或拉丁语进入英语的借词，核心可追溯到拉丁 prō-“向前、在前”。gress、mote、ject、pose、tect、duce 是拉丁词根在现代拼写中的形式，大多不能单独作英语单词；protect 的 pro- 取“在前”，而 pro- 另有“赞成、支持”的来源，本课六个词都不取此义。",
+          "stages": [
+            {
+              "label": "拉丁 prō-",
+              "meaning": "向前；在前"
+            },
+            {
+              "label": "拉丁复合动词",
+              "meaning": "prōgredī、prōmovēre、prōicere、prōpōnere、prōtegere、prōdūcere 等形成"
+            },
+            {
+              "label": "英语借入",
+              "meaning": "六词经法语或拉丁语进入英语，现代拼写与词性定型"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/pro-",
+            "https://en.wiktionary.org/wiki/progress",
+            "https://en.wiktionary.org/wiki/promote",
+            "https://en.wiktionary.org/wiki/project",
+            "https://en.wiktionary.org/wiki/propose",
+            "https://en.wiktionary.org/wiki/protect",
+            "https://en.wiktionary.org/wiki/produce"
+          ]
+        }
+      }
+    }
+  ]
+}

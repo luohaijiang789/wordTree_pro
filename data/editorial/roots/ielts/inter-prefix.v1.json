@@ -1,0 +1,481 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "inter-prefix",
+      "version": 1,
+      "title": "inter-：在……之间的前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 inter-：核心含义是“在……之间”；分清国家与主体之间的相接互动、从中间破开或留出空隙、来到两者之间进行介入三类关系，并注意 international、interact、interface 是英语内部构成的词，而 interrupt、interval、intervene 是经法语或拉丁语整体借入的词。",
+      "senses": [
+        {
+          "word": "international",
+          "pos": "adjective",
+          "definition_zh": "涉及两个或多个国家、跨越国界的",
+          "definition_en": "Involving two or more countries or happening across national borders.",
+          "example_en": "The conference brought together international experts on climate policy.",
+          "example_zh": "这次会议汇聚了研究气候政策的国际专家。",
+          "prompt": "The conference brought together ___ experts on climate policy.",
+          "answer": [
+            "international"
+          ],
+          "sense_key": "international-inter-prefix-network",
+          "domain": "inter-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/international"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "interact",
+          "pos": "verb",
+          "definition_zh": "人与人、事物与事物之间相互交流、影响或配合",
+          "definition_en": "To communicate with or have an effect on each other.",
+          "example_en": "Children learn social rules when they interact with their classmates.",
+          "example_zh": "孩子们在与同学互动时学习社交规则。",
+          "prompt": "Children learn social rules when they ___ with their classmates.",
+          "answer": [
+            "interact"
+          ],
+          "sense_key": "interact-inter-prefix-network",
+          "domain": "inter-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/interact"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "interrupt",
+          "pos": "verb",
+          "definition_zh": "打断别人的说话或活动；使正在进行的事情中断",
+          "definition_en": "To stop someone while they are speaking or doing something, or to break the continuity of an activity.",
+          "example_en": "Please do not interrupt the speaker with questions until the end.",
+          "example_zh": "在演讲结束前，请不要用问题打断演讲者。",
+          "prompt": "Please do not ___ the speaker with questions until the end.",
+          "answer": [
+            "interrupt"
+          ],
+          "sense_key": "interrupt-inter-prefix-network",
+          "domain": "inter-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/interrupt"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "interval",
+          "pos": "noun",
+          "definition_zh": "两个事件或两个位置之间的一段时间或空间；间隔、间歇",
+          "definition_en": "A period of time or a space between two events or points.",
+          "example_en": "There was a short interval between the two speeches.",
+          "example_zh": "两场演讲之间有一段短暂的间歇。",
+          "prompt": "There was a short ___ between the two speeches.",
+          "answer": [
+            "interval"
+          ],
+          "sense_key": "interval-inter-prefix-network",
+          "domain": "inter-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/interval"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "interface",
+          "pos": "noun",
+          "definition_zh": "两个事物、系统或人相接、沟通的交界面；计算机中设备、程序与用户之间的接口或界面",
+          "definition_en": "The surface or point where two things, systems, or people meet and connect; in computing, the connection between devices, programs, or a user.",
+          "example_en": "The new interface makes the software easier for beginners to use.",
+          "example_zh": "新的界面让初学者更容易使用这款软件。",
+          "prompt": "The new ___ makes the software easier for beginners to use.",
+          "answer": [
+            "interface"
+          ],
+          "sense_key": "interface-inter-prefix-network",
+          "domain": "inter-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/interface"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "intervene",
+          "pos": "verb",
+          "definition_zh": "进入争执或事件之中进行干预、调停",
+          "definition_en": "To become involved in a situation, especially in order to change or improve it.",
+          "example_en": "Teachers should intervene when a dispute between students becomes heated.",
+          "example_zh": "学生之间的争执升级时，老师应当介入。",
+          "prompt": "Teachers should ___ when a dispute between students becomes heated.",
+          "answer": [
+            "intervene"
+          ],
+          "sense_key": "intervene-inter-prefix-network",
+          "domain": "inter-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/intervene"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "inter-：在……之间的前缀",
+        "focus": "inter-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：inter- 先表示两个主体之间的位置，再引申出相接互动、从中间隔开和来到中间介入三类关系；interval 的 -val 与历史借入关系在边上单独标注。",
+        "nodes": [
+          {
+            "word": "international",
+            "label": "国际的"
+          },
+          {
+            "word": "interact",
+            "label": "互动"
+          },
+          {
+            "word": "interrupt",
+            "label": "打断"
+          },
+          {
+            "word": "interval",
+            "label": "间隔"
+          },
+          {
+            "word": "interface",
+            "label": "界面；接口"
+          },
+          {
+            "word": "intervene",
+            "label": "介入；调停"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "international": {
+            "memory": "inter-（在……之间）+ national（国家的）：国家与国家之间 → 国际的。",
+            "caution": "international 是英语内部由 inter- + national 构成的词，不是拉丁语现成单词；它描述国家之间的关系，不要与 mutual“相互的”混为一谈。",
+            "syllables": [
+              "in",
+              "ter",
+              "na",
+              "tion",
+              "al"
+            ],
+            "phonetic": ".intә'næʃәnәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "inter",
+                "kind": "prefix",
+                "meaning": "在……之间"
+              },
+              {
+                "text": "national",
+                "kind": "base",
+                "meaning": "国家的（英语单词）"
+              }
+            ],
+            "origin_note": "international 由 inter-“之间”+ national“国家的”在英语内部构成，1780 年见于边沁的著作，不是拉丁语现成词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/international"
+            ]
+          },
+          "interact": {
+            "memory": "inter-（在……之间）+ act（行动）：在彼此之间行动 → 互动、相互作用。",
+            "caution": "interact 通常是不及物动词，常与 with 连用；不要说 interact someone。",
+            "syllables": [
+              "in",
+              "ter",
+              "act"
+            ],
+            "phonetic": ".intәr'ækt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "inter",
+                "kind": "prefix",
+                "meaning": "在……之间"
+              },
+              {
+                "text": "act",
+                "kind": "base",
+                "meaning": "行动；做（英语单词）"
+              }
+            ],
+            "origin_note": "interact 由 inter-“之间”+ act“行动”在英语内部构成；inter- 来自拉丁 inter，act 经法语来自拉丁 agere“做、驱动”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/interact"
+            ]
+          },
+          "interrupt": {
+            "memory": "inter-（在中间）+ rupt（破）：从中间破开 → 打断、中断。",
+            "caution": "interrupt 可指打断说话，也可指使进程中断；拼写中间是双 r，名词形式是 interruption。",
+            "syllables": [
+              "in",
+              "ter",
+              "rupt"
+            ],
+            "phonetic": ".intә'rʌpt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "inter",
+                "kind": "prefix",
+                "meaning": "在……之间"
+              },
+              {
+                "text": "rupt",
+                "kind": "root",
+                "meaning": "破；断裂（拉丁 rumpere）"
+              }
+            ],
+            "origin_note": "interrupt 经中古英语 interrupten 进入，源自拉丁 interruptus，是 interrumpere 的过去分词：inter-“之间”+ rumpere“破”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/interrupt"
+            ]
+          },
+          "interval": {
+            "memory": "inter-（在……之间）+ val（拉丁 vallum“墙”）：两墙之间留出的空地 → 间隔。",
+            "caution": "interval 的第二部分来自拉丁 vallum“壁垒、墙”，不是 valley“山谷”；不要把 interval 拆成 inter + valley。",
+            "syllables": [
+              "in",
+              "ter",
+              "val"
+            ],
+            "phonetic": "'intәvәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "inter",
+                "kind": "prefix",
+                "meaning": "在……之间"
+              },
+              {
+                "text": "val",
+                "kind": "base",
+                "meaning": "拉丁 vallum“壁垒、墙”在英语中的形式"
+              }
+            ],
+            "origin_note": "interval 经中古英语和古法语 intervalle 借入，源自拉丁 intervallum“两墙之间的空地”：inter-“之间”+ vallum“壁垒、墙”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/interval"
+            ]
+          },
+          "interface": {
+            "memory": "inter-（在……之间）+ face（面）：两个面相接之处 → 界面、接口。",
+            "caution": "interface 在计算机语境常指接口或用户界面，在一般语境也可指两事物相接的界面；不要只记成“屏幕外观”。",
+            "syllables": [
+              "in",
+              "ter",
+              "face"
+            ],
+            "phonetic": "'intәfeis",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "inter",
+                "kind": "prefix",
+                "meaning": "在……之间"
+              },
+              {
+                "text": "face",
+                "kind": "base",
+                "meaning": "面；表面（英语单词）"
+              }
+            ],
+            "origin_note": "interface 是英语内部由 inter-“之间”+ face“面、形状”构成的现代词，最初用于物理学，后来扩展到计算机领域。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/interface"
+            ]
+          },
+          "intervene": {
+            "memory": "inter-（在……之间）+ vene（来）：来到两者中间 → 介入、调停。",
+            "caution": "intervene 常与 in 搭配，如 intervene in a dispute；不要与 interfere 完全等同，后者更常指妨碍、干涉。",
+            "syllables": [
+              "in",
+              "ter",
+              "vene"
+            ],
+            "phonetic": ".intә'vi:n",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "inter",
+                "kind": "prefix",
+                "meaning": "在……之间"
+              },
+              {
+                "text": "vene",
+                "kind": "root",
+                "meaning": "来（拉丁 venire）"
+              }
+            ],
+            "origin_note": "intervene 可追溯至拉丁 intervenire：inter-“之间”+ venire“来”，字面是“来到中间”，后指介入、调停。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/intervene"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "inter-root",
+          "nodes": [
+            {
+              "id": "inter-root",
+              "kind": "root",
+              "title": "inter-",
+              "meaning": "在……之间 · 拉丁 inter"
+            },
+            {
+              "id": "between-rule",
+              "kind": "rule",
+              "title": "在主体之间 · 相接互动",
+              "meaning": "inter- + national / act / face：国家、行动或界面在两者之间发生关系"
+            },
+            {
+              "id": "gap-rule",
+              "kind": "rule",
+              "title": "从中间隔开 · 打断",
+              "meaning": "inter- + rupt / vallum：在中间破开，或留出一段空隙"
+            },
+            {
+              "id": "come-between-rule",
+              "kind": "rule",
+              "title": "来到中间 · 介入",
+              "meaning": "inter- + venire：进入两者之间，进行调停或干预"
+            },
+            {
+              "id": "international",
+              "kind": "word",
+              "word": "international"
+            },
+            {
+              "id": "interact",
+              "kind": "word",
+              "word": "interact"
+            },
+            {
+              "id": "interface",
+              "kind": "word",
+              "word": "interface"
+            },
+            {
+              "id": "interrupt",
+              "kind": "word",
+              "word": "interrupt"
+            },
+            {
+              "id": "interval",
+              "kind": "word",
+              "word": "interval"
+            },
+            {
+              "id": "intervene",
+              "kind": "word",
+              "word": "intervene"
+            }
+          ],
+          "edges": [
+            {
+              "source": "inter-root",
+              "target": "between-rule",
+              "label": "国家之间 · 相互 · 相接",
+              "explanation": "inter- 的核心是“在……之间”。国家之间、人与人之间、两个面之间，都是先有两个主体，再谈它们的关系。",
+              "basis": "grouping"
+            },
+            {
+              "source": "inter-root",
+              "target": "gap-rule",
+              "label": "中间破开 · 中间留空",
+              "explanation": "“在中间”也可以是把整体从中间破开，或在两堵墙之间留出一段空隙，由此发展出打断和间隔。",
+              "basis": "grouping"
+            },
+            {
+              "source": "inter-root",
+              "target": "come-between-rule",
+              "label": "来到两者之间",
+              "explanation": "人从外面来到争执双方之间，就是介入、调停；这是 intervene 的核心意象。",
+              "basis": "grouping"
+            },
+            {
+              "source": "between-rule",
+              "target": "international",
+              "label": "inter- + national",
+              "explanation": "inter-“之间”+ national“国家的”，国家与国家之间就是国际的；这是英语内部 18 世纪后期构成的词。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "between-rule",
+              "target": "interact",
+              "label": "inter- + act",
+              "explanation": "inter-“之间”+ act“行动”，在彼此之间行动就是互动、相互作用。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "between-rule",
+              "target": "interface",
+              "label": "inter- + face",
+              "explanation": "inter-“之间”+ face“面”，两个面相接之处就是界面；计算机里的接口和用户界面是这一义的扩展。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "gap-rule",
+              "target": "interrupt",
+              "label": "inter- + rupt（破）",
+              "explanation": "inter-“在中间”+ rupt“破”（拉丁 rumpere），从中间破开就是打断、使中断；interrupt 整体借自拉丁 interruptus。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "gap-rule",
+              "target": "interval",
+              "label": "inter- + val（拉丁 vallum）",
+              "explanation": "interval 借自古法语 intervalle，源自拉丁 intervallum“两墙之间的空地”：inter-“之间”+ vallum“壁垒、墙”；-val 不是 valley。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/interval"
+              ]
+            },
+            {
+              "source": "come-between-rule",
+              "target": "intervene",
+              "label": "inter- + vene（来）",
+              "explanation": "inter-“之间”+ vene“来”（拉丁 venire），来到两者之间就是介入、调停。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "inter- 借自拉丁 inter“在……之间”。international、interact、interface 是英语内部用 inter- 加英语词构成的现代词；interrupt、interval、intervene 则经法语或拉丁语整体借入，其中 rupt、val、vene 是历史词根，不能单独当现代英语单词使用。",
+          "stages": [
+            {
+              "label": "拉丁 inter",
+              "meaning": "在……之间；在……之中"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "interrupt、interval、intervene 等整体进入英语"
+            },
+            {
+              "label": "英语内部构成",
+              "meaning": "international、interact、interface 等由 inter- 加英语词构成"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/inter-",
+            "https://en.wiktionary.org/wiki/international",
+            "https://en.wiktionary.org/wiki/interrupt",
+            "https://en.wiktionary.org/wiki/interval"
+          ]
+        }
+      }
+    }
+  ]
+}

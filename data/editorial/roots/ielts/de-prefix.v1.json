@@ -1,0 +1,479 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "de-prefix",
+      "version": 1,
+      "title": "de-：向下、离开与去除前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 de- 的三个核心方向：向下（decrease、devalue）、离开（depart、deform）、去除或撤销（decode、defrost）。de- 来自拉丁 dē-，经古法语进入英语；有的词是较早借入，有的是后来按 de- + 词干构成，不能把所有 de- 词都套成同一条现代规则。",
+      "senses": [
+        {
+          "word": "decrease",
+          "pos": "verb / noun",
+          "definition_zh": "数量、程度或规模变小；减少（也可作名词，指减少的数量）",
+          "definition_en": "To become smaller in amount, size, or degree; a reduction in amount or size.",
+          "example_en": "Heating costs tend to decrease when the weather gets warmer.",
+          "example_zh": "天气变暖时，取暖费用往往会减少。",
+          "prompt": "Heating costs tend to ___ when the weather gets warmer.",
+          "answer": [
+            "decrease"
+          ],
+          "sense_key": "decrease-de-prefix-network",
+          "domain": "de-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/decrease"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "depart",
+          "pos": "verb",
+          "definition_zh": "离开某地；启程出发",
+          "definition_en": "To leave a place, especially to begin a journey.",
+          "example_en": "The train will depart from platform three at eleven.",
+          "example_zh": "火车将于十一点从三号站台出发。",
+          "prompt": "The train will ___ from platform three at eleven.",
+          "answer": [
+            "depart"
+          ],
+          "sense_key": "depart-de-prefix-network",
+          "domain": "de-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/depart"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "decode",
+          "pos": "verb",
+          "definition_zh": "把编码信息转换成可理解的形式；解码",
+          "definition_en": "To convert coded information into ordinary language or a usable form.",
+          "example_en": "The app can decode the encrypted message in seconds.",
+          "example_zh": "这个应用能在几秒内解码加密信息。",
+          "prompt": "The app can ___ the encrypted message in seconds.",
+          "answer": [
+            "decode"
+          ],
+          "sense_key": "decode-de-prefix-network",
+          "domain": "de-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/decode"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "defrost",
+          "pos": "verb",
+          "definition_zh": "除去……上的霜或冰；使解冻",
+          "definition_en": "To remove frost or ice from something, or to become free of frost.",
+          "example_en": "You should defrost the freezer before the ice builds up.",
+          "example_zh": "你应该在冰积得太厚之前给冷冻室除霜。",
+          "prompt": "You should ___ the freezer before the ice builds up.",
+          "answer": [
+            "defrost"
+          ],
+          "sense_key": "defrost-de-prefix-network",
+          "domain": "de-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/defrost"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "devalue",
+          "pos": "verb",
+          "definition_zh": "降低……的价值；使（货币）贬值",
+          "definition_en": "To reduce the value or worth of something; to lower the value of a currency.",
+          "example_en": "Rapid inflation can devalue people's savings.",
+          "example_zh": "快速通货膨胀会使人们的储蓄贬值。",
+          "prompt": "Rapid inflation can ___ people's savings.",
+          "answer": [
+            "devalue"
+          ],
+          "sense_key": "devalue-de-prefix-network",
+          "domain": "de-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/devalue"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "deform",
+          "pos": "verb",
+          "definition_zh": "使改变或毁坏原有形状；使变形",
+          "definition_en": "To change or spoil the usual shape of something.",
+          "example_en": "Too much heat can deform the plastic frame.",
+          "example_zh": "过热会使塑料框架变形。",
+          "prompt": "Too much heat can ___ the plastic frame.",
+          "answer": [
+            "deform"
+          ],
+          "sense_key": "deform-de-prefix-network",
+          "domain": "de-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/deform"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "de-：向下、离开与去除前缀",
+        "focus": "de-",
+        "note": "从左向右沿规则学习。箭头表示现代可辨识的 de- + 词干关系或学习分支；decrease 的 crease 对应拉丁 crescere‘生长’，不是现代英语 crease‘折痕’，因此该边按历史关联标注并附来源。",
+        "nodes": [
+          {
+            "word": "decrease",
+            "label": "减少"
+          },
+          {
+            "word": "depart",
+            "label": "离开；出发"
+          },
+          {
+            "word": "decode",
+            "label": "解码"
+          },
+          {
+            "word": "defrost",
+            "label": "除霜；解冻"
+          },
+          {
+            "word": "devalue",
+            "label": "使贬值"
+          },
+          {
+            "word": "deform",
+            "label": "使变形"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "decrease": {
+            "memory": "de-（向下）+ 拉丁 crescere（生长）：向下长 → 变少。",
+            "caution": "现代英语 crease 是‘折痕’，与 decrease 里的 crease 无关；decrease 的 crease 只是拉丁 crescere 在英语中的词干形式。不要按 crease 的现代义解释这个词。",
+            "syllables": [
+              "de",
+              "crease"
+            ],
+            "phonetic": "'di:kri:s",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "de",
+                "kind": "prefix",
+                "meaning": "向下"
+              },
+              {
+                "text": "crease",
+                "kind": "base",
+                "meaning": "生长（拉丁 crescere，非现代 crease‘折痕’）"
+              }
+            ],
+            "origin_note": "decrease 经中古英语 decresen、古法语 descreistre 追溯到拉丁 decrescere；拉丁动词 decrescō 可分析为 dē-‘向下、离开’+ crēscō‘生长’，原意是向下长、变少。现代英语 crease 是另一个词，不能混用。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/decrease",
+              "https://en.wiktionary.org/wiki/decresco"
+            ]
+          },
+          "depart": {
+            "memory": "de-（离开）+ part（分开）：从原处分开走 → 离开、出发。",
+            "caution": "depart 是较正式的‘离开、出发’；日常口语更常说 leave。depart from 还可表示‘背离’某种做法或常规。",
+            "syllables": [
+              "de",
+              "part"
+            ],
+            "phonetic": "di'pɑ:t",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "de",
+                "kind": "prefix",
+                "meaning": "离开"
+              },
+              {
+                "text": "part",
+                "kind": "base",
+                "meaning": "部分；分开"
+              }
+            ],
+            "origin_note": "depart 经古法语 departir 追溯到晚期拉丁 departiō；dē- 表示‘离开’，partiō 表示‘部分、分开’。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/depart"
+            ]
+          },
+          "decode": {
+            "memory": "de-（撤销、去除）+ code（编码）：把编码撤掉 → 解码。",
+            "caution": "de- 在这里是‘撤销、去除’，不是‘向下’；decode 不是‘向下编码’。反义动词是 encode。",
+            "syllables": [
+              "de",
+              "code"
+            ],
+            "phonetic": "di:'kәud",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "de",
+                "kind": "prefix",
+                "meaning": "撤销；去除"
+              },
+              {
+                "text": "code",
+                "kind": "base",
+                "meaning": "编码；代码"
+              }
+            ],
+            "origin_note": "decode 按 de- + code 构成，de- 表示撤销或去除，即把编码还原为可理解的信息。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/decode"
+            ]
+          },
+          "defrost": {
+            "memory": "de-（去除）+ frost（霜）：把霜去掉 → 除霜、解冻。",
+            "caution": "de- 表示‘去除’；defrost 与 freeze 方向相反，不要解释成‘向下结霜’。",
+            "syllables": [
+              "de",
+              "frost"
+            ],
+            "phonetic": ".di:'frɒst",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "de",
+                "kind": "prefix",
+                "meaning": "去除"
+              },
+              {
+                "text": "frost",
+                "kind": "base",
+                "meaning": "霜；结霜"
+              }
+            ],
+            "origin_note": "defrost 按 de- + frost 构成，表示去除霜或冰、使解冻。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/defrost"
+            ]
+          },
+          "devalue": {
+            "memory": "de-（向下、降低）+ value（价值）：把价值往下调 → 贬值。",
+            "caution": "devalue 既可用于抽象价值，也可用于货币贬值；de- 在这里是‘降低、向下’，不是‘去除’。",
+            "syllables": [
+              "de",
+              "val",
+              "ue"
+            ],
+            "phonetic": "di:'vælju:",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "de",
+                "kind": "prefix",
+                "meaning": "向下；降低"
+              },
+              {
+                "text": "value",
+                "kind": "base",
+                "meaning": "价值"
+              }
+            ],
+            "origin_note": "devalue 按 de- + value 构成，de- 表示向下或降低，即降低价值或使货币贬值。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/devalue"
+            ]
+          },
+          "deform": {
+            "memory": "de-（离开、背离）+ form（形状）：偏离原形 → 变形。",
+            "caution": "deform 强调形状被破坏或偏离正常形态，不只是中性的‘改变形状’；de- 是‘离开、背离’。",
+            "syllables": [
+              "de",
+              "form"
+            ],
+            "phonetic": "di'fɒ:m",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "de",
+                "kind": "prefix",
+                "meaning": "离开；背离"
+              },
+              {
+                "text": "form",
+                "kind": "base",
+                "meaning": "形状；形式"
+              }
+            ],
+            "origin_note": "deform 经古法语 deformer 进入英语，可追溯到拉丁 deformare；dē- 表示‘离开、背离’，fōrma 表示‘形状’，原意是使偏离原有形状。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/deform"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "de-root",
+          "nodes": [
+            {
+              "id": "de-root",
+              "kind": "root",
+              "title": "de-",
+              "meaning": "向下；离开；去除 · 拉丁 dē-"
+            },
+            {
+              "id": "down-rule",
+              "kind": "rule",
+              "title": "向下 · 降低",
+              "meaning": "de- + 生长/价值：变少、贬值"
+            },
+            {
+              "id": "away-rule",
+              "kind": "rule",
+              "title": "离开 · 背离原形",
+              "meaning": "de- + part/form：离开、变形"
+            },
+            {
+              "id": "remove-rule",
+              "kind": "rule",
+              "title": "去除 · 撤销",
+              "meaning": "de- + code/frost：解码、除霜"
+            },
+            {
+              "id": "decrease",
+              "kind": "word",
+              "word": "decrease"
+            },
+            {
+              "id": "depart",
+              "kind": "word",
+              "word": "depart"
+            },
+            {
+              "id": "decode",
+              "kind": "word",
+              "word": "decode"
+            },
+            {
+              "id": "defrost",
+              "kind": "word",
+              "word": "defrost"
+            },
+            {
+              "id": "devalue",
+              "kind": "word",
+              "word": "devalue"
+            },
+            {
+              "id": "deform",
+              "kind": "word",
+              "word": "deform"
+            }
+          ],
+          "edges": [
+            {
+              "source": "de-root",
+              "target": "down-rule",
+              "label": "向下 · 降低",
+              "explanation": "de- 的‘向下’方向：数量向下走是减少，价值向下走是贬值。",
+              "basis": "grouping"
+            },
+            {
+              "source": "de-root",
+              "target": "away-rule",
+              "label": "离开 · 背离",
+              "explanation": "de- 的‘离开’方向：从原处分开就是离开，偏离原有形状就是变形。",
+              "basis": "grouping"
+            },
+            {
+              "source": "de-root",
+              "target": "remove-rule",
+              "label": "去除 · 撤销",
+              "explanation": "de- 的‘去除’方向：去掉霜，或撤销编码。",
+              "basis": "grouping"
+            },
+            {
+              "source": "down-rule",
+              "target": "decrease",
+              "label": "de- + 拉丁 crescere",
+              "explanation": "de-‘向下’+ 拉丁 crescere‘生长’，原意是向下长、变少；现代拼写中的 crease 不能按‘折痕’理解，因此这条按历史关联标注。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/decrease",
+                "https://en.wiktionary.org/wiki/decresco"
+              ]
+            },
+            {
+              "source": "down-rule",
+              "target": "devalue",
+              "label": "de- + value",
+              "explanation": "de-‘向下、降低’+ value‘价值’，表示降低价值或使货币贬值。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "away-rule",
+              "target": "depart",
+              "label": "de- + part",
+              "explanation": "de-‘离开’+ part‘部分、分开’，表示从原处分开、离开或出发。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "away-rule",
+              "target": "deform",
+              "label": "de- + form",
+              "explanation": "de-‘离开、背离’+ form‘形状’，表示使偏离或毁坏原有形状。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "remove-rule",
+              "target": "decode",
+              "label": "de- + code",
+              "explanation": "de-‘撤销、去除’+ code‘编码’，表示撤销编码、还原信息。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "remove-rule",
+              "target": "defrost",
+              "label": "de- + frost",
+              "explanation": "de-‘去除’+ frost‘霜’，表示除去霜、使解冻。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "de- 来自拉丁 dē-（‘从、离开’，也有‘向下’义），经古法语进入英语。decrease、depart、deform 是较早借入的词，其中 decrease 的 crease 对应拉丁 crescere‘生长’；decode、defrost、devalue 则按 de- + 词干构成，de- 取撤销、去除或降低义。现代英语 de- 还能表示撤销或去除，因此不能把所有 de- 词都解释成‘向下’。",
+          "stages": [
+            {
+              "label": "拉丁 dē-",
+              "meaning": "从、离开；向下"
+            },
+            {
+              "label": "古法语借入",
+              "meaning": "decrease、depart、deform 等经法语进入英语"
+            },
+            {
+              "label": "现代构词",
+              "meaning": "decode、defrost、devalue 按 de- + 词干构成"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/de-",
+            "https://en.wiktionary.org/wiki/decrease",
+            "https://en.wiktionary.org/wiki/depart",
+            "https://en.wiktionary.org/wiki/deform",
+            "https://en.wiktionary.org/wiki/decode",
+            "https://en.wiktionary.org/wiki/defrost",
+            "https://en.wiktionary.org/wiki/devalue"
+          ]
+        }
+      }
+    }
+  ]
+}

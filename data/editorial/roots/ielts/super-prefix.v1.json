@@ -1,0 +1,452 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "super-prefix",
+      "version": 1,
+      "title": "super-：在上与超越前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 super-：核心义是拉丁语 super“在上、超过”。supervise 保留“从上方看”的监督义；superior 是拉丁比较级“更高的、上级”；supernatural 表示“超出自然”；supersede 从“坐在其上”历史地引申为“取代”；supermarket 则是 20 世纪美国英语用 super- 表“大型、高级”的现代商业构词。五条分支是学习组织，不把它们当成同一条现代派生链。",
+      "senses": [
+        {
+          "word": "supermarket",
+          "pos": "noun",
+          "definition_zh": "出售食品和日常用品、顾客自行挑选商品的大型商店；超级市场",
+          "definition_en": "A large self-service shop that sells food and other everyday goods.",
+          "example_en": "We buy most of our fruit at the supermarket near the station.",
+          "example_zh": "我们大部分水果都在车站附近的超市购买。",
+          "prompt": "We buy most of our fruit at the ___ near the station.",
+          "answer": [
+            "supermarket"
+          ],
+          "sense_key": "supermarket-super-prefix-network",
+          "domain": "super-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/supermarket"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "supervise",
+          "pos": "verb",
+          "definition_zh": "监督并指导某人或某项工作的进行",
+          "definition_en": "To watch over a person or activity and make sure it is done correctly.",
+          "example_en": "A senior teacher will supervise the new staff during their first term.",
+          "example_zh": "一位资深教师将在第一个学期监督指导新员工。",
+          "prompt": "A senior teacher will ___ the new staff during their first term.",
+          "answer": [
+            "supervise"
+          ],
+          "sense_key": "supervise-super-prefix-network",
+          "domain": "super-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/supervise"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "superior",
+          "pos": "adjective / noun",
+          "definition_zh": "级别、地位或质量高于他人的；上级",
+          "definition_en": "Higher in rank, status, or quality than others; a person of higher rank.",
+          "example_en": "She reported the problem to her superior instead of handling it alone.",
+          "example_zh": "她没有独自处理这个问题，而是向上级报告。",
+          "prompt": "She reported the problem to her ___ instead of handling it alone.",
+          "answer": [
+            "superior"
+          ],
+          "sense_key": "superior-super-prefix-network",
+          "domain": "super-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/superior"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "supernatural",
+          "pos": "adjective",
+          "definition_zh": "超出自然规律、无法用自然法则解释的",
+          "definition_en": "Existing or happening beyond the laws of nature.",
+          "example_en": "The novel blends historical events with supernatural elements.",
+          "example_zh": "这部小说把历史事件与超自然元素融合在一起。",
+          "prompt": "The novel blends historical events with ___ elements.",
+          "answer": [
+            "supernatural"
+          ],
+          "sense_key": "supernatural-super-prefix-network",
+          "domain": "super-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/supernatural"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "supersede",
+          "pos": "verb",
+          "definition_zh": "取代较旧或较不重要的事物；代替",
+          "definition_en": "To take the place of something older or less effective.",
+          "example_en": "Digital tickets may soon supersede paper ones on this railway.",
+          "example_zh": "在这条铁路上，电子票可能很快就会取代纸质票。",
+          "prompt": "Digital tickets may soon ___ paper ones on this railway.",
+          "answer": [
+            "supersede"
+          ],
+          "sense_key": "supersede-super-prefix-network",
+          "domain": "super-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/supersede"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "super-：在上与超越前缀",
+        "focus": "super-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；super- 的“从上方看”“等级更高”“超出自然”“现代商业强化”“坐在其上→取代”分开呈现。superior 与 supersede 是拉丁整体借入，历史边附来源；supermarket 的 super- 是 20 世纪现代商业义。",
+        "nodes": [
+          {
+            "word": "supermarket",
+            "label": "超市"
+          },
+          {
+            "word": "supervise",
+            "label": "监督"
+          },
+          {
+            "word": "superior",
+            "label": "上级；更高的"
+          },
+          {
+            "word": "supernatural",
+            "label": "超自然的"
+          },
+          {
+            "word": "supersede",
+            "label": "取代"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "supermarket": {
+            "memory": "super-（大型、高级）+ market（市场）：规模很大的自选市场。",
+            "caution": "supermarket 里的 super- 表示“大型、高级”，不是空间意义上的“在上”；这是 20 世纪美国英语的现代商业构词，不要套到拉丁 super 的空间义上。",
+            "syllables": [
+              "su",
+              "per",
+              "mar",
+              "ket"
+            ],
+            "phonetic": "'sju:pәmɑ:kit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "super",
+                "kind": "prefix",
+                "meaning": "大型；高级（现代强化义）"
+              },
+              {
+                "text": "market",
+                "kind": "base",
+                "meaning": "市场"
+              }
+            ],
+            "origin_note": "supermarket 是 20 世纪美国英语新造的复合词，由 super-（表“大型、高级”）加 market“市场”构成；不是拉丁语整体借词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/supermarket"
+            ]
+          },
+          "supervise": {
+            "memory": "super-（在上）+ vise（看，拉丁 videre）：从上方看着、照看 → 监督。",
+            "caution": "supervise 强调监督与指导，不一定是“监视”；不要与 surveillance（监视）混为一谈。",
+            "syllables": [
+              "su",
+              "per",
+              "vise"
+            ],
+            "phonetic": "'sju:pәvaiz",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "super",
+                "kind": "prefix",
+                "meaning": "在上；从上方"
+              },
+              {
+                "text": "vise",
+                "kind": "root",
+                "meaning": "看 · 拉丁 videre"
+              }
+            ],
+            "origin_note": "supervise 经中世纪拉丁 supervidere 进入英语，由 super-“在上”加 videre“看”构成，原意是从上方查看、照看。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/supervise"
+            ]
+          },
+          "superior": {
+            "memory": "super-（在上）+ 拉丁比较级 -ior：地位或质量“更高的”。",
+            "caution": "本课取“等级/质量更高、上级”义；superior 还可表示“高傲的”，比较结构常用 superior to，而不是 superior than。",
+            "syllables": [
+              "su",
+              "pe",
+              "ri",
+              "or"
+            ],
+            "phonetic": "sju:'piәriә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "super",
+                "kind": "prefix",
+                "meaning": "在上；高于"
+              },
+              {
+                "text": "ior",
+                "kind": "suffix",
+                "meaning": "拉丁比较级后缀"
+              }
+            ],
+            "origin_note": "superior 是拉丁 super“在上”的比较级形式，经古法语进入英语；英语整体借入，不是现代 super- 加 -ior 的自由构词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/superior"
+            ]
+          },
+          "supernatural": {
+            "memory": "super-（超出）+ natural（自然的）：超出自然规律的。",
+            "caution": "supernatural 常作形容词，也可作名词（the supernatural，“超自然事物”）；不要与 superstitious“迷信的”混淆。",
+            "syllables": [
+              "su",
+              "per",
+              "nat",
+              "u",
+              "ral"
+            ],
+            "phonetic": ".sju:pә'nætʃәrәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "super",
+                "kind": "prefix",
+                "meaning": "超出；在上"
+              },
+              {
+                "text": "natural",
+                "kind": "base",
+                "meaning": "自然的"
+              }
+            ],
+            "origin_note": "supernatural 经中古英语和中古法语进入英语，源自拉丁 supernātūrālis，由 super“在上、超出”加 nātūra“自然”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/supernatural"
+            ]
+          },
+          "supersede": {
+            "memory": "super-（在上）+ sede（坐，拉丁 sedere）：坐在其上 → 历史地引申为“取代”。",
+            "caution": "拼写是 supersede（-sede），常见误拼 supercede 不被标准词典接受；不要按现代英语把 sede 当成可自由组合的词根。",
+            "syllables": [
+              "su",
+              "per",
+              "sede"
+            ],
+            "phonetic": ".sju:pә'si:d",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "super",
+                "kind": "prefix",
+                "meaning": "在上"
+              },
+              {
+                "text": "sede",
+                "kind": "root",
+                "meaning": "坐 · 拉丁 sedere"
+              }
+            ],
+            "origin_note": "supersede 经中古法语 superseder 来自拉丁 supersedere，由 super“在上”加 sedēre“坐”构成，原意是“坐在其上、居于其上”，后来意义历史地发展为“搁置、取代”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/supersede"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "super-root",
+          "nodes": [
+            {
+              "id": "super-root",
+              "kind": "root",
+              "title": "super-",
+              "meaning": "在上；超过 · 拉丁 super"
+            },
+            {
+              "id": "over-watch",
+              "kind": "rule",
+              "title": "从上方看 · 监督",
+              "meaning": "super-（在上）+ videre（看）"
+            },
+            {
+              "id": "higher-rank",
+              "kind": "rule",
+              "title": "等级在上 · 更高",
+              "meaning": "拉丁比较级：super + -ior"
+            },
+            {
+              "id": "beyond-limit",
+              "kind": "rule",
+              "title": "超出界限 · 超越",
+              "meaning": "super-（超出）+ natural"
+            },
+            {
+              "id": "modern-large",
+              "kind": "rule",
+              "title": "现代商业 · 大型",
+              "meaning": "super-（大型、高级）+ market"
+            },
+            {
+              "id": "sit-above",
+              "kind": "rule",
+              "title": "置于其上 · 取代",
+              "meaning": "super-（在上）+ sedere（坐）；整体借入"
+            },
+            {
+              "id": "supermarket",
+              "kind": "word",
+              "word": "supermarket"
+            },
+            {
+              "id": "supervise",
+              "kind": "word",
+              "word": "supervise"
+            },
+            {
+              "id": "superior",
+              "kind": "word",
+              "word": "superior"
+            },
+            {
+              "id": "supernatural",
+              "kind": "word",
+              "word": "supernatural"
+            },
+            {
+              "id": "supersede",
+              "kind": "word",
+              "word": "supersede"
+            }
+          ],
+          "edges": [
+            {
+              "source": "super-root",
+              "target": "over-watch",
+              "label": "从上方看 · 监督",
+              "explanation": "super- 表示“在上”。把视线从上方投向某人或某项工作，就是监督、指导。",
+              "basis": "grouping"
+            },
+            {
+              "source": "super-root",
+              "target": "higher-rank",
+              "label": "等级在上 · 更高",
+              "explanation": "super- 的“在上”也可指等级或质量上的更高，形成“上级、更高的”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "super-root",
+              "target": "beyond-limit",
+              "label": "超出界限 · 超越",
+              "explanation": "super- 还可表示“超过、超出”，从事物边界之外来理解。",
+              "basis": "grouping"
+            },
+            {
+              "source": "super-root",
+              "target": "modern-large",
+              "label": "现代商业 · 大型",
+              "explanation": "现代商业构词里 super- 常表示“大型、高级”，与空间位置的“在上”不同。",
+              "basis": "grouping"
+            },
+            {
+              "source": "super-root",
+              "target": "sit-above",
+              "label": "坐在其上 · 取代",
+              "explanation": "拉丁语把 super-“在上”与 sedere“坐”组合；这条分支是历史借入与词义演变。",
+              "basis": "grouping"
+            },
+            {
+              "source": "over-watch",
+              "target": "supervise",
+              "label": "super- + vise（看）",
+              "explanation": "super-“在上”+ 拉丁 videre“看”（词形 vise），从上方查看、照看，得到“监督、指导”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "higher-rank",
+              "target": "superior",
+              "label": "superior · 拉丁比较级",
+              "explanation": "superior 是拉丁 super“在上”的比较级形式，英语整体借入，表示等级或质量更高；这是历史构词，不按现代 super- + -ior 自由组合。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/superior"
+              ]
+            },
+            {
+              "source": "beyond-limit",
+              "target": "supernatural",
+              "label": "super- + natural",
+              "explanation": "super-“超出”+ natural“自然的”，表示超出自然规律、无法用自然法则解释的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "modern-large",
+              "target": "supermarket",
+              "label": "super- + market",
+              "explanation": "20 世纪美国英语用 super- 表“大型、高级”，加 market“市场”，构成现代商业复合词 supermarket。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "sit-above",
+              "target": "supersede",
+              "label": "super- + sede（坐）",
+              "explanation": "拉丁 supersedere 由 super-“在上”加 sedere“坐”构成，原意“坐在其上、居于其上”；英语整体借入，后历史地引申为“取代”。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/supersede"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "super- 来自拉丁语 super“在上、超过”。supervise 经中世纪拉丁语进入英语，保留“从上方看”的监督义；superior 经古法语借入拉丁比较级“更高的”；supernatural 经中古法语源自拉丁 supernātūrālis；supersede 经中古法语来自拉丁 supersedere，从“坐在其上”历史地引申为“取代”；supermarket 则是 20 世纪美国英语用 super- 表“大型、高级”的现代商业构词。学习分支不等于同一条历史派生链。",
+          "stages": [
+            {
+              "label": "拉丁 super",
+              "meaning": "在上；超过"
+            },
+            {
+              "label": "拉丁与法语借入",
+              "meaning": "supervise、superior、supernatural、supersede 以整体词形经拉丁语或法语进入英语"
+            },
+            {
+              "label": "现代商业构词",
+              "meaning": "supermarket 用 super- 表“大型、高级”"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/super-",
+            "https://en.wiktionary.org/wiki/supervise",
+            "https://en.wiktionary.org/wiki/superior",
+            "https://en.wiktionary.org/wiki/supernatural",
+            "https://en.wiktionary.org/wiki/supersede",
+            "https://en.wiktionary.org/wiki/supermarket"
+          ]
+        }
+      }
+    }
+  ]
+}

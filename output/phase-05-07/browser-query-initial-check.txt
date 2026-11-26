@@ -1,0 +1,158 @@
+
+Running 17 tests using 1 worker
+
+(node:518216) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   1 tests/e2e/catalog.spec.ts:6:1 › raw catalog search, paging, provenance and empty-result recovery (31.0s)
+(node:518521) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   2 tests/e2e/catalog.spec.ts:66:1 › local editorial review board is clearly a draft with inspectable answers (3.7s)
+  ✘   3 tests/e2e/foundation.spec.ts:4:1 › production navigation, API readiness and three collection directions (22.0s)
+(node:518897) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   4 tests/e2e/foundation.spec.ts:64:1 › phone navigation and responsive pages do not overflow (19.6s)
+(node:519262) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   5 tests/e2e/learning.spec.ts:18:1 › three learning modules and multiple picture scenes are available without login (13.0s)
+  ✓   6 tests/e2e/learning.spec.ts:54:1 › actual Mermaid root map, word detail, keyboard selection and recall (10.0s)
+  ✓   7 tests/e2e/learning.spec.ts:129:1 › flow diagrams and responsive study pages, including genuine 404 (22.8s)
+  ✓   8 tests/e2e/learning.spec.ts:176:1 › affix tree has explicit rules and remains selectable (9.0s)
+  ✓   9 tests/e2e/learning.spec.ts:197:1 › kitchen picture, checked pronunciation and cloze recall form a usable lesson (6.9s)
+  ✓  10 tests/e2e/learning.spec.ts:270:1 › airport scene keeps objects, travel documents and ground areas distinct (3.3s)
+  ✓  11 tests/e2e/learning.spec.ts:336:1 › able is one directory tree, including its suffix branch and old link alias (10.5s)
+  ✘  12 tests/e2e/learning.spec.ts:408:1 › able is a connected readable rule tree with explained selectable paths (5.0s)
+
+
+  1) tests/e2e/catalog.spec.ts:6:1 › raw catalog search, paging, provenance and empty-result recovery
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('summary').filter({ hasText: '原始词表查询' })
+
+
+      11 |   page.on("pageerror", (error) => errors.push(error.message));
+      12 |   await page.goto("/library/cs");
+    > 13 |   await page.locator("summary").filter({ hasText: "原始词表查询" }).click();
+         |                                                               ^
+      14 |   const raw = page.getByRole("region", { name: "原始词表" });
+      15 |   await expect(raw.getByRole("status")).toContainText("56 条");
+      16 |   const firstWord = await raw
+        at /home/admin/code/wordTree_pro/tests/e2e/catalog.spec.ts:13:63
+
+    Error Context: test-results/catalog-raw-catalog-search-f36bc-e-and-empty-result-recovery/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/catalog-raw-catalog-search-f36bc-e-and-empty-result-recovery/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/catalog-raw-catalog-search-f36bc-e-and-empty-result-recovery/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/e2e/foundation.spec.ts:4:1 › production navigation, API readiness and three collection directions
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('link', { name: '开始理解' }).first()
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('link', { name: '开始理解' }).first() with timeout 5000ms
+      - waiting for getByRole('link', { name: '开始理解' }).first()
+
+
+      48 |     await expect(
+      49 |       page.getByRole("link", { name: "开始理解" }).first(),
+    > 50 |     ).toBeVisible();
+         |       ^
+      51 |     await page.getByRole("link", { name: "全部学习方向" }).click();
+      52 |     await expect(page).toHaveURL(/\/library$/);
+      53 |   }
+        at /home/admin/code/wordTree_pro/tests/e2e/foundation.spec.ts:50:7
+
+    Error Context: test-results/foundation-production-navi-5d5a5-three-collection-directions/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/foundation-production-navi-5d5a5-three-collection-directions/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/foundation-production-navi-5d5a5-three-collection-directions/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) tests/e2e/foundation.spec.ts:64:1 › phone navigation and responsive pages do not overflow ─────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { level: 1 })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { level: 1 }) with timeout 5000ms
+      - waiting for getByRole('heading', { level: 1 })
+
+
+      77 |     ]) {
+      78 |       await page.goto(path);
+    > 79 |       await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+         |                                                             ^
+      80 |       expect(
+      81 |         await page.evaluate(
+      82 |           () => document.documentElement.scrollWidth <= innerWidth,
+        at /home/admin/code/wordTree_pro/tests/e2e/foundation.spec.ts:79:61
+
+    Error Context: test-results/foundation-phone-navigatio-e5f26-nsive-pages-do-not-overflow/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/foundation-phone-navigatio-e5f26-nsive-pages-do-not-overflow/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/foundation-phone-navigatio-e5f26-nsive-pages-do-not-overflow/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) tests/e2e/learning.spec.ts:408:1 › able is a connected readable rule tree with explained selectable paths
+
+    Test was interrupted.
+
+    Error: page.screenshot: Test ended.
+    Call log:
+      - taking page screenshot
+      - waiting for fonts to load...
+      - fonts loaded
+
+
+      10 |     scrollTo(0, 0);
+      11 |   });
+    > 12 |   await page.screenshot({
+         |              ^
+      13 |     path: `${process.env.E2E_PROOF_DIRECTORY}/${name}.png`,
+      14 |     fullPage: !(await page.getByRole("dialog").isVisible()),
+      15 |   });
+        at proof (/home/admin/code/wordTree_pro/tests/e2e/learning.spec.ts:12:14)
+        at /home/admin/code/wordTree_pro/tests/e2e/learning.spec.ts:544:3
+
+    Error Context: test-results/learning-able-is-a-connect-79cef--explained-selectable-paths/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/learning-able-is-a-connect-79cef--explained-selectable-paths/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/learning-able-is-a-connect-79cef--explained-selectable-paths/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3 failed
+    tests/e2e/catalog.spec.ts:6:1 › raw catalog search, paging, provenance and empty-result recovery
+    tests/e2e/foundation.spec.ts:4:1 › production navigation, API readiness and three collection directions
+    tests/e2e/foundation.spec.ts:64:1 › phone navigation and responsive pages do not overflow ──────
+  1 interrupted
+    tests/e2e/learning.spec.ts:408:1 › able is a connected readable rule tree with explained selectable paths
+  5 did not run
+  8 passed (3.2m)

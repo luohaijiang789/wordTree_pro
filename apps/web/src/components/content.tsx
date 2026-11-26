@@ -84,7 +84,7 @@ export function Collections({ items }: { items: Collection[] }) {
               {item.published_groups} 组图解主题
             </span>
             <Button variant="ghost" asChild>
-              <Link href={`/library/${item.id}`}>
+              <Link prefetch={false} href={`/library/${item.id}`}>
                 了解方向
                 <ArrowRight data-icon="inline-end" aria-hidden="true" />
               </Link>

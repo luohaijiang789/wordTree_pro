@@ -1,0 +1,93 @@
+
+Running 17 tests using 1 worker
+
+(node:509824) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   1 tests/e2e/catalog.spec.ts:6:1 › raw catalog search, paging, provenance and empty-result recovery (31.6s)
+(node:510205) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   2 tests/e2e/catalog.spec.ts:66:1 › local editorial review board is clearly a draft with inspectable answers (2.9s)
+  ✘   3 tests/e2e/foundation.spec.ts:4:1 › production navigation, API readiness and three collection directions (14.9s)
+(node:510474) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   4 tests/e2e/foundation.spec.ts:64:1 › phone navigation and responsive pages do not overflow (16.5s)
+  ✓   5 tests/e2e/learning.spec.ts:18:1 › three learning modules and multiple picture scenes are available without login (7.4s)
+  ✓   6 tests/e2e/learning.spec.ts:54:1 › actual Mermaid root map, word detail, keyboard selection and recall (6.5s)
+  ✓   7 tests/e2e/learning.spec.ts:129:1 › flow diagrams and responsive study pages, including genuine 404 (18.6s)
+  ✓   8 tests/e2e/learning.spec.ts:176:1 › affix tree has explicit rules and remains selectable (4.5s)
+  ✓   9 tests/e2e/learning.spec.ts:197:1 › kitchen picture, checked pronunciation and cloze recall form a usable lesson (4.5s)
+  ✓  10 tests/e2e/learning.spec.ts:270:1 › airport scene keeps objects, travel documents and ground areas distinct (3.0s)
+  ✓  11 tests/e2e/learning.spec.ts:336:1 › able is one directory tree, including its suffix branch and old link alias (10.5s)
+  ✓  12 tests/e2e/learning.spec.ts:408:1 › able is a connected readable rule tree with explained selectable paths (10.1s)
+  ✓  13 tests/e2e/learning.spec.ts:571:3 › shared horizontal tree: act-family (24.7s)
+  ✓  14 tests/e2e/learning.spec.ts:571:3 › shared horizontal tree: re-prefix (9.0s)
+  ✓  15 tests/e2e/learning.spec.ts:571:3 › shared horizontal tree: bio-family (4.5s)
+  ✓  16 tests/e2e/learning.spec.ts:571:3 › shared horizontal tree: able-family (7.3s)
+  ✓  17 tests/e2e/learning.spec.ts:571:3 › shared horizontal tree: possible-family (4.2s)
+
+
+  1) tests/e2e/catalog.spec.ts:6:1 › raw catalog search, paging, provenance and empty-result recovery
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('summary').filter({ hasText: '原始词表查询' })
+
+
+      11 |   page.on("pageerror", (error) => errors.push(error.message));
+      12 |   await page.goto("/library/cs");
+    > 13 |   await page.locator("summary").filter({ hasText: "原始词表查询" }).click();
+         |                                                               ^
+      14 |   const raw = page.getByRole("region", { name: "原始词表" });
+      15 |   await expect(raw.getByRole("status")).toContainText("56 条");
+      16 |   const firstWord = await raw
+        at /home/admin/code/wordTree_pro/tests/e2e/catalog.spec.ts:13:63
+
+    Error Context: test-results/catalog-raw-catalog-search-f36bc-e-and-empty-result-recovery/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/catalog-raw-catalog-search-f36bc-e-and-empty-result-recovery/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/catalog-raw-catalog-search-f36bc-e-and-empty-result-recovery/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/e2e/foundation.spec.ts:4:1 › production navigation, API readiness and three collection directions
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('link', { name: '开始理解' }).first()
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('link', { name: '开始理解' }).first() with timeout 5000ms
+      - waiting for getByRole('link', { name: '开始理解' }).first()
+
+
+      48 |     await expect(
+      49 |       page.getByRole("link", { name: "开始理解" }).first(),
+    > 50 |     ).toBeVisible();
+         |       ^
+      51 |     await page.getByRole("link", { name: "全部学习方向" }).click();
+      52 |     await expect(page).toHaveURL(/\/library$/);
+      53 |   }
+        at /home/admin/code/wordTree_pro/tests/e2e/foundation.spec.ts:50:7
+
+    Error Context: test-results/foundation-production-navi-5d5a5-three-collection-directions/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/foundation-production-navi-5d5a5-three-collection-directions/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/foundation-production-navi-5d5a5-three-collection-directions/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    tests/e2e/catalog.spec.ts:6:1 › raw catalog search, paging, provenance and empty-result recovery
+    tests/e2e/foundation.spec.ts:4:1 › production navigation, API readiness and three collection directions
+  15 passed (3.3m)

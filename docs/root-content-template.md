@@ -1,63 +1,25 @@
-# able 规则树模板 v2
+# 横向树内容生产模板 v3
 
-当前只完善 able，其他词根不扩充。用户要求以一个核心词出发，按可解释的构词规律逐层展开；七个有联系的词比一堆任意分区更重要。
+用户最终决定：固定通用横向节点树，新增课程只增加数据。able 独立词与 -able 后缀在一棵树里，通过规则节点区分用法，不拆学习入口。结构与完整字段示例见 [通用模板架构](root-template-architecture.md)。
 
-## 结构与阅读
+## 作者只准备数据
 
-起点为 able。六条边构成一棵树：
+1. 选择一个学习核心，确定词单、单一义项和真实关系。可以用规则节点分支，不能用任意分区堆词。
+2. 参照 `data/editorial/learning-v9.json` 的课程字段：act 是单词起点，re-/bio- 是非单词起点，able 是多层规则与单词混合树。所有主题共用同一套界面。
+3. 填写 `diagram.tree.root_id / nodes / edges`；单词节点只引用 word，词性、中文、例句等放在 senses，详情注释放在 teaching，不在树里重复定义。保留与义项一一对应的 diagram.nodes 作为现有通用课程索引；新版树的 diagram.edges 为空，不再混用旧布局关系。
+4. 节点固定两行；边的 label 简短，完整规则写 explanation。basis 区分组织分支、现代形式、历史关联；历史关联附 HTTPS evidence。记忆联想与词源分开。
+5. 运行 `.venv/bin/python scripts/validate_learning.py data/editorial/learning-v9.json` 验证格式。这个命令不访问数据库、不发布；结构通过不等于内容真实或审核通过。
 
-```mermaid
-flowchart LR
-  able["able<br/>adj. 能够的"]
-  ability["ability<br/>n. 能力；本领"]
-  inability["inability<br/>n. 缺乏能力"]
-  unable["unable<br/>adj. 不能的"]
-  enable["enable<br/>v. 使能够"]
-  disable["disable<br/>v. 禁用；使失效"]
-  disabled["disabled<br/>adj. 已禁用的"]
-  able -->|"名词形式：abil- + -ity"| ability
-  ability -->|"in- 否定"| inability
-  able -->|"un- 否定"| unable
-  able -->|"en- 使能够"| enable
-  able -->|"dis- 使失去功能"| disable
-  disable -->|"以 e 结尾，加 -d"| disabled
-```
+## Claude Code 生产提示词
 
-节点只保留两行：单词；词性缩写与核心中文。规则写在连线上，完整解释随节点选择展示。选择 inability 能读到 able→ability→inability 两步，并在图中突出这一路径；不用任意分类框代替规则。全页保留总览、缩放、中文遮挡、键盘选词与退出；本轮聚焦桌面布局和美观，手机专项设计暂缓。
+> 仅根据 input.json 中的固定词单和关系生产课程 JSON。输出 status=draft / published=false；不要改词单或增加词根。每词一条义项，含 word、pos、definition_zh、definition_en、原创双语短例句、填空 prompt、answer。teaching 提供 memory 与 caution，不编造音标、音节或词源。tree 节点为 root/rule/word；word 节点只引用单词；规则节点填写 title/meaning。每条边含 source、target、label、explanation、basis；不是历史时间线。来源候选均标 verified=false，未访问不得宣称核对。只写指定隔离目录，不改生产代码、数据库、服务、Git、认证或模型。先写 JSON，再写与节点/边一致的 Mermaid 草图和不超过150字的待核对说明，不输出长篇教研报告。
 
-义项须连续。本课 disable 选功能禁用，disabled 选已禁用的功能状态；描述人的“有残疾的”义放说明区区分。ability 使用 abil- + -ity 的拼写对照，不写成 able 直接加 -ity。现代词形对应和历史借词路线分别说明，箭头不是历史时间线。rehabilitate 仅在历史说明中提及，不作为主树节点；-able 后缀与 possible 族不混进主树。
+同一个词形可因用法形成多个规则分支，但课程目录只保留一个学习核心；例如 able 的能力词族和后缀用法放在一棵树中。同一词源不是硬性入课条件；关系和边界必须说清。possible 不因中文近义而塞入 able。
 
-## 可验证的数据契约
+## 审校与发布
 
-生产数据使用 `diagram.root_word = "able"`，七个 senses/nodes、六条 edges、无 clusters。每条边须是 word_family，并有简明 label 和完整 explanation。模型拒绝缺少父节点、重复父节点、不可达词、循环和没有解释的关系。词根图显示的是结构化关系，不接收用户任意 Mermaid 脚本。
+主维护者逐词核对义项、例句、练习，逐边核对构词与词源，检查错误词基/变形规则和假关联。able→ability 比较 abil- + -ity；disable→disabled 末尾只加 d。-able 后缀和独立词 able 的历史差异写在分支说明里。
 
-```json
-{
-  "root_word": "able",
-  "edges": [{
-    "source": "disable",
-    "target": "disabled",
-    "kind": "word_family",
-    "label": "加 -d · 分词/形容词",
-    "explanation": "disable 以 e 结尾，加 -d 得 disabled，不再多加一个 e。本课从禁用动作对应到已禁用的功能状态。"
-  }]
-}
-```
+维护独立版本、来源清单、精确哈希和审核记录；不覆盖已发布版本。使用现有发布脚本显式发布审核后的 bundle/review。新增课程无需修改树组件或 CSS；若发现模板不足，先修订通用契约，不写某个词根专用补丁。
 
-这是单条规则示例，不是完整可发布课程。完整节点、义项、例句、练习、来源与六条关系仍须精确匹配；发布使用独立的源稿哈希和版本白名单。
-
-## Claude Code 按固定模板生产
-
-用户最新决定：主维护者先把桌面 able 版本的结构与美观做好，手机暂缓。Claude Code 用于按确定的模板生产内容，不拆成大量零散、宽泛的复核任务；避免重复上下文、长输出和等待。当前不扩充其他词根。
-
-生产任务只读自身 input.json/brief.txt，只写隔离目录的 draft.json、diagram.mmd、review-notes.md。提供已经确定的七词、六条关系、每词单一义项和字段样例；不读取配置、会话或 .env，不改生产源码、数据库、Git、服务或认证/模型设置。主维护者最后统一审阅与发布。
-
-> 按输入的 able 模板生产内容，不改变七词清单、起点或六条关系。逐词输出 word、pos、definition_zh、definition_en、原创短双语例句、memory、caution、英文填空 prompt 与 answer。保持 disable/disabled 的功能状态语境。每词一条记忆线索，句子简短具体，不生成长篇教研报告。所有 source_candidates 为 url+verified=false；词源没有核对则不添加。顶层 status=draft/published=false。diagram.mmd 使用给定规则与两行词卡，不重新分组、不加其他词根。先写 JSON，再写图与不超过200字的待核对说明。不要输出推理。
-
-当前桌面模板必须先验收；本段是生产约定，不代表已启动下一批课程。已完成/取消的复核任务如实存档，不把进程完成状态冒充内容合格。
-
-## 准入与收尾
-
-逐项核对七个义项、六条解释、原创例句与练习、词源依据和记忆边界；更新内容必须建立新版本，不覆盖已发布数据。先检查结构与本地渲染，再来源核对和生产构建、备份/部署、显式发布，最后运行浏览器。API 与浏览器测试须包含拒绝堆词结构、节点/边精确对应、逐层路径、两行卡片、语义连续和桌面全页/键盘。历史失败记录保留，不提高原超时来掩盖问题。
-
-低内存服务器按序构建、变更服务、运行浏览器；必要时待本项目 Claude 任务结束，保留其他进程。最后完成审计、来源/截图哈希、交接、本地提交。当前模板完成后结束，不自动转去其他词根。
+本阶段只统一现有六十词为五棵树，停止新词生产。通过审计、API/浏览器验收、实际截图与本地提交后结束。下一阶段再以本模板扩充数据。账号不做，手机专项暂缓。

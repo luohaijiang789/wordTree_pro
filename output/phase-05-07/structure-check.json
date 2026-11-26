@@ -1,0 +1,37 @@
+{
+  "status": "structure-valid-not-published",
+  "topics": 14,
+  "entries": 131,
+  "trees": [
+    {
+      "slug": "act-family",
+      "words": 12,
+      "nodes": 12,
+      "edges": 11
+    },
+    {
+      "slug": "re-prefix",
+      "words": 12,
+      "nodes": 13,
+      "edges": 12
+    },
+    {
+      "slug": "bio-family",
+      "words": 8,
+      "nodes": 9,
+      "edges": 8
+    },
+    {
+      "slug": "able-family",
+      "words": 23,
+      "nodes": 27,
+      "edges": 26
+    },
+    {
+      "slug": "possible-family",
+      "words": 5,
+      "nodes": 5,
+      "edges": 4
+    }
+  ]
+}

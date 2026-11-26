@@ -290,3 +290,53 @@ def test_rule_tree_rejects_piles_and_unexplained_relations(broken):
         diagram['edges'][0].pop('explanation')
     with pytest.raises(ValidationError):
         GroupDraft.model_validate(group)
+
+
+def test_generic_trees_merge_able_and_suffix_without_losing_words_or_other_modules(learning_db):
+    from app.content.learning import get_learning
+    from app.catalog.repository import published_groups
+    with learning_db.engine.connect() as connection:
+        transaction = connection.begin()
+        try:
+            # Exercise an actual upgrade, so the retired published suffix still exists.
+            publish_starter(connection, ROOT / 'data/editorial/learning-v8.json', ROOT / 'data/editorial/learning-v8.review.json')
+            report = publish_starter(connection, ROOT / 'data/editorial/learning-v9.json', ROOT / 'data/editorial/learning-v9.review.json')
+            assert (report['groups'], report['entries']) == (14, 131)
+            listing = list_learning(connection)
+            assert len(listing) == 14 and sum(g['word_count'] for g in listing) == 131
+            assert len(published_groups(connection, 'ielts')) == 10
+            assert not any(item['slug'] == 'able-suffix' for item in listing)
+            able = get_learning(connection, 'ielts', 'able-family')
+            alias = get_learning(connection, 'ielts', 'able-suffix')
+            assert alias['id'] == able['id'] and alias['slug'] == 'able-family'
+            assert len(able['words']) == 23 and len(able['diagram']['tree']['nodes']) == 27
+            assert {'able', 'ability', 'enable', 'readable', 'viable'} <= {w['word'] for w in able['words']}
+            assert 'possible' not in {w['word'] for w in able['words']}
+            for item in listing:
+                lesson = get_learning(connection, item['collection_id'], item['slug'])
+                if item['category'] == 'roots':
+                    assert lesson['diagram']['tree'] and not lesson['diagram'].get('clusters')
+                    assert all(e['explanation'] for e in lesson['diagram']['tree']['edges'])
+            # Publications are immutable and idempotent.
+            assert publish_starter(connection, ROOT / 'data/editorial/learning-v9.json', ROOT / 'data/editorial/learning-v9.review.json') == report
+        finally:
+            transaction.rollback()
+
+
+@pytest.mark.parametrize('broken', ['duplicate_id', 'missing_word', 'duplicate_word', 'cycle', 'missing_explanation', 'historical_without_source', 'dangling_edge', 'fake_word', 'empty_rule'])
+def test_generic_tree_rejects_invalid_node_edge_data(broken):
+    from app.content.editorial import GroupDraft
+    group = deepcopy(next(g for g in json.loads((ROOT / 'data/editorial/learning-v9.json').read_text())['groups'] if g['slug']=='able-family'))
+    tree = group['diagram']['tree']
+    if broken == 'duplicate_id': tree['nodes'][1]['id'] = tree['nodes'][0]['id']
+    elif broken == 'missing_word': tree['nodes'].pop()
+    elif broken == 'duplicate_word': tree['nodes'][-1]['word'] = 'able'
+    elif broken == 'cycle': tree['edges'][0]['source'] = 'inability'
+    elif broken == 'missing_explanation': tree['edges'][0]['explanation'] = ' '
+    elif broken == 'historical_without_source': next(e for e in tree['edges'] if e['basis']=='historical').pop('evidence')
+    elif broken == 'dangling_edge': tree['edges'][0]['source'] = 'missing'
+    elif broken == 'empty_rule':
+        tree['nodes'].append({'id':'empty-rule','kind':'rule','title':'empty','meaning':'empty'})
+        tree['edges'].append({'source':tree['root_id'],'target':'empty-rule','label':'empty','explanation':'empty','basis':'grouping'})
+    else: tree['nodes'][0]['word'] = 'madeup'
+    with pytest.raises(ValidationError): GroupDraft.model_validate(group)

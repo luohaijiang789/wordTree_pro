@@ -1,0 +1,24 @@
+{
+  "tasks": [
+    {
+      "task": "act-rules-v2",
+      "model": "deepseek-v4.1-flash-1017",
+      "exit_code": 143,
+      "status": "cancelled-on-template-first-user-steering",
+      "published": false,
+      "output_used": false,
+      "scope_checked": true
+    },
+    {
+      "task": "bio-re-rules-v2",
+      "model": "deepseek-v4.1-flash-1017",
+      "exit_code": 143,
+      "status": "cancelled-on-template-first-user-steering",
+      "published": false,
+      "output_used": false,
+      "scope_checked": true
+    }
+  ],
+  "codex_subagents": 0,
+  "note": "No expansion output from these tasks used. All current word entries already existed; maintainer supplied generic tree edges."
+}

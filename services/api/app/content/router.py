@@ -23,6 +23,7 @@ class LessonSummary(BaseModel):
     focus: str
     layout: str | None
     diagram_kind: str
+    branch_labels: list[str] = []
 
 
 class LessonList(BaseModel):

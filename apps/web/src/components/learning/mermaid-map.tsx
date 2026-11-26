@@ -4,7 +4,7 @@ import { Minus, Plus, RotateCcw, Scan } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import type { Lesson } from "@/lib/api";
-import { rulePath } from "./rule-path";
+import { lessonTree, rulePath } from "./rule-path";
 
 const escape = (text: string) =>
   text
@@ -56,7 +56,48 @@ const partOfSpeech: Record<string, string> = {
   interjection: "interj.",
 };
 
+function treeKeys(lesson: Lesson) {
+  return new Map(
+    lessonTree(lesson)?.nodes.map((node, index) => {
+      const wordIndex = lesson.words.findIndex(
+        (word) => word.word.toLowerCase() === node.word?.toLowerCase(),
+      );
+      return [node.id, wordIndex >= 0 ? `w${wordIndex}` : `b${index}`];
+    }) || [],
+  );
+}
+function treeGraph(lesson: Lesson, hideChinese: boolean) {
+  const tree = lessonTree(lesson)!;
+  const keys = treeKeys(lesson);
+  const lines = ["flowchart LR"];
+  tree.nodes.forEach((node) => {
+    const word = lesson.words.find(
+      (word) => word.word.toLowerCase() === node.word?.toLowerCase(),
+    );
+    const title = word?.word || node.title || "";
+    const meaning = word
+      ? `${partOfSpeech[word.pos] || word.pos}${hideChinese ? "" : " " + word.definition_zh.split(/[，。]/)[0]}`
+      : hideChinese
+        ? ""
+        : node.meaning || "";
+    lines.push(
+      `${keys.get(node.id)}["<strong>${escape(title)}</strong><br/><span>${escape(meaning)}</span>"]`,
+    );
+  });
+  tree.edges.forEach((edge) =>
+    lines.push(
+      `${keys.get(edge.source)} -->|"${escape(edge.label)}"| ${keys.get(edge.target)}`,
+    ),
+  );
+  lines.push(
+    "classDef word fill:#ffffff,stroke:#a9beb1,color:#203c32,rx:12,ry:12;",
+  );
+  tree.nodes.forEach((node) => lines.push(`class ${keys.get(node.id)} word;`));
+  return lines.join("\n");
+}
+
 function graphSource(lesson: Lesson, hideChinese: boolean, overview = false) {
+  if (lessonTree(lesson)) return treeGraph(lesson, hideChinese);
   const branch = lesson.diagram.kind === "branches";
   const lines = ["flowchart LR"];
   const clustered = Boolean(lesson.diagram.clusters?.length);
@@ -140,13 +181,18 @@ export function MermaidMap({
   hideChinese,
   onSelect,
   overview = false,
+  onBranch,
 }: {
   lesson: Lesson;
   selected: number;
   hideChinese: boolean;
   onSelect: (index: number) => void;
   overview?: boolean;
+  onBranch?: (id: string) => void;
 }) {
+  const tree = lessonTree(lesson);
+  const onBranchRef = useRef(onBranch);
+  onBranchRef.current = onBranch;
   const id = "vocab" + useId().replace(/[^a-zA-Z0-9]/g, "");
   const viewport = useRef<HTMLDivElement>(null);
   const drawing = useRef<HTMLDivElement>(null);
@@ -165,7 +211,7 @@ export function MermaidMap({
     fitted.current = true;
     setZoom(
       Math.max(
-        0.01,
+        tree && tree.nodes.length > 10 ? 0.7 : 0.01,
         Math.min(
           1,
           (viewport.current.clientWidth - 24) / size.width,
@@ -173,7 +219,7 @@ export function MermaidMap({
         ),
       ),
     );
-  }, [overview, size, drawVersion, state]);
+  }, [overview, size, drawVersion, state, Boolean(tree), lesson.words.length]);
 
   useEffect(() => {
     let cancelled = false;
@@ -197,6 +243,41 @@ export function MermaidMap({
         drawing.current
           .querySelectorAll<SVGGElement>("g.node")
           .forEach((node) => {
+            const branchMatch = node.id.match(/flowchart-b(\d+)-/);
+            if (branchMatch && tree) {
+              const data = tree.nodes[Number(branchMatch[1])];
+              node.dataset.treeId = data.id;
+              node.dataset.rule = "true";
+              node.dataset.root = String(data.id === tree.root_id);
+              if (onBranchRef.current) {
+                node.setAttribute("role", "button");
+                node.setAttribute("tabindex", "0");
+                node.setAttribute("aria-label", `查看分支 ${data.title}`);
+                const activate = () => onBranchRef.current?.(data.id);
+                node.addEventListener("click", activate);
+                node.addEventListener("keydown", (event) => {
+                  if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
+                    activate();
+                  }
+                });
+              }
+              if (data.id === tree.root_id) {
+                node
+                  .querySelector("rect")
+                  ?.style.setProperty("fill", "var(--primary)", "important");
+                node
+                  .querySelectorAll<HTMLElement>(".nodeLabel, .nodeLabel *")
+                  .forEach((label) =>
+                    label.style.setProperty(
+                      "color",
+                      "var(--primary-foreground)",
+                      "important",
+                    ),
+                  );
+              }
+              return;
+            }
             const match = node.id.match(/flowchart-w(\d+)-/);
             if (!match) return;
             const index = Number(match[1]);
@@ -204,10 +285,13 @@ export function MermaidMap({
             node.setAttribute("tabindex", "0");
             node.setAttribute("aria-label", `选择 ${lesson.words[index].word}`);
             node.dataset.wordIndex = String(index);
-            if (
-              lesson.diagram.root_word?.toLowerCase() ===
-              lesson.words[index].word.toLowerCase()
-            ) {
+            node.dataset.treeId =
+              tree?.nodes.find(
+                (item) =>
+                  item.word?.toLowerCase() ===
+                  lesson.words[index].word.toLowerCase(),
+              )?.id || lesson.words[index].word.toLowerCase();
+            if (tree?.root_id === node.dataset.treeId) {
               node.dataset.root = "true";
               node
                 .querySelector("rect")
@@ -281,10 +365,11 @@ export function MermaidMap({
         );
         node.dataset.onPath = String(
           ancestors.has(
-            lesson.words[Number(node.dataset.wordIndex)].word.toLowerCase(),
+            node.dataset.treeId ||
+              lesson.words[Number(node.dataset.wordIndex)].word.toLowerCase(),
           ),
         );
-        if (lesson.diagram.root_word) {
+        if (tree) {
           const active =
             Number(node.dataset.wordIndex) === selected ||
             node.dataset.onPath === "true" ||
@@ -298,7 +383,7 @@ export function MermaidMap({
             );
         }
       });
-    if (lesson.diagram.root_word) {
+    if (tree) {
       const links = new Set(
         path.map(
           (edge) => `${edge.source.toLowerCase()}:${edge.target.toLowerCase()}`,
@@ -307,13 +392,23 @@ export function MermaidMap({
       drawing.current
         ?.querySelectorAll<SVGPathElement>("path[data-edge='true']")
         .forEach((edge) => {
-          const match = edge.dataset.id?.match(/^L_w(\d+)_w(\d+)_/);
+          const match = edge.dataset.id?.match(/^L_(w\d+|b\d+)_(w\d+|b\d+)_/);
           if (!match) return;
-          const a = lesson.words[Number(match[1])]?.word.toLowerCase();
-          const b = lesson.words[Number(match[2])]?.word.toLowerCase();
-          edge.dataset.onPath = String(links.has(`${a}:${b}`));
+          const keys = treeKeys(lesson);
+          const source = [...keys].find(([, key]) => key === match[1])?.[0];
+          const target = [...keys].find(([, key]) => key === match[2])?.[0];
+          edge.dataset.onPath = String(links.has(`${source}:${target}`));
+          edge.dataset.basis =
+            tree.edges.find(
+              (rule) => rule.source === source && rule.target === target,
+            )?.basis || "modern_form";
         });
     }
+    drawing.current
+      ?.querySelectorAll<SVGGElement>("g[data-rule='true']")
+      .forEach((node) => {
+        node.dataset.onPath = String(ancestors.has(node.dataset.treeId || ""));
+      });
     let frame = 0;
     const panel = viewport.current;
     const revealSelected = () => {
@@ -362,14 +457,17 @@ export function MermaidMap({
     <div className="mermaid-map">
       <div className="map-tools">
         <span>
-          {lesson.diagram.kind === "branches" && lesson.diagram.edges.length
-            ? "沿箭头理解构词变化 · 可滚动查看"
-            : "点击词条展开解释 · 可滚动查看全图"}
+          {overview && tree
+            ? `${Math.round(zoom * 100)}%`
+            : lesson.diagram.kind === "branches" &&
+                (tree || lesson.diagram.edges.length)
+              ? "沿箭头理解构词变化 · 可滚动查看"
+              : "点击词条展开解释 · 可滚动查看全图"}
         </span>
         <div className="flex gap-1">
           <Button
             variant="ghost"
-            size="icon"
+            size={overview && tree ? "icon-sm" : "icon"}
             aria-label="缩小导图"
             onClick={() => setZoom((v) => Math.max(0.03, v / 1.2))}
           >
@@ -377,7 +475,7 @@ export function MermaidMap({
           </Button>
           <Button
             variant="ghost"
-            size="icon"
+            size={overview && tree ? "icon-sm" : "icon"}
             aria-label="恢复导图大小"
             onClick={() => setZoom(1)}
           >
@@ -385,7 +483,7 @@ export function MermaidMap({
           </Button>
           <Button
             variant="ghost"
-            size="icon"
+            size={overview && tree ? "icon-sm" : "icon"}
             aria-label="适应全图"
             onClick={() => {
               if (!viewport.current) return;
@@ -405,7 +503,7 @@ export function MermaidMap({
           </Button>
           <Button
             variant="ghost"
-            size="icon"
+            size={overview && tree ? "icon-sm" : "icon"}
             aria-label="放大导图"
             onClick={() => setZoom((v) => Math.min(1.6, v * 1.2))}
           >
@@ -413,10 +511,10 @@ export function MermaidMap({
           </Button>
         </div>
       </div>
-      {state === "ready" && (
+      {state === "ready" && !(overview && tree) && (
         <p className="map-legend">
           <span>{Math.round(zoom * 100)}%</span>
-          {lesson.diagram.root_word ? (
+          {tree ? (
             <>
               <span className="rule-color-key" data-part="root">
                 起点
@@ -427,7 +525,7 @@ export function MermaidMap({
               <span className="rule-color-key" data-part="suffix">
                 词尾变化
               </span>
-              <small>沿箭头读规则</small>
+              <small>沿箭头读规则 · 虚线为历史形式关联</small>
             </>
           ) : (
             <> 蓝色：前缀变化 · 紫色：后缀形式 · 连线表示图中注明的关系</>
@@ -442,7 +540,7 @@ export function MermaidMap({
       )}
       <div
         className="map-viewport"
-        data-rule-tree={Boolean(lesson.diagram.root_word)}
+        data-rule-tree={Boolean(tree)}
         ref={viewport}
         tabIndex={0}
         aria-label="可滚动的词汇关系图"

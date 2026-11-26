@@ -13,9 +13,9 @@ from app.content.learning import publish_starter
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--bundle', type=Path, default=ROOT / 'data/editorial/learning-v8.json')
-    parser.add_argument('--review', type=Path, default=ROOT / 'data/editorial/learning-v8.review.json')
-    parser.add_argument('--output', type=Path, default=ROOT / 'output/phase-05-06')
+    parser.add_argument('--bundle', type=Path, default=ROOT / 'data/editorial/learning-v9.json')
+    parser.add_argument('--review', type=Path, default=ROOT / 'data/editorial/learning-v9.review.json')
+    parser.add_argument('--output', type=Path, default=ROOT / 'output/phase-05-07')
     args = parser.parse_args()
     database = PostgresDatabase(Settings())
     try:
@@ -23,6 +23,10 @@ def main():
             raise SystemExit('Apply database migrations before publication.')
         with database.engine.begin() as connection:
             report = publish_starter(connection, args.bundle, args.review)
+        # Publication changes the small content tables; refresh planner statistics.
+        with database.engine.begin() as connection:
+            for table in ('learning_groups', 'content_releases', 'release_groups', 'group_members', 'sense_revisions', 'diagram_documents'):
+                connection.exec_driver_sql('ANALYZE ' + table)
         out = args.output
         out.mkdir(parents=True, exist_ok=True)
         (out / 'publication.json').write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n')

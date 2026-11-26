@@ -67,7 +67,10 @@ export function LessonCards({ lessons }: { lessons: LessonSummary[] }) {
               <div className="map-cover">
                 <span>{lesson.focus}</span>
                 <div>
-                  {lesson.preview_words.map((word) => (
+                  {(lesson.branch_labels?.length
+                    ? lesson.branch_labels.slice(0, 3)
+                    : lesson.preview_words
+                  ).map((word) => (
                     <i key={word}>{word}</i>
                   ))}
                 </div>
@@ -93,6 +96,7 @@ export function LessonCards({ lessons }: { lessons: LessonSummary[] }) {
           <CardFooter>
             <Button asChild>
               <Link
+                prefetch={false}
                 href={`/explore/${lesson.collection_id}/${lesson.slug}${lesson.category === "roots" ? "?view=map" : ""}`}
               >
                 开始理解
@@ -123,6 +127,12 @@ export async function LearningDirectory({
         <Badge variant="secondary">{lessons.length} 个主题</Badge>
         <span>无需登录，选择一种方式直接开始。</span>
       </div>
+      {category === "roots" && (
+        <p className="root-directory-guide">
+          每个核心一棵树：先看规则分支，再沿箭头理解词形和含义。独立词 able
+          与后缀 -able 在同一棵 able 树中对照学习。
+        </p>
+      )}
       {lessons.length ? (
         <LessonCards lessons={lessons} />
       ) : (
@@ -143,7 +153,7 @@ export function MethodLinks() {
   return (
     <div className="method-grid">
       {Object.entries(sections).map(([key, section]) => (
-        <Link href={`/${key}`} key={key} className="method-card">
+        <Link prefetch={false} href={`/${key}`} key={key} className="method-card">
           <section.icon aria-hidden="true" />
           <strong>{section.title}</strong>
           <p>{section.description}</p>

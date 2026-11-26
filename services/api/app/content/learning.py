@@ -4,6 +4,7 @@ import hashlib
 import json
 
 import sqlalchemy as sa
+from sqlalchemy.dialects.postgresql import JSONB, distinct_on
 
 from app.content import models as t
 from app.content.editorial import apply_editorial, load_bundle
@@ -52,32 +53,58 @@ def category(document):
 def published_query():
     invalid = sa.exists(sa.select(1).select_from(t.group_members.join(t.revisions)).where(
         t.group_members.c.group_id == t.groups.c.id, t.revisions.c.review_status != 'approved'))
+    release_id = sa.select(t.releases.c.id).select_from(t.release_groups.join(t.releases)).where(
+        t.release_groups.c.group_id == t.groups.c.id, t.releases.c.status == 'published').limit(1).correlate(t.groups).scalar_subquery()
     return sa.select(t.groups.c.id, t.groups.c.collection_id, t.groups.c.slug, t.groups.c.title,
         t.groups.c.kind, t.groups.c.version, t.groups.c.learning_goal,
-        t.diagrams.c.document, t.releases.c.id.label('release_id')).select_from(
-        t.groups.join(t.release_groups).join(t.releases).join(t.diagrams, t.groups.c.diagram_id == t.diagrams.c.id)).where(
-        t.groups.c.review_status == 'approved', t.releases.c.status == 'published', ~invalid)
+        t.diagrams.c.document, release_id.label('release_id')).select_from(
+        t.groups.join(t.diagrams, t.groups.c.diagram_id == t.diagrams.c.id)).where(
+        t.groups.c.review_status == 'approved', release_id.is_not(None), ~invalid)
+
+
+def published_rows(connection, metadata_only=False, directory_only=False):
+    query = published_query()
+    if metadata_only:
+        # Counts and navigation need aliases, not every example/teaching/tree document.
+        query = query.with_only_columns(t.groups.c.id, t.groups.c.collection_id,
+            t.groups.c.slug, t.groups.c.title, t.groups.c.version,
+            sa.func.jsonb_build_object('aliases', sa.func.coalesce(
+                t.diagrams.c.document['aliases'], sa.literal([], type_=JSONB))).label('document'))
+    elif directory_only:
+        doc = t.diagrams.c.document
+        summary = sa.func.jsonb_build_object('nodes', doc['nodes'], 'kind', doc['kind'],
+            'layout', doc['layout'], 'focus', doc['focus'],
+            'aliases', sa.func.coalesce(doc['aliases'], sa.literal([], type_=JSONB)),
+            'tree', sa.func.coalesce(doc['tree'], sa.literal({}, type_=JSONB))).label('document')
+        query = query.with_only_columns(t.groups.c.id, t.groups.c.collection_id,
+            t.groups.c.slug, t.groups.c.title, t.groups.c.kind, t.groups.c.version,
+            t.groups.c.learning_goal, summary)
+    query = query.ext(distinct_on(t.groups.c.collection_id, t.groups.c.slug))
+    rows = connection.execute(query.order_by(t.groups.c.collection_id, t.groups.c.slug, t.groups.c.version.desc())).mappings()
+    latest = {}
+    for row in rows:
+        latest.setdefault((row['collection_id'], row['slug']), row)
+    aliases = {(row['collection_id'], alias) for row in latest.values() for alias in row['document'].get('aliases', [])}
+    return [row for key, row in latest.items() if key not in aliases]
 
 
 def list_learning(connection):
-    rows = connection.execute(published_query().order_by(t.groups.c.collection_id, t.groups.c.slug, t.groups.c.version.desc())).mappings()
-    seen, items = set(), []
-    for row in rows:
-        key = (row['collection_id'], row['slug'])
-        if key in seen:
-            continue
-        seen.add(key)
+    items = []
+    for row in published_rows(connection, directory_only=True):
         items.append({key: row[key] for key in ('id', 'collection_id', 'slug', 'title', 'kind', 'version', 'learning_goal')} | {
             'category': category(row['document']), 'word_count': len(row['document']['nodes']),
             'preview_words': [node['word'] for node in row['document']['nodes'][:4]],
-            'focus': row['document'].get('focus', row['title']),
+            'focus': row['document'].get('focus') or row['title'],
+            'branch_labels': [edge['label'] for edge in row['document'].get('tree', {}).get('edges', []) if edge['source'] == row['document'].get('tree', {}).get('root_id')][:4],
             'layout': row['document'].get('layout'), 'diagram_kind': row['document']['kind']})
     return items
 
 
 def get_learning(connection, collection_id, slug):
-    row = connection.execute(published_query().where(t.groups.c.collection_id == collection_id, t.groups.c.slug == slug)
-        .order_by(t.groups.c.version.desc()).limit(1)).mappings().first()
+    alias_match = t.diagrams.c.document['aliases'].contains([slug])
+    row = connection.execute(published_query().where(t.groups.c.collection_id == collection_id,
+        sa.or_(t.groups.c.slug == slug, alias_match)).order_by(
+            sa.case((alias_match, 0), else_=1), t.groups.c.version.desc()).limit(1)).mappings().first()
     if row is None:
         return None
     members = connection.execute(sa.select(t.revisions, t.lexemes.c.lemma.label('word'), t.senses.c.sense_key, t.senses.c.domain,

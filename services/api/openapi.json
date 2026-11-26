@@ -449,6 +449,31 @@
       },
       "DiagramDraft": {
         "properties": {
+          "tree": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/RuleTree"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "aliases": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array",
+                "maxItems": 10
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Aliases"
+          },
           "root_word": {
             "anyOf": [
               {
@@ -1080,6 +1105,14 @@
           "diagram_kind": {
             "type": "string",
             "title": "Diagram Kind"
+          },
+          "branch_labels": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Branch Labels",
+            "default": []
           }
         },
         "type": "object",
@@ -1237,6 +1270,39 @@
         ],
         "title": "ReadyStatus"
       },
+      "RuleTree": {
+        "properties": {
+          "root_id": {
+            "type": "string",
+            "title": "Root Id"
+          },
+          "nodes": {
+            "items": {
+              "$ref": "#/components/schemas/TreeNode"
+            },
+            "type": "array",
+            "maxItems": 64,
+            "minItems": 1,
+            "title": "Nodes"
+          },
+          "edges": {
+            "items": {
+              "$ref": "#/components/schemas/TreeEdge"
+            },
+            "type": "array",
+            "maxItems": 63,
+            "title": "Edges"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "root_id",
+          "nodes",
+          "edges"
+        ],
+        "title": "RuleTree"
+      },
       "TeachingNote": {
         "properties": {
           "memory": {
@@ -1342,6 +1408,124 @@
           "memory"
         ],
         "title": "TeachingNote"
+      },
+      "TreeEdge": {
+        "properties": {
+          "source": {
+            "type": "string",
+            "title": "Source"
+          },
+          "target": {
+            "type": "string",
+            "title": "Target"
+          },
+          "label": {
+            "type": "string",
+            "maxLength": 100,
+            "minLength": 1,
+            "title": "Label"
+          },
+          "explanation": {
+            "type": "string",
+            "maxLength": 800,
+            "minLength": 1,
+            "title": "Explanation"
+          },
+          "basis": {
+            "type": "string",
+            "enum": [
+              "grouping",
+              "modern_form",
+              "historical"
+            ],
+            "title": "Basis"
+          },
+          "evidence": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string",
+                  "maxLength": 2083,
+                  "minLength": 1,
+                  "format": "uri"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Evidence"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "source",
+          "target",
+          "label",
+          "explanation",
+          "basis"
+        ],
+        "title": "TreeEdge"
+      },
+      "TreeNode": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]{0,99}$",
+            "title": "Id"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "root",
+              "rule",
+              "word"
+            ],
+            "title": "Kind"
+          },
+          "word": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Word"
+          },
+          "title": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Title"
+          },
+          "meaning": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Meaning"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "kind"
+        ],
+        "title": "TreeNode"
       },
       "ValidationError": {
         "properties": {

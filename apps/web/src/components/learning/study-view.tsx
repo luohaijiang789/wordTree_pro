@@ -24,6 +24,7 @@ import type { Lesson } from "@/lib/api";
 import { MermaidMap } from "./mermaid-map";
 import { PictureMap } from "./picture-map";
 import { RootWorkspace } from "./root-workspace";
+import { lessonTree, treeWord } from "./rule-path";
 
 function SpeechButton({ word }: { word: string }) {
   const [supported, setSupported] = useState(false);
@@ -78,6 +79,14 @@ export function StudyView({
   const [revealed, setRevealed] = useState(false);
   const [hint, setHint] = useState(false);
   const word = lesson.words[selected];
+  const tree = lessonTree(lesson);
+  const wordEdges = tree
+    ? tree.edges.flatMap((edge) => {
+        const source = treeWord(lesson, edge.source)?.word;
+        const target = treeWord(lesson, edge.target)?.word;
+        return source && target ? [{ ...edge, source, target }] : [];
+      })
+    : lesson.diagram.edges;
   const note = lesson.diagram.teaching?.[word.word.toLowerCase()];
   const picture = lesson.category === "pictures";
   const directory = `/${lesson.category}`;
@@ -342,7 +351,7 @@ export function StudyView({
                     </section>
                   )}
                   {lesson.diagram.kind === "branches" &&
-                    lesson.diagram.edges.some(
+                    wordEdges.some(
                       (edge) =>
                         edge.source === word.word || edge.target === word.word,
                     ) && (
@@ -350,7 +359,7 @@ export function StudyView({
                         <h3>沿构词路径理解</h3>
                         <p>形式与意义的联系；历史借入路线另看词源依据。</p>
                         <div className="flex flex-col gap-2">
-                          {lesson.diagram.edges
+                          {wordEdges
                             .filter(
                               (edge) =>
                                 edge.source === word.word ||

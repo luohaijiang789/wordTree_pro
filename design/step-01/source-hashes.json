@@ -41,7 +41,7 @@
     "design/step-01/screens/T02-group-layouts.svg": "f1dc5229a5b4ff886d945996756ec9bc6c502b5806162867bfd8647a99cc5bb6",
     "design/step-01/validation.md": "02c1d54f55cd2b80637be15f0df1314cf6615288d0504c81ce37c699b7d5520e",
     "docs/architecture.md": "3b64e0b726def1b8c7e1110c0261e24fe44652185ced78c87482ed6d3ecea10c",
-    "docs/checkpoint.md": "a0bc5eb604130900b55523c43770f567026c6c38d0465348bc81c26134ca758b",
+    "docs/checkpoint.md": "18f8b001569ea2284ff8e2c009615754b319c2f73fd67896b869644110e77c1a",
     "docs/design-decisions.md": "2d40ebbe5ebd41908bdaa867a7267b489e25baae4aa01dcd90fa2f72f4a87341",
     "docs/design.md": "40db8e6e7873043ab55a4718b0bbdd5e0c99363ba7921daf45dded42be731791",
     "docs/execution-plan.md": "43e132f0693290c8b7886c4448631397708f16381ba3cd21a1ce5c1525496856",
@@ -50,7 +50,7 @@
     "docs/research.md": "a127d4a9034300a82558e6a572b9509cbf9c886ed7a0d937e57a99d4eb451309",
     "docs/site-audit.md": "c168d82397bf8e4b8f1ccbf0bf89dd26e88b38479ca4d374ebc4ea847ada597d",
     "docs/stage-01-audit.md": "924b44a7d7ded1f6a0291b0e11d8b22fb5a76f66baa774c8ef02a3c6bafc088c",
-    "scripts/audit_project.py": "e7275b9615ce1276b89002fd20380b1ae194970fd27cd4ebba288ecd6b857903"
+    "scripts/audit_project.py": "dfa36309b3bdd82e19a927fcc8c94698af3f62aaed568fd177a6b62cdd881edb"
   },
   "maintenance_note": "Original early design SVG/PNG bytes preserved. Current able desktop tree and maintained source documents updated; current actual production preview: output/phase-05-06/preview-manifest.json. Prior intermediate screenshots remain archived, not relabeled."
 }

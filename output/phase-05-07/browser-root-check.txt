@@ -1,0 +1,35 @@
+
+Running 1 test using 1 worker
+
+(node:509035) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 tests/e2e/learning.spec.ts:566:1 › all root lessons use the same data-driven horizontal tree and two-line cards (32.3s)
+
+
+  1) tests/e2e/learning.spec.ts:566:1 › all root lessons use the same data-driven horizontal tree and two-line cards
+
+    Test timeout of 30000ms exceeded.
+
+    Error: keyboard.press: Test timeout of 30000ms exceeded.
+
+      630 |     await expect(dialog.locator(".word-rule-path li").first()).toBeVisible();
+      631 |     await proof(page, `${summary.slug}-shared-detail`);
+    > 632 |     await page.keyboard.press("Escape");
+          |                         ^
+      633 |   }
+      634 |   expect(errors).toEqual([]);
+      635 | });
+        at /home/admin/code/wordTree_pro/tests/e2e/learning.spec.ts:632:25
+
+    Error Context: test-results/learning-all-root-lessons--a9b38-tal-tree-and-two-line-cards/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/learning-all-root-lessons--a9b38-tal-tree-and-two-line-cards/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/learning-all-root-lessons--a9b38-tal-tree-and-two-line-cards/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    tests/e2e/learning.spec.ts:566:1 › all root lessons use the same data-driven horizontal tree and two-line cards

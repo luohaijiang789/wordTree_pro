@@ -65,6 +65,8 @@ def verify_learning_release(version, folder, report_name="publication.json", pre
     urls = {url for group in source['groups'] for word in group['senses'] for url in word['evidence']}
     for group in source['groups']:
         urls.update(group['diagram'].get('origin', {}).get('evidence', []))
+        for edge in group['diagram'].get('tree', {}).get('edges', []):
+            urls.update(edge.get('evidence', []))
         for note in group['diagram'].get('teaching', {}).values():
             urls.update(note.get('origin_evidence', []))
     require(urls <= set(review['source_urls']), f'Incomplete learning source index: {version}')
@@ -256,6 +258,19 @@ def main():
     require([g for g in latest['groups'] if g['slug'] != 'able-family'] == [g for g in previous['groups'] if g['slug'] != 'able-family'], 'Changes outside the authorized able lesson')
     able = next(g for g in latest['groups'] if g['slug'] == 'able-family')
     require(able['diagram']['root_word'] == 'able' and not able['diagram'].get('clusters') and len(able['senses']) == 7 and len(able['diagram']['edges']) == 6, 'Able must remain an explained single-root tree')
+    current = verify_learning_release('v9', 'phase-05-07')
+    require(current['groups'] == 14 and current['entries'] == 131, 'Unexpected generic tree release counts')
+    generic = json.loads((ROOT / 'data/editorial/learning-v9.json').read_text())
+    roots = [g for g in generic['groups'] if g['diagram']['kind'] == 'branches']
+    require(len(roots) == 5 and sum(len(g['senses']) for g in roots) == 60, 'Generic trees must preserve sixty existing root entries')
+    require([g for g in generic['groups'] if g['diagram']['kind'] != 'branches'] == [g for g in latest['groups'] if g['diagram']['kind'] != 'branches'], 'Non-root content changed outside this stage')
+    combined = next(g for g in roots if g['slug'] == 'able-family')
+    require(len(combined['senses']) == 23 and combined['diagram']['aliases'] == ['able-suffix'], 'Able must have one combined learning entry')
+    require(not any(g['slug'] == 'able-suffix' for g in roots), 'Duplicate able suffix entry')
+    for group in roots:
+        tree = group['diagram']['tree']
+        require(not group['diagram']['edges'] and not group['diagram'].get('clusters') and not group['diagram'].get('root_word'), 'New trees must not mix legacy layout data')
+        require(len(tree['edges']) == len(tree['nodes']) - 1 and all(e['explanation'] for e in tree['edges']), 'Incomplete generic tree')
     print('PASS: versioned learning sources/review scopes, historical artifacts and current production preview')
     kitchen = json.loads((ROOT / 'output/phase-05-02a/source-manifest.json').read_text())
     require(kitchen['status'] == 'draft' and kitchen['published'] is False and kitchen.get('browser_checked') is True,

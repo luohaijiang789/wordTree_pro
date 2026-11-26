@@ -1,5 +1,6 @@
 import { test, expect } from "@playwright/test";
 import { mkdir, writeFile } from "node:fs/promises";
+import { readFileSync } from "node:fs";
 
 async function proof(page: import("@playwright/test").Page, name: string) {
   if (!process.env.E2E_PROOF_DIRECTORY) return;
@@ -21,7 +22,7 @@ test("three learning modules and multiple picture scenes are available without l
   page.on("pageerror", (e) => errors.push(e.message));
   for (const [route, count] of [
     ["pictures", 5],
-    ["roots", 6],
+    ["roots", 5],
     ["concepts", 4],
   ] as const) {
     await page.goto(`/${route}`);
@@ -172,13 +173,17 @@ test("flow diagrams and responsive study pages, including genuine 404", async ({
   expect(response?.status()).toBe(404);
 });
 
-test("affix map groups show distinct memory branches and remain selectable", async ({
+test("affix tree has explicit rules and remains selectable", async ({
   page,
 }) => {
   await page.goto("/explore/ielts/re-prefix");
-  await expect(page.locator(".mermaid-map .cluster")).toHaveCount(3, {
+  await expect(page.locator(".mermaid-map g.node")).toHaveCount(13, {
     timeout: 15000,
   });
+  await expect(page.locator(".mermaid-map .cluster")).toHaveCount(0);
+  await expect(page.locator(".mermaid-map path[data-edge='true']")).toHaveCount(
+    12,
+  );
   await expect(page.locator(".mermaid-map g.node")).toHaveCount(13);
   await page
     .locator(".mermaid-map")
@@ -186,7 +191,7 @@ test("affix map groups show distinct memory branches and remain selectable", asy
     .click();
   await expect(page.locator(".word-detail h2")).toHaveText("reconnect");
   await page.getByRole("button", { name: "适应全图", exact: true }).click();
-  await proof(page, "re-prefix-clusters");
+  await proof(page, "re-prefix-rules");
 });
 
 test("kitchen picture, checked pronunciation and cloze recall form a usable lesson", async ({
@@ -258,7 +263,7 @@ test("kitchen picture, checked pronunciation and cloze recall form a usable less
         c.published_groups,
       ]),
     ),
-  ).toEqual({ ielts: 11, toefl: 2, cs: 2 });
+  ).toEqual({ ielts: 10, toefl: 2, cs: 2 });
   expect(errors).toEqual([]);
 });
 
@@ -328,28 +333,25 @@ test("airport scene keeps objects, travel documents and ground areas distinct", 
   expect(errors).toEqual([]);
 });
 
-test("root workspace fills the viewport and keeps suffix and independent families separate", async ({
+test("able is one directory tree, including its suffix branch and old link alias", async ({
   page,
 }) => {
-  const errors: string[] = [];
-  page.on("pageerror", (e) => errors.push(e.message));
   await page.goto("/roots");
-  await page
-    .locator(".lesson-card")
-    .filter({ hasText: "-able：可……的后缀" })
+  const cards = page.locator(".lesson-card");
+  await expect(cards).toHaveCount(5);
+  await expect(
+    cards.filter({ hasText: "able：能力词族与后缀用法" }),
+  ).toHaveCount(1);
+  await cards
+    .filter({ hasText: "able：能力词族与后缀用法" })
     .getByRole("link", { name: "开始理解" })
     .click();
   const dialog = page.getByRole("dialog");
-  await expect(dialog).toBeVisible();
-  await expect(dialog.locator("g[data-word-index]")).toHaveCount(16, {
+  await expect(dialog.locator("g[data-word-index]")).toHaveCount(23, {
     timeout: 15000,
   });
-  await expect(
-    dialog.getByRole("button", { name: "选择 possible", exact: true }),
-  ).toHaveCount(0);
-  await expect(
-    dialog.getByRole("button", { name: "选择 ability", exact: true }),
-  ).toHaveCount(0);
+  await expect(dialog.locator("path[data-edge='true']")).toHaveCount(26);
+  await expect(dialog.locator("g.cluster")).toHaveCount(0);
   expect(
     await dialog.evaluate((el) => {
       const r = el.getBoundingClientRect();
@@ -361,6 +363,7 @@ test("root workspace fills the viewport and keeps suffix and independent familie
       );
     }),
   ).toBe(true);
+  await dialog.getByRole("button", { name: "适应全图", exact: true }).click();
   await expect
     .poll(() =>
       dialog.locator(".map-viewport").evaluate((el) => {
@@ -370,42 +373,36 @@ test("root workspace fills the viewport and keeps suffix and independent familie
     )
     .toBe(true);
   await proof(page, "able-overview");
-  await dialog.getByRole("button", { name: /常见后缀用法/ }).click();
-  await expect(dialog.locator("g[data-word-index]")).toHaveCount(8);
-  await proof(page, "able-suffix-focus");
+  await dialog
+    .getByRole("button", { name: "查看分支 现代构词", exact: true })
+    .click();
+  await expect(dialog.locator("g[data-word-index]")).toHaveCount(7);
+  await dialog
+    .getByRole("button", { name: "选择 reliable", exact: true })
+    .click();
+  await expect(dialog.locator(".word-rule-path")).toContainText("y → i");
+  await expect(dialog.locator(".root-workspace-detail")).toContainText(
+    "不把开头 re-",
+  );
+  await proof(page, "able-suffix-path");
   await page.keyboard.press("Escape");
   await expect(dialog).toHaveCount(0);
   await expect(
     page.getByRole("button", { name: "全页导图学习", exact: true }),
   ).toBeFocused();
-  await page.goto("/explore/ielts/able-family?view=map");
-  await expect(dialog.locator("g[data-word-index]")).toHaveCount(7, {
+  await page.goto("/explore/ielts/able-suffix?view=map");
+  await expect(page).toHaveURL(/\/able-family\?view=map$/);
+  await expect(dialog.locator("g[data-word-index]")).toHaveCount(23, {
     timeout: 15000,
   });
-  await expect(dialog.locator(".root-workspace-groups")).toHaveCount(0);
   await dialog
-    .getByRole("button", { name: "选择 enable", exact: true })
+    .getByRole("button", { name: "后缀 · 可……的", exact: true })
     .click();
-  await expect(dialog.locator(".root-workspace-detail h2")).toHaveText(
-    "enable",
-  );
-  await dialog.getByRole("button", { name: "遮住中文", exact: true }).click();
+  await expect(dialog.locator("g[data-word-index]")).toHaveCount(16);
   await expect(
-    dialog.getByRole("button", { name: "选择 enable", exact: true }),
-  ).not.toContainText("使能够");
-  await proof(page, "able-family-focus");
-  await page.goto("/explore/ielts/possible-family?view=map");
-  await expect(dialog.locator("g[data-word-index]")).toHaveCount(5, {
-    timeout: 15000,
-  });
-  await page.setViewportSize({ width: 390, height: 900 });
-  expect(await dialog.evaluate((el) => el.scrollWidth <= el.clientWidth)).toBe(
-    true,
-  );
-  await proof(page, "possible-workspace-mobile");
-  await page.keyboard.press("Escape");
-  await expect(dialog).toHaveCount(0);
-  expect(errors).toEqual([]);
+    dialog.getByRole("button", { name: "选择 ability", exact: true }),
+  ).toHaveCount(0);
+  await proof(page, "able-suffix-focus");
 });
 
 test("able is a connected readable rule tree with explained selectable paths", async ({
@@ -416,10 +413,16 @@ test("able is a connected readable rule tree with explained selectable paths", a
   await page.goto("/explore/ielts/able-family?view=map");
   const dialog = page.getByRole("dialog");
   const graph = dialog.locator(".map-viewport");
+  await expect(graph.locator("g[data-word-index]")).toHaveCount(23, {
+    timeout: 15000,
+  });
+  await dialog
+    .getByRole("button", { name: "独立词 · 能够", exact: true })
+    .click();
   await expect(graph.locator("g[data-word-index]")).toHaveCount(7, {
     timeout: 15000,
   });
-  await expect(graph.locator("path[data-edge='true']")).toHaveCount(6);
+  await expect(graph.locator("path[data-edge='true']")).toHaveCount(7);
   await expect(graph.locator("g.cluster")).toHaveCount(0);
   await expect(
     dialog.getByRole("button", { name: "选择 rehabilitate", exact: true }),
@@ -430,7 +433,7 @@ test("able is a connected readable rule tree with explained selectable paths", a
   await expect
     .poll(async () =>
       Number.parseInt(
-        await dialog.locator(".map-legend > span:first-child").innerText(),
+        await dialog.locator(".map-tools > span:first-child").innerText(),
       ),
     )
     .toBeGreaterThanOrEqual(70);
@@ -480,7 +483,13 @@ test("able is a connected readable rule tree with explained selectable paths", a
         .locator("br"),
     ).toHaveCount(1);
   }
-  const rootTextColors = await graph.locator('g[data-root="true"] .nodeLabel').evaluate(label => [...label.querySelectorAll("strong, p > span")].map(el => getComputedStyle(el).color));
+  const rootTextColors = await graph
+    .locator('g[data-root="true"] .nodeLabel')
+    .evaluate((label) =>
+      [...label.querySelectorAll("strong, p > span")].map(
+        (el) => getComputedStyle(el).color,
+      ),
+    );
   expect(rootTextColors).toEqual(["rgb(255, 255, 255)", "rgb(255, 255, 255)"]);
   await proof(page, "able-rule-tree");
   if (process.env.E2E_PROOF_DIRECTORY) {
@@ -523,11 +532,15 @@ test("able is a connected readable rule tree with explained selectable paths", a
   await graph
     .getByRole("button", { name: "选择 inability", exact: true })
     .click();
-  await expect(dialog.locator(".word-rule-path li")).toHaveCount(2);
+  await expect(dialog.locator(".word-rule-path li")).toHaveCount(3);
   await expect(dialog.locator(".word-rule-path")).toContainText("abil- + -ity");
-  await expect(dialog.locator(".word-rule-path")).toContainText("in- · 否定能力");
-  await expect(graph.locator("g[data-on-path='true']")).toHaveCount(3);
-  await expect(graph.locator("path[data-on-path='true']")).toHaveCount(2);
+  await expect(dialog.locator(".word-rule-path")).toContainText(
+    "in- · 否定能力",
+  );
+  await expect(
+    graph.locator("g[data-word-index][data-on-path='true']"),
+  ).toHaveCount(3);
+  await expect(graph.locator("path[data-on-path='true']")).toHaveCount(3);
   await proof(page, "able-inability-path");
   await graph
     .getByRole("button", { name: "选择 disabled", exact: true })
@@ -550,3 +563,90 @@ test("able is a connected readable rule tree with explained selectable paths", a
   ).toBeFocused();
   expect(errors).toEqual([]);
 });
+
+const rootFixtures = JSON.parse(
+  readFileSync("data/editorial/learning-v9.json", "utf8"),
+).groups.filter((group: { diagram: { tree?: unknown } }) => group.diagram.tree);
+for (const fixture of rootFixtures) {
+  test(`shared horizontal tree: ${fixture.slug}`, async ({ page, request }) => {
+    const errors: string[] = [];
+    page.on("pageerror", (error) => errors.push(error.message));
+    const lesson = await (
+      await request.get(
+        `/api/v1/learning/lessons/${fixture.collection_id}/${fixture.slug}`,
+      )
+    ).json();
+    await page.goto(
+      `/explore/${fixture.collection_id}/${fixture.slug}?view=map`,
+    );
+    const dialog = page.getByRole("dialog");
+    await expect(dialog).toHaveAttribute("data-rule-tree", "true");
+    const graph = dialog.locator(".map-viewport");
+    await expect(
+      dialog.locator(".root-workspace-eyebrow, .rule-tree-guide, .map-legend"),
+    ).toHaveCount(0);
+    await expect(graph).toBeVisible({ timeout: 15000 });
+    const canvas = await graph.boundingBox();
+    if (process.env.E2E_PROOF_DIRECTORY)
+      await writeFile(
+        `${process.env.E2E_PROOF_DIRECTORY}/layout-${fixture.slug}.json`,
+        JSON.stringify(
+          {
+            viewport: page.viewportSize(),
+            canvas,
+            share: canvas!.height / page.viewportSize()!.height,
+          },
+          null,
+          2,
+        ) + "\n",
+      );
+    expect(canvas!.y).toBeLessThan(180);
+    expect(canvas!.height).toBeGreaterThanOrEqual(700);
+    await expect(graph.locator("g[data-word-index]")).toHaveCount(
+      lesson.words.length,
+      { timeout: 15000 },
+    );
+    await expect(graph.locator("g.node")).toHaveCount(
+      lesson.diagram.tree.nodes.length,
+    );
+    await expect(graph.locator("path[data-edge='true']")).toHaveCount(
+      lesson.diagram.tree.edges.length,
+    );
+    await expect(graph.locator("g.cluster")).toHaveCount(0);
+    const positions = await graph
+      .locator("g[data-tree-id]")
+      .evaluateAll((nodes) =>
+        Object.fromEntries(
+          nodes.map((node) => {
+            const r = node.getBoundingClientRect();
+            return [
+              node.getAttribute("data-tree-id"),
+              { x: r.x, y: r.y, width: r.width, height: r.height },
+            ];
+          }),
+        ),
+      );
+    for (const edge of lesson.diagram.tree.edges)
+      expect(
+        positions[edge.source].x + positions[edge.source].width,
+      ).toBeLessThan(positions[edge.target].x);
+    for (const node of await graph.locator("g[data-word-index]").all()) {
+      await expect(node.locator("br")).toHaveCount(1);
+      expect(await node.textContent()).not.toContain("/");
+      expect(await node.textContent()).not.toContain(" · ");
+    }
+    await dialog.getByRole("button", { name: "适应全图", exact: true }).click();
+    await proof(page, `${fixture.slug}-shared-template`);
+    const target = lesson.words.at(-1).word;
+    await graph
+      .getByRole("button", { name: `选择 ${target}`, exact: true })
+      .click();
+    await expect(dialog.locator(".root-workspace-detail h2")).toHaveText(
+      target,
+    );
+    await expect(dialog.locator(".word-rule-path li").first()).toBeVisible();
+    await proof(page, `${fixture.slug}-shared-detail`);
+    await page.keyboard.press("Escape");
+    expect(errors).toEqual([]);
+  });
+}

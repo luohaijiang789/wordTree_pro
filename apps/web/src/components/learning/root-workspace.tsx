@@ -1,14 +1,6 @@
 "use client";
 import { useMemo, useState } from "react";
-import {
-  ArrowRight,
-  Expand,
-  Eye,
-  EyeOff,
-  GitBranch,
-  PanelRight,
-  X,
-} from "lucide-react";
+import { ArrowRight, Expand, Eye, EyeOff, PanelRight, X } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
@@ -21,7 +13,13 @@ import {
 } from "@/components/ui/dialog";
 import type { Lesson } from "@/lib/api";
 import { MermaidMap } from "./mermaid-map";
-import { rulePath } from "./rule-path";
+import {
+  lessonTree,
+  treeScope,
+  treeWord,
+  treeLabel,
+  rulePath,
+} from "./rule-path";
 
 export function RootWorkspace({
   lesson,
@@ -36,9 +34,16 @@ export function RootWorkspace({
 }) {
   const [open, setOpen] = useState(defaultOpen);
   const [cluster, setCluster] = useState("");
+  const [branch, setBranch] = useState("");
+  const tree = lessonTree(lesson);
+  const rootNode = tree?.nodes.find((node) => node.id === tree.root_id);
+  const rootWord = tree && treeWord(lesson, tree.root_id);
+  const root = rootWord?.word || rootNode?.title;
+  const rootMeaning = rootWord?.definition_zh || rootNode?.meaning;
   const [hideChinese, setHideChinese] = useState(false);
   const [details, setDetails] = useState(false);
   const scoped = useMemo(() => {
+    if (tree && branch) return treeScope(lesson, branch);
     const group = lesson.diagram.clusters?.find((item) => item.id === cluster);
     if (!group) return lesson;
     const included = new Set(group.words.map((word) => word.toLowerCase()));
@@ -60,9 +65,8 @@ export function RootWorkspace({
         clusters: [group],
       },
     };
-  }, [lesson, cluster]);
+  }, [lesson, cluster, branch, Boolean(tree)]);
   const word = lesson.words[selected];
-  const root = lesson.diagram.root_word;
   const path = rulePath(lesson, word.word);
   const note = lesson.diagram.teaching?.[word.word.toLowerCase()];
   function selectWord(index: number) {
@@ -70,6 +74,18 @@ export function RootWorkspace({
     onSelect(
       lesson.words.findIndex((word) => word.id === scoped.words[index].id),
     );
+  }
+  function selectBranch(id: string) {
+    const next = treeScope(lesson, id);
+    setBranch(id === tree?.root_id ? "" : id);
+    setDetails(false);
+    const first =
+      treeWord(lesson, id) ||
+      next.words.find((item) =>
+        rulePath(lesson, item.word).some((edge) => edge.target === id),
+      ) ||
+      next.words[0];
+    if (first) onSelect(lesson.words.findIndex((item) => item.id === first.id));
   }
   return (
     <Dialog open={open} onOpenChange={setOpen}>
@@ -87,23 +103,19 @@ export function RootWorkspace({
       >
         <header className="root-workspace-header">
           <div>
-            {root && (
-              <p className="root-workspace-eyebrow">
-                <GitBranch aria-hidden="true" />
-                词根图谱
-              </p>
-            )}
             <DialogTitle className={root ? "root-workspace-title" : undefined}>
               {root ? (
                 <>
                   <span className="workspace-root-word">{root}</span>
-                  <span>能力词族</span>
+                  <span className="root-workspace-meta">
+                    {lesson.words.length} 词
+                  </span>
                 </>
               ) : (
                 lesson.title
               )}
             </DialogTitle>
-            <DialogDescription>
+            <DialogDescription className={root ? "sr-only" : undefined}>
               {root
                 ? `从 ${root} 出发，沿箭头理解每一步变化 · Esc 返回`
                 : "先看全局，再分组学习 · 图卡两行 · Esc 返回"}
@@ -111,6 +123,7 @@ export function RootWorkspace({
           </div>
           <div className="flex flex-wrap gap-2">
             <Button
+              size="sm"
               variant="ghost"
               onClick={() => setHideChinese(!hideChinese)}
             >
@@ -122,6 +135,7 @@ export function RootWorkspace({
               {hideChinese ? "显示中文" : "遮住中文"}
             </Button>
             <Button
+              size="sm"
               variant="outline"
               aria-pressed={details}
               onClick={() => setDetails(!details)}
@@ -130,7 +144,7 @@ export function RootWorkspace({
               词条说明
             </Button>
             <DialogClose asChild>
-              <Button variant="outline">
+              <Button variant="outline" size="sm">
                 <X data-icon="inline-start" />
                 退出全页
               </Button>
@@ -164,21 +178,36 @@ export function RootWorkspace({
             ))}
           </nav>
         )}
-        {root && (
-          <div className="rule-tree-guide">
-            <p>从左向右读，沿箭头理解变化。点击词卡，展开这一步的构词规律。</p>
-            <div className="flex gap-2">
-              <Badge variant="secondary">{lesson.words.length} 个词</Badge>
-              <Badge variant="outline">
-                {lesson.diagram.edges.length} 条变化规则
-              </Badge>
-            </div>
-          </div>
+        {tree && tree.nodes.length > 10 && (
+          <nav className="root-branch-nav" aria-label="按树形分支查看">
+            <Button
+              variant={!branch ? "secondary" : "ghost"}
+              aria-pressed={!branch}
+              onClick={() => setBranch("")}
+            >
+              全图 · {lesson.words.length} 词
+            </Button>
+            {tree.edges
+              .filter((edge) => edge.source === tree.root_id)
+              .map((edge) => (
+                <Button
+                  key={edge.target}
+                  variant={branch === edge.target ? "secondary" : "ghost"}
+                  aria-pressed={branch === edge.target}
+                  onClick={() => selectBranch(edge.target)}
+                >
+                  {edge.basis === "grouping"
+                    ? edge.label
+                    : treeLabel(lesson, edge.target)}
+                </Button>
+              ))}
+          </nav>
         )}
         <div className="root-workspace-body" data-details={details}>
           <MermaidMap
-            key={cluster}
+            key={`${cluster}:${branch}`}
             overview
+            onBranch={selectBranch}
             lesson={scoped}
             selected={Math.max(
               0,
@@ -207,22 +236,29 @@ export function RootWorkspace({
                       {path.map((edge, index) => (
                         <li key={edge.target}>
                           <div className="rule-word-pair">
-                            <Button
-                              variant="ghost"
-                              onClick={() =>
-                                onSelect(
-                                  lesson.words.findIndex(
-                                    (item) =>
-                                      item.word.toLowerCase() ===
-                                      edge.source.toLowerCase(),
-                                  ),
-                                )
-                              }
-                            >
-                              {edge.source}
-                            </Button>
+                            {treeWord(lesson, edge.source) ? (
+                              <Button
+                                variant="ghost"
+                                onClick={() =>
+                                  onSelect(
+                                    lesson.words.findIndex(
+                                      (item) =>
+                                        item.word.toLowerCase() ===
+                                        treeWord(
+                                          lesson,
+                                          edge.source,
+                                        )?.word.toLowerCase(),
+                                    ),
+                                  )
+                                }
+                              >
+                                {treeLabel(lesson, edge.source)}
+                              </Button>
+                            ) : (
+                              <strong>{treeLabel(lesson, edge.source)}</strong>
+                            )}
                             <ArrowRight aria-hidden="true" />
-                            <strong>{edge.target}</strong>
+                            <strong>{treeLabel(lesson, edge.target)}</strong>
                           </div>
                           <p className="rule-step-label">
                             <span className="rule-step-number">
@@ -231,12 +267,27 @@ export function RootWorkspace({
                             {edge.label}
                           </p>
                           <p>{edge.explanation}</p>
+                          {edge.basis === "historical" && (
+                            <Badge variant="outline">历史形式关联</Badge>
+                          )}
+                          {edge.evidence?.map((url) => (
+                            <a
+                              className="rule-source-link"
+                              href={url}
+                              key={url}
+                              target="_blank"
+                              rel="noreferrer"
+                            >
+                              查看关系来源
+                            </a>
+                          ))}
                         </li>
                       ))}
                     </ol>
                   ) : (
                     <p>
-                      先读 able 的“能够”义，再顺着箭头比较词性或意义的变化。
+                      先理解 {root} 的“{rootMeaning}
+                      ”义，再顺着箭头比较词性或意义的变化。
                     </p>
                   )}
                 </section>

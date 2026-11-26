@@ -101,5 +101,7 @@
     "tests/e2e/catalog.spec.ts": "1cd0a5f67c30dad8c40fb4c9a6c865c67e7bbcd12d98795edf2e0a4a32d83a2e",
     "tests/e2e/foundation.spec.ts": "34aa5cc30fa843defd5c1cce3ff2d5d794666376de73c424b51b1dac4a4f3939",
     "tests/e2e/learning.spec.ts": "88c8da6fd2c3607d074ba73b0416b33d5fd6853768affe871761202242ae2a76"
-  }
+  },
+  "historical": true,
+  "source_commit": "7ea8f96"
 }

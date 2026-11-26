@@ -187,6 +187,9 @@ export interface components {
         };
         /** DiagramDraft */
         DiagramDraft: {
+            tree?: components["schemas"]["RuleTree"] | null;
+            /** Aliases */
+            aliases?: string[] | null;
             /** Root Word */
             root_word?: string | null;
             /**
@@ -395,6 +398,11 @@ export interface components {
             layout: string | null;
             /** Diagram Kind */
             diagram_kind: string;
+            /**
+             * Branch Labels
+             * @default []
+             */
+            branch_labels: string[];
         };
         /** LiveStatus */
         LiveStatus: {
@@ -458,6 +466,15 @@ export interface components {
              */
             migrations: "current" | "pending" | "unavailable";
         };
+        /** RuleTree */
+        RuleTree: {
+            /** Root Id */
+            root_id: string;
+            /** Nodes */
+            nodes: components["schemas"]["TreeNode"][];
+            /** Edges */
+            edges: components["schemas"]["TreeEdge"][];
+        };
         /** TeachingNote */
         TeachingNote: {
             /** Memory */
@@ -476,6 +493,40 @@ export interface components {
             origin_note?: string | null;
             /** Origin Evidence */
             origin_evidence?: string[] | null;
+        };
+        /** TreeEdge */
+        TreeEdge: {
+            /** Source */
+            source: string;
+            /** Target */
+            target: string;
+            /** Label */
+            label: string;
+            /** Explanation */
+            explanation: string;
+            /**
+             * Basis
+             * @enum {string}
+             */
+            basis: "grouping" | "modern_form" | "historical";
+            /** Evidence */
+            evidence?: string[] | null;
+        };
+        /** TreeNode */
+        TreeNode: {
+            /** Id */
+            id: string;
+            /**
+             * Kind
+             * @enum {string}
+             */
+            kind: "root" | "rule" | "word";
+            /** Word */
+            word?: string | null;
+            /** Title */
+            title?: string | null;
+            /** Meaning */
+            meaning?: string | null;
         };
         /** ValidationError */
         ValidationError: {

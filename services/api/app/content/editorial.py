@@ -1,6 +1,7 @@
 """Validate and import original, versioned editorial drafts, never publish them."""
 from typing import Literal
 import json
+import re
 
 import sqlalchemy as sa
 from pydantic import BaseModel, ConfigDict, Field, HttpUrl, model_validator
@@ -81,6 +82,8 @@ class DiagramEdge(StrictModel):
 
 
 class DiagramDraft(StrictModel):
+    tree: 'RuleTree | None' = None
+    aliases: list[str] | None = Field(default=None, max_length=10)
     root_word: str | None = Field(default=None, min_length=1, max_length=120)
     kind: Literal['table', 'flow', 'anatomy', 'branches', 'scene']
     title: str
@@ -92,6 +95,32 @@ class DiagramDraft(StrictModel):
     focus: str | None = None
     teaching: dict[str, TeachingNote] | None = None
     origin: OriginNote | None = None
+
+
+class TreeNode(StrictModel):
+    id: str = Field(pattern=r'^[a-z0-9][a-z0-9-]{0,99}$')
+    kind: Literal['root', 'rule', 'word']
+    word: str | None = None
+    title: str | None = None
+    meaning: str | None = None
+
+
+class TreeEdge(StrictModel):
+    source: str
+    target: str
+    label: str = Field(min_length=1, max_length=100)
+    explanation: str = Field(min_length=1, max_length=800)
+    basis: Literal['grouping', 'modern_form', 'historical']
+    evidence: list[HttpUrl] | None = None
+
+
+class RuleTree(StrictModel):
+    root_id: str
+    nodes: list[TreeNode] = Field(min_length=1, max_length=64)
+    edges: list[TreeEdge] = Field(max_length=63)
+
+
+DiagramDraft.model_rebuild()
 
 
 class GroupDraft(StrictModel):
@@ -112,6 +141,37 @@ class GroupDraft(StrictModel):
             raise ValueError('Diagram nodes must uniquely reference exactly the group senses')
         if any(normalize(e.source) not in nodes or normalize(e.target) not in nodes for e in self.diagram.edges):
             raise ValueError('Dangling diagram edge')
+        if self.diagram.aliases and (self.slug in self.diagram.aliases or any(not re.fullmatch(r'[a-z0-9-]{1,100}', alias) for alias in self.diagram.aliases)):
+            raise ValueError('Aliases must be valid distinct course slugs')
+        if self.diagram.tree:
+            tree = self.diagram.tree
+            ids = {n.id for n in tree.nodes}
+            word_nodes = [normalize(n.word) for n in tree.nodes if n.kind == 'word' and n.word]
+            if self.diagram.kind != 'branches' or self.diagram.root_word or self.diagram.clusters or self.diagram.edges:
+                raise ValueError('A generic tree replaces legacy root/cluster/edge layouts')
+            if len(ids) != len(tree.nodes) or tree.root_id not in ids or len(tree.edges) != len(ids) - 1:
+                raise ValueError('A tree needs unique nodes, one root and n-1 edges')
+            if set(word_nodes) != words or len(word_nodes) != len(words):
+                raise ValueError('Tree word nodes must match exactly the selected senses')
+            if any((n.kind == 'word' and (not n.word or n.title or n.meaning)) or (n.kind != 'word' and (n.word or not n.title or not n.meaning)) for n in tree.nodes):
+                raise ValueError('Word cards reference senses; root/rule cards need a title and meaning')
+            parents = [e.target for e in tree.edges]
+            if len(set(parents)) != len(parents) or set(parents) != ids - {tree.root_id} or any(e.source not in ids for e in tree.edges):
+                raise ValueError('Every non-root tree node needs exactly one valid parent')
+            reached = {tree.root_id}
+            for _ in ids:
+                reached.update(e.target for e in tree.edges if e.source in reached)
+            if reached != ids:
+                raise ValueError('Tree nodes must be reachable, without cycles or disconnected words')
+            useful = {n.id for n in tree.nodes if n.kind == 'word'}
+            for _ in ids:
+                useful.update(e.source for e in tree.edges if e.target in useful)
+            if useful != ids:
+                raise ValueError('Every rule branch must lead to a word')
+            if any(e.basis == 'historical' and not e.evidence for e in tree.edges):
+                raise ValueError('Historical tree links need explicit sources')
+            if any(url.scheme != 'https' for e in tree.edges for url in (e.evidence or [])):
+                raise ValueError('Tree evidence must use HTTPS')
         if self.diagram.clusters:
             cluster_ids = [cluster.id for cluster in self.diagram.clusters]
             clustered = [normalize(word) for cluster in self.diagram.clusters for word in cluster.words]
@@ -170,6 +230,10 @@ class EditorialBundle(StrictModel):
         keys = [(g.collection_id, g.slug, g.version) for g in self.groups]
         if len(keys) != len(set(keys)):
             raise ValueError('Duplicate editorial group identity')
+        canonical = {(g.collection_id, g.slug) for g in self.groups}
+        aliases = [(g.collection_id, alias) for g in self.groups for alias in (g.diagram.aliases or [])]
+        if len(aliases) != len(set(aliases)) or set(aliases) & canonical:
+            raise ValueError('Aliases must have one canonical destination and not hide a bundled course')
         return self
 
 

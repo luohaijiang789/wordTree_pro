@@ -1,0 +1,467 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "struct-family",
+      "version": 1,
+      "title": "struct：建造与结构词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 struct/stru：核心是拉丁 struere“建造、排列”，再分清结构、建造、指导、工具、阻挡和破坏；注意 instruct、instrument、destruction 的拼写与历史层次。",
+      "senses": [
+        {
+          "word": "structure",
+          "pos": "noun / verb",
+          "definition_zh": "结构；构造",
+          "definition_en": "The way the parts of something are arranged or organized.",
+          "example_en": "The structure of the essay is easy to follow.",
+          "example_zh": "这篇文章的结构很容易跟上。",
+          "prompt": "The ___ of the essay is easy to follow.",
+          "answer": [
+            "structure"
+          ],
+          "sense_key": "structure-struct-build-network",
+          "domain": "struct-build-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/structure"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "construct",
+          "pos": "verb",
+          "definition_zh": "建造；构成",
+          "definition_en": "To build or put something together.",
+          "example_en": "Engineers constructed a temporary bridge.",
+          "example_zh": "工程师建造了一座临时桥。",
+          "prompt": "Engineers will ___ a temporary bridge.",
+          "answer": [
+            "construct"
+          ],
+          "sense_key": "construct-struct-build-network",
+          "domain": "struct-build-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/construct"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "instruct",
+          "pos": "verb",
+          "definition_zh": "指导；指示",
+          "definition_en": "To teach someone or give them directions.",
+          "example_en": "The coach instructed the players to warm up.",
+          "example_zh": "教练指导球员们热身。",
+          "prompt": "The coach will ___ the players to warm up.",
+          "answer": [
+            "instruct"
+          ],
+          "sense_key": "instruct-struct-build-network",
+          "domain": "struct-build-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/instruct"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "instrument",
+          "pos": "noun",
+          "definition_zh": "工具；仪器；乐器",
+          "definition_en": "A tool or device used for a particular purpose.",
+          "example_en": "The laboratory uses precise instruments.",
+          "example_zh": "实验室使用精密仪器。",
+          "prompt": "The laboratory uses precise ___.",
+          "answer": [
+            "instrument"
+          ],
+          "sense_key": "instrument-struct-build-network",
+          "domain": "struct-build-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/instrument"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "obstruct",
+          "pos": "verb",
+          "definition_zh": "阻挡；妨碍",
+          "definition_en": "To block or get in the way of something.",
+          "example_en": "Fallen trees obstructed the road.",
+          "example_zh": "倒下的树挡住了道路。",
+          "prompt": "Fallen trees may ___ the road.",
+          "answer": [
+            "obstruct"
+          ],
+          "sense_key": "obstruct-struct-build-network",
+          "domain": "struct-build-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/obstruct"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "destruction",
+          "pos": "noun",
+          "definition_zh": "破坏；毁灭",
+          "definition_en": "The act of destroying something.",
+          "example_en": "The storm caused widespread destruction.",
+          "example_zh": "风暴造成了广泛的破坏。",
+          "prompt": "The storm caused widespread ___.",
+          "answer": [
+            "destruction"
+          ],
+          "sense_key": "destruction-struct-build-network",
+          "domain": "struct-build-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/destruction"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "struct：建造与结构词族",
+        "focus": "struct",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；分组不主张各词彼此历史派生，来源见 teaching.origin_evidence。",
+        "nodes": [
+          {
+            "word": "structure",
+            "label": "结构"
+          },
+          {
+            "word": "construct",
+            "label": "建造"
+          },
+          {
+            "word": "instruct",
+            "label": "指导"
+          },
+          {
+            "word": "instrument",
+            "label": "工具"
+          },
+          {
+            "word": "obstruct",
+            "label": "阻挡"
+          },
+          {
+            "word": "destruction",
+            "label": "破坏"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "structure": {
+            "memory": "struct（建造）+ -ure（结果/状态）：建造出来的安排 → 结构。",
+            "caution": "structure 可指建筑物，也可指抽象组织方式；本课取结构义。",
+            "syllables": [
+              "struc",
+              "ture"
+            ],
+            "phonetic": "'strʌktʃә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "struct",
+                "kind": "root",
+                "meaning": "建造"
+              },
+              {
+                "text": "ure",
+                "kind": "suffix",
+                "meaning": "结果；状态"
+              }
+            ],
+            "origin_note": "来自拉丁 structura，源于 struere“建造、排列”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/structure"
+            ]
+          },
+          "construct": {
+            "memory": "con-（共同）+ struct（建造）：把部分建在一起。",
+            "caution": "construct 可用于建筑物、论证或句子；不限于实体。",
+            "syllables": [
+              "con",
+              "struct"
+            ],
+            "phonetic": "kәn'strʌkt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "con",
+                "kind": "prefix",
+                "meaning": "共同；一起"
+              },
+              {
+                "text": "struct",
+                "kind": "root",
+                "meaning": "建造"
+              }
+            ],
+            "origin_note": "来自拉丁 construere，con-“一起”+ struere“建造”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/construct"
+            ]
+          },
+          "instruct": {
+            "memory": "in-（在内）+ struct（建造）：在人的头脑里建立知识/指令 → 指导。",
+            "caution": "instruct 强调给出指导或命令；teach 更侧重教学过程。",
+            "syllables": [
+              "in",
+              "struct"
+            ],
+            "phonetic": "in'strʌkt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "在内"
+              },
+              {
+                "text": "struct",
+                "kind": "root",
+                "meaning": "建造"
+              }
+            ],
+            "origin_note": "来自拉丁 instruere“装备、教导”，与 struere“建造”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/instruct"
+            ]
+          },
+          "instrument": {
+            "memory": "in- + stru（建造）+ -ment：被建造出来用于做事的工具。",
+            "caution": "instrument 可指工具、仪器或乐器；词源为拉丁 instrumentum，不宜按现代 in+struct+ment 机械拆。",
+            "syllables": [
+              "in",
+              "stru",
+              "ment"
+            ],
+            "phonetic": "'instrumәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "在内/使"
+              },
+              {
+                "text": "stru",
+                "kind": "root",
+                "meaning": "建造"
+              },
+              {
+                "text": "ment",
+                "kind": "suffix",
+                "meaning": "工具/结果"
+              }
+            ],
+            "origin_note": "来自拉丁 instrumentum“工具”，与 instruere“装备、建造”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/instrument"
+            ]
+          },
+          "obstruct": {
+            "memory": "ob-（对着/在前）+ struct（建造）：在前面建起障碍 → 阻挡。",
+            "caution": "obstruct 可用于实体道路，也可用于过程或正义；本课取阻挡义。",
+            "syllables": [
+              "ob",
+              "struct"
+            ],
+            "phonetic": "әb'strʌkt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ob",
+                "kind": "prefix",
+                "meaning": "对着；在前"
+              },
+              {
+                "text": "struct",
+                "kind": "root",
+                "meaning": "建造"
+              }
+            ],
+            "origin_note": "来自拉丁 obstruere，ob-“在前”+ struere“建造”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/obstruct"
+            ]
+          },
+          "destruction": {
+            "memory": "de-（向下/去除）+ struct（建造）+ -ion：把建造起来的东西拆掉 → 破坏。",
+            "caution": "destruction 是名词；destroy 是动词；拼写是 de+struct+ion，不是 destroy+tion。",
+            "syllables": [
+              "de",
+              "struc",
+              "tion"
+            ],
+            "phonetic": "di'strʌkʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "de",
+                "kind": "prefix",
+                "meaning": "向下；去除"
+              },
+              {
+                "text": "struct",
+                "kind": "root",
+                "meaning": "建造"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 destructio，de-“向下、去除”+ struere“建造”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/destruction"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "struct-root",
+          "nodes": [
+            {
+              "id": "struct-root",
+              "kind": "root",
+              "title": "struct",
+              "meaning": "建造 · struere"
+            },
+            {
+              "id": "struct-build-rule",
+              "kind": "rule",
+              "title": "建造 · 结构",
+              "meaning": "struct + -ure / con-"
+            },
+            {
+              "id": "struct-break-rule",
+              "kind": "rule",
+              "title": "指导 · 阻挡 · 破坏",
+              "meaning": "in- / ob- / de- + struct"
+            },
+            {
+              "id": "structure",
+              "kind": "word",
+              "word": "structure"
+            },
+            {
+              "id": "construct",
+              "kind": "word",
+              "word": "construct"
+            },
+            {
+              "id": "instruct",
+              "kind": "word",
+              "word": "instruct"
+            },
+            {
+              "id": "instrument",
+              "kind": "word",
+              "word": "instrument"
+            },
+            {
+              "id": "obstruct",
+              "kind": "word",
+              "word": "obstruct"
+            },
+            {
+              "id": "destruction",
+              "kind": "word",
+              "word": "destruction"
+            }
+          ],
+          "edges": [
+            {
+              "source": "struct-root",
+              "target": "struct-build-rule",
+              "label": "建造 · 结构",
+              "explanation": "先看 struct 与这些词缀组合后形成的意义方向。",
+              "basis": "grouping"
+            },
+            {
+              "source": "struct-root",
+              "target": "struct-break-rule",
+              "label": "指导 · 阻挡 · 破坏",
+              "explanation": "另一组方向：指导 · 阻挡 · 破坏。分组表示学习路径，不主张这些词彼此历史派生。",
+              "basis": "grouping"
+            },
+            {
+              "source": "struct-build-rule",
+              "target": "structure",
+              "label": "struct + ure",
+              "explanation": "struct（建造）+ -ure（结果/状态）：建造出来的安排 → 结构。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "struct-build-rule",
+              "target": "construct",
+              "label": "con + struct",
+              "explanation": "con-（共同）+ struct（建造）：把部分建在一起。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "struct-break-rule",
+              "target": "instruct",
+              "label": "in + struct",
+              "explanation": "in-（在内）+ struct（建造）：在人的头脑里建立知识/指令 → 指导。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "struct-build-rule",
+              "target": "instrument",
+              "label": "in + stru + ment",
+              "explanation": "in- + stru（建造）+ -ment：被建造出来用于做事的工具。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "struct-break-rule",
+              "target": "obstruct",
+              "label": "ob + struct",
+              "explanation": "ob-（对着/在前）+ struct（建造）：在前面建起障碍 → 阻挡。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "struct-break-rule",
+              "target": "destruction",
+              "label": "de + struct + ion",
+              "explanation": "de-（向下/去除）+ struct（建造）+ -ion：把建造起来的东西拆掉 → 破坏。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "struct 词族围绕“建造 · struere”组织。现代英语中的派生关系按词缀和拼写变化说明；同族词不必然由核心词在历史上直接产生。",
+          "stages": [
+            {
+              "label": "拉丁词根",
+              "meaning": "建造 · struere"
+            },
+            {
+              "label": "前缀与后缀组合",
+              "meaning": "现代英语中可观察到的词形关系"
+            },
+            {
+              "label": "逐词核对",
+              "meaning": "拼写变化、重音和词义边界见各词说明"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/structure",
+            "https://en.wiktionary.org/wiki/destruction"
+          ]
+        }
+      }
+    }
+  ]
+}

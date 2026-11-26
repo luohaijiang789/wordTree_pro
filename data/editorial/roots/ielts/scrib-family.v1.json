@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "scrib-family",
+      "version": 1,
+      "title": "scrib/script：写与记录词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 scrib/script：核心是拉丁 scribere“写”，再分清描述、开处方、手稿、订阅、文字记录和题字；注意 scrib 与 script 是同一词根的两种形式，subscribe 的 sub- 不是“在下”这么简单。",
+      "senses": [
+        {
+          "word": "describe",
+          "pos": "verb",
+          "definition_zh": "描述；描绘",
+          "definition_en": "To say what someone or something is like.",
+          "example_en": "The report will describe the symptoms clearly.",
+          "example_zh": "报告将清楚地描述症状。",
+          "prompt": "The report will ___ the symptoms clearly.",
+          "answer": [
+            "describe"
+          ],
+          "sense_key": "describe-scrib-write-network",
+          "domain": "scrib-write-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/describe"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "prescribe",
+          "pos": "verb",
+          "definition_zh": "开处方；规定",
+          "definition_en": "To order medicine or treatment, or to state a rule.",
+          "example_en": "The doctor may prescribe a course of antibiotics.",
+          "example_zh": "医生可能开一个疗程的抗生素。",
+          "prompt": "The doctor may ___ a course of antibiotics.",
+          "answer": [
+            "prescribe"
+          ],
+          "sense_key": "prescribe-scrib-write-network",
+          "domain": "scrib-write-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/prescribe"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "manuscript",
+          "pos": "noun",
+          "definition_zh": "手稿；原稿",
+          "definition_en": "A handwritten or unpublished text.",
+          "example_en": "The author sent the manuscript to the publisher.",
+          "example_zh": "作者把原稿寄给了出版社。",
+          "prompt": "The author sent the ___ to the publisher.",
+          "answer": [
+            "manuscript"
+          ],
+          "sense_key": "manuscript-scrib-write-network",
+          "domain": "scrib-write-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/manuscript"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "subscribe",
+          "pos": "verb",
+          "definition_zh": "订阅；认购；赞同",
+          "definition_en": "To pay for a regular service, or to agree with an idea.",
+          "example_en": "She will subscribe to two science magazines.",
+          "example_zh": "她将订阅两本科学杂志。",
+          "prompt": "She will ___ to two science magazines.",
+          "answer": [
+            "subscribe"
+          ],
+          "sense_key": "subscribe-scrib-write-network",
+          "domain": "scrib-write-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/subscribe"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "transcript",
+          "pos": "noun",
+          "definition_zh": "文字记录；成绩单",
+          "definition_en": "A written record of spoken words or a student’s grades.",
+          "example_en": "The interview transcript was posted online.",
+          "example_zh": "采访的文字记录被发到了网上。",
+          "prompt": "The interview ___ was posted online.",
+          "answer": [
+            "transcript"
+          ],
+          "sense_key": "transcript-scrib-write-network",
+          "domain": "scrib-write-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/transcript"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "inscription",
+          "pos": "noun",
+          "definition_zh": "题字；碑铭",
+          "definition_en": "Words written or carved on a surface.",
+          "example_en": "The inscription on the stone is hard to read.",
+          "example_zh": "石头上的题字很难辨认。",
+          "prompt": "The ___ on the stone is hard to read.",
+          "answer": [
+            "inscription"
+          ],
+          "sense_key": "inscription-scrib-write-network",
+          "domain": "scrib-write-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/inscription"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "scrib/script：写与记录词族",
+        "focus": "scrib / script",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；分组不主张各词彼此历史派生，来源见 teaching.origin_evidence。",
+        "nodes": [
+          {
+            "word": "describe",
+            "label": "描述"
+          },
+          {
+            "word": "prescribe",
+            "label": "开处方"
+          },
+          {
+            "word": "manuscript",
+            "label": "手稿"
+          },
+          {
+            "word": "subscribe",
+            "label": "订阅"
+          },
+          {
+            "word": "transcript",
+            "label": "文字记录"
+          },
+          {
+            "word": "inscription",
+            "label": "题字"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "describe": {
+            "memory": "de-（向下/完全）+ scrib（写）：把特征写下来 → 描述。",
+            "caution": "describe 是动词；description 是名词；不要按现代 de + scribe 机械拆。",
+            "syllables": [
+              "de",
+              "scribe"
+            ],
+            "phonetic": "di'skraib",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "de",
+                "kind": "prefix",
+                "meaning": "向下；完全"
+              },
+              {
+                "text": "scribe",
+                "kind": "root",
+                "meaning": "scrib 的拼写形式，写"
+              }
+            ],
+            "origin_note": "来自拉丁 describere，de-“向下”+ scribere“写”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/describe"
+            ]
+          },
+          "prescribe": {
+            "memory": "pre-（预先）+ scrib（写）：预先写下用药/规则 → 开处方/规定。",
+            "caution": "prescribe 与 describe 不要混淆；本课取开处方义。",
+            "syllables": [
+              "pre",
+              "scribe"
+            ],
+            "phonetic": "pris'kraib",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pre",
+                "kind": "prefix",
+                "meaning": "预先"
+              },
+              {
+                "text": "scribe",
+                "kind": "root",
+                "meaning": "scrib 的拼写形式，写"
+              }
+            ],
+            "origin_note": "来自拉丁 praescribere，pre-“预先”+ scribere“写”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/prescribe"
+            ]
+          },
+          "manuscript": {
+            "memory": "manu（手）+ script（写）：手写的东西 → 手稿。",
+            "caution": "manuscript 现在多指未出版的原稿，不一定是手写；不要按字面限定为“手写”。",
+            "syllables": [
+              "man",
+              "u",
+              "script"
+            ],
+            "phonetic": "'mænjuskript",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "manu",
+                "kind": "root",
+                "meaning": "手"
+              },
+              {
+                "text": "script",
+                "kind": "root",
+                "meaning": "写"
+              }
+            ],
+            "origin_note": "来自拉丁 manu scriptum“用手写的东西”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/manuscript"
+            ]
+          },
+          "subscribe": {
+            "memory": "sub-（在下）+ scrib（写）：在下面签名 → 订阅/认购。",
+            "caution": "subscribe 可指订阅、认购或赞同；本课取订阅义。",
+            "syllables": [
+              "sub",
+              "scribe"
+            ],
+            "phonetic": "sәb'skraib",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sub",
+                "kind": "prefix",
+                "meaning": "在下"
+              },
+              {
+                "text": "scribe",
+                "kind": "root",
+                "meaning": "scrib 的拼写形式，写"
+              }
+            ],
+            "origin_note": "来自拉丁 subscribere，sub-“在下”+ scribere“写”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/subscribe"
+            ]
+          },
+          "transcript": {
+            "memory": "trans-（转写/跨越）+ script（写）：转写下来的文本 → 文字记录。",
+            "caution": "transcript 可指录音文字稿或成绩单；本课取文字记录义。",
+            "syllables": [
+              "tran",
+              "script"
+            ],
+            "phonetic": "'trænskript",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "tran",
+                "kind": "prefix",
+                "meaning": "trans- 的拼写变体，转写"
+              },
+              {
+                "text": "script",
+                "kind": "root",
+                "meaning": "写"
+              }
+            ],
+            "origin_note": "来自拉丁 transcriptum，trans-“转写”+ scribere“写”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/transcript"
+            ]
+          },
+          "inscription": {
+            "memory": "in-（在上）+ script（写）+ -ion：写在物体表面上的文字 → 题字/碑铭。",
+            "caution": "inscription 是刻写/题写的文字；不要与 prescription（处方）混淆。",
+            "syllables": [
+              "in",
+              "scrip",
+              "tion"
+            ],
+            "phonetic": "in'skripʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "在上"
+              },
+              {
+                "text": "script",
+                "kind": "root",
+                "meaning": "写"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 inscriptio，in-“在上”+ scribere“写”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/inscription"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "scrib-root",
+          "nodes": [
+            {
+              "id": "scrib-root",
+              "kind": "root",
+              "title": "scrib / script",
+              "meaning": "写 · scribere"
+            },
+            {
+              "id": "scrib-record-rule",
+              "kind": "rule",
+              "title": "写下来 · 描述 · 规定",
+              "meaning": "de- / pre- / manu- + scrib"
+            },
+            {
+              "id": "scrib-mark-rule",
+              "kind": "rule",
+              "title": "签名 · 转写 · 题写",
+              "meaning": "sub- / trans- / in- + scrib"
+            },
+            {
+              "id": "describe",
+              "kind": "word",
+              "word": "describe"
+            },
+            {
+              "id": "prescribe",
+              "kind": "word",
+              "word": "prescribe"
+            },
+            {
+              "id": "manuscript",
+              "kind": "word",
+              "word": "manuscript"
+            },
+            {
+              "id": "subscribe",
+              "kind": "word",
+              "word": "subscribe"
+            },
+            {
+              "id": "transcript",
+              "kind": "word",
+              "word": "transcript"
+            },
+            {
+              "id": "inscription",
+              "kind": "word",
+              "word": "inscription"
+            }
+          ],
+          "edges": [
+            {
+              "source": "scrib-root",
+              "target": "scrib-record-rule",
+              "label": "写下来 · 描述 · 规定",
+              "explanation": "先看 scrib / script 与这些词缀组合后形成的意义方向。",
+              "basis": "grouping"
+            },
+            {
+              "source": "scrib-root",
+              "target": "scrib-mark-rule",
+              "label": "签名 · 转写 · 题写",
+              "explanation": "另一组方向：签名 · 转写 · 题写。分组表示学习路径，不主张这些词彼此历史派生。",
+              "basis": "grouping"
+            },
+            {
+              "source": "scrib-record-rule",
+              "target": "describe",
+              "label": "de + scribe",
+              "explanation": "de-（向下/完全）+ scrib（写）：把特征写下来 → 描述。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "scrib-record-rule",
+              "target": "prescribe",
+              "label": "pre + scribe",
+              "explanation": "pre-（预先）+ scrib（写）：预先写下用药/规则 → 开处方/规定。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "scrib-record-rule",
+              "target": "manuscript",
+              "label": "manu + script",
+              "explanation": "manu（手）+ script（写）：手写的东西 → 手稿。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "scrib-mark-rule",
+              "target": "subscribe",
+              "label": "sub + scribe",
+              "explanation": "sub-（在下）+ scrib（写）：在下面签名 → 订阅/认购。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "scrib-mark-rule",
+              "target": "transcript",
+              "label": "tran + script",
+              "explanation": "trans-（转写/跨越）+ script（写）：转写下来的文本 → 文字记录。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "scrib-mark-rule",
+              "target": "inscription",
+              "label": "in + script + ion",
+              "explanation": "in-（在上）+ script（写）+ -ion：写在物体表面上的文字 → 题字/碑铭。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "scrib / script 词族围绕“写 · scribere”组织。现代英语中的派生关系按词缀和拼写变化说明；同族词不必然由核心词在历史上直接产生。",
+          "stages": [
+            {
+              "label": "拉丁词根",
+              "meaning": "写 · scribere"
+            },
+            {
+              "label": "前缀与后缀组合",
+              "meaning": "现代英语中可观察到的词形关系"
+            },
+            {
+              "label": "逐词核对",
+              "meaning": "拼写变化、重音和词义边界见各词说明"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/describe",
+            "https://en.wiktionary.org/wiki/inscription"
+          ]
+        }
+      }
+    }
+  ]
+}

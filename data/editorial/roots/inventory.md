@@ -133,7 +133,7 @@
 | cresc/cret | 生长 | 拉丁 | increase、decrease、crescent、concrete、accretion | inventory |
 | cur/curr | 跑 | 拉丁 | current、occur、recur、excursion、cursor、curriculum | inventory |
 | dic/dict | 说 | 拉丁 | dictionary、predict、contradict、dictate、verdict、addict | inventory |
-| duc/duct | 引导 | 拉丁 | conduct、produce、reduce、introduce、education、duct | inventory |
+| duc/duct | 引导 | 拉丁 | conduct、produce、reduce、introduce、education、duct | draft |
 | fac/fect | 做；造 | 拉丁 | factory、fact、affect、effect、perfect、manufacture | inventory |
 | fer | 携带；承受 | 拉丁 | transfer、offer、prefer、refer、suffer、fertile | inventory |
 | fid | 信任 | 拉丁 | confidence、fidelity、infidel、fiduciary | inventory |
@@ -163,7 +163,7 @@
 | med | 中间 | 拉丁 | medium、mediate、medieval、intermediate、median | inventory |
 | memor | 记忆 | 拉丁 | memory、memorial、memorize、commemorate、memorable | inventory |
 | migr | 迁移 | 拉丁 | migrate、immigrant、emigrate、migration、migratory | inventory |
-| mit/miss | 送；派 | 拉丁 | submit、transmit、mission、dismiss、permit、missile | inventory |
+| mit/miss | 送；派 | 拉丁 | submit、transmit、mission、dismiss、permit、missile | draft |
 | mob/mot/mov | 移动 | 拉丁 | mobile、motion、promote、emotion、remove、motive | inventory |
 | mon | 警告；提醒 | 拉丁 | monitor、admonish、monument、monster | inventory |
 | mor/mort | 死 | 拉丁 | mortal、immortal、mortality、mortuary、mortify | inventory |
@@ -195,7 +195,7 @@
 | rid/ris | 笑 | 拉丁 | ridiculous、ridicule、derision、risible | inventory |
 | rog | 询问；要求 | 拉丁 | interrogate、prerogative、derogatory、surrogate | inventory |
 | rupt | 破裂 | 拉丁 | interrupt、disrupt、erupt、corrupt、rupture、bankrupt | inventory |
-| scrib/script | 写 | 拉丁 | describe、prescribe、manuscript、script、subscribe、transcript | inventory |
+| scrib/script | 写 | 拉丁 | describe、prescribe、manuscript、script、subscribe、transcript | draft |
 | sect | 切 | 拉丁 | section、insect、dissect、sector、bisect | inventory |
 | sed/sess | 坐 | 拉丁 | session、sediment、preside、reside、possess、assess | inventory |
 | sent/sens | 感觉 | 拉丁 | sense、sensitive、consent、resent、sentiment、sensation | inventory |
@@ -209,7 +209,7 @@
 | spec/spect | 看 | 拉丁 | inspect、spectator、perspective、respect、suspect、spectrum | draft |
 | spir | 呼吸 | 拉丁 | spirit、inspire、expire、respiration、conspiracy | inventory |
 | string/strict | 拉紧 | 拉丁 | strict、restrict、constrict、stringent、strain | inventory |
-| stru/struct | 建造 | 拉丁 | structure、construct、instruct、instrument、obstruct | inventory |
+| stru/struct | 建造 | 拉丁 | structure、construct、instruct、instrument、obstruct | draft |
 | sum/sumpt | 拿；取 | 拉丁 | assume、consume、resume、presume、summary、sumptuous | inventory |
 | tang/tact | 触摸 | 拉丁 | tangent、contact、tactile、tangible、intact | inventory |
 | ten/tain/tent | 握持 | 拉丁 | tenant、contain、maintain、retain、tension、tent | inventory |
@@ -219,7 +219,7 @@
 | test | 见证 | 拉丁 | testify、testimony、test、protest、contest、testament | inventory |
 | text | 编织 | 拉丁 | text、textile、context、texture、pretext | inventory |
 | tort | 扭曲 | 拉丁 | torture、distort、retort、extort、contort | inventory |
-| tract | 拉；拖 | 拉丁 | attract、contract、extract、distract、tractor、abstract | inventory |
+| tract | 拉；拖 | 拉丁 | attract、contract、extract、distract、tractor、abstract | draft |
 | trib | 给予；分配 | 拉丁 | tribute、contribute、distribute、attribute、retribution | inventory |
 | trud/trus | 推 | 拉丁 | intrude、extrude、protrude、obtrude、abstruse | inventory |
 | turb | 扰乱 | 拉丁 | disturb、turbulent、turbine、perturb | inventory |

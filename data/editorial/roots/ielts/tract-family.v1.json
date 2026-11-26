@@ -1,0 +1,455 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "tract-family",
+      "version": 1,
+      "title": "tract：拉与拖词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 tract：核心是拉丁 trahere“拉、拖”，再分清拉向、拉出、拉开、拉回和抽象；注意 at-/abs- 是前缀的拼写变化。",
+      "senses": [
+        {
+          "word": "attract",
+          "pos": "verb",
+          "definition_zh": "吸引",
+          "definition_en": "To pull someone or something toward you, or to interest them.",
+          "example_en": "The exhibition will attract thousands of visitors.",
+          "example_zh": "展览将吸引数千名参观者。",
+          "prompt": "The exhibition will ___ thousands of visitors.",
+          "answer": [
+            "attract"
+          ],
+          "sense_key": "attract-tract-pull-network",
+          "domain": "tract-pull-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/attract"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "contract",
+          "pos": "noun",
+          "definition_zh": "合同；契约",
+          "definition_en": "A formal written agreement between people or organizations.",
+          "example_en": "Both sides signed the contract.",
+          "example_zh": "双方签署了合同。",
+          "prompt": "Both sides signed the ___.",
+          "answer": [
+            "contract"
+          ],
+          "sense_key": "contract-tract-pull-network",
+          "domain": "tract-pull-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/contract"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "extract",
+          "pos": "verb",
+          "definition_zh": "提取；拔出",
+          "definition_en": "To remove or take something out.",
+          "example_en": "The machine can extract juice from the fruit.",
+          "example_zh": "这台机器可以从水果中提取果汁。",
+          "prompt": "The machine can ___ juice from the fruit.",
+          "answer": [
+            "extract"
+          ],
+          "sense_key": "extract-tract-pull-network",
+          "domain": "tract-pull-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/extract"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "distract",
+          "pos": "verb",
+          "definition_zh": "分散注意力；使分心",
+          "definition_en": "To take someone’s attention away from what they are doing.",
+          "example_en": "The noise may distract her from her work.",
+          "example_zh": "噪音可能使她无法专心工作。",
+          "prompt": "The noise may ___ her from her work.",
+          "answer": [
+            "distract"
+          ],
+          "sense_key": "distract-tract-pull-network",
+          "domain": "tract-pull-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/distract"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "abstract",
+          "pos": "adjective",
+          "definition_zh": "抽象的",
+          "definition_en": "Existing as an idea rather than as a physical thing.",
+          "example_en": "The concept is too abstract for young children.",
+          "example_zh": "这个概念对幼儿来说太抽象了。",
+          "prompt": "The concept is too ___ for young children.",
+          "answer": [
+            "abstract"
+          ],
+          "sense_key": "abstract-tract-pull-network",
+          "domain": "tract-pull-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/abstract"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "retract",
+          "pos": "verb",
+          "definition_zh": "收回；撤回",
+          "definition_en": "To withdraw a statement or promise.",
+          "example_en": "The newspaper will retract the false claim.",
+          "example_zh": "报纸将撤回那项错误声明。",
+          "prompt": "The newspaper will ___ the false claim.",
+          "answer": [
+            "retract"
+          ],
+          "sense_key": "retract-tract-pull-network",
+          "domain": "tract-pull-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/retract"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "tract：拉与拖词族",
+        "focus": "tract",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；分组不主张各词彼此历史派生，来源见 teaching.origin_evidence。",
+        "nodes": [
+          {
+            "word": "attract",
+            "label": "吸引"
+          },
+          {
+            "word": "contract",
+            "label": "合同"
+          },
+          {
+            "word": "extract",
+            "label": "提取"
+          },
+          {
+            "word": "distract",
+            "label": "分散注意力"
+          },
+          {
+            "word": "abstract",
+            "label": "抽象的"
+          },
+          {
+            "word": "retract",
+            "label": "收回"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "attract": {
+            "memory": "at-（ad- 的拼写变化，朝向）+ tract（拉）：拉向自己 → 吸引。",
+            "caution": "at- 是 ad- 的拼写变化，不要按现代 at 理解。",
+            "syllables": [
+              "at",
+              "tract"
+            ],
+            "phonetic": "ә'trækt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "at",
+                "kind": "prefix",
+                "meaning": "ad- 的拼写变化，朝向"
+              },
+              {
+                "text": "tract",
+                "kind": "root",
+                "meaning": "拉"
+              }
+            ],
+            "origin_note": "来自拉丁 attrahere，ad-“朝向”+ trahere“拉”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/attract"
+            ]
+          },
+          "contract": {
+            "memory": "con-（共同）+ tract（拉）：把双方拉到一起的约定。",
+            "caution": "contract 也可作动词“收缩”，读音和词义不同；本课取名词合同义。",
+            "syllables": [
+              "con",
+              "tract"
+            ],
+            "phonetic": "'kɒntrækt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "con",
+                "kind": "prefix",
+                "meaning": "共同"
+              },
+              {
+                "text": "tract",
+                "kind": "root",
+                "meaning": "拉"
+              }
+            ],
+            "origin_note": "来自拉丁 contractus“协议”，与 contrahere“拉到一起”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/contract"
+            ]
+          },
+          "extract": {
+            "memory": "ex-（向外）+ tract（拉）：向外拉出 → 提取。",
+            "caution": "extract 可指取出、提取或摘录；本课取提取义。",
+            "syllables": [
+              "ex",
+              "tract"
+            ],
+            "phonetic": "ik'strækt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ex",
+                "kind": "prefix",
+                "meaning": "向外"
+              },
+              {
+                "text": "tract",
+                "kind": "root",
+                "meaning": "拉"
+              }
+            ],
+            "origin_note": "来自拉丁 extrahere，ex-“向外”+ trahere“拉”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/extract"
+            ]
+          },
+          "distract": {
+            "memory": "dis-（分开）+ tract（拉）：把注意力拉开 → 分心。",
+            "caution": "distract 是动词；distracted 是形容词；不要与 extract 混淆。",
+            "syllables": [
+              "dis",
+              "tract"
+            ],
+            "phonetic": "dis'trækt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dis",
+                "kind": "prefix",
+                "meaning": "分开"
+              },
+              {
+                "text": "tract",
+                "kind": "root",
+                "meaning": "拉"
+              }
+            ],
+            "origin_note": "来自拉丁 distrahere，dis-“分开”+ trahere“拉”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/distract"
+            ]
+          },
+          "abstract": {
+            "memory": "abs-（离开）+ tract（拉）：从具体事物中抽离出来 → 抽象。",
+            "caution": "abstract 可作形容词或名词；动词 abstract 的读音和名词不同；本课取形容词义。",
+            "syllables": [
+              "ab",
+              "stract"
+            ],
+            "phonetic": "'æbstrækt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "abs",
+                "kind": "prefix",
+                "meaning": "离开"
+              },
+              {
+                "text": "tract",
+                "kind": "root",
+                "meaning": "拉"
+              }
+            ],
+            "origin_note": "来自拉丁 abstractus，abs-“离开”+ trahere“拉”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/abstract"
+            ]
+          },
+          "retract": {
+            "memory": "re-（回）+ tract（拉）：把说过的话拉回来 → 撤回。",
+            "caution": "retract 可用于声明、承诺或机械部件缩回；本课取撤回声明义。",
+            "syllables": [
+              "re",
+              "tract"
+            ],
+            "phonetic": "ri'trækt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "回"
+              },
+              {
+                "text": "tract",
+                "kind": "root",
+                "meaning": "拉"
+              }
+            ],
+            "origin_note": "来自拉丁 retrahere，re-“回”+ trahere“拉”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/retract"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "tract-root",
+          "nodes": [
+            {
+              "id": "tract-root",
+              "kind": "root",
+              "title": "tract",
+              "meaning": "拉；拖 · trahere"
+            },
+            {
+              "id": "tract-toward-rule",
+              "kind": "rule",
+              "title": "拉向 · 拉出",
+              "meaning": "at- / ex- + tract"
+            },
+            {
+              "id": "tract-away-rule",
+              "kind": "rule",
+              "title": "拉开 · 拉回 · 约定",
+              "meaning": "dis- / abs- / re- / con- + tract"
+            },
+            {
+              "id": "attract",
+              "kind": "word",
+              "word": "attract"
+            },
+            {
+              "id": "contract",
+              "kind": "word",
+              "word": "contract"
+            },
+            {
+              "id": "extract",
+              "kind": "word",
+              "word": "extract"
+            },
+            {
+              "id": "distract",
+              "kind": "word",
+              "word": "distract"
+            },
+            {
+              "id": "abstract",
+              "kind": "word",
+              "word": "abstract"
+            },
+            {
+              "id": "retract",
+              "kind": "word",
+              "word": "retract"
+            }
+          ],
+          "edges": [
+            {
+              "source": "tract-root",
+              "target": "tract-toward-rule",
+              "label": "拉向 · 拉出",
+              "explanation": "先看 tract 与这些词缀组合后形成的意义方向。",
+              "basis": "grouping"
+            },
+            {
+              "source": "tract-root",
+              "target": "tract-away-rule",
+              "label": "拉开 · 拉回 · 约定",
+              "explanation": "另一组方向：拉开 · 拉回 · 约定。分组表示学习路径，不主张这些词彼此历史派生。",
+              "basis": "grouping"
+            },
+            {
+              "source": "tract-toward-rule",
+              "target": "attract",
+              "label": "at + tract",
+              "explanation": "at-（ad- 的拼写变化，朝向）+ tract（拉）：拉向自己 → 吸引。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "tract-away-rule",
+              "target": "contract",
+              "label": "con + tract",
+              "explanation": "con-（共同）+ tract（拉）：把双方拉到一起的约定。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "tract-toward-rule",
+              "target": "extract",
+              "label": "ex + tract",
+              "explanation": "ex-（向外）+ tract（拉）：向外拉出 → 提取。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "tract-away-rule",
+              "target": "distract",
+              "label": "dis + tract",
+              "explanation": "dis-（分开）+ tract（拉）：把注意力拉开 → 分心。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "tract-away-rule",
+              "target": "abstract",
+              "label": "abs + tract",
+              "explanation": "abs-（离开）+ tract（拉）：从具体事物中抽离出来 → 抽象。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "tract-away-rule",
+              "target": "retract",
+              "label": "re + tract",
+              "explanation": "re-（回）+ tract（拉）：把说过的话拉回来 → 撤回。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "tract 词族围绕“拉；拖 · trahere”组织。现代英语中的派生关系按词缀和拼写变化说明；同族词不必然由核心词在历史上直接产生。",
+          "stages": [
+            {
+              "label": "拉丁词根",
+              "meaning": "拉；拖 · trahere"
+            },
+            {
+              "label": "前缀与后缀组合",
+              "meaning": "现代英语中可观察到的词形关系"
+            },
+            {
+              "label": "逐词核对",
+              "meaning": "拼写变化、重音和词义边界见各词说明"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/attract",
+            "https://en.wiktionary.org/wiki/retract"
+          ]
+        }
+      }
+    }
+  ]
+}

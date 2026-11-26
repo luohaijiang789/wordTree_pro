@@ -6,7 +6,7 @@
 
 - `inventory.json`：280 项，56 前缀、45 后缀、179 词根（拉丁/希腊），含核心义、来源、候选词、优先级与状态。
 - `inventory.md`：同一清单的可读版。
-- 状态：5 个已发布课程（able、act、re-、bio-、possible），2 个候选包（port、spect），273 项仍在清单阶段。
+- 状态：5 个已发布课程（able、act、re-、bio-、possible），7 个候选包（port、spect、re- v6、bio- v6、struct、tract、duc、mit、scrib），268 项仍在清单阶段。候选包结构通过不等于审核通过。
 - 清单是教学规划，不是官方考纲；词根归属、义项和历史来源必须逐族核对后才会变成课程。
 
 ## 候选包
@@ -17,6 +17,11 @@
 | `ielts/spect-family.v1.json` | 21 | 28 节点 / 27 边 | 已结构校验；待维护者审核 |
 | `ielts/re-prefix.v6.json` | 20 | 26 节点 / 25 边 | 已结构校验；当前线上仍为 v5，待维护者审核 v6 |
 | `toefl/bio-family.v6.json` | 20 | 25 节点 / 24 边 | 已结构校验；当前线上仍为 v5，待维护者审核 v6 |
+| `ielts/struct-family.v1.json` | 6 | 9 节点 / 8 边 | 已结构校验；待维护者审核 |
+| `ielts/tract-family.v1.json` | 6 | 9 节点 / 8 边 | 已结构校验；待维护者审核 |
+| `ielts/duc-family.v1.json` | 6 | 9 节点 / 8 边 | 已结构校验；待维护者审核 |
+| `ielts/mit-family.v1.json` | 6 | 9 节点 / 8 边 | 已结构校验；待维护者审核 |
+| `ielts/scrib-family.v1.json` | 6 | 9 节点 / 8 边 | 已结构校验；待维护者审核 |
 
 旧草稿 `.runtime/claude-content-jobs/{port-root,spect-root,re-expanded,bio-expanded}` 只作为候选词单；本目录中的课程包已按 able 标准重写，不复用旧正文。
 

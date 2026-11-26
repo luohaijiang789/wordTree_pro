@@ -1,0 +1,455 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "mit-family",
+      "version": 1,
+      "title": "mit/miss：送与派词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 mit/miss：核心是拉丁 mittere“送、派”，再分清提交、传送、任务、送走、允许和承认；注意 mit 与 miss 是同一词根的两种形式。",
+      "senses": [
+        {
+          "word": "submit",
+          "pos": "verb",
+          "definition_zh": "提交；屈服",
+          "definition_en": "To hand in something for consideration.",
+          "example_en": "Please submit your application by Friday.",
+          "example_zh": "请在周五前提交申请。",
+          "prompt": "Please ___ your application by Friday.",
+          "answer": [
+            "submit"
+          ],
+          "sense_key": "submit-mit-send-network",
+          "domain": "mit-send-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/submit"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "transmit",
+          "pos": "verb",
+          "definition_zh": "传送；传播",
+          "definition_en": "To send signals, information, or disease from one place to another.",
+          "example_en": "The antenna can transmit signals across the valley.",
+          "example_zh": "天线可以把信号传送到山谷对面。",
+          "prompt": "The antenna can ___ signals across the valley.",
+          "answer": [
+            "transmit"
+          ],
+          "sense_key": "transmit-mit-send-network",
+          "domain": "mit-send-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/transmit"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "mission",
+          "pos": "noun",
+          "definition_zh": "任务；使命；代表团",
+          "definition_en": "An important task, or a group sent to carry it out.",
+          "example_en": "The rescue mission lasted three days.",
+          "example_zh": "救援任务持续了三天。",
+          "prompt": "The rescue ___ lasted three days.",
+          "answer": [
+            "mission"
+          ],
+          "sense_key": "mission-mit-send-network",
+          "domain": "mit-send-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/mission"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "dismiss",
+          "pos": "verb",
+          "definition_zh": "解散；解雇；不予考虑",
+          "definition_en": "To send someone away, end employment, or reject an idea.",
+          "example_en": "The manager may dismiss the complaint as unimportant.",
+          "example_zh": "经理可能认为这项投诉不重要而不予考虑。",
+          "prompt": "The manager may ___ the complaint as unimportant.",
+          "answer": [
+            "dismiss"
+          ],
+          "sense_key": "dismiss-mit-send-network",
+          "domain": "mit-send-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/dismiss"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "permit",
+          "pos": "verb",
+          "definition_zh": "允许；许可",
+          "definition_en": "To allow something to happen.",
+          "example_en": "The rules permit visitors to take photos.",
+          "example_zh": "规定允许参观者拍照。",
+          "prompt": "The rules ___ visitors to take photos.",
+          "answer": [
+            "permit"
+          ],
+          "sense_key": "permit-mit-send-network",
+          "domain": "mit-send-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/permit"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "admit",
+          "pos": "verb",
+          "definition_zh": "承认；允许进入",
+          "definition_en": "To agree that something is true, or to allow someone to enter.",
+          "example_en": "He will admit that he made a mistake.",
+          "example_zh": "他会承认自己犯了错误。",
+          "prompt": "He will ___ that he made a mistake.",
+          "answer": [
+            "admit"
+          ],
+          "sense_key": "admit-mit-send-network",
+          "domain": "mit-send-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/admit"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "mit/miss：送与派词族",
+        "focus": "mit / miss",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；分组不主张各词彼此历史派生，来源见 teaching.origin_evidence。",
+        "nodes": [
+          {
+            "word": "submit",
+            "label": "提交"
+          },
+          {
+            "word": "transmit",
+            "label": "传送"
+          },
+          {
+            "word": "mission",
+            "label": "任务"
+          },
+          {
+            "word": "dismiss",
+            "label": "解散"
+          },
+          {
+            "word": "permit",
+            "label": "允许"
+          },
+          {
+            "word": "admit",
+            "label": "承认"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "submit": {
+            "memory": "sub-（向下）+ mit（送）：把材料送上去 → 提交。",
+            "caution": "submit 也可表示“屈服”；本课取提交义。",
+            "syllables": [
+              "sub",
+              "mit"
+            ],
+            "phonetic": "sәb'mit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sub",
+                "kind": "prefix",
+                "meaning": "向下"
+              },
+              {
+                "text": "mit",
+                "kind": "root",
+                "meaning": "送"
+              }
+            ],
+            "origin_note": "来自拉丁 submittere，sub-“在下”+ mittere“送”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/submit"
+            ]
+          },
+          "transmit": {
+            "memory": "trans-（跨越）+ mit（送）：跨处发送 → 传送。",
+            "caution": "transmit 可用于信号、疾病或信息；本课取信号传送义。",
+            "syllables": [
+              "trans",
+              "mit"
+            ],
+            "phonetic": "træns'mit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "trans",
+                "kind": "prefix",
+                "meaning": "跨越"
+              },
+              {
+                "text": "mit",
+                "kind": "root",
+                "meaning": "送"
+              }
+            ],
+            "origin_note": "来自拉丁 transmittere，trans-“跨越”+ mittere“送”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/transmit"
+            ]
+          },
+          "mission": {
+            "memory": "miss（送）+ -ion：被派出去做的事 → 任务/使命。",
+            "caution": "mission 可指任务，也可指执行任务的团体；本课取任务义。",
+            "syllables": [
+              "mis",
+              "sion"
+            ],
+            "phonetic": "'miʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "miss",
+                "kind": "root",
+                "meaning": "送；派"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 missio，源于 mittere“送、派”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/mission"
+            ]
+          },
+          "dismiss": {
+            "memory": "dis-（分开/离开）+ miss（送）：把人或想法送走 → 解散/不予考虑。",
+            "caution": "dismiss 可指解散人群、解雇员工或不考虑想法；本课取“不予考虑”义。",
+            "syllables": [
+              "dis",
+              "miss"
+            ],
+            "phonetic": "dis'mis",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dis",
+                "kind": "prefix",
+                "meaning": "分开；离开"
+              },
+              {
+                "text": "miss",
+                "kind": "root",
+                "meaning": "送"
+              }
+            ],
+            "origin_note": "来自拉丁 dimittere，dis-“分开”+ mittere“送”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/dismiss"
+            ]
+          },
+          "permit": {
+            "memory": "per-（通过）+ mit（送）：让事情通过 → 允许。",
+            "caution": "permit 作名词“许可证”时重音不同；本课取动词义。",
+            "syllables": [
+              "per",
+              "mit"
+            ],
+            "phonetic": "pә'mit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "per",
+                "kind": "prefix",
+                "meaning": "通过"
+              },
+              {
+                "text": "mit",
+                "kind": "root",
+                "meaning": "送"
+              }
+            ],
+            "origin_note": "来自拉丁 permittere，per-“通过”+ mittere“送”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/permit"
+            ]
+          },
+          "admit": {
+            "memory": "ad-（向）+ mit（送）：把信息送向对方 → 承认；把人送进去 → 允许进入。",
+            "caution": "admit 可指承认或许可进入；本课取承认义。",
+            "syllables": [
+              "ad",
+              "mit"
+            ],
+            "phonetic": "әd'mit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ad",
+                "kind": "prefix",
+                "meaning": "向"
+              },
+              {
+                "text": "mit",
+                "kind": "root",
+                "meaning": "送"
+              }
+            ],
+            "origin_note": "来自拉丁 admittere，ad-“向”+ mittere“送”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/admit"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "mit-root",
+          "nodes": [
+            {
+              "id": "mit-root",
+              "kind": "root",
+              "title": "mit / miss",
+              "meaning": "送；派 · mittere"
+            },
+            {
+              "id": "mit-out-rule",
+              "kind": "rule",
+              "title": "送上去 · 传出去 · 派出去",
+              "meaning": "sub- / trans- / miss"
+            },
+            {
+              "id": "mit-away-rule",
+              "kind": "rule",
+              "title": "送走 · 放行 · 承认",
+              "meaning": "dis- / per- / ad- + mit"
+            },
+            {
+              "id": "submit",
+              "kind": "word",
+              "word": "submit"
+            },
+            {
+              "id": "transmit",
+              "kind": "word",
+              "word": "transmit"
+            },
+            {
+              "id": "mission",
+              "kind": "word",
+              "word": "mission"
+            },
+            {
+              "id": "dismiss",
+              "kind": "word",
+              "word": "dismiss"
+            },
+            {
+              "id": "permit",
+              "kind": "word",
+              "word": "permit"
+            },
+            {
+              "id": "admit",
+              "kind": "word",
+              "word": "admit"
+            }
+          ],
+          "edges": [
+            {
+              "source": "mit-root",
+              "target": "mit-out-rule",
+              "label": "送上去 · 传出去 · 派出去",
+              "explanation": "先看 mit / miss 与这些词缀组合后形成的意义方向。",
+              "basis": "grouping"
+            },
+            {
+              "source": "mit-root",
+              "target": "mit-away-rule",
+              "label": "送走 · 放行 · 承认",
+              "explanation": "另一组方向：送走 · 放行 · 承认。分组表示学习路径，不主张这些词彼此历史派生。",
+              "basis": "grouping"
+            },
+            {
+              "source": "mit-out-rule",
+              "target": "submit",
+              "label": "sub + mit",
+              "explanation": "sub-（向下）+ mit（送）：把材料送上去 → 提交。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "mit-out-rule",
+              "target": "transmit",
+              "label": "trans + mit",
+              "explanation": "trans-（跨越）+ mit（送）：跨处发送 → 传送。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "mit-out-rule",
+              "target": "mission",
+              "label": "miss + ion",
+              "explanation": "miss（送）+ -ion：被派出去做的事 → 任务/使命。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "mit-away-rule",
+              "target": "dismiss",
+              "label": "dis + miss",
+              "explanation": "dis-（分开/离开）+ miss（送）：把人或想法送走 → 解散/不予考虑。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "mit-away-rule",
+              "target": "permit",
+              "label": "per + mit",
+              "explanation": "per-（通过）+ mit（送）：让事情通过 → 允许。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "mit-away-rule",
+              "target": "admit",
+              "label": "ad + mit",
+              "explanation": "ad-（向）+ mit（送）：把信息送向对方 → 承认；把人送进去 → 允许进入。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "mit / miss 词族围绕“送；派 · mittere”组织。现代英语中的派生关系按词缀和拼写变化说明；同族词不必然由核心词在历史上直接产生。",
+          "stages": [
+            {
+              "label": "拉丁词根",
+              "meaning": "送；派 · mittere"
+            },
+            {
+              "label": "前缀与后缀组合",
+              "meaning": "现代英语中可观察到的词形关系"
+            },
+            {
+              "label": "逐词核对",
+              "meaning": "拼写变化、重音和词义边界见各词说明"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/submit",
+            "https://en.wiktionary.org/wiki/admit"
+          ]
+        }
+      }
+    }
+  ]
+}

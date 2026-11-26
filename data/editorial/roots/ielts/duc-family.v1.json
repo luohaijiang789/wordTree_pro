@@ -1,0 +1,463 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "duc-family",
+      "version": 1,
+      "title": "duc/duct：引导与带出词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 duc/duct：核心是拉丁 ducere“引导、带领”，再分清进行、生产、减少、引入、教育和推断；注意 produce/reduce/introduce 中的 duc 拼写变为 duce。",
+      "senses": [
+        {
+          "word": "conduct",
+          "pos": "verb",
+          "definition_zh": "进行；实施；引导",
+          "definition_en": "To organize and carry out an activity.",
+          "example_en": "The team will conduct a survey of local residents.",
+          "example_zh": "团队将对当地居民进行调查。",
+          "prompt": "The team will ___ a survey of local residents.",
+          "answer": [
+            "conduct"
+          ],
+          "sense_key": "conduct-duc-lead-network",
+          "domain": "duc-lead-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/conduct"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "produce",
+          "pos": "verb",
+          "definition_zh": "生产；产生",
+          "definition_en": "To make or grow something.",
+          "example_en": "The farm can produce organic vegetables.",
+          "example_zh": "这个农场能生产有机蔬菜。",
+          "prompt": "The farm can ___ organic vegetables.",
+          "answer": [
+            "produce"
+          ],
+          "sense_key": "produce-duc-lead-network",
+          "domain": "duc-lead-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/produce"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "reduce",
+          "pos": "verb",
+          "definition_zh": "减少；降低",
+          "definition_en": "To make something smaller or less.",
+          "example_en": "The company will reduce its energy use.",
+          "example_zh": "公司将减少能源使用。",
+          "prompt": "The company will ___ its energy use.",
+          "answer": [
+            "reduce"
+          ],
+          "sense_key": "reduce-duc-lead-network",
+          "domain": "duc-lead-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/reduce"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "introduce",
+          "pos": "verb",
+          "definition_zh": "介绍；引入",
+          "definition_en": "To bring a person or thing in for the first time.",
+          "example_en": "The teacher will introduce a new topic.",
+          "example_zh": "老师将引入一个新话题。",
+          "prompt": "The teacher will ___ a new topic.",
+          "answer": [
+            "introduce"
+          ],
+          "sense_key": "introduce-duc-lead-network",
+          "domain": "duc-lead-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/introduce"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "education",
+          "pos": "noun",
+          "definition_zh": "教育；培养",
+          "definition_en": "The process of teaching and learning.",
+          "example_en": "Education gives people more choices.",
+          "example_zh": "教育给人们更多选择。",
+          "prompt": "___ gives people more choices.",
+          "answer": [
+            "education"
+          ],
+          "sense_key": "education-duc-lead-network",
+          "domain": "duc-lead-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/education"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "deduce",
+          "pos": "verb",
+          "definition_zh": "推断；演绎",
+          "definition_en": "To reach a conclusion by reasoning from evidence.",
+          "example_en": "From the evidence, the detective can deduce the truth.",
+          "example_zh": "根据证据，侦探能推断出真相。",
+          "prompt": "From the evidence, the detective can ___ the truth.",
+          "answer": [
+            "deduce"
+          ],
+          "sense_key": "deduce-duc-lead-network",
+          "domain": "duc-lead-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/deduce"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "duc/duct：引导与带出词族",
+        "focus": "duc / duct",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；分组不主张各词彼此历史派生，来源见 teaching.origin_evidence。",
+        "nodes": [
+          {
+            "word": "conduct",
+            "label": "进行"
+          },
+          {
+            "word": "produce",
+            "label": "生产"
+          },
+          {
+            "word": "reduce",
+            "label": "减少"
+          },
+          {
+            "word": "introduce",
+            "label": "介绍"
+          },
+          {
+            "word": "education",
+            "label": "教育"
+          },
+          {
+            "word": "deduce",
+            "label": "推断"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "conduct": {
+            "memory": "con-（共同）+ duct（引导）：把活动引导起来 → 进行/实施。",
+            "caution": "conduct 作名词“行为”时重音不同；本课取动词义。",
+            "syllables": [
+              "con",
+              "duct"
+            ],
+            "phonetic": "kәn'dʌkt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "con",
+                "kind": "prefix",
+                "meaning": "共同"
+              },
+              {
+                "text": "duct",
+                "kind": "root",
+                "meaning": "引导"
+              }
+            ],
+            "origin_note": "来自拉丁 conducere，con-“一起”+ ducere“引导”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/conduct"
+            ]
+          },
+          "produce": {
+            "memory": "pro-（向前）+ duc（引导）：把东西带出来 → 生产。",
+            "caution": "produce 作名词指农产品，重音不同；本课取动词义。",
+            "syllables": [
+              "pro",
+              "duce"
+            ],
+            "phonetic": "prә'dju:s",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pro",
+                "kind": "prefix",
+                "meaning": "向前"
+              },
+              {
+                "text": "duce",
+                "kind": "root",
+                "meaning": "duc 的拼写形式，引导"
+              }
+            ],
+            "origin_note": "来自拉丁 producere，pro-“向前”+ ducere“引导”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/produce"
+            ]
+          },
+          "reduce": {
+            "memory": "re-（回/向下）+ duc（引导）：把数量往回带 → 减少。",
+            "caution": "reduce 里的 re- 不是“再次”；不要解释成“再次生产”。",
+            "syllables": [
+              "re",
+              "duce"
+            ],
+            "phonetic": "ri'dju:s",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "回；向下"
+              },
+              {
+                "text": "duce",
+                "kind": "root",
+                "meaning": "duc 的拼写形式，引导"
+              }
+            ],
+            "origin_note": "来自拉丁 reducere，re-“回”+ ducere“引导”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/reduce"
+            ]
+          },
+          "introduce": {
+            "memory": "intro-（向内）+ duc（引导）：把人或事物带进来 → 介绍/引入。",
+            "caution": "introduce 可指介绍人或引入事物；本课取引入话题义。",
+            "syllables": [
+              "in",
+              "tro",
+              "duce"
+            ],
+            "phonetic": ".intrә'dju:s",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "intro",
+                "kind": "prefix",
+                "meaning": "向内"
+              },
+              {
+                "text": "duce",
+                "kind": "root",
+                "meaning": "duc 的拼写形式，引导"
+              }
+            ],
+            "origin_note": "来自拉丁 introducere，intro-“向内”+ ducere“引导”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/introduce"
+            ]
+          },
+          "education": {
+            "memory": "e-（向外）+ duc（引导）+ -ation：把人的能力引导出来 → 教育。",
+            "caution": "education 是名词；educate 是动词；不要按现代 e + ducation 机械拆。",
+            "syllables": [
+              "ed",
+              "u",
+              "ca",
+              "tion"
+            ],
+            "phonetic": ".edju:'keiʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "e",
+                "kind": "prefix",
+                "meaning": "向外"
+              },
+              {
+                "text": "duc",
+                "kind": "root",
+                "meaning": "引导"
+              },
+              {
+                "text": "ation",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 educatio，e-“向外”+ ducere“引导”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/education"
+            ]
+          },
+          "deduce": {
+            "memory": "de-（向下/从）+ duc（引导）：从前提引出结论 → 推断。",
+            "caution": "deduce 强调推理；不要与 reduce（减少）混淆。",
+            "syllables": [
+              "de",
+              "duce"
+            ],
+            "phonetic": "di'dju:s",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "de",
+                "kind": "prefix",
+                "meaning": "向下；从"
+              },
+              {
+                "text": "duce",
+                "kind": "root",
+                "meaning": "duc 的拼写形式，引导"
+              }
+            ],
+            "origin_note": "来自拉丁 deducere，de-“从”+ ducere“引导”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/deduce"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "duc-root",
+          "nodes": [
+            {
+              "id": "duc-root",
+              "kind": "root",
+              "title": "duc / duct",
+              "meaning": "引导 · ducere"
+            },
+            {
+              "id": "duc-forward-rule",
+              "kind": "rule",
+              "title": "向前带出 · 引入",
+              "meaning": "pro- / intro- + duc"
+            },
+            {
+              "id": "duc-back-rule",
+              "kind": "rule",
+              "title": "往回带 · 引出",
+              "meaning": "re- / de- / e- + duc"
+            },
+            {
+              "id": "conduct",
+              "kind": "word",
+              "word": "conduct"
+            },
+            {
+              "id": "produce",
+              "kind": "word",
+              "word": "produce"
+            },
+            {
+              "id": "reduce",
+              "kind": "word",
+              "word": "reduce"
+            },
+            {
+              "id": "introduce",
+              "kind": "word",
+              "word": "introduce"
+            },
+            {
+              "id": "education",
+              "kind": "word",
+              "word": "education"
+            },
+            {
+              "id": "deduce",
+              "kind": "word",
+              "word": "deduce"
+            }
+          ],
+          "edges": [
+            {
+              "source": "duc-root",
+              "target": "duc-forward-rule",
+              "label": "向前带出 · 引入",
+              "explanation": "先看 duc / duct 与这些词缀组合后形成的意义方向。",
+              "basis": "grouping"
+            },
+            {
+              "source": "duc-root",
+              "target": "duc-back-rule",
+              "label": "往回带 · 引出",
+              "explanation": "另一组方向：往回带 · 引出。分组表示学习路径，不主张这些词彼此历史派生。",
+              "basis": "grouping"
+            },
+            {
+              "source": "duc-forward-rule",
+              "target": "conduct",
+              "label": "con + duct",
+              "explanation": "con-（共同）+ duct（引导）：把活动引导起来 → 进行/实施。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "duc-forward-rule",
+              "target": "produce",
+              "label": "pro + duce",
+              "explanation": "pro-（向前）+ duc（引导）：把东西带出来 → 生产。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "duc-back-rule",
+              "target": "reduce",
+              "label": "re + duce",
+              "explanation": "re-（回/向下）+ duc（引导）：把数量往回带 → 减少。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "duc-forward-rule",
+              "target": "introduce",
+              "label": "intro + duce",
+              "explanation": "intro-（向内）+ duc（引导）：把人或事物带进来 → 介绍/引入。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "duc-back-rule",
+              "target": "education",
+              "label": "e + duc + ation",
+              "explanation": "e-（向外）+ duc（引导）+ -ation：把人的能力引导出来 → 教育。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "duc-back-rule",
+              "target": "deduce",
+              "label": "de + duce",
+              "explanation": "de-（向下/从）+ duc（引导）：从前提引出结论 → 推断。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "duc / duct 词族围绕“引导 · ducere”组织。现代英语中的派生关系按词缀和拼写变化说明；同族词不必然由核心词在历史上直接产生。",
+          "stages": [
+            {
+              "label": "拉丁词根",
+              "meaning": "引导 · ducere"
+            },
+            {
+              "label": "前缀与后缀组合",
+              "meaning": "现代英语中可观察到的词形关系"
+            },
+            {
+              "label": "逐词核对",
+              "meaning": "拼写变化、重音和词义边界见各词说明"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/conduct",
+            "https://en.wiktionary.org/wiki/deduce"
+          ]
+        }
+      }
+    }
+  ]
+}

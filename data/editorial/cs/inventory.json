@@ -1,0 +1,2759 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-11-26",
+  "status": "planning-inventory",
+  "disclaimer": "项目自建计算机英语术语规划清单，不是官方考纲，也不是已审核课程。术语定义、使用语境和来源必须逐条核对。",
+  "counts": {
+    "total": 304,
+    "by_domain": {
+      "algorithms": 41,
+      "programming": 38,
+      "operating-systems": 24,
+      "networks": 32,
+      "databases": 29,
+      "software-engineering": 28,
+      "security": 24,
+      "ai-ml": 38,
+      "cloud-devops": 23,
+      "architecture-web": 27
+    }
+  },
+  "entries": [
+    {
+      "id": "algorithm",
+      "term": "algorithm",
+      "meaning_zh": "算法",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "data-structure",
+      "term": "data structure",
+      "meaning_zh": "数据结构",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "array",
+      "term": "array",
+      "meaning_zh": "数组",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "linked-list",
+      "term": "linked list",
+      "meaning_zh": "链表",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "stack",
+      "term": "stack",
+      "meaning_zh": "栈",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "queue",
+      "term": "queue",
+      "meaning_zh": "队列",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "deque",
+      "term": "deque",
+      "meaning_zh": "双端队列",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "hash-table",
+      "term": "hash table",
+      "meaning_zh": "哈希表",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "binary-tree",
+      "term": "binary tree",
+      "meaning_zh": "二叉树",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "binary-search-tree",
+      "term": "binary search tree",
+      "meaning_zh": "二叉搜索树",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "heap",
+      "term": "heap",
+      "meaning_zh": "堆",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "graph",
+      "term": "graph",
+      "meaning_zh": "图",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "adjacency-list",
+      "term": "adjacency list",
+      "meaning_zh": "邻接表",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "adjacency-matrix",
+      "term": "adjacency matrix",
+      "meaning_zh": "邻接矩阵",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "depth-first-search",
+      "term": "depth-first search",
+      "meaning_zh": "深度优先搜索",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "breadth-first-search",
+      "term": "breadth-first search",
+      "meaning_zh": "广度优先搜索",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "dynamic-programming",
+      "term": "dynamic programming",
+      "meaning_zh": "动态规划",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "greedy-algorithm",
+      "term": "greedy algorithm",
+      "meaning_zh": "贪心算法",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "divide-and-conquer",
+      "term": "divide and conquer",
+      "meaning_zh": "分治法",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "recursion",
+      "term": "recursion",
+      "meaning_zh": "递归",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "iteration",
+      "term": "iteration",
+      "meaning_zh": "迭代",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "sorting",
+      "term": "sorting",
+      "meaning_zh": "排序",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "quicksort",
+      "term": "quicksort",
+      "meaning_zh": "快速排序",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "mergesort",
+      "term": "mergesort",
+      "meaning_zh": "归并排序",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "heapsort",
+      "term": "heapsort",
+      "meaning_zh": "堆排序",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "binary-search",
+      "term": "binary search",
+      "meaning_zh": "二分查找",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "time-complexity",
+      "term": "time complexity",
+      "meaning_zh": "时间复杂度",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "space-complexity",
+      "term": "space complexity",
+      "meaning_zh": "空间复杂度",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "big-o-notation",
+      "term": "Big O notation",
+      "meaning_zh": "大 O 记号",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "amortized-analysis",
+      "term": "amortized analysis",
+      "meaning_zh": "摊还分析",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "hash-function",
+      "term": "hash function",
+      "meaning_zh": "哈希函数",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "collision-resolution",
+      "term": "collision resolution",
+      "meaning_zh": "冲突解决",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "trie",
+      "term": "trie",
+      "meaning_zh": "字典树",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "segment-tree",
+      "term": "segment tree",
+      "meaning_zh": "线段树",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "union-find",
+      "term": "union-find",
+      "meaning_zh": "并查集",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "topological-sort",
+      "term": "topological sort",
+      "meaning_zh": "拓扑排序",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "shortest-path",
+      "term": "shortest path",
+      "meaning_zh": "最短路径",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "dijkstra-s-algorithm",
+      "term": "Dijkstra's algorithm",
+      "meaning_zh": "迪杰斯特拉算法",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "minimum-spanning-tree",
+      "term": "minimum spanning tree",
+      "meaning_zh": "最小生成树",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "backtracking",
+      "term": "backtracking",
+      "meaning_zh": "回溯",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "memoization",
+      "term": "memoization",
+      "meaning_zh": "记忆化",
+      "domain": "algorithms",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "compiler",
+      "term": "compiler",
+      "meaning_zh": "编译器",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "interpreter",
+      "term": "interpreter",
+      "meaning_zh": "解释器",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "syntax",
+      "term": "syntax",
+      "meaning_zh": "语法",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "semantics",
+      "term": "semantics",
+      "meaning_zh": "语义",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "variable",
+      "term": "variable",
+      "meaning_zh": "变量",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "data-type",
+      "term": "data type",
+      "meaning_zh": "数据类型",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "integer",
+      "term": "integer",
+      "meaning_zh": "整数",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "floating-point",
+      "term": "floating point",
+      "meaning_zh": "浮点数",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "string",
+      "term": "string",
+      "meaning_zh": "字符串",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "boolean",
+      "term": "boolean",
+      "meaning_zh": "布尔值",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "function",
+      "term": "function",
+      "meaning_zh": "函数",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "parameter",
+      "term": "parameter",
+      "meaning_zh": "形参",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "argument",
+      "term": "argument",
+      "meaning_zh": "实参",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "return-value",
+      "term": "return value",
+      "meaning_zh": "返回值",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "scope",
+      "term": "scope",
+      "meaning_zh": "作用域",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "closure",
+      "term": "closure",
+      "meaning_zh": "闭包",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "object",
+      "term": "object",
+      "meaning_zh": "对象",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "class",
+      "term": "class",
+      "meaning_zh": "类",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "inheritance",
+      "term": "inheritance",
+      "meaning_zh": "继承",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "polymorphism",
+      "term": "polymorphism",
+      "meaning_zh": "多态",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "encapsulation",
+      "term": "encapsulation",
+      "meaning_zh": "封装",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "interface",
+      "term": "interface",
+      "meaning_zh": "接口",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "module",
+      "term": "module",
+      "meaning_zh": "模块",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "package",
+      "term": "package",
+      "meaning_zh": "包",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "library",
+      "term": "library",
+      "meaning_zh": "库",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "framework",
+      "term": "framework",
+      "meaning_zh": "框架",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "api",
+      "term": "API",
+      "meaning_zh": "应用程序接口",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "sdk",
+      "term": "SDK",
+      "meaning_zh": "软件开发工具包",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "runtime",
+      "term": "runtime",
+      "meaning_zh": "运行时",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "garbage-collection",
+      "term": "garbage collection",
+      "meaning_zh": "垃圾回收",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "memory-leak",
+      "term": "memory leak",
+      "meaning_zh": "内存泄漏",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "pointer",
+      "term": "pointer",
+      "meaning_zh": "指针",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "reference",
+      "term": "reference",
+      "meaning_zh": "引用",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "null",
+      "term": "null",
+      "meaning_zh": "空值",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "exception",
+      "term": "exception",
+      "meaning_zh": "异常",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "debugging",
+      "term": "debugging",
+      "meaning_zh": "调试",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "breakpoint",
+      "term": "breakpoint",
+      "meaning_zh": "断点",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "stack-trace",
+      "term": "stack trace",
+      "meaning_zh": "调用栈",
+      "domain": "programming",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "operating-system",
+      "term": "operating system",
+      "meaning_zh": "操作系统",
+      "domain": "operating-systems",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "kernel",
+      "term": "kernel",
+      "meaning_zh": "内核",
+      "domain": "operating-systems",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "process",
+      "term": "process",
+      "meaning_zh": "进程",
+      "domain": "operating-systems",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "thread",
+      "term": "thread",
+      "meaning_zh": "线程",
+      "domain": "operating-systems",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "context-switch",
+      "term": "context switch",
+      "meaning_zh": "上下文切换",
+      "domain": "operating-systems",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "scheduling",
+      "term": "scheduling",
+      "meaning_zh": "调度",
+      "domain": "operating-systems",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "deadlock",
+      "term": "deadlock",
+      "meaning_zh": "死锁",
+      "domain": "operating-systems",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "semaphore",
+      "term": "semaphore",
+      "meaning_zh": "信号量",
+      "domain": "operating-systems",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "mutex",
+      "term": "mutex",
+      "meaning_zh": "互斥锁",
+      "domain": "operating-systems",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "virtual-memory",
+      "term": "virtual memory",
+      "meaning_zh": "虚拟内存",
+      "domain": "operating-systems",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "paging",
+      "term": "paging",
+      "meaning_zh": "分页",
+      "domain": "operating-systems",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "page-fault",
+      "term": "page fault",
+      "meaning_zh": "缺页",
+      "domain": "operating-systems",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "file-system",
+      "term": "file system",
+      "meaning_zh": "文件系统",
+      "domain": "operating-systems",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "inode",
+      "term": "inode",
+      "meaning_zh": "索引节点",
+      "domain": "operating-systems",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "system-call",
+      "term": "system call",
+      "meaning_zh": "系统调用",
+      "domain": "operating-systems",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "interrupt",
+      "term": "interrupt",
+      "meaning_zh": "中断",
+      "domain": "operating-systems",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "device-driver",
+      "term": "device driver",
+      "meaning_zh": "设备驱动",
+      "domain": "operating-systems",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "shell",
+      "term": "shell",
+      "meaning_zh": "命令行外壳",
+      "domain": "operating-systems",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "command-line",
+      "term": "command line",
+      "meaning_zh": "命令行",
+      "domain": "operating-systems",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "environment-variable",
+      "term": "environment variable",
+      "meaning_zh": "环境变量",
+      "domain": "operating-systems",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "daemon",
+      "term": "daemon",
+      "meaning_zh": "守护进程",
+      "domain": "operating-systems",
+      "priority": 1,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "zombie-process",
+      "term": "zombie process",
+      "meaning_zh": "僵尸进程",
+      "domain": "operating-systems",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "fork",
+      "term": "fork",
+      "meaning_zh": "创建子进程",
+      "domain": "operating-systems",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "pipe",
+      "term": "pipe",
+      "meaning_zh": "管道",
+      "domain": "operating-systems",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "protocol",
+      "term": "protocol",
+      "meaning_zh": "协议",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "packet",
+      "term": "packet",
+      "meaning_zh": "数据包",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "frame",
+      "term": "frame",
+      "meaning_zh": "数据帧",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "ip-address",
+      "term": "IP address",
+      "meaning_zh": "IP 地址",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "subnet-mask",
+      "term": "subnet mask",
+      "meaning_zh": "子网掩码",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "gateway",
+      "term": "gateway",
+      "meaning_zh": "网关",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "router",
+      "term": "router",
+      "meaning_zh": "路由器",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "switch",
+      "term": "switch",
+      "meaning_zh": "交换机",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "hub",
+      "term": "hub",
+      "meaning_zh": "集线器",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "dns",
+      "term": "DNS",
+      "meaning_zh": "域名系统",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "dhcp",
+      "term": "DHCP",
+      "meaning_zh": "动态主机配置协议",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "tcp",
+      "term": "TCP",
+      "meaning_zh": "传输控制协议",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "udp",
+      "term": "UDP",
+      "meaning_zh": "用户数据报协议",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "http",
+      "term": "HTTP",
+      "meaning_zh": "超文本传输协议",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "https",
+      "term": "HTTPS",
+      "meaning_zh": "安全超文本传输协议",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "tls",
+      "term": "TLS",
+      "meaning_zh": "传输层安全协议",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "ssl",
+      "term": "SSL",
+      "meaning_zh": "安全套接层",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "socket",
+      "term": "socket",
+      "meaning_zh": "套接字",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "port",
+      "term": "port",
+      "meaning_zh": "端口",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "bandwidth",
+      "term": "bandwidth",
+      "meaning_zh": "带宽",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "latency",
+      "term": "latency",
+      "meaning_zh": "延迟",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "throughput",
+      "term": "throughput",
+      "meaning_zh": "吞吐量",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "firewall",
+      "term": "firewall",
+      "meaning_zh": "防火墙",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "proxy",
+      "term": "proxy",
+      "meaning_zh": "代理",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "vpn",
+      "term": "VPN",
+      "meaning_zh": "虚拟专用网络",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "load-balancer",
+      "term": "load balancer",
+      "meaning_zh": "负载均衡器",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "cdn",
+      "term": "CDN",
+      "meaning_zh": "内容分发网络",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "mac-address",
+      "term": "MAC address",
+      "meaning_zh": "MAC 地址",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "nat",
+      "term": "NAT",
+      "meaning_zh": "网络地址转换",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "ipv4",
+      "term": "IPv4",
+      "meaning_zh": "第四版互联网协议",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "ipv6",
+      "term": "IPv6",
+      "meaning_zh": "第六版互联网协议",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "handshake",
+      "term": "handshake",
+      "meaning_zh": "握手",
+      "domain": "networks",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "database",
+      "term": "database",
+      "meaning_zh": "数据库",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "dbms",
+      "term": "DBMS",
+      "meaning_zh": "数据库管理系统",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "table",
+      "term": "table",
+      "meaning_zh": "表",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "row",
+      "term": "row",
+      "meaning_zh": "行",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "column",
+      "term": "column",
+      "meaning_zh": "列",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "primary-key",
+      "term": "primary key",
+      "meaning_zh": "主键",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "foreign-key",
+      "term": "foreign key",
+      "meaning_zh": "外键",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "index",
+      "term": "index",
+      "meaning_zh": "索引",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "query",
+      "term": "query",
+      "meaning_zh": "查询",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "sql",
+      "term": "SQL",
+      "meaning_zh": "结构化查询语言",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "nosql",
+      "term": "NoSQL",
+      "meaning_zh": "非关系型数据库",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "transaction",
+      "term": "transaction",
+      "meaning_zh": "事务",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "acid",
+      "term": "ACID",
+      "meaning_zh": "原子性、一致性、隔离性、持久性",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "normalization",
+      "term": "normalization",
+      "meaning_zh": "规范化",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "denormalization",
+      "term": "denormalization",
+      "meaning_zh": "反规范化",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "join",
+      "term": "join",
+      "meaning_zh": "连接",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "inner-join",
+      "term": "inner join",
+      "meaning_zh": "内连接",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "outer-join",
+      "term": "outer join",
+      "meaning_zh": "外连接",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "aggregation",
+      "term": "aggregation",
+      "meaning_zh": "聚合",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "schema",
+      "term": "schema",
+      "meaning_zh": "模式",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "migration",
+      "term": "migration",
+      "meaning_zh": "迁移",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "replication",
+      "term": "replication",
+      "meaning_zh": "复制",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "sharding",
+      "term": "sharding",
+      "meaning_zh": "分片",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "backup",
+      "term": "backup",
+      "meaning_zh": "备份",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "restore",
+      "term": "restore",
+      "meaning_zh": "恢复",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "isolation-level",
+      "term": "isolation level",
+      "meaning_zh": "隔离级别",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "stored-procedure",
+      "term": "stored procedure",
+      "meaning_zh": "存储过程",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "trigger",
+      "term": "trigger",
+      "meaning_zh": "触发器",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "view",
+      "term": "view",
+      "meaning_zh": "视图",
+      "domain": "databases",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "requirements",
+      "term": "requirements",
+      "meaning_zh": "需求",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "specification",
+      "term": "specification",
+      "meaning_zh": "规格说明",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "design-pattern",
+      "term": "design pattern",
+      "meaning_zh": "设计模式",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "refactoring",
+      "term": "refactoring",
+      "meaning_zh": "重构",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "unit-test",
+      "term": "unit test",
+      "meaning_zh": "单元测试",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "integration-test",
+      "term": "integration test",
+      "meaning_zh": "集成测试",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "end-to-end-test",
+      "term": "end-to-end test",
+      "meaning_zh": "端到端测试",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "regression-test",
+      "term": "regression test",
+      "meaning_zh": "回归测试",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "code-review",
+      "term": "code review",
+      "meaning_zh": "代码审查",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "version-control",
+      "term": "version control",
+      "meaning_zh": "版本控制",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "repository",
+      "term": "repository",
+      "meaning_zh": "代码仓库",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "commit",
+      "term": "commit",
+      "meaning_zh": "提交",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "branch",
+      "term": "branch",
+      "meaning_zh": "分支",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "merge",
+      "term": "merge",
+      "meaning_zh": "合并",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "conflict",
+      "term": "conflict",
+      "meaning_zh": "冲突",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "pull-request",
+      "term": "pull request",
+      "meaning_zh": "拉取请求",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "continuous-integration",
+      "term": "continuous integration",
+      "meaning_zh": "持续集成",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "continuous-delivery",
+      "term": "continuous delivery",
+      "meaning_zh": "持续交付",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "deployment",
+      "term": "deployment",
+      "meaning_zh": "部署",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "rollback",
+      "term": "rollback",
+      "meaning_zh": "回滚",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "monitoring",
+      "term": "monitoring",
+      "meaning_zh": "监控",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "logging",
+      "term": "logging",
+      "meaning_zh": "日志",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "observability",
+      "term": "observability",
+      "meaning_zh": "可观测性",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "technical-debt",
+      "term": "technical debt",
+      "meaning_zh": "技术债",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "agile",
+      "term": "agile",
+      "meaning_zh": "敏捷开发",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "sprint",
+      "term": "sprint",
+      "meaning_zh": "迭代周期",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "backlog",
+      "term": "backlog",
+      "meaning_zh": "待办列表",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "user-story",
+      "term": "user story",
+      "meaning_zh": "用户故事",
+      "domain": "software-engineering",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "authentication",
+      "term": "authentication",
+      "meaning_zh": "身份认证",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "authorization",
+      "term": "authorization",
+      "meaning_zh": "授权",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "encryption",
+      "term": "encryption",
+      "meaning_zh": "加密",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "decryption",
+      "term": "decryption",
+      "meaning_zh": "解密",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "symmetric-encryption",
+      "term": "symmetric encryption",
+      "meaning_zh": "对称加密",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "asymmetric-encryption",
+      "term": "asymmetric encryption",
+      "meaning_zh": "非对称加密",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "public-key",
+      "term": "public key",
+      "meaning_zh": "公钥",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "private-key",
+      "term": "private key",
+      "meaning_zh": "私钥",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "hash",
+      "term": "hash",
+      "meaning_zh": "哈希",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "digital-signature",
+      "term": "digital signature",
+      "meaning_zh": "数字签名",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "certificate",
+      "term": "certificate",
+      "meaning_zh": "证书",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "phishing",
+      "term": "phishing",
+      "meaning_zh": "网络钓鱼",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "malware",
+      "term": "malware",
+      "meaning_zh": "恶意软件",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "virus",
+      "term": "virus",
+      "meaning_zh": "计算机病毒",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "ransomware",
+      "term": "ransomware",
+      "meaning_zh": "勒索软件",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "sql-injection",
+      "term": "SQL injection",
+      "meaning_zh": "SQL 注入",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "xss",
+      "term": "XSS",
+      "meaning_zh": "跨站脚本",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "csrf",
+      "term": "CSRF",
+      "meaning_zh": "跨站请求伪造",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "zero-day",
+      "term": "zero-day",
+      "meaning_zh": "零日漏洞",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "vulnerability",
+      "term": "vulnerability",
+      "meaning_zh": "漏洞",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "exploit",
+      "term": "exploit",
+      "meaning_zh": "利用程序",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "patch",
+      "term": "patch",
+      "meaning_zh": "补丁",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "sandbox",
+      "term": "sandbox",
+      "meaning_zh": "沙箱",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "least-privilege",
+      "term": "least privilege",
+      "meaning_zh": "最小权限",
+      "domain": "security",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "artificial-intelligence",
+      "term": "artificial intelligence",
+      "meaning_zh": "人工智能",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "machine-learning",
+      "term": "machine learning",
+      "meaning_zh": "机器学习",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "deep-learning",
+      "term": "deep learning",
+      "meaning_zh": "深度学习",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "neural-network",
+      "term": "neural network",
+      "meaning_zh": "神经网络",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "neuron",
+      "term": "neuron",
+      "meaning_zh": "神经元",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "weight",
+      "term": "weight",
+      "meaning_zh": "权重",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "bias",
+      "term": "bias",
+      "meaning_zh": "偏置",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "activation-function",
+      "term": "activation function",
+      "meaning_zh": "激活函数",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "loss-function",
+      "term": "loss function",
+      "meaning_zh": "损失函数",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "gradient-descent",
+      "term": "gradient descent",
+      "meaning_zh": "梯度下降",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "backpropagation",
+      "term": "backpropagation",
+      "meaning_zh": "反向传播",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "epoch",
+      "term": "epoch",
+      "meaning_zh": "训练轮次",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "batch",
+      "term": "batch",
+      "meaning_zh": "批次",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "learning-rate",
+      "term": "learning rate",
+      "meaning_zh": "学习率",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "overfitting",
+      "term": "overfitting",
+      "meaning_zh": "过拟合",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "underfitting",
+      "term": "underfitting",
+      "meaning_zh": "欠拟合",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "regularization",
+      "term": "regularization",
+      "meaning_zh": "正则化",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "training-set",
+      "term": "training set",
+      "meaning_zh": "训练集",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "validation-set",
+      "term": "validation set",
+      "meaning_zh": "验证集",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "test-set",
+      "term": "test set",
+      "meaning_zh": "测试集",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "feature",
+      "term": "feature",
+      "meaning_zh": "特征",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "label",
+      "term": "label",
+      "meaning_zh": "标签",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "supervised-learning",
+      "term": "supervised learning",
+      "meaning_zh": "监督学习",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "unsupervised-learning",
+      "term": "unsupervised learning",
+      "meaning_zh": "无监督学习",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "reinforcement-learning",
+      "term": "reinforcement learning",
+      "meaning_zh": "强化学习",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "classification",
+      "term": "classification",
+      "meaning_zh": "分类",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "regression",
+      "term": "regression",
+      "meaning_zh": "回归",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "clustering",
+      "term": "clustering",
+      "meaning_zh": "聚类",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "natural-language-processing",
+      "term": "natural language processing",
+      "meaning_zh": "自然语言处理",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "computer-vision",
+      "term": "computer vision",
+      "meaning_zh": "计算机视觉",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "large-language-model",
+      "term": "large language model",
+      "meaning_zh": "大语言模型",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "transformer",
+      "term": "transformer",
+      "meaning_zh": "Transformer 模型",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "attention",
+      "term": "attention",
+      "meaning_zh": "注意力机制",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "token",
+      "term": "token",
+      "meaning_zh": "词元",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "embedding",
+      "term": "embedding",
+      "meaning_zh": "嵌入",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "inference",
+      "term": "inference",
+      "meaning_zh": "推理",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "fine-tuning",
+      "term": "fine-tuning",
+      "meaning_zh": "微调",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "prompt",
+      "term": "prompt",
+      "meaning_zh": "提示词",
+      "domain": "ai-ml",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "cloud-computing",
+      "term": "cloud computing",
+      "meaning_zh": "云计算",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "virtual-machine",
+      "term": "virtual machine",
+      "meaning_zh": "虚拟机",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "container",
+      "term": "container",
+      "meaning_zh": "容器",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "docker",
+      "term": "Docker",
+      "meaning_zh": "Docker",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "kubernetes",
+      "term": "Kubernetes",
+      "meaning_zh": "Kubernetes",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "orchestration",
+      "term": "orchestration",
+      "meaning_zh": "编排",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "microservice",
+      "term": "microservice",
+      "meaning_zh": "微服务",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "serverless",
+      "term": "serverless",
+      "meaning_zh": "无服务器",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "infrastructure-as-code",
+      "term": "infrastructure as code",
+      "meaning_zh": "基础设施即代码",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "ci-cd",
+      "term": "CI/CD",
+      "meaning_zh": "持续集成与持续交付",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "pipeline",
+      "term": "pipeline",
+      "meaning_zh": "流水线",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "artifact",
+      "term": "artifact",
+      "meaning_zh": "构建产物",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "registry",
+      "term": "registry",
+      "meaning_zh": "镜像仓库",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "cluster",
+      "term": "cluster",
+      "meaning_zh": "集群",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "node",
+      "term": "node",
+      "meaning_zh": "节点",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "pod",
+      "term": "pod",
+      "meaning_zh": "Pod",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "scaling",
+      "term": "scaling",
+      "meaning_zh": "扩缩容",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "autoscaling",
+      "term": "autoscaling",
+      "meaning_zh": "自动扩缩容",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "availability-zone",
+      "term": "availability zone",
+      "meaning_zh": "可用区",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "region",
+      "term": "region",
+      "meaning_zh": "区域",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "sla",
+      "term": "SLA",
+      "meaning_zh": "服务等级协议",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "uptime",
+      "term": "uptime",
+      "meaning_zh": "正常运行时间",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "incident",
+      "term": "incident",
+      "meaning_zh": "故障事件",
+      "domain": "cloud-devops",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "cpu",
+      "term": "CPU",
+      "meaning_zh": "中央处理器",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "gpu",
+      "term": "GPU",
+      "meaning_zh": "图形处理器",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "ram",
+      "term": "RAM",
+      "meaning_zh": "随机存取存储器",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "cache",
+      "term": "cache",
+      "meaning_zh": "缓存",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "instruction",
+      "term": "instruction",
+      "meaning_zh": "指令",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "register",
+      "term": "register",
+      "meaning_zh": "寄存器",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "bus",
+      "term": "bus",
+      "meaning_zh": "总线",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "motherboard",
+      "term": "motherboard",
+      "meaning_zh": "主板",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "binary",
+      "term": "binary",
+      "meaning_zh": "二进制",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "bit",
+      "term": "bit",
+      "meaning_zh": "比特",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "byte",
+      "term": "byte",
+      "meaning_zh": "字节",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "firmware",
+      "term": "firmware",
+      "meaning_zh": "固件",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "bios",
+      "term": "BIOS",
+      "meaning_zh": "基本输入输出系统",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "web-browser",
+      "term": "web browser",
+      "meaning_zh": "网页浏览器",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "web-server",
+      "term": "web server",
+      "meaning_zh": "网页服务器",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "url",
+      "term": "URL",
+      "meaning_zh": "统一资源定位符",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "domain-name",
+      "term": "domain name",
+      "meaning_zh": "域名",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "html",
+      "term": "HTML",
+      "meaning_zh": "超文本标记语言",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "css",
+      "term": "CSS",
+      "meaning_zh": "层叠样式表",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "javascript",
+      "term": "JavaScript",
+      "meaning_zh": "JavaScript",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "cookie",
+      "term": "cookie",
+      "meaning_zh": "Cookie",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "session",
+      "term": "session",
+      "meaning_zh": "会话",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "rest",
+      "term": "REST",
+      "meaning_zh": "表述性状态转移",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "graphql",
+      "term": "GraphQL",
+      "meaning_zh": "GraphQL",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "websocket",
+      "term": "WebSocket",
+      "meaning_zh": "WebSocket",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "json",
+      "term": "JSON",
+      "meaning_zh": "JSON",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    },
+    {
+      "id": "xml",
+      "term": "XML",
+      "meaning_zh": "XML",
+      "domain": "architecture-web",
+      "priority": 2,
+      "status": "inventory",
+      "notes": "候选术语；定义、例句、来源与所属课程需逐条核对后才能成为课程。"
+    }
+  ]
+}

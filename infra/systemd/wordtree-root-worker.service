@@ -1,0 +1,21 @@
+[Unit]
+Description=WordTree root and affix background content worker
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=admin
+Group=admin
+WorkingDirectory=/home/admin/code/wordTree_pro
+Environment=HOME=/home/admin
+Environment=PATH=/home/admin/.npm-global/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/home/admin/code/wordTree_pro/.venv/bin/python /home/admin/code/wordTree_pro/scripts/root_content_worker.py
+Restart=always
+RestartSec=60
+KillMode=control-group
+TimeoutStopSec=30
+Nice=10
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,458 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "un-prefix",
+      "version": 1,
+      "title": "un-：否定与解除前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 un-：加在形容词或分词前表示“不”，加在动词前表示相反或解除；分清 unhappy、unable、unfair、unknown 这类否定词与 unlock、unpack 这类反向动作词，不把所有 un- 词硬套成同一条构词规则。",
+      "senses": [
+        {
+          "word": "unhappy",
+          "pos": "adjective",
+          "definition_zh": "不快乐的；对处境不满意的",
+          "definition_en": "Not happy; sad or not satisfied with a situation.",
+          "example_en": "The children became unhappy when the trip was cancelled.",
+          "example_zh": "旅行取消后，孩子们变得不快乐。",
+          "prompt": "The children became ___ when the trip was cancelled.",
+          "answer": [
+            "unhappy"
+          ],
+          "sense_key": "unhappy-un-prefix-network",
+          "domain": "un-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/unhappy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "unable",
+          "pos": "adjective",
+          "definition_zh": "不能的；没有能力或条件做到的",
+          "definition_en": "Not able to do something; lacking the ability or opportunity to do it.",
+          "example_en": "She was unable to attend the meeting because of illness.",
+          "example_zh": "她因病无法参加会议。",
+          "prompt": "She was ___ to attend the meeting because of illness.",
+          "answer": [
+            "unable"
+          ],
+          "sense_key": "unable-un-prefix-network",
+          "domain": "un-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/unable"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "unfair",
+          "pos": "adjective",
+          "definition_zh": "不公平的；不合理的",
+          "definition_en": "Not fair or just; treating people in an unequal way.",
+          "example_en": "It is unfair to judge the students on a single test.",
+          "example_zh": "只凭一次考试评判学生是不公平的。",
+          "prompt": "It is ___ to judge the students on a single test.",
+          "answer": [
+            "unfair"
+          ],
+          "sense_key": "unfair-un-prefix-network",
+          "domain": "un-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/unfair"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "unlock",
+          "pos": "verb",
+          "definition_zh": "打开（锁）；解除锁定",
+          "definition_en": "To open a lock or release something that is locked.",
+          "example_en": "He used a code to unlock the door.",
+          "example_zh": "他用密码打开了门锁。",
+          "prompt": "He used a code to ___ the door.",
+          "answer": [
+            "unlock"
+          ],
+          "sense_key": "unlock-un-prefix-network",
+          "domain": "un-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/unlock"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "unpack",
+          "pos": "verb",
+          "definition_zh": "打开（行李、包裹）并取出里面的东西",
+          "definition_en": "To open a suitcase, bag, or package and take out what is inside.",
+          "example_en": "We usually unpack our bags as soon as we reach the hotel.",
+          "example_zh": "我们通常一到酒店就打开行李。",
+          "prompt": "We usually ___ our bags as soon as we reach the hotel.",
+          "answer": [
+            "unpack"
+          ],
+          "sense_key": "unpack-un-prefix-network",
+          "domain": "un-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/unpack"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "unknown",
+          "pos": "adjective / noun",
+          "definition_zh": "未知的；不为人知的；（作名词）未知的事物",
+          "definition_en": "Not known or familiar; (as a noun) something that is not known.",
+          "example_en": "The cause of the fire is still unknown.",
+          "example_zh": "火灾的原因仍然未知。",
+          "prompt": "The cause of the fire is still ___.",
+          "answer": [
+            "unknown"
+          ],
+          "sense_key": "unknown-un-prefix-network",
+          "domain": "un-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/unknown"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "un-：否定与解除前缀",
+        "focus": "un-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：un- 加形容词或分词表示“不”，加动词表示相反或解除；本课不把两种用法混成一条规则。",
+        "nodes": [
+          {
+            "word": "unhappy",
+            "label": "不快乐的"
+          },
+          {
+            "word": "unable",
+            "label": "不能的"
+          },
+          {
+            "word": "unfair",
+            "label": "不公平的"
+          },
+          {
+            "word": "unlock",
+            "label": "开锁；解除锁定"
+          },
+          {
+            "word": "unpack",
+            "label": "打开行李"
+          },
+          {
+            "word": "unknown",
+            "label": "未知的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "unhappy": {
+            "memory": "un-（不）+ happy（快乐的）：不快乐的。",
+            "caution": "unhappy 强调不快乐、不满意的状态，比 sad 更常带“对处境不满”的意味；不要把它与 unfortunate“不幸的”混用。",
+            "syllables": [
+              "un",
+              "hap",
+              "py"
+            ],
+            "phonetic": ".ʌn'hæpi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "un",
+                "kind": "prefix",
+                "meaning": "不"
+              },
+              {
+                "text": "happy",
+                "kind": "base",
+                "meaning": "快乐的"
+              }
+            ],
+            "origin_note": "由 un-（不）加 happy（快乐的）构成，现代构词关系清楚。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/unhappy"
+            ]
+          },
+          "unable": {
+            "memory": "un-（不）+ able（能够的）：不能的、做不到的。",
+            "caution": "常用结构是 be unable to do；不能写成 unable doing。able 与 unable 后面都接不定式。",
+            "syllables": [
+              "un",
+              "a",
+              "ble"
+            ],
+            "phonetic": "ʌn'eibl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "un",
+                "kind": "prefix",
+                "meaning": "不"
+              },
+              {
+                "text": "able",
+                "kind": "base",
+                "meaning": "能够的"
+              }
+            ],
+            "origin_note": "由 un-（不）加 able（能够的）构成；able 经古法语进入英语，可追溯到拉丁 habilis。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/unable"
+            ]
+          },
+          "unfair": {
+            "memory": "un-（不）+ fair（公平的）：不公平的。",
+            "caution": "fair 还可作名词表示“集市、展会”；unfair 只对应形容词“公平的”这一支，不表示“不办展会”。",
+            "syllables": [
+              "un",
+              "fair"
+            ],
+            "phonetic": ".ʌn'fєә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "un",
+                "kind": "prefix",
+                "meaning": "不"
+              },
+              {
+                "text": "fair",
+                "kind": "base",
+                "meaning": "公平的"
+              }
+            ],
+            "origin_note": "由 un-（不）加 fair（公平的）构成，现代否定构词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/unfair"
+            ]
+          },
+          "unlock": {
+            "memory": "un-（相反/解除）+ lock（锁）：把锁打开 → 解锁。",
+            "caution": "这里的 un- 不是“不”，而是表示相反动作、解除状态；unlock 不是“不锁”，而是“打开锁”。",
+            "syllables": [
+              "un",
+              "lock"
+            ],
+            "phonetic": ".ʌn'lɒk",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "un",
+                "kind": "prefix",
+                "meaning": "相反；解除"
+              },
+              {
+                "text": "lock",
+                "kind": "base",
+                "meaning": "锁；锁上"
+              }
+            ],
+            "origin_note": "由 un-（相反动作）加 lock（锁）构成，表示打开锁或解除锁定。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/unlock"
+            ]
+          },
+          "unpack": {
+            "memory": "un-（相反/解除）+ pack（打包）：把打包的东西打开。",
+            "caution": "unpack 侧重打开行李或包裹并取出物品，不是“不打包”；计算机里的“解包”也是同一“反向操作”思路。",
+            "syllables": [
+              "un",
+              "pack"
+            ],
+            "phonetic": ".ʌn'pæk",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "un",
+                "kind": "prefix",
+                "meaning": "相反；解除"
+              },
+              {
+                "text": "pack",
+                "kind": "base",
+                "meaning": "打包；装箱"
+              }
+            ],
+            "origin_note": "由 un-（相反动作）加 pack（打包）构成，表示打开包裹、取出内容。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/unpack"
+            ]
+          },
+          "unknown": {
+            "memory": "un-（不）+ known（已知的）：未知的。",
+            "caution": "known 是 know 的过去分词；unknown 可作形容词，也可作名词（the unknown）。不要拆成 un + know + n 讲成现代规则。",
+            "syllables": [
+              "un",
+              "known"
+            ],
+            "phonetic": ".ʌn'nәun",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "un",
+                "kind": "prefix",
+                "meaning": "不"
+              },
+              {
+                "text": "known",
+                "kind": "base",
+                "meaning": "已知的（know 的过去分词）"
+              }
+            ],
+            "origin_note": "由 un-（不）加 known（know 的过去分词）构成，表示不为人知的。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/unknown"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "un-root",
+          "nodes": [
+            {
+              "id": "un-root",
+              "kind": "root",
+              "title": "un-",
+              "meaning": "不；相反（古英语前缀）"
+            },
+            {
+              "id": "negate-rule",
+              "kind": "rule",
+              "title": "否定 · 不",
+              "meaning": "un- + 形容词/分词"
+            },
+            {
+              "id": "reverse-rule",
+              "kind": "rule",
+              "title": "相反 · 解除",
+              "meaning": "un- + 动词"
+            },
+            {
+              "id": "unhappy",
+              "kind": "word",
+              "word": "unhappy"
+            },
+            {
+              "id": "unable",
+              "kind": "word",
+              "word": "unable"
+            },
+            {
+              "id": "unfair",
+              "kind": "word",
+              "word": "unfair"
+            },
+            {
+              "id": "unlock",
+              "kind": "word",
+              "word": "unlock"
+            },
+            {
+              "id": "unpack",
+              "kind": "word",
+              "word": "unpack"
+            },
+            {
+              "id": "unknown",
+              "kind": "word",
+              "word": "unknown"
+            }
+          ],
+          "edges": [
+            {
+              "source": "un-root",
+              "target": "negate-rule",
+              "label": "不 · 否定",
+              "explanation": "un- 加在形容词或分词前，表示“不是、不具备这种性质”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "un-root",
+              "target": "reverse-rule",
+              "label": "相反 · 解除",
+              "explanation": "un- 加在动词前，表示与原来动作相反，或解除某种状态。",
+              "basis": "grouping"
+            },
+            {
+              "source": "negate-rule",
+              "target": "unhappy",
+              "label": "un- + happy",
+              "explanation": "un-“不”+ happy“快乐的”，得到“不快乐的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "negate-rule",
+              "target": "unable",
+              "label": "un- + able",
+              "explanation": "un-“不”+ able“能够的”，得到“不能的”；常用结构是 be unable to do。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "negate-rule",
+              "target": "unfair",
+              "label": "un- + fair",
+              "explanation": "un-“不”+ fair“公平的”，得到“不公平的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "negate-rule",
+              "target": "unknown",
+              "label": "un- + known",
+              "explanation": "un-“不”+ known“已知的”，得到“未知的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "reverse-rule",
+              "target": "unlock",
+              "label": "un- + lock",
+              "explanation": "un- 表示相反动作，加 lock“锁”，得到“开锁、解除锁定”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "reverse-rule",
+              "target": "unpack",
+              "label": "un- + pack",
+              "explanation": "un- 表示相反动作，加 pack“打包”，得到“打开行李、取出物品”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "un- 是英语本土的古英语前缀。本课区分两种现代教学用法：加形容词或分词表示“不”（unhappy、unable、unfair、unknown），加动词表示相反或解除（unlock、unpack）。否定 un- 与拉丁 in-、希腊 a-/an- 同源；两类用法的历史来源需按词核对，不能把所有 un- 词硬套成同一条构词规则。",
+          "stages": [
+            {
+              "label": "古英语 un-",
+              "meaning": "本土前缀，表示否定“不”"
+            },
+            {
+              "label": "否定用法",
+              "meaning": "加形容词或分词：unhappy、unable、unfair、unknown"
+            },
+            {
+              "label": "解除用法",
+              "meaning": "加动词表示相反动作：unlock、unpack"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/un-",
+            "https://en.wiktionary.org/wiki/unhappy",
+            "https://en.wiktionary.org/wiki/unlock"
+          ]
+        }
+      }
+    }
+  ]
+}

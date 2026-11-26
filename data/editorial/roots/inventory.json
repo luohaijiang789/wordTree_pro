@@ -36,8 +36,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/un-prefix.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "re-",

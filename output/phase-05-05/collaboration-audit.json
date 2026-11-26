@@ -1,0 +1,49 @@
+{
+  "tasks": [
+    {
+      "job": "able-expanded",
+      "model": "deepseek-v4.1-flash-1017",
+      "status": "completed_unreviewed",
+      "scope_checked": true,
+      "tool_counts": {
+        "Read": 8,
+        "Write": 3,
+        "Edit": 8
+      }
+    },
+    {
+      "job": "re-expanded",
+      "model": "deepseek-v4.1-flash-1017",
+      "status": "completed_unreviewed",
+      "scope_checked": true,
+      "tool_counts": {
+        "Read": 2,
+        "Write": 3,
+        "Edit": 1
+      }
+    },
+    {
+      "job": "act-expanded",
+      "model": "deepseek-v4.1-flash-1017",
+      "status": "completed_unreviewed",
+      "scope_checked": true,
+      "tool_counts": {
+        "Read": 2,
+        "Write": 3,
+        "Edit": 0
+      }
+    },
+    {
+      "job": "bio-expanded",
+      "status": "generation-stopped-for-able-only-priority",
+      "published": false
+    }
+  ],
+  "model_config_changed": false,
+  "codex_subagents": 0,
+  "draft_tasks_not_published": [
+    "re-expanded",
+    "bio-expanded",
+    "act-expanded"
+  ]
+}

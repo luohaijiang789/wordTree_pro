@@ -92,7 +92,9 @@ export function LessonCards({ lessons }: { lessons: LessonSummary[] }) {
           </CardContent>
           <CardFooter>
             <Button asChild>
-              <Link href={`/explore/${lesson.collection_id}/${lesson.slug}`}>
+              <Link
+                href={`/explore/${lesson.collection_id}/${lesson.slug}${lesson.category === "roots" ? "?view=map" : ""}`}
+              >
                 开始理解
                 <ArrowRight data-icon="inline-end" />
               </Link>

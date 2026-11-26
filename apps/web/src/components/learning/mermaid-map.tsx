@@ -55,7 +55,7 @@ const partOfSpeech: Record<string, string> = {
   interjection: "interj.",
 };
 
-function graphSource(lesson: Lesson, hideChinese: boolean) {
+function graphSource(lesson: Lesson, hideChinese: boolean, overview = false) {
   const branch = lesson.diagram.kind === "branches";
   const lines = ["flowchart LR"];
   const clustered = Boolean(lesson.diagram.clusters?.length);
@@ -106,6 +106,16 @@ function graphSource(lesson: Lesson, hideChinese: boolean) {
     lines.push("end");
     if (branch && !layered) lines.push(`hub --- ${clusterId}`);
   });
+  // Invisible links pack independent teaching sections into pairs in the full-page
+  // overview. They are layout constraints, never stored as vocabulary relations.
+  if (overview && layered && (lesson.diagram.clusters?.length || 0) > 1) {
+    const clusters = lesson.diagram.clusters!;
+    for (let i = 0; i + 1 < clusters.length; i += 2) {
+      const a = clusters[i].id.replaceAll("-", "_");
+      const b = clusters[i + 1].id.replaceAll("-", "_");
+      lines.push(`cluster_${a} ~~~ cluster_${b}`);
+    }
+  }
   lesson.diagram.edges.forEach((edge) => {
     const source = lesson.words.findIndex(
       (w) => w.word.toLowerCase() === edge.source.toLowerCase(),
@@ -128,11 +138,13 @@ export function MermaidMap({
   selected,
   hideChinese,
   onSelect,
+  overview = false,
 }: {
   lesson: Lesson;
   selected: number;
   hideChinese: boolean;
   onSelect: (index: number) => void;
+  overview?: boolean;
 }) {
   const id = "vocab" + useId().replace(/[^a-zA-Z0-9]/g, "");
   const viewport = useRef<HTMLDivElement>(null);
@@ -145,6 +157,23 @@ export function MermaidMap({
   const [zoom, setZoom] = useState(1);
   const [drawVersion, setDrawVersion] = useState(0);
   const [state, setState] = useState<"loading" | "ready" | "error">("loading");
+  const fitted = useRef(false);
+  useEffect(() => {
+    if (!overview || state !== "ready" || fitted.current || !viewport.current)
+      return;
+    fitted.current = true;
+    setZoom(
+      Math.max(
+        0.01,
+        Math.min(
+          1,
+          (viewport.current.clientWidth - 24) / size.width,
+          (viewport.current.clientHeight - 24) / size.height,
+        ),
+      ),
+    );
+  }, [overview, size, drawVersion, state]);
+
   useEffect(() => {
     let cancelled = false;
     async function render() {
@@ -152,7 +181,7 @@ export function MermaidMap({
         const mermaid = (await getMermaid()).default;
         const result = await mermaid.render(
           id,
-          graphSource(lesson, hideChinese),
+          graphSource(lesson, hideChinese, overview),
         );
         if (cancelled || !drawing.current) return;
         drawing.current.innerHTML = result.svg; // Mermaid strict mode sanitizes labels; no user-entered diagram source.
@@ -215,7 +244,7 @@ export function MermaidMap({
     return () => {
       cancelled = true;
     };
-  }, [id, lesson, hideChinese]);
+  }, [id, lesson, hideChinese, overview]);
   useEffect(() => {
     drawing.current
       ?.querySelectorAll<SVGGElement>("[data-word-index]")
@@ -333,7 +362,13 @@ export function MermaidMap({
         aria-label="可滚动的词汇关系图"
         hidden={state !== "ready"}
       >
-        <div style={{ width: size.width * zoom, height: size.height * zoom }}>
+        <div
+          style={{
+            width: size.width * zoom,
+            height: size.height * zoom,
+            marginInline: overview ? "auto" : undefined,
+          }}
+        >
           <div
             ref={drawing}
             style={{

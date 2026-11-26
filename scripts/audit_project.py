@@ -51,11 +51,11 @@ def verify_preview_receipt(path):
     return receipt
 
 
-def verify_learning_release(version, folder):
+def verify_learning_release(version, folder, report_name="publication.json", preview=True):
     source_path = ROOT / f'data/editorial/learning-{version}.json'
     source = json.loads(source_path.read_text())
     review = json.loads((ROOT / f'data/editorial/learning-{version}.review.json').read_text())
-    report = json.loads((ROOT / 'output' / folder / 'publication.json').read_text())
+    report = json.loads((ROOT / 'output' / folder / report_name).read_text())
     require(digest(source_path) == review['bundle_sha256'] == report['bundle_sha256'], f'Learning source/review/publication mismatch: {version}')
     require(report['groups'] == len(source['groups']) and report['entries'] == sum(len(g['senses']) for g in source['groups']), f'Learning release count mismatch: {version}')
     require(sorted(review['group_keys']) == sorted(f"{g['collection_id']}/{g['slug']}/v{g['version']}" for g in source['groups']), f'Learning review scope mismatch: {version}')
@@ -68,7 +68,8 @@ def verify_learning_release(version, folder):
         for note in group['diagram'].get('teaching', {}).values():
             urls.update(note.get('origin_evidence', []))
     require(urls <= set(review['source_urls']), f'Incomplete learning source index: {version}')
-    verify_preview_receipt(ROOT / 'output' / folder / 'preview-manifest.json')
+    if preview:
+        verify_preview_receipt(ROOT / 'output' / folder / 'preview-manifest.json')
     return report
 
 
@@ -245,7 +246,10 @@ def main():
     require('Permission is hereby granted' in license_text and 'Knut Sveidqvist' in license_text, 'Missing Mermaid license')
     for version, folder in [('v1', 'content-first-01'), ('v2', 'phase-05-01'), ('v3', 'phase-05-02b'), ('v4', 'phase-05-03')]:
         current = verify_learning_release(version, folder)
-    require(current['groups'] == 13 and current['entries'] == 111, 'Unexpected current airport release counts')
+    verify_learning_release('v5', 'phase-05-05', 'superseded-v5-publication.json', preview=False)
+    verify_learning_release('v6', 'phase-05-05', 'superseded-v6-publication.json', preview=False)
+    current = verify_learning_release('v7', 'phase-05-05')
+    require(current['groups'] == 15 and current['entries'] == 132, 'Unexpected separated root release counts')
     print('PASS: versioned learning sources/review scopes, historical artifacts and current production preview')
     kitchen = json.loads((ROOT / 'output/phase-05-02a/source-manifest.json').read_text())
     require(kitchen['status'] == 'draft' and kitchen['published'] is False and kitchen.get('browser_checked') is True,

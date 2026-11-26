@@ -23,6 +23,7 @@ import { Separator } from "@/components/ui/separator";
 import type { Lesson } from "@/lib/api";
 import { MermaidMap } from "./mermaid-map";
 import { PictureMap } from "./picture-map";
+import { RootWorkspace } from "./root-workspace";
 
 function SpeechButton({ word }: { word: string }) {
   const [supported, setSupported] = useState(false);
@@ -64,7 +65,13 @@ function SpeechButton({ word }: { word: string }) {
   );
 }
 
-export function StudyView({ lesson }: { lesson: Lesson }) {
+export function StudyView({
+  lesson,
+  mapOpen = false,
+}: {
+  lesson: Lesson;
+  mapOpen?: boolean;
+}) {
   const [selected, setSelected] = useState(0);
   const [hideChinese, setHideChinese] = useState(false);
   const [recall, setRecall] = useState(false);
@@ -113,6 +120,16 @@ export function StudyView({ lesson }: { lesson: Lesson }) {
             : lesson.learning_goal}
         </p>
       </header>
+      {lesson.category === "roots" && (
+        <div className="root-workspace-launch">
+          <RootWorkspace
+            lesson={lesson}
+            selected={selected}
+            onSelect={select}
+            defaultOpen={mapOpen}
+          />
+        </div>
+      )}
       <div className="study-toolbar">
         <div className="flex flex-wrap gap-2">
           <Button

@@ -5,7 +5,7 @@
   "files": {
     ".gitignore": "4db5867fe137d66effbc4556e6528229d127ffe949708cfd7bbb72202ab8366f",
     "AGENTS.md": "03c92a531d784becdc06d211dacac2a5e21300ff2d82b367f780676abead5279",
-    "README.md": "72ba3ffeb9af10cda43aede757d429a13d6e18d664d67363a6d3fff24c9aee8f",
+    "README.md": "b7a1ba19be619ec1351b45b95308290b1b7952c322a0cb159492486c0b39b814",
     "design/step-01/D01-today.png": "1b630fab6def569453427b0ba4e590801ce3b9043a92a779ef53595ab0f7cfb6",
     "design/step-01/D03-study.png": "9ad35665a2197f445057d22bc9ebdc7adccc6ace9ce49a63278c3bdb1d7d4fbb",
     "design/step-01/D04-practice.png": "1906308b88e82552bff1d928745a1cec4a3d218b811425182237937ad04de84e",
@@ -40,8 +40,8 @@
     "design/step-01/screens/T01-course-templates.svg": "f01f1136dfa9d803bd1cd722c0eda59d08721939f1e2f358ca2c4dfc75ed78c6",
     "design/step-01/screens/T02-group-layouts.svg": "f1dc5229a5b4ff886d945996756ec9bc6c502b5806162867bfd8647a99cc5bb6",
     "design/step-01/validation.md": "02c1d54f55cd2b80637be15f0df1314cf6615288d0504c81ce37c699b7d5520e",
-    "docs/architecture.md": "058681e788009c84c13efe838069bed475cea3ce15d88d2ca50812ebe1773a76",
-    "docs/checkpoint.md": "b39878ba69b98c91a15da8292343635e64ce2841947575c9bdd77ab2e00ac947",
+    "docs/architecture.md": "b32da636f32b3a7ffb50e6202e636bec6d022b70c5583e20b0815567dad8fe14",
+    "docs/checkpoint.md": "f147033f55d7156a7af179cfb8ab7413b5de831e0b724b2fec68a7866824e038",
     "docs/design-decisions.md": "2d40ebbe5ebd41908bdaa867a7267b489e25baae4aa01dcd90fa2f72f4a87341",
     "docs/design.md": "40db8e6e7873043ab55a4718b0bbdd5e0c99363ba7921daf45dded42be731791",
     "docs/execution-plan.md": "43e132f0693290c8b7886c4448631397708f16381ba3cd21a1ce5c1525496856",
@@ -50,7 +50,7 @@
     "docs/research.md": "a127d4a9034300a82558e6a572b9509cbf9c886ed7a0d937e57a99d4eb451309",
     "docs/site-audit.md": "c168d82397bf8e4b8f1ccbf0bf89dd26e88b38479ca4d374ebc4ea847ada597d",
     "docs/stage-01-audit.md": "924b44a7d7ded1f6a0291b0e11d8b22fb5a76f66baa774c8ef02a3c6bafc088c",
-    "scripts/audit_project.py": "2e9572c7fb9a3b08bfd0726ddc468a7e2d8e55dd17f7986aa477b47d3fde53b3"
+    "scripts/audit_project.py": "bc31753e35a0104d8301045ebf482182e00c84d519278867eee61dbb383f0bc2"
   },
-  "maintenance_note": "Original design SVG/PNG bytes preserved. Project maintenance updated for phase 5.4a draft review. Production previews: output/phase-05-03; local unpublished manuscripts: output/phase-05-04a."
+  "maintenance_note": "Original design artifacts unchanged. Maintenance hashes updated for incomplete root-workspace handoff; current intermediate captures in output/phase-05-05, rule-tree draft unimplemented."
 }

@@ -200,3 +200,50 @@ def test_airport_release_keeps_contexts_distinct_and_previous_topics_unchanged(l
             assert sum(item['word_count'] for item in list_learning(connection)) == 111
         finally:
             transaction.rollback()
+
+
+def test_expanded_able_keeps_distinct_families_and_original_topics(learning_db):
+    from app.content.learning import get_learning
+    with learning_db.engine.connect() as connection:
+        transaction = connection.begin()
+        try:
+            report = publish_starter(connection, ROOT / 'data/editorial/learning-v5.json', ROOT / 'data/editorial/learning-v5.review.json')
+            assert (report['groups'], report['entries']) == (13, 132)
+            lesson = get_learning(connection, 'ielts', 'able-suffix')
+            assert len(lesson['words']) == 29
+            assert [w['word'] for w in lesson['words'][:3]] == ['ability', 'arable', 'disable']
+            groups = lesson['diagram']['clusters']
+            assert [len(g['words']) for g in groups] == [8, 8, 8, 5]
+            assert len({w for g in groups for w in g['words']}) == 29
+            notes = lesson['diagram']['teaching']
+            assert '不能合并为同一个词源' in notes['able']['origin_note']
+            assert '直接拼接' in notes['rehabilitate']['caution']
+            assert '-ible' in notes['possible']['origin_note']
+            assert '不是简单去 e' in notes['impossibility']['memory']
+            assert all('___' in w['prompt'] and w['word'] in w['answer'] for w in lesson['words'])
+            assert sum(item['word_count'] for item in list_learning(connection)) == 132
+            assert len(get_learning(connection, 'ielts', 'act-family')['words']) == 12
+        finally:
+            transaction.rollback()
+
+
+def test_one_morphological_core_per_lesson(learning_db):
+    from app.content.learning import get_learning
+    with learning_db.engine.connect() as connection:
+        transaction = connection.begin()
+        try:
+            report = publish_starter(connection, ROOT / 'data/editorial/learning-v7.json', ROOT / 'data/editorial/learning-v7.review.json')
+            assert (report['groups'], report['entries']) == (15, 132)
+            suffix = get_learning(connection, 'ielts', 'able-suffix')
+            ability = get_learning(connection, 'ielts', 'able-family')
+            possible = get_learning(connection, 'ielts', 'possible-family')
+            words = lambda lesson: {w['word'] for w in lesson['words']}
+            assert [len(words(s)) for s in (suffix, ability, possible)] == [16, 8, 5]
+            assert words(suffix).isdisjoint(words(ability)) and words(suffix).isdisjoint(words(possible))
+            assert 'possible' not in words(suffix) and 'ability' not in words(suffix)
+            assert ability['kind'] == possible['kind'] == 'word_family'
+            assert suffix['kind'] == 'affix'
+            assert len(list_learning(connection)) == 15
+            assert sum(g['word_count'] for g in list_learning(connection)) == 132
+        finally:
+            transaction.rollback()

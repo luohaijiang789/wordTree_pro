@@ -10,7 +10,7 @@ async function proof(page: import("@playwright/test").Page, name: string) {
   });
   await page.screenshot({
     path: `${process.env.E2E_PROOF_DIRECTORY}/${name}.png`,
-    fullPage: true,
+    fullPage: !(await page.getByRole("dialog").isVisible()),
   });
 }
 
@@ -21,7 +21,7 @@ test("three learning modules and multiple picture scenes are available without l
   page.on("pageerror", (e) => errors.push(e.message));
   for (const [route, count] of [
     ["pictures", 5],
-    ["roots", 4],
+    ["roots", 6],
     ["concepts", 4],
   ] as const) {
     await page.goto(`/${route}`);
@@ -72,8 +72,10 @@ test("actual Mermaid root map, word detail, keyboard selection and recall", asyn
     await map.locator("g[data-word-index] foreignObject").evaluateAll((nodes) =>
       nodes.every((node) => {
         const label = node.querySelector(".nodeLabel")!;
-        return node.getBoundingClientRect().height <=
-          Number.parseFloat(getComputedStyle(label).lineHeight) * 2 + 1;
+        return (
+          node.getBoundingClientRect().height <=
+          Number.parseFloat(getComputedStyle(label).lineHeight) * 2 + 1
+        );
       }),
     ),
   ).toBe(true);
@@ -256,7 +258,7 @@ test("kitchen picture, checked pronunciation and cloze recall form a usable less
         c.published_groups,
       ]),
     ),
-  ).toEqual({ ielts: 9, toefl: 2, cs: 2 });
+  ).toEqual({ ielts: 11, toefl: 2, cs: 2 });
   expect(errors).toEqual([]);
 });
 
@@ -323,5 +325,43 @@ test("airport scene keeps objects, travel documents and ground areas distinct", 
   await expect(page.locator(".picture-scroll")).toHaveCount(0);
   await page.getByRole("button", { name: "揭晓参考词", exact: true }).click();
   await expect(page.locator(".recall-answer h3")).toHaveText("ticket");
+  expect(errors).toEqual([]);
+});
+
+test("root workspace fills the viewport and keeps suffix and independent families separate", async ({page}) => {
+  const errors: string[] = [];
+  page.on("pageerror", e=>errors.push(e.message));
+  await page.goto("/roots");
+  await page.locator(".lesson-card").filter({hasText:"-able：可……的后缀"}).getByRole("link", {name:"开始理解"}).click();
+  const dialog=page.getByRole("dialog");
+  await expect(dialog).toBeVisible();
+  await expect(dialog.locator("g[data-word-index]")).toHaveCount(16,{timeout:15000});
+  await expect(dialog.getByRole("button",{name:"选择 possible",exact:true})).toHaveCount(0);
+  await expect(dialog.getByRole("button",{name:"选择 ability",exact:true})).toHaveCount(0);
+  expect(await dialog.evaluate(el=>{const r=el.getBoundingClientRect();return Math.abs(r.left)<1&&Math.abs(r.top)<1&&Math.abs(r.width-innerWidth)<1&&Math.abs(r.height-innerHeight)<1;})).toBe(true);
+  await expect.poll(()=>dialog.locator(".map-viewport").evaluate(el=>{const r=el.firstElementChild!.getBoundingClientRect();return r.width<=el.clientWidth+1&&r.height<=el.clientHeight+1;})).toBe(true);
+  await proof(page,"able-overview");
+  await dialog.getByRole("button",{name:/常见后缀用法/}).click();
+  await expect(dialog.locator("g[data-word-index]")).toHaveCount(8);
+  await proof(page,"able-suffix-focus");
+  await page.keyboard.press("Escape");
+  await expect(dialog).toHaveCount(0);
+  await expect(page.getByRole("button",{name:"全页导图学习",exact:true})).toBeFocused();
+  await page.goto("/explore/ielts/able-family?view=map");
+  await expect(dialog.locator("g[data-word-index]")).toHaveCount(8,{timeout:15000});
+  await dialog.getByRole("button",{name:/使能够与使失效/}).click();
+  await expect(dialog.locator("g[data-word-index]")).toHaveCount(3);
+  await dialog.getByRole("button",{name:"选择 enable",exact:true}).click();
+  await expect(dialog.locator(".root-workspace-detail h2")).toHaveText("enable");
+  await dialog.getByRole("button",{name:"遮住中文",exact:true}).click();
+  await expect(dialog.getByRole("button",{name:"选择 enable",exact:true})).not.toContainText("使能够");
+  await proof(page,"able-family-focus");
+  await page.goto("/explore/ielts/possible-family?view=map");
+  await expect(dialog.locator("g[data-word-index]")).toHaveCount(5,{timeout:15000});
+  await page.setViewportSize({width:390,height:900});
+  expect(await dialog.evaluate(el=>el.scrollWidth<=el.clientWidth)).toBe(true);
+  await proof(page,"possible-workspace-mobile");
+  await page.keyboard.press("Escape");
+  await expect(dialog).toHaveCount(0);
   expect(errors).toEqual([]);
 });

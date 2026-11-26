@@ -4,11 +4,15 @@ import { StudyView } from "@/components/learning/study-view";
 export const dynamic = "force-dynamic";
 export default async function Explore({
   params,
+  searchParams,
 }: {
   params: Promise<{ collectionId: string; slug: string }>;
+  searchParams: Promise<{ view?: string }>;
 }) {
   const { collectionId, slug } = await params;
   const lesson = await getLesson(collectionId, slug);
   if (!lesson) notFound();
-  return <StudyView lesson={lesson} />;
+  return (
+    <StudyView lesson={lesson} mapOpen={(await searchParams).view === "map"} />
+  );
 }

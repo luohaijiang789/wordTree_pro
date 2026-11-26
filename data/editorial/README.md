@@ -35,6 +35,10 @@ kitchen-draft-v1.json 为第 5.2a 的独立未发布审阅手稿，10 个词条�
 
 learning-v3.json 是第 5.2b 的历史完整教学清单：12 组 / 99 条，新增 kitchen-map v1，其他组版本不变。10 个厨房词按 Cambridge 英式参考核对发音并提供逐词说明，练习只做自我回想。旧 kitchen-draft-v1 仍保留其 manuscript_only 状态；转换后的课程通过独立 review 收据显式发布，不是直接批准草稿。
 
-learning-v4.json 是第 5.3 的当前完整清单：13 组 / 111 条跨主题词条、108 个不同拼写。新增 airport-map v1 的 12 个场景物体、原创例句和回想题；机场 counter/sign 采用独立情境义项，不冒充两个新词形。音标和特定义项逐词保留词典依据，其他组正文/版本不变。对应 review 固定源稿哈希与精确发布范围。机场源图与坐标在 design/step-06，实际页面截图另存 output/phase-05-03；Claude Code 隔离协作日志不进入 Git。
+learning-v4.json 是第 5.3 的历史完整清单：13 组 / 111 条跨主题词条、108 个不同拼写。新增 airport-map v1 的 12 个场景物体、原创例句和回想题；机场 counter/sign 采用独立情境义项，不冒充两个新词形。音标和特定义项逐词保留词典依据，其他组正文/版本不变。对应 review 固定源稿哈希与精确发布范围。机场源图与坐标在 design/step-06，实际页面截图另存 output/phase-05-03；Claude Code 隔离协作日志不进入 Git。
 
 content-batch-draft-v1.json 是第 5.4a 的 3 组 / 24 条初审手稿（port-、spect-/spec-、C/C++ 构建），manuscript_only/draft/published=false；不是 publish_learning.py 接受的正式 bundle。主维护者初审与部分来源核对不等于全条目通过；source_candidates 保持未核验标记，origin_review_status 明确短说明范围。Mermaid 源码在 design/step-07，脚本 scripts/render_content_batch.py 生成 output/phase-05-04a/review.html。用仅本机 HTTP 在项目根目录提供模块后可查看，依赖现有 node_modules 的锁定 Mermaid，不使用 CDN；没有调用生产发布。
+
+learning-v5.json 是第 5.5 的已取代中间清单：13 主题 / 132 条、129 个不同拼写，able-suffix v3 为 29 词，其他主题正文/版本不变。四类关系与来源边界经项目核对后另建发布收据；用户 20 词顺序保留，新增 able 后接原有八词。原始 Claude 生成稿隔离保存，主维护者修正了单义选择、记法和词源混用，未直接批准模型原稿。
+
+learning-v6/v7 根据用户纠正拆课；当前为 learning-v7：15 主题/132 条、129 个不同拼写，-able 后缀 16、able/habil- 能力族 8、possible 族 5，各自独立。v5 混合课与 v6 初次拆分保留不可覆盖的发布记录，当前两词族明确为 word_family，后缀为 affix。中间版本报告在 output/phase-05-05/superseded-v*-publication.json；没有把中间截图当作最终版。

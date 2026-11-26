@@ -4,7 +4,7 @@
   "web_build_id": "PaTx14jw2F6jOd3LJTcL-",
   "browser_tests": 10,
   "api_tests": 22,
-  "note": "Current production captures after two-line root-card and airport layout fixes. editor-review/diagram-* remain regression views of historical phase-03 drafts, not new published courses. Root pronunciation and syllables remain in detail, not diagram cards. Build log progress-line trailing whitespace normalized; raw execution log remains private.",
+  "note": "Current production captures after two-line root-card and airport layout fixes. editor-review/diagram-* remain regression views of historical phase-03 drafts, not new published courses. Root pronunciation and syllables remain in detail, not diagram cards. Build log progress-line trailing whitespace normalized; raw execution log remains private. Archived before the full-page root workspace; original screenshots and data remain unchanged.",
   "files": {
     "apps/web/package.json": "569b34d8f7b7cd1d385f387d548f85cb449ccd37de91fbe47c17eff7b1855a51",
     "apps/web/src/app/concepts/page.tsx": "f65ed485fca608d36ee207dd1efe8e01bb34d7181b63d488df0306bd54a916ed",
@@ -91,5 +91,7 @@
     "tests/e2e/catalog.spec.ts": "1cd0a5f67c30dad8c40fb4c9a6c865c67e7bbcd12d98795edf2e0a4a32d83a2e",
     "tests/e2e/foundation.spec.ts": "34aa5cc30fa843defd5c1cce3ff2d5d794666376de73c424b51b1dac4a4f3939",
     "tests/e2e/learning.spec.ts": "84cc25014b6666e0e6edd3635801c010b1e7e10675bc68e847db5fbd9df81503"
-  }
+  },
+  "historical": true,
+  "source_commit": "0f02f00"
 }

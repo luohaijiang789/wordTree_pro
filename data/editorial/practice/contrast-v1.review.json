@@ -1,0 +1,7 @@
+{
+  "method": "project-source-check",
+  "reviewer_ref": "codex-project-source-check:2026-11-27:context-practice-v1",
+  "bundle_sha256": "4e06bea4f0c3870178c457aa13a8db9931e36561df9a1be21245b45bbf10711c",
+  "items": 28,
+  "scope": "28 original contextual distinctions checked against the selected published v9 senses and their existing provenance. Options belong to the same course and the target sense is retained. This is a project source check, not independent expert review. Exact cloze matches refer to the instructed course word, not a claim that no other English wording is possible; expression tasks use self comparison without automated language grading."
+}

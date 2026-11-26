@@ -1,0 +1,43 @@
+PASS: explicit practice scope, user root data and credentials excluded; exact secret-value and private-key scans.
+PASS: git diff --cached --check.
+40 files before this report; 1535333 bytes; largest 483579 bytes.
+  483579 output/phase-06-01/today-desktop.png
+  410484 output/phase-06-01/today-mobile.png
+  158062 output/phase-06-01/practice-directory.png
+   74518 output/phase-06-01/practice-expression-self-check.png
+   71184 output/phase-06-01/practice-retry-preserves-first.png
+   69711 output/phase-06-01/practice-directory-phone.png
+   49120 apps/web/src/app/globals.css
+   47246 output/phase-06-01/practice-contrast-complete.png
+   21946 scripts/audit_project.py
+   19315 apps/web/src/components/learning/study-view.tsx
+   18223 apps/web/src/components/learning/visual-workspace.tsx
+   17259 data/editorial/practice/contrast-v1.json
+   16663 apps/web/src/components/practice/practice-workspace.tsx
+    7684 tests/e2e/practice.spec.ts
+    7569 docs/execution-plan.md
+    5433 apps/web/src/components/learning/directory.tsx
+    5325 design/step-01/source-hashes.json
+    5264 output/phase-06-01/browser-initial-check.txt
+    4661 output/phase-06-01/preview-manifest.json
+    3974 apps/web/src/lib/practice-session.ts
+    3791 tests/e2e/foundation.spec.ts
+    3772 apps/web/src/components/app-shell.tsx
+    3198 docs/checkpoint.md
+    3102 docs/stage-06-01-audit.md
+    2831 tests/unit/practice-session.test.cjs
+    2637 output/phase-05-08c/preview-manifest.json
+    2507 apps/web/src/app/practice/page.tsx
+    2448 apps/web/src/lib/practice.ts
+    2280 apps/web/src/components/practice/practice-history.tsx
+    2064 output/phase-06-01/unit-check.txt
+    1821 scripts/validate_practice.py
+    1308 apps/web/src/app/practice/[collectionId]/[slug]/page.tsx
+    1303 output/phase-06-01/build-check.txt
+    1280 output/phase-06-01/browser-wrapper-check.txt
+    1182 output/phase-06-01/browser-check.txt
+    1040 output/phase-06-01/audit-check.txt
+     666 data/editorial/practice/contrast-v1.review.json
+     596 output/phase-06-01/targeted-check.txt
+     213 output/phase-06-01/content-check.txt
+      74 output/phase-06-01/deployment-check.txt

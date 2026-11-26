@@ -1,0 +1,504 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "method": "project-source-check",
+  "source_bundle": "data/editorial/learning-v9.json",
+  "source_bundle_sha256": "abb505dd32e77f341506770d08a5ab8baf7e5fa94c79adab0f6a6aa1c117890f",
+  "items": [
+    {
+      "id": "contrast-01",
+      "collection_id": "ielts",
+      "lesson_slug": "airport-map",
+      "target": "passport",
+      "prompt": "At border control, she showed a document proving her identity and nationality. Which document was it?",
+      "options": [
+        "passport",
+        "ticket",
+        "sign"
+      ],
+      "answer": "passport",
+      "explanation": "passport 是身份证明与旅行证件；ticket 表示购买运输服务的凭证。",
+      "evidence": [
+        "https://dictionary.cambridge.org/pronunciation/english/passport",
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ]
+    },
+    {
+      "id": "contrast-02",
+      "collection_id": "ielts",
+      "lesson_slug": "airport-map",
+      "target": "runway",
+      "prompt": "The plane accelerated along a long paved strip before taking off. Where was it?",
+      "options": [
+        "gate",
+        "runway",
+        "counter"
+      ],
+      "answer": "runway",
+      "explanation": "runway 是飞机起降的跑道；gate 是旅客登机的区域或出口。",
+      "evidence": [
+        "https://dictionary.cambridge.org/dictionary/english/runway",
+        "https://dictionary.cambridge.org/pronunciation/english/runway",
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ]
+    },
+    {
+      "id": "contrast-03",
+      "collection_id": "ielts",
+      "lesson_slug": "kitchen-map",
+      "target": "oven",
+      "prompt": "The cake needs heat all around it inside an enclosed appliance. Which appliance is needed?",
+      "options": [
+        "oven",
+        "stove",
+        "refrigerator"
+      ],
+      "answer": "oven",
+      "explanation": "oven 是封闭的烤箱；stove 的炉灶表面通常放锅加热。",
+      "evidence": [
+        "https://dictionary.cambridge.org/pronunciation/english/oven",
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ]
+    },
+    {
+      "id": "contrast-04",
+      "collection_id": "ielts",
+      "lesson_slug": "kitchen-map",
+      "target": "cupboard",
+      "prompt": "The mugs are stored on shelves behind two doors, not in a sliding compartment. Where are they?",
+      "options": [
+        "sink",
+        "drawer",
+        "cupboard"
+      ],
+      "answer": "cupboard",
+      "explanation": "cupboard 是带门的柜子；drawer 是可以抽拉的抽屉。",
+      "evidence": [
+        "https://dictionary.cambridge.org/pronunciation/english/cupboard",
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ]
+    },
+    {
+      "id": "contrast-05",
+      "collection_id": "ielts",
+      "lesson_slug": "room-map",
+      "target": "mirror",
+      "prompt": "Before leaving, she looked at her own reflection. What did she look into?",
+      "options": [
+        "window",
+        "mirror",
+        "shelf"
+      ],
+      "answer": "mirror",
+      "explanation": "mirror 显示反射的影像；window 是墙上的窗户。",
+      "evidence": [
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ]
+    },
+    {
+      "id": "contrast-06",
+      "collection_id": "ielts",
+      "lesson_slug": "room-map",
+      "target": "chair",
+      "prompt": "One guest needs a separate seat with a back. Which item should we bring?",
+      "options": [
+        "chair",
+        "table",
+        "carpet"
+      ],
+      "answer": "chair",
+      "explanation": "chair 是供人坐的单人椅；table 是放物品或进行活动的桌子。",
+      "evidence": [
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ]
+    },
+    {
+      "id": "contrast-07",
+      "collection_id": "ielts",
+      "lesson_slug": "mall-map",
+      "target": "receipt",
+      "prompt": "After paying, he kept the paper showing the items bought and the amount paid. What did he keep?",
+      "options": [
+        "sale",
+        "receipt",
+        "queue"
+      ],
+      "answer": "receipt",
+      "explanation": "receipt 是付款收据；sale 表示销售或促销，不是那张纸。",
+      "evidence": [
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ]
+    },
+    {
+      "id": "contrast-08",
+      "collection_id": "ielts",
+      "lesson_slug": "mall-map",
+      "target": "escalator",
+      "prompt": "She stood on moving steps that carried her to the next floor. What was she using?",
+      "options": [
+        "entrance",
+        "lift",
+        "escalator"
+      ],
+      "answer": "escalator",
+      "explanation": "escalator 是自动扶梯，有连续移动的台阶；lift 是升降的轿厢。",
+      "evidence": [
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ]
+    },
+    {
+      "id": "contrast-09",
+      "collection_id": "ielts",
+      "lesson_slug": "body-map",
+      "target": "wrist",
+      "prompt": "The watch sits at the joint between the hand and the forearm. Which part is this?",
+      "options": [
+        "elbow",
+        "wrist",
+        "ankle"
+      ],
+      "answer": "wrist",
+      "explanation": "wrist 连接手和前臂；elbow 位于上臂和前臂之间。",
+      "evidence": [
+        "https://www.languageguide.org/english-uk/vocabulary/body/",
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ]
+    },
+    {
+      "id": "contrast-10",
+      "collection_id": "ielts",
+      "lesson_slug": "body-map",
+      "target": "ankle",
+      "prompt": "The joint just above the foot was sore after the walk. Which joint was sore?",
+      "options": [
+        "knee",
+        "ankle",
+        "shoulder"
+      ],
+      "answer": "ankle",
+      "explanation": "ankle 是踝部，连接足与小腿；knee 是膝部。",
+      "evidence": [
+        "https://www.languageguide.org/english-uk/vocabulary/body/",
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ]
+    },
+    {
+      "id": "contrast-11",
+      "collection_id": "ielts",
+      "lesson_slug": "act-family",
+      "target": "actor",
+      "prompt": "The person performs a character in a film. Which noun names the person?",
+      "options": [
+        "action",
+        "active",
+        "actor"
+      ],
+      "answer": "actor",
+      "explanation": "actor 指演员；action 是行动，active 是形容词。",
+      "evidence": [
+        "https://www.etymonline.com/word/act",
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ]
+    },
+    {
+      "id": "contrast-12",
+      "collection_id": "ielts",
+      "lesson_slug": "act-family",
+      "target": "reactivate",
+      "prompt": "The account was active before, then switched off. We now make it active again. Which verb fits?",
+      "options": [
+        "activate",
+        "reactivate",
+        "deactivate"
+      ],
+      "answer": "reactivate",
+      "explanation": "reactivate 强调恢复之前的活跃或启用状态；deactivate 表示停用。",
+      "evidence": [
+        "https://www.etymonline.com/word/act",
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ]
+    },
+    {
+      "id": "contrast-13",
+      "collection_id": "ielts",
+      "lesson_slug": "re-prefix",
+      "target": "refill",
+      "prompt": "The bottle is empty, so we put water into it again. Which verb names this action?",
+      "options": [
+        "refill",
+        "rename",
+        "rebuild"
+      ],
+      "answer": "refill",
+      "explanation": "refill 是重新装满；rebuild 是重建；rename 是改名。",
+      "evidence": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/prefixes%20",
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ]
+    },
+    {
+      "id": "contrast-14",
+      "collection_id": "ielts",
+      "lesson_slug": "re-prefix",
+      "target": "reread",
+      "prompt": "The paragraph was unclear, so she read it once more. Which verb describes this?",
+      "options": [
+        "replay",
+        "reread",
+        "reopen"
+      ],
+      "answer": "reread",
+      "explanation": "reread 表示再读；replay 通常指再次播放或重赛。",
+      "evidence": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/prefixes%20",
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ]
+    },
+    {
+      "id": "contrast-15",
+      "collection_id": "toefl",
+      "lesson_slug": "bio-family",
+      "target": "biography",
+      "prompt": "The book tells the story of a real person’s life. What kind of book is it?",
+      "options": [
+        "biology",
+        "biography",
+        "biochemistry"
+      ],
+      "answer": "biography",
+      "explanation": "biography 是人物传记；biology 是研究生命的学科。",
+      "evidence": [
+        "https://www.etymonline.com/word/biology",
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ]
+    },
+    {
+      "id": "contrast-16",
+      "collection_id": "toefl",
+      "lesson_slug": "bio-family",
+      "target": "biologist",
+      "prompt": "A scientist studies living organisms. Which word names the person?",
+      "options": [
+        "biological",
+        "biology",
+        "biologist"
+      ],
+      "answer": "biologist",
+      "explanation": "biologist 指生物学家；biology 指学科；biological 是形容词。",
+      "evidence": [
+        "https://www.etymonline.com/word/biology",
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ]
+    },
+    {
+      "id": "contrast-17",
+      "collection_id": "toefl",
+      "lesson_slug": "water-cycle",
+      "target": "condensation",
+      "prompt": "Water vapour cools and becomes liquid droplets on a cold surface. Which process is this?",
+      "options": [
+        "evaporation",
+        "condensation",
+        "runoff"
+      ],
+      "answer": "condensation",
+      "explanation": "condensation 是气态水变为液态；evaporation 则从液态变为气态。",
+      "evidence": [
+        "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle"
+      ]
+    },
+    {
+      "id": "contrast-18",
+      "collection_id": "toefl",
+      "lesson_slug": "water-cycle",
+      "target": "runoff",
+      "prompt": "After rain, water flows over the land into a stream. Which term describes this water flow?",
+      "options": [
+        "precipitation",
+        "runoff",
+        "evaporation"
+      ],
+      "answer": "runoff",
+      "explanation": "runoff 是地表径流；precipitation 是雨雪等降水。",
+      "evidence": [
+        "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle"
+      ]
+    },
+    {
+      "id": "contrast-19",
+      "collection_id": "cs",
+      "lesson_slug": "http-messages",
+      "target": "response",
+      "prompt": "The server has received a request and now sends a message back. Which message is it?",
+      "options": [
+        "request",
+        "response",
+        "port"
+      ],
+      "answer": "response",
+      "explanation": "response 是服务端针对请求返回的消息；port 标识通信端点，不是消息。",
+      "evidence": [
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"
+      ]
+    },
+    {
+      "id": "contrast-20",
+      "collection_id": "cs",
+      "lesson_slug": "http-messages",
+      "target": "client",
+      "prompt": "In this exchange, one program starts the interaction by sending a request. Which role does it have?",
+      "options": [
+        "server",
+        "port",
+        "client"
+      ],
+      "answer": "client",
+      "explanation": "client 是这次通信中发起请求的一方；角色取决于具体交换。",
+      "evidence": [
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"
+      ]
+    },
+    {
+      "id": "contrast-21",
+      "collection_id": "cs",
+      "lesson_slug": "digital-neighborhood",
+      "target": "database",
+      "prompt": "An application needs an organised collection of stored data that it can query. What does it need?",
+      "options": [
+        "firewall",
+        "database",
+        "website"
+      ],
+      "answer": "database",
+      "explanation": "database 是有组织的数据集合；firewall 按规则控制网络流量。",
+      "evidence": [
+        "https://developer.mozilla.org/en-US/docs/Glossary/Database",
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ]
+    },
+    {
+      "id": "contrast-22",
+      "collection_id": "cs",
+      "lesson_slug": "digital-neighborhood",
+      "target": "firewall",
+      "prompt": "A security component filters network traffic according to rules. Which component is it?",
+      "options": [
+        "website",
+        "network",
+        "firewall"
+      ],
+      "answer": "firewall",
+      "explanation": "firewall 按规则过滤网络流量；它不等于整个 network。",
+      "evidence": [
+        "https://developer.mozilla.org/en-US/docs/Glossary/Firewall",
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/firewall"
+      ]
+    },
+    {
+      "id": "contrast-23",
+      "collection_id": "ielts",
+      "lesson_slug": "resource-actions",
+      "target": "reuse",
+      "prompt": "You wash the same jar and use it again without processing its material into a new product. Which action is this?",
+      "options": [
+        "reuse",
+        "recycle",
+        "waste"
+      ],
+      "answer": "reuse",
+      "explanation": "reuse 是再次使用同一物品；recycle 是对废旧材料进行加工再利用。",
+      "evidence": [
+        "https://www.epa.gov/recycle/what-you-can-do"
+      ]
+    },
+    {
+      "id": "contrast-24",
+      "collection_id": "ielts",
+      "lesson_slug": "resource-actions",
+      "target": "reduce",
+      "prompt": "You avoid buying an unnecessary item so that fewer resources are used in the first place. Which action is this?",
+      "options": [
+        "recycle",
+        "reduce",
+        "reuse"
+      ],
+      "answer": "reduce",
+      "explanation": "reduce 从源头减少使用量，与买来后再利用不同。",
+      "evidence": [
+        "https://www.epa.gov/recycle/what-you-can-do"
+      ]
+    },
+    {
+      "id": "contrast-25",
+      "collection_id": "ielts",
+      "lesson_slug": "able-family",
+      "target": "enable",
+      "prompt": "This setting makes the feature available. Which verb describes turning it on?",
+      "options": [
+        "disable",
+        "enable",
+        "unable"
+      ],
+      "answer": "enable",
+      "explanation": "enable 是启用或使能够；disable 是停用，unable 是形容词。",
+      "evidence": [
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+        "https://www.etymonline.com/word/enable"
+      ]
+    },
+    {
+      "id": "contrast-26",
+      "collection_id": "ielts",
+      "lesson_slug": "able-family",
+      "target": "ability",
+      "prompt": "We need a noun meaning the capacity to do something. Which word fits?",
+      "options": [
+        "able",
+        "ability",
+        "unable"
+      ],
+      "answer": "ability",
+      "explanation": "ability 是名词“能力”；able/unable 是形容词。",
+      "evidence": [
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+        "https://www.etymonline.com/word/ability"
+      ]
+    },
+    {
+      "id": "contrast-27",
+      "collection_id": "ielts",
+      "lesson_slug": "possible-family",
+      "target": "possibility",
+      "prompt": "Which noun can refer to a chance that something may happen?",
+      "options": [
+        "possibly",
+        "possible",
+        "possibility"
+      ],
+      "answer": "possibility",
+      "explanation": "possibility 是名词；possible 是形容词；possibly 是副词。",
+      "evidence": [
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ]
+    },
+    {
+      "id": "contrast-28",
+      "collection_id": "ielts",
+      "lesson_slug": "possible-family",
+      "target": "impossible",
+      "prompt": "The task cannot be done under the stated conditions. Which adjective fits?",
+      "options": [
+        "possible",
+        "impossible",
+        "impossibility"
+      ],
+      "answer": "impossible",
+      "explanation": "impossible 是形容词“不可能的”；impossibility 是名词。",
+      "evidence": [
+        "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+      ]
+    }
+  ]
+}

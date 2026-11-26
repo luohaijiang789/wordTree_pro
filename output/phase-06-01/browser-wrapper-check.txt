@@ -1,0 +1,17 @@
+npm notice run wordtree-pro@0.2.0 npx
+npm notice run 'playwright' test tests/e2e/practice.spec.ts
+
+Running 8 tests using 1 worker
+
+(node:754230) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/practice.spec.ts:28:1 › fourth module is reachable from desktop, home and phone navigation (4.6s)
+  ✓  2 tests/e2e/practice.spec.ts:62:1 › wrong first answer, retry and refresh retain separate first-attempt evidence (2.7s)
+  ✓  3 tests/e2e/practice.spec.ts:91:1 › hints and direct reference are not independent successes (1.9s)
+  ✓  4 tests/e2e/practice.spec.ts:106:1 › context distinctions explain options and complete without inventing mastery (2.1s)
+  ✓  5 tests/e2e/practice.spec.ts:122:1 › open expression is self comparison rather than automated grading (1.6s)
+  ✓  6 tests/e2e/practice.spec.ts:140:1 › corrupt records can be cleared explicitly without touching courses (1.8s)
+  ✓  7 tests/e2e/practice.spec.ts:153:1 › unavailable storage stays usable and reports memory-only recording (1.3s)
+  ✓  8 tests/e2e/practice.spec.ts:169:1 › cross-tab updates stop stale edits from overwriting local evidence (2.4s)
+
+  8 passed (22.8s)

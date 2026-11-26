@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 import {
   ArrowLeft,
   ArrowRight,
@@ -229,6 +230,11 @@ export function VisualWorkspace({ lesson }: { lesson: Lesson }) {
             {lesson.learning_goal}。点击词条查看说明，Esc 返回目录。
           </DialogDescription>
           <div className="visual-workspace-actions">
+            <Button variant="outline" size="sm" asChild>
+              <Link href={`/practice/${lesson.collection_id}/${lesson.slug}`}>
+                练一练
+              </Link>
+            </Button>
             <Button
               size="sm"
               variant="ghost"

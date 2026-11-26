@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: answer comparison normalizes case, spacing and terminal punctuation without changing inner spelling
+ok 1 - answer comparison normalizes case, spacing and terminal punctuation without changing inner spelling
+  ---
+  duration_ms: 3.405968
+  type: 'test'
+  ...
+# Subtest: a successful retry preserves the first unmatched answer and its independent status
+ok 2 - a successful retry preserves the first unmatched answer and its independent status
+  ---
+  duration_ms: 0.921816
+  type: 'test'
+  ...
+# Subtest: hint and reference use are retained independently of eventual matching
+ok 3 - hint and reference use are retained independently of eventual matching
+  ---
+  duration_ms: 0.229057
+  type: 'test'
+  ...
+# Subtest: direct reveal records no fabricated answer attempt or independent success
+ok 4 - direct reveal records no fabricated answer attempt or independent success
+  ---
+  duration_ms: 0.122827
+  type: 'test'
+  ...
+# Subtest: expression self comparison is distinct from objective matching
+ok 5 - expression self comparison is distinct from objective matching
+  ---
+  duration_ms: 0.218222
+  type: 'test'
+  ...
+# Subtest: duplicate form submissions do not append attempts
+ok 6 - duplicate form submissions do not append attempts
+  ---
+  duration_ms: 0.118306
+  type: 'test'
+  ...
+# Subtest: sessions round-trip with drafts, hints and immutable first attempts
+ok 7 - sessions round-trip with drafts, hints and immutable first attempts
+  ---
+  duration_ms: 1.360107
+  type: 'test'
+  ...
+# Subtest: corrupt or oversized records are rejected instead of becoming trusted progress
+ok 8 - corrupt or oversized records are rejected instead of becoming trusted progress
+  ---
+  duration_ms: 0.485675
+  type: 'test'
+  ...
+# Subtest: invalid positions and unrecognized outcomes cannot create success records
+ok 9 - invalid positions and unrecognized outcomes cannot create success records
+  ---
+  duration_ms: 0.466099
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 193.702424

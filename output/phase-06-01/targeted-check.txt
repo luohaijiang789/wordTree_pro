@@ -1,0 +1,11 @@
+npm notice run wordtree-pro@0.2.0 npx
+npm notice run 'playwright' test tests/e2e/practice.spec.ts -g wrong first answer|cross-tab
+
+Running 2 tests using 1 worker
+
+(node:753735) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/practice.spec.ts:62:1 › wrong first answer, retry and refresh retain separate first-attempt evidence (6.3s)
+  ✓  2 tests/e2e/practice.spec.ts:169:1 › cross-tab updates stop stale edits from overwriting local evidence (1.8s)
+
+  2 passed (9.8s)

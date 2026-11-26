@@ -136,6 +136,11 @@ export function StudyView({
       </header>
       {lesson.category === "roots" && (
         <div className="root-workspace-launch">
+          <Button variant="ghost" asChild>
+            <Link href={`/practice/${lesson.collection_id}/${lesson.slug}`}>
+              语境练习
+            </Link>
+          </Button>
           <RootWorkspace
             lesson={lesson}
             selected={selected}

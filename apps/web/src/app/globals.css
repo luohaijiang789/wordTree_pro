@@ -2232,9 +2232,15 @@
   }
 }
 
-.visual-workspace .map-viewport { display: grid; }
-.visual-workspace .map-viewport[hidden] { display: none; }
-.visual-workspace .map-viewport > div { margin-block: auto; }
+.visual-workspace .map-viewport {
+  display: grid;
+}
+.visual-workspace .map-viewport[hidden] {
+  display: none;
+}
+.visual-workspace .map-viewport > div {
+  margin-block: auto;
+}
 
 /* Course covers preserve the source artwork ratio, including portrait scenes. */
 .lesson-cover[data-kind="pictures"] {
@@ -2261,4 +2267,241 @@
   width: 100%;
   height: 100%;
   margin: 0;
+}
+
+/* Context practice is the fourth learning module. */
+.mobile-nav {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.practice-heading {
+  margin-bottom: 28px;
+}
+.practice-heading > p:first-child {
+  color: var(--primary);
+  font-size: 14px;
+  letter-spacing: 1.5px;
+}
+.practice-heading h1 {
+  font-size: clamp(26px, 3vw, 38px);
+  font-weight: 650;
+  margin: 10px 0;
+}
+.practice-heading p {
+  color: var(--muted-foreground);
+  line-height: 1.8;
+}
+.practice-methods {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.practice-methods > div {
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card);
+}
+.practice-methods strong {
+  color: var(--primary);
+  font-size: 18px;
+}
+.practice-methods p {
+  color: var(--muted-foreground);
+  margin-top: 8px;
+  line-height: 1.7;
+}
+.practice-local {
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  margin-bottom: 28px;
+  background: var(--secondary);
+  border-radius: 12px;
+}
+.practice-local p {
+  margin-top: 5px;
+  font-size: 14px;
+  color: var(--muted-foreground);
+}
+.practice-course-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.practice-course-grid h2 {
+  font-size: 20px;
+  line-height: 1.5;
+}
+.practice-course-grid [data-slot="card-content"] {
+  flex: 1;
+  color: var(--muted-foreground);
+}
+[data-slot="dialog-content"].practice-workspace {
+  inset: 0;
+  transform: none;
+  translate: none;
+  width: 100vw;
+  max-width: none;
+  height: 100dvh;
+  padding: 0;
+  gap: 0;
+  border: 0;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+}
+.practice-workspace-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 24px;
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+}
+.practice-workspace-header h1 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+.practice-workspace-main {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 32px max(20px, calc((100vw - 980px) / 2));
+}
+.practice-progress {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 14px;
+  color: var(--muted-foreground);
+  margin-bottom: 20px;
+}
+.practice-progress progress {
+  flex: 1;
+  height: 6px;
+  accent-color: var(--primary);
+}
+.practice-question {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: clamp(20px, 4vw, 44px);
+}
+.practice-instruction {
+  color: var(--primary);
+  margin-bottom: 18px;
+}
+.practice-prompt {
+  font-size: clamp(23px, 2.4vw, 30px);
+  line-height: 1.7;
+  margin-bottom: 28px;
+  font-weight: 600;
+}
+.practice-question textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 14px;
+  border: 1px solid var(--input);
+  border-radius: 8px;
+  font: inherit;
+  resize: vertical;
+}
+.practice-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.practice-options label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 20px;
+  cursor: pointer;
+}
+.practice-options label:has(input:checked) {
+  background: var(--secondary);
+  border-color: var(--primary);
+}
+.practice-options input {
+  accent-color: var(--primary);
+}
+.practice-answer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+.practice-hint {
+  padding: 16px;
+  margin-top: 18px;
+  background: var(--secondary);
+  border-radius: 10px;
+}
+.practice-feedback {
+  margin-top: 24px;
+  padding: 24px;
+  background: var(--secondary);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  line-height: 1.8;
+}
+.practice-feedback h3 {
+  color: var(--primary);
+  font-weight: 650;
+  font-size: 20px;
+}
+.practice-feedback blockquote {
+  background: var(--card);
+  padding: 18px;
+  border-radius: 8px;
+}
+.practice-first-result {
+  font-size: 14px;
+  color: var(--muted-foreground);
+  overflow-wrap: anywhere;
+}
+.practice-feedback details {
+  font-size: 14px;
+}
+.practice-complete {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.practice-complete h2 {
+  font-size: 28px;
+  font-weight: 650;
+}
+@media (max-width: 700px) {
+  .practice-methods,
+  .practice-course-grid {
+    grid-template-columns: 1fr;
+  }
+  .practice-local {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .practice-workspace-header {
+    padding: 12px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .practice-workspace-header > div {
+    order: 3;
+    width: 100%;
+  }
+  .practice-workspace-main {
+    padding: 20px 12px;
+  }
+  .practice-feedback {
+    padding: 18px;
+  }
 }

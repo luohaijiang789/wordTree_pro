@@ -4,6 +4,7 @@ import {
   GitBranch,
   Image,
   Workflow,
+  PencilLine,
   type LucideIcon,
 } from "lucide-react";
 import { getLessons, type LessonSummary } from "@/lib/api";
@@ -56,9 +57,16 @@ export function LessonCards({ lessons }: { lessons: LessonSummary[] }) {
         <Card key={lesson.id} className="lesson-card">
           <div className="lesson-cover" data-kind={lesson.category}>
             {lesson.category === "pictures" ? (
-              <div className="picture-cover-art" data-portrait={lesson.diagram_kind === "anatomy"}>
+              <div
+                className="picture-cover-art"
+                data-portrait={lesson.diagram_kind === "anatomy"}
+              >
                 <SceneArt
-                  kind={lesson.diagram_kind === "anatomy" ? "body" : lesson.layout || "room"}
+                  kind={
+                    lesson.diagram_kind === "anatomy"
+                      ? "body"
+                      : lesson.layout || "room"
+                  }
                 />
               </div>
             ) : (
@@ -150,8 +158,20 @@ export async function LearningDirectory({
 export function MethodLinks() {
   return (
     <div className="method-grid">
-      {Object.entries(sections).map(([key, section]) => (
-        <Link prefetch={false} href={`/${key}`} key={key} className="method-card">
+      {Object.entries({
+        ...sections,
+        practice: {
+          title: "语境应用",
+          description: "在句子里回忆，分清相近词，再写出自己的表达。",
+          icon: PencilLine,
+        },
+      }).map(([key, section]) => (
+        <Link
+          prefetch={false}
+          href={`/${key}`}
+          key={key}
+          className="method-card"
+        >
           <section.icon aria-hidden="true" />
           <strong>{section.title}</strong>
           <p>{section.description}</p>

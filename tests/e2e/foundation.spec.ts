@@ -94,7 +94,8 @@ test("phone navigation and responsive pages do not overflow", async ({
     });
   }
   const nav = page.getByRole("navigation", { name: "手机导航" });
-  await expect(nav.getByRole("link")).toHaveCount(4);
+  await expect(nav.getByRole("link")).toHaveCount(5);
+  await expect(nav.getByRole("link", { name: "应用", exact: true })).toBeVisible();
   await nav.getByRole("link", { name: "看图", exact: true }).click();
   await expect(page).toHaveURL(/\/pictures$/);
   await expect(

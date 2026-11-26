@@ -8,6 +8,7 @@ import {
   Image,
   GitBranch,
   Workflow,
+  PencilLine,
 } from "lucide-react";
 import { isUnknownCollectionPath } from "@/lib/collections";
 const navigation = [
@@ -15,6 +16,7 @@ const navigation = [
   { href: "/pictures", label: "看图学英语", short: "看图", icon: Image },
   { href: "/roots", label: "词根词缀", short: "词根", icon: GitBranch },
   { href: "/concepts", label: "概念与流程", short: "图解", icon: Workflow },
+  { href: "/practice", label: "语境应用", short: "应用", icon: PencilLine },
 ];
 export function AppShell({ children }: { children: React.ReactNode }) {
   const browserPath = usePathname();

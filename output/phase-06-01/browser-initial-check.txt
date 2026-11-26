@@ -1,0 +1,86 @@
+npm notice run wordtree-pro@0.2.0 npx
+npm notice run 'playwright' test tests/e2e/practice.spec.ts tests/e2e/foundation.spec.ts
+
+Running 10 tests using 1 worker
+
+(node:752637) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/e2e/foundation.spec.ts:4:1 › production navigation, API readiness and three collection directions (11.1s)
+  ✓   2 tests/e2e/foundation.spec.ts:64:1 › phone navigation and responsive pages do not overflow (15.8s)
+  ✓   3 tests/e2e/practice.spec.ts:28:1 › fourth module is reachable from desktop, home and phone navigation (3.2s)
+  ✘   4 tests/e2e/practice.spec.ts:62:1 › wrong first answer, retry and refresh retain separate first-attempt evidence (31.1s)
+(node:753161) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   5 tests/e2e/practice.spec.ts:91:1 › hints and direct reference are not independent successes (3.0s)
+  ✓   6 tests/e2e/practice.spec.ts:106:1 › context distinctions explain options and complete without inventing mastery (4.1s)
+  ✓   7 tests/e2e/practice.spec.ts:122:1 › open expression is self comparison rather than automated grading (3.8s)
+  ✓   8 tests/e2e/practice.spec.ts:140:1 › corrupt records can be cleared explicitly without touching courses (2.0s)
+  ✓   9 tests/e2e/practice.spec.ts:153:1 › unavailable storage stays usable and reports memory-only recording (1.4s)
+  ✘  10 tests/e2e/practice.spec.ts:169:1 › cross-tab updates stop stale edits from overwriting local evidence (8.2s)
+
+
+  1) tests/e2e/practice.spec.ts:62:1 › wrong first answer, retry and refresh retain separate first-attempt evidence
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for getByRole('textbox', { name: '你的答案' })
+
+
+      67 |   await page.goto("/practice/ielts/body-map");
+      68 |   const answer = page.getByRole("textbox", { name: "你的答案" });
+    > 69 |   await answer.fill("elbow");
+         |                ^
+      70 |   await page.getByRole("button", { name: "核对答案", exact: true }).click();
+      71 |   await expect(
+      72 |     page.getByRole("heading", { name: "暂未匹配本课参考词" }),
+        at /home/admin/code/wordTree_pro/tests/e2e/practice.spec.ts:69:16
+
+    Error Context: test-results/practice-wrong-first-answe-bc4f6-rate-first-attempt-evidence/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/practice-wrong-first-answe-bc4f6-rate-first-attempt-evidence/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/practice-wrong-first-answe-bc4f6-rate-first-attempt-evidence/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/e2e/practice.spec.ts:169:1 › cross-tab updates stop stale edits from overwriting local evidence
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText(/另一个标签页更新/)
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText(/另一个标签页更新/) with timeout 5000ms
+      - waiting for getByText(/另一个标签页更新/)
+
+
+      178 |     "head",
+      179 |   );
+    > 180 |   await expect(page.getByText(/另一个标签页更新/)).toBeVisible();
+          |                                            ^
+      181 |   await expect(
+      182 |     page.getByRole("button", { name: "核对答案", exact: true }),
+      183 |   ).toBeDisabled();
+        at /home/admin/code/wordTree_pro/tests/e2e/practice.spec.ts:180:44
+
+    Error Context: test-results/practice-cross-tab-updates-7db61--overwriting-local-evidence/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/practice-cross-tab-updates-7db61--overwriting-local-evidence/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/practice-cross-tab-updates-7db61--overwriting-local-evidence/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    tests/e2e/practice.spec.ts:62:1 › wrong first answer, retry and refresh retain separate first-attempt evidence
+    tests/e2e/practice.spec.ts:169:1 › cross-tab updates stop stale edits from overwriting local evidence
+  8 passed (1.5m)

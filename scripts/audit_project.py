@@ -288,6 +288,10 @@ def main():
     require('3 passed' in (ROOT / 'output/phase-05-08b/visual-check.txt').read_text(),
             'Missing full-page business regression evidence')
     print('PASS: picture/concept full-page source and browser evidence')
+    verify_preview_receipt(ROOT / 'output/phase-05-08c/preview-manifest.json')
+    practice = verify_preview_receipt(ROOT / 'output/phase-06-01/preview-manifest.json')
+    require(practice['status'] == 'verified-context-practice', 'Context practice acceptance missing')
+    print('PASS: historical picture covers and versioned context practice evidence')
     kitchen = json.loads((ROOT / 'output/phase-05-02a/source-manifest.json').read_text())
     require(kitchen['status'] == 'draft' and kitchen['published'] is False and kitchen.get('browser_checked') is True,
             'Kitchen review manuscript must remain a checked, unpublished draft')

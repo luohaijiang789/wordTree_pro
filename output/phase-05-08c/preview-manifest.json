@@ -34,5 +34,8 @@
     "output/phase-05-08c/library-inspection.png": "99796261832c04b344c89d323bcc31d8ec2c6fc8cad5229661341c02b412241b",
     "output/phase-05-08c/study-unaffected.png": "430a32f95a869442183636c250082657d496f86d1faea7cc22997cad164f8f12",
     "scripts/audit_project.py": "5d5c3980b8178034af09c629b63a5dd5fbc6bb394d2022e250d4b3c33d1c8352"
-  }
+  },
+  "historical": true,
+  "source_commit": "06fbfe6",
+  "historical_note": "第5.8c封面验收归档；第6.1增加第四学习模块。原截图保留。"
 }

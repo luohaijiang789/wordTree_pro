@@ -44,7 +44,7 @@ def publish_starter(connection, bundle_path, review_path):
 def category(document):
     if document['kind'] == 'branches':
         return 'roots'
-    if document['kind'] == 'anatomy' or document.get('layout') in ('room', 'mall', 'kitchen'):
+    if document['kind'] == 'anatomy' or document.get('layout') in ('room', 'mall', 'kitchen', 'airport'):
         return 'pictures'
     return 'concepts'
 

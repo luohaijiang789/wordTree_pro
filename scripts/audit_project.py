@@ -33,6 +33,45 @@ def digest(path):
     return h.hexdigest()
 
 
+def verify_preview_receipt(path):
+    receipt = json.loads(path.read_text())
+    for name, expected in receipt['files'].items():
+        item = (ROOT / name).resolve()
+        require(item.is_relative_to(ROOT), 'Preview receipt points outside the project')
+        actual = digest(item) if item.is_file() else None
+        # Historical CODE can move on. Historical screenshots, datasets and
+        # design artifacts must still match their own recorded bytes on disk.
+        source_can_change = not name.startswith(('output/', 'data/', 'design/'))
+        if actual != expected and receipt.get('historical') and source_can_change:
+            revision = receipt.get('source_commit', '')
+            require(re.fullmatch(r'[a-f0-9]{7,40}', revision) is not None, 'Missing historical source revision')
+            blob = subprocess.run(['git', 'show', f'{revision}:{name}'], cwd=ROOT, capture_output=True, check=True).stdout
+            actual = hashlib.sha256(blob).hexdigest()
+        require(actual == expected, f'Preview receipt mismatch: {name}')
+    return receipt
+
+
+def verify_learning_release(version, folder):
+    source_path = ROOT / f'data/editorial/learning-{version}.json'
+    source = json.loads(source_path.read_text())
+    review = json.loads((ROOT / f'data/editorial/learning-{version}.review.json').read_text())
+    report = json.loads((ROOT / 'output' / folder / 'publication.json').read_text())
+    require(digest(source_path) == review['bundle_sha256'] == report['bundle_sha256'], f'Learning source/review/publication mismatch: {version}')
+    require(report['groups'] == len(source['groups']) and report['entries'] == sum(len(g['senses']) for g in source['groups']), f'Learning release count mismatch: {version}')
+    require(sorted(review['group_keys']) == sorted(f"{g['collection_id']}/{g['slug']}/v{g['version']}" for g in source['groups']), f'Learning review scope mismatch: {version}')
+    require(report['status'] == 'published' and review['method'] == report['review_method'] == 'project-source-check', f'Learning publication method mismatch: {version}')
+    expected_checks = {'definitions', 'examples', 'morphology', 'origin_vs_mnemonic', 'visual_positions', 'provenance'}
+    require(set(review.get('checks', {})) == expected_checks and all(value is True for value in review['checks'].values()), f'Incomplete learning review: {version}')
+    urls = {url for group in source['groups'] for word in group['senses'] for url in word['evidence']}
+    for group in source['groups']:
+        urls.update(group['diagram'].get('origin', {}).get('evidence', []))
+        for note in group['diagram'].get('teaching', {}).values():
+            urls.update(note.get('origin_evidence', []))
+    require(urls <= set(review['source_urls']), f'Incomplete learning source index: {version}')
+    verify_preview_receipt(ROOT / 'output' / folder / 'preview-manifest.json')
+    return report
+
+
 def git_files():
     result = subprocess.run(['git', 'ls-files', '--cached', '--others', '--exclude-standard', '-z'],
                             cwd=ROOT, check=True, capture_output=True)
@@ -204,40 +243,16 @@ def main():
     require(references <= set(review['source_urls']), 'Learning review source index is incomplete')
     license_text = (ROOT / 'data/licenses/mermaid-MIT.txt').read_text()
     require('Permission is hereby granted' in license_text and 'Knut Sveidqvist' in license_text, 'Missing Mermaid license')
-    proof = json.loads((ROOT / 'output/content-first-01/preview-manifest.json').read_text())
-    for name, expected in proof['files'].items():
-        actual = digest(ROOT / name)
-        if actual != expected and proof.get('historical'):
-            blob = subprocess.run(['git', 'show', f"{proof['source_commit']}:{name}"], cwd=ROOT, capture_output=True, check=True).stdout
-            actual = hashlib.sha256(blob).hexdigest()
-        require(actual == expected, f'Historical learning preview receipt mismatch: {name}')
-    current = json.loads((ROOT / 'output/phase-05-01/preview-manifest.json').read_text())
-    for name, expected in current['files'].items():
-        actual = digest(ROOT / name)
-        if actual != expected and current.get('historical'):
-            blob = subprocess.run(['git', 'show', f"{current['source_commit']}:{name}"], cwd=ROOT, capture_output=True, check=True).stdout
-            actual = hashlib.sha256(blob).hexdigest()
-        require(actual == expected, f'Layered learning preview receipt mismatch: {name}')
-    updated = json.loads((ROOT / 'data/editorial/learning-v2.review.json').read_text())
-    release = json.loads((ROOT / 'output/phase-05-01/publication.json').read_text())
-    require(digest(ROOT / 'data/editorial/learning-v2.json') == updated['bundle_sha256'] == release['bundle_sha256'], 'Layered learning source/review/release mismatch')
-    print('PASS: historical starter and current layered-learning receipts, explicit review scope and Mermaid license')
+    for version, folder in [('v1', 'content-first-01'), ('v2', 'phase-05-01'), ('v3', 'phase-05-02b'), ('v4', 'phase-05-03')]:
+        current = verify_learning_release(version, folder)
+    require(current['groups'] == 13 and current['entries'] == 111, 'Unexpected current airport release counts')
+    print('PASS: versioned learning sources/review scopes, historical artifacts and current production preview')
     kitchen = json.loads((ROOT / 'output/phase-05-02a/source-manifest.json').read_text())
     require(kitchen['status'] == 'draft' and kitchen['published'] is False and kitchen.get('browser_checked') is True,
             'Kitchen review manuscript must remain a checked, unpublished draft')
     for name, expected in kitchen['files'].items():
         require(digest(ROOT / name) == expected, f'Kitchen draft preview receipt mismatch: {name}')
     print('PASS: unpublished kitchen manuscript, original SVG, local preview and current browser receipt')
-    latest = json.loads((ROOT / 'output/phase-05-02b/preview-manifest.json').read_text())
-    for name, expected in latest['files'].items():
-        require(digest(ROOT / name) == expected, f'Current kitchen learning receipt mismatch: {name}')
-    approved = json.loads((ROOT / 'data/editorial/learning-v3.review.json').read_text())
-    live = json.loads((ROOT / 'output/phase-05-02b/publication.json').read_text())
-    source = json.loads((ROOT / 'data/editorial/learning-v3.json').read_text())
-    require(digest(ROOT / 'data/editorial/learning-v3.json') == approved['bundle_sha256'] == live['bundle_sha256'], 'Kitchen source/review/publication mismatch')
-    require(live['groups'] == len(source['groups']) == 12 and live['entries'] == sum(len(g['senses']) for g in source['groups']) == 99, 'Kitchen release counts mismatch')
-    require(sorted(approved['group_keys']) == sorted(f"{g['collection_id']}/{g['slug']}/v{g['version']}" for g in source['groups']), 'Kitchen review scope mismatch')
-    print('PASS: 12 published topics / 99 entries, kitchen versioned source and current production preview receipt')
     print('Audit complete. Secret-pattern checks are limited; browser results above are recorded evidence, not a new browser run.')
 
 

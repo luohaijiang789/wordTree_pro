@@ -175,3 +175,28 @@ def test_kitchen_release_extends_content_and_counts_topics_not_old_versions(lear
             assert connection.scalar(sa.select(sa.func.count()).select_from(t.revisions)) == before
         finally:
             transaction.rollback()
+
+
+def test_airport_release_keeps_contexts_distinct_and_previous_topics_unchanged(learning_db):
+    from app.content.learning import get_learning
+    from app.catalog.repository import published_groups
+    with learning_db.engine.connect() as connection:
+        transaction = connection.begin()
+        try:
+            publish_starter(connection, ROOT / 'data/editorial/learning-v4.json', ROOT / 'data/editorial/learning-v4.review.json')
+            lesson = get_learning(connection, 'ielts', 'airport-map')
+            assert lesson['category'] == 'pictures' and lesson['diagram']['layout'] == 'airport'
+            assert len(lesson['words']) == 12
+            notes = lesson['diagram']['teaching']
+            assert '停机坪' in notes['runway']['caution']
+            assert 'boarding pass' in notes['ticket']['caution']
+            assert 'Oxford' in notes['conveyor']['phonetic_note']
+            assert all(w['evidence'] and w['word'] in w['answer'] for w in lesson['words'])
+            airport_counter = next(w for w in lesson['words'] if w['word'] == 'counter')
+            mall_counter = next(w for w in get_learning(connection, 'ielts', 'mall-map')['words'] if w['word'] == 'counter')
+            assert airport_counter['domain'] != mall_counter['domain']
+            assert len(published_groups(connection,'ielts')) == 9
+            assert len(list_learning(connection)) == 13
+            assert sum(item['word_count'] for item in list_learning(connection)) == 111
+        finally:
+            transaction.rollback()

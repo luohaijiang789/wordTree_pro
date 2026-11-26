@@ -58,7 +58,10 @@ export function PictureMap({
       tabIndex={0}
       aria-label={anatomy ? "人体部位标注图" : "可横向滚动的场景图"}
     >
-      <div className={anatomy ? "anatomy-canvas" : "scene-canvas"}>
+      <div
+        className={anatomy ? "anatomy-canvas" : "scene-canvas"}
+        data-layout={lesson.diagram.layout}
+      >
         <SceneArt kind={anatomy ? "body" : lesson.diagram.layout || "room"} />
         {anatomy && (
           <svg

@@ -35,12 +35,25 @@ function getMermaid() {
         nodeSpacing: 22,
         rankSpacing: 45,
         padding: 16,
+        wrappingWidth: 320,
       },
     });
     return module;
   });
   return engine;
 }
+
+const partOfSpeech: Record<string, string> = {
+  noun: "n.",
+  verb: "v.",
+  adjective: "adj.",
+  adverb: "adv.",
+  preposition: "prep.",
+  conjunction: "conj.",
+  pronoun: "pron.",
+  determiner: "det.",
+  interjection: "interj.",
+};
 
 function graphSource(lesson: Lesson, hideChinese: boolean) {
   const branch = lesson.diagram.kind === "branches";
@@ -54,15 +67,24 @@ function graphSource(lesson: Lesson, hideChinese: boolean) {
     );
   lesson.words.forEach((word, index) => {
     const note = lesson.diagram.teaching?.[word.word.toLowerCase()];
-    const label = [
-      word.word,
-      note?.phonetic ? `/${note.phonetic}/` : "",
-      note?.syllables?.join(" · ") || "",
-      hideChinese ? "" : word.definition_zh,
-    ]
-      .filter(Boolean)
-      .map(escape)
-      .join("<br/>");
+    const label = branch
+      ? `<strong>${escape(word.word)}</strong><br/><span>${escape(
+          [
+            partOfSpeech[word.pos] || word.pos,
+            hideChinese ? "" : word.definition_zh.split(/[，。]/)[0],
+          ]
+            .filter(Boolean)
+            .join(" "),
+        )}</span>`
+      : [
+          word.word,
+          note?.phonetic ? `/${note.phonetic}/` : "",
+          note?.syllables?.join(" · ") || "",
+          hideChinese ? "" : word.definition_zh,
+        ]
+          .filter(Boolean)
+          .map(escape)
+          .join("<br/>");
     lines.push(`w${index}["${label}"]`);
     if (branch && !layered && !clustered)
       lines.push(

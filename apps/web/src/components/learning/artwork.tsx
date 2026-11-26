@@ -1,3 +1,4 @@
+import { AirportArt } from "./airport-art";
 import { KitchenArt } from "./kitchen-art";
 
 export function BodyArt() {
@@ -437,7 +438,9 @@ export function DigitalArt() {
 }
 
 export function SceneArt({ kind }: { kind: string }) {
-  return kind === "kitchen" ? (
+  return kind === "airport" ? (
+    <AirportArt />
+  ) : kind === "kitchen" ? (
     <KitchenArt />
   ) : kind === "digital-neighborhood" ? (
     <DigitalArt />

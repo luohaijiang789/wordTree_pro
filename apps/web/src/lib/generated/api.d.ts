@@ -203,7 +203,7 @@ export interface components {
             /** Clusters */
             clusters?: components["schemas"]["DiagramCluster"][] | null;
             /** Layout */
-            layout?: ("act" | "re" | "able" | "bio" | "water-cycle" | "http" | "digital-neighborhood" | "resources" | "room" | "mall" | "kitchen") | null;
+            layout?: ("act" | "re" | "able" | "bio" | "water-cycle" | "http" | "digital-neighborhood" | "resources" | "room" | "mall" | "kitchen" | "airport") | null;
             /** Focus */
             focus?: string | null;
             /** Teaching */

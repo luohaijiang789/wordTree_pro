@@ -20,7 +20,7 @@ test("three learning modules and multiple picture scenes are available without l
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
   for (const [route, count] of [
-    ["pictures", 4],
+    ["pictures", 5],
     ["roots", 4],
     ["concepts", 4],
   ] as const) {
@@ -62,6 +62,21 @@ test("actual Mermaid root map, word detail, keyboard selection and recall", asyn
     name: "选择 reaction",
     exact: true,
   });
+  const actor = map.getByRole("button", { name: "选择 actor", exact: true });
+  await expect(actor.locator("br")).toHaveCount(1);
+  await expect(actor.locator("strong")).toHaveText("actor");
+  await expect(actor).toContainText("n. 演员");
+  await expect(actor).not.toContainText("/");
+  await expect(actor).not.toContainText(" · ");
+  expect(
+    await map.locator("g[data-word-index] foreignObject").evaluateAll((nodes) =>
+      nodes.every((node) => {
+        const label = node.querySelector(".nodeLabel")!;
+        return node.getBoundingClientRect().height <=
+          Number.parseFloat(getComputedStyle(label).lineHeight) * 2 + 1;
+      }),
+    ),
+  ).toBe(true);
   await reaction.focus();
   await page.keyboard.press("Enter");
   await expect(page.locator(".word-detail h2")).toHaveText("reaction");
@@ -84,6 +99,9 @@ test("actual Mermaid root map, word detail, keyboard selection and recall", asyn
   await expect(
     map.getByRole("button", { name: "选择 reaction", exact: true }),
   ).not.toContainText("反应");
+  await expect(
+    map.getByRole("button", { name: "选择 reaction", exact: true }),
+  ).toContainText("n.");
   await page.getByRole("button", { name: "显示中文", exact: true }).click();
   await expect(
     map.getByRole("button", { name: "选择 reaction", exact: true }),
@@ -238,6 +256,72 @@ test("kitchen picture, checked pronunciation and cloze recall form a usable less
         c.published_groups,
       ]),
     ),
-  ).toEqual({ ielts: 8, toefl: 2, cs: 2 });
+  ).toEqual({ ielts: 9, toefl: 2, cs: 2 });
+  expect(errors).toEqual([]);
+});
+
+test("airport scene keeps objects, travel documents and ground areas distinct", async ({
+  page,
+}) => {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await page.goto("/explore/ielts/airport-map");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+    "走进机场：从行李到登机口",
+  );
+  await expect(page.locator('svg[data-scene="airport"]')).toHaveCount(1);
+  await expect(page.locator(".scene-label")).toHaveCount(12);
+  await page.getByRole("button", { name: "选择 runway", exact: true }).click();
+  await expect(page.locator(".word-detail")).toContainText("停机坪");
+  await page.setViewportSize({ width: 390, height: 1000 });
+  await page
+    .locator(".word-selector")
+    .getByRole("button", { name: "ticket", exact: true })
+    .focus();
+  await page.keyboard.press("Enter");
+  await expect(page.locator(".word-detail h2")).toHaveText("ticket");
+  await expect(page.locator(".word-detail")).toContainText("boarding pass");
+  for (const width of [390, 768, 1440]) {
+    await page.setViewportSize({ width, height: 1000 });
+    await expect
+      .poll(() =>
+        page.locator(".picture-scroll").evaluate((panel) => {
+          const a = panel
+              .querySelector('button[aria-pressed="true"]')!
+              .getBoundingClientRect(),
+            b = panel.getBoundingClientRect();
+          return a.left >= b.left && a.right <= b.right;
+        }),
+      )
+      .toBe(true);
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+  }
+  expect(
+    await page.locator(".scene-label").evaluateAll((nodes) =>
+      nodes.some((n, i) =>
+        nodes.slice(i + 1).some((m) => {
+          const a = n.getBoundingClientRect(),
+            b = m.getBoundingClientRect();
+          return (
+            a.left < b.right &&
+            a.right > b.left &&
+            a.top < b.bottom &&
+            a.bottom > b.top
+          );
+        }),
+      ),
+    ),
+  ).toBe(false);
+  await proof(page, "airport-desktop");
+  await page.setViewportSize({ width: 390, height: 1000 });
+  await proof(page, "airport-mobile");
+  await page.getByRole("button", { name: "遮挡回想", exact: true }).click();
+  await expect(page.locator(".picture-scroll")).toHaveCount(0);
+  await page.getByRole("button", { name: "揭晓参考词", exact: true }).click();
+  await expect(page.locator(".recall-answer h3")).toHaveText("ticket");
   expect(errors).toEqual([]);
 });

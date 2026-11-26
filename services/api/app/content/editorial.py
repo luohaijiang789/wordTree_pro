@@ -86,7 +86,7 @@ class DiagramDraft(StrictModel):
     nodes: list[DiagramNode] = Field(min_length=1, max_length=40)
     edges: list[DiagramEdge] = Field(max_length=100)
     clusters: list[DiagramCluster] | None = Field(default=None, max_length=10)
-    layout: Literal['act', 're', 'able', 'bio', 'water-cycle', 'http', 'digital-neighborhood', 'resources', 'room', 'mall', 'kitchen'] | None = None
+    layout: Literal['act', 're', 'able', 'bio', 'water-cycle', 'http', 'digital-neighborhood', 'resources', 'room', 'mall', 'kitchen', 'airport'] | None = None
     focus: str | None = None
     teaching: dict[str, TeachingNote] | None = None
     origin: OriginNote | None = None
@@ -117,7 +117,7 @@ class GroupDraft(StrictModel):
                 raise ValueError('Clusters must uniquely partition all group words')
         if self.diagram.kind == 'anatomy'  and any(n.x is None or n.y is None or n.label_y is None or n.side is None for n in self.diagram.nodes):
             raise ValueError('Anatomy labels require bounded positions and a side')
-        if self.diagram.layout in ('room', 'mall', 'kitchen', 'digital-neighborhood') and any(n.x is None or n.y is None for n in self.diagram.nodes):
+        if self.diagram.layout in ('room', 'mall', 'kitchen', 'airport', 'digital-neighborhood') and any(n.x is None or n.y is None for n in self.diagram.nodes):
             raise ValueError('Picture scenes require a bounded position for every label')
         if self.diagram.teaching:
             if set(self.diagram.teaching) != words:

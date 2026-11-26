@@ -13,9 +13,12 @@ export default async function Today() {
     getCollections(),
     getLessons(),
   ]);
-  const featured = ["act-family", "kitchen-map", "http-messages"].flatMap(
-    (slug) => lessons.filter((l) => l.slug === slug),
-  );
+  const featured = [
+    "airport-map",
+    "act-family",
+    "kitchen-map",
+    "http-messages",
+  ].flatMap((slug) => lessons.filter((l) => l.slug === slug));
   return (
     <>
       <PageHeading

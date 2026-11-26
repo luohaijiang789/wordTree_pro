@@ -990,6 +990,9 @@
   width: 100%;
   position: relative;
 }
+.scene-canvas[data-layout="airport"] {
+  min-width: 900px;
+}
 .scene-svg {
   width: 100%;
   height: 100%;

@@ -57,13 +57,13 @@
     "data/editorial/practice/contrast-v2.json": "6cbcab85c92b6b768a29818b87bde9fb1ec9b692d0066969f6a339405335c6ff",
     "data/editorial/practice/contrast-v2.review.json": "c02d81b116b9ea3dfec6bfccef9b8ea0997ad77ce5faf1ecde980cb4efef8643",
     "data/schemas/picture-package.schema.json": "789c40147ca7b759520696967a01298fe085921b394d4a9b728029dcacb11634",
-    "design/step-01/source-hashes.json": "6f7bf1f6609c4e732cf94ced875f35f938254e7f9da80964d34a9e5d9c3b9ea3",
+    "design/step-01/source-hashes.json": "65433ca84cb1e57ad7e710c6937ff3e353eb7c55351634ecc581759e3d4bbffd",
     "docs/architecture.md": "20b9caa41b9517498e303b5ca85dd93e0e3daabfe3937c80fc5e41e4653e1abf",
-    "docs/checkpoint.md": "98829b93d33f10126ebbe3401ef3d01542d545e536f1bb5f03261f1fc016acc6",
+    "docs/checkpoint.md": "c8afbcfd94a5f4ced5ffeec2d39a640ff205abf8f7a7123c4b1c403c379a5817",
     "docs/execution-plan.md": "40708ea176ca95704d58b8fd69dffd693e59bfbe575beaae49aedf1cea74d183",
     "docs/learning-content.md": "e9fc9e9c4231aa291bbf802b7cd11ba77fdc35ff3c31afa34d9809d09fd61761",
     "docs/picture-package-handoff.md": "1f3d6e13732c909543cea04fbbf835f5b175a4b6024e8b70006b8e144365feb8",
-    "docs/stage-05-09-audit.md": "71397d974a9525af6884f27108e519796a799f3e6136f78c743677f92e0d8418",
+    "docs/stage-05-09-audit.md": "24d1d0ecdaf01fbe58dc06515c335b1953f4f2502b1f5efeed8e535016c85acf",
     "output/phase-05-09/able-family-shared-detail.png": "b6f68f02ffc2b2c2d92d09af769d11b6adaba996c0371d977dbe5e7bfa810f06",
     "output/phase-05-09/able-family-shared-template.png": "7c6ce36d9f15160eaadc239da29dadfc732bea4dc5852afd2c7c7fd79d683903",
     "output/phase-05-09/act-family-shared-detail.png": "d1c471a66cf7db2c13d65fb0495e3d722d403bebb9e88c217e56951b7ab708a7",
@@ -75,7 +75,7 @@
     "output/phase-05-09/browser-regression-check.txt": "eb03777c12f0544596b7ecf0e0a30d7951e747d36dfdd0c637549956a6a8e14c",
     "output/phase-05-09/browser-scenes-check.txt": "0e218cb8c4bd8c5ebdf50f55617c400e09d11cbe7043096c560ba81e84537e2c",
     "output/phase-05-09/browser-targeted-check.txt": "fe3ba5258652e679cb6d53358706f294a6a1b7608c2c97ca6a671982958fb02d",
-    "output/phase-05-09/build-check.txt": "51d090a57e33931fe127ce14d5c13948e562a256e249d71f640c9c98e7cdc385",
+    "output/phase-05-09/build-check.txt": "a33d6ce91b9f1b887b05092249ab350eab238b8b8d9c53dc8e2265cb1862fde0",
     "output/phase-05-09/build-initial-check.txt": "6f7cb449c37fc9eeea851ec93e75aad062baa831789bad110c70a67c4f7869f3",
     "output/phase-05-09/build-intermediate-check.txt": "98dcb990cca2730dab6fa966ea6a45bd50454e29ceec52ed76422b224be22cd1",
     "output/phase-05-09/cafe-scene-phone.png": "36c71d79d3926260740ba4a4835593d932d31e0a080afbc128bd0840abbc9a1a",
@@ -147,5 +147,6 @@
     "services/api/tests/test_scene_packages.py": "9d629a10b256263493d61783d97e26804a36652642648a2f751400e2b033369e",
     "tests/e2e/generated-scenes.spec.ts": "a6c305922c22247dc1f79258cee743909b3efe5bdebbe453a5d694362b5d9faf",
     "tests/e2e/visual-workspace.spec.ts": "10dc83bf812a2600c5130d9d679eb68587e4b9c82145316dafee2fe75b6ea7c2"
-  }
+  },
+  "log_format": "Whitespace-only normalization of line endings/trailing spaces/EOF blanks; raw runs retained privately."
 }

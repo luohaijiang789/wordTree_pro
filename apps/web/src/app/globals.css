@@ -2235,3 +2235,30 @@
 .visual-workspace .map-viewport { display: grid; }
 .visual-workspace .map-viewport[hidden] { display: none; }
 .visual-workspace .map-viewport > div { margin-block: auto; }
+
+/* Course covers preserve the source artwork ratio, including portrait scenes. */
+.lesson-cover[data-kind="pictures"] {
+  height: auto;
+  aspect-ratio: 16 / 10;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: var(--secondary);
+}
+.picture-cover-art {
+  width: 100%;
+  aspect-ratio: 900 / 560;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.picture-cover-art[data-portrait="true"] {
+  width: auto;
+  height: 100%;
+  aspect-ratio: 600 / 800;
+}
+.lesson-cover[data-kind="pictures"] .picture-cover-art .scene-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}

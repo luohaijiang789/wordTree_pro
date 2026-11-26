@@ -56,13 +56,11 @@ export function LessonCards({ lessons }: { lessons: LessonSummary[] }) {
         <Card key={lesson.id} className="lesson-card">
           <div className="lesson-cover" data-kind={lesson.category}>
             {lesson.category === "pictures" ? (
-              <SceneArt
-                kind={
-                  lesson.diagram_kind === "anatomy"
-                    ? "body"
-                    : lesson.layout || "room"
-                }
-              />
+              <div className="picture-cover-art" data-portrait={lesson.diagram_kind === "anatomy"}>
+                <SceneArt
+                  kind={lesson.diagram_kind === "anatomy" ? "body" : lesson.layout || "room"}
+                />
+              </div>
             ) : (
               <div className="map-cover">
                 <span>{lesson.focus}</span>

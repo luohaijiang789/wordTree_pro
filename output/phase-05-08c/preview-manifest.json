@@ -1,0 +1,38 @@
+{
+  "recorded_at_utc": "2026-11-26T16:05:37.270386+00:00",
+  "base_url": "http://lhj.bbroot.com",
+  "source_base_commit": "a768cc3",
+  "before_capture_source_commit": "a768cc3",
+  "web_build_id": "vtZ8Egy8kvmoaMFSLZs9h",
+  "status": "verified-picture-cover-proportions",
+  "geometry_checks": 15,
+  "viewport_widths": [
+    1440,
+    768,
+    390
+  ],
+  "browser_errors": 0,
+  "new_content_published": false,
+  "design_artwork_changed": false,
+  "full_suite_rerun": false,
+  "files": {
+    "apps/web/src/app/globals.css": "6c36614a6d3684f635860ff8c2c89cb14a0bcd0b6378491e0246fc59daa2755d",
+    "apps/web/src/components/learning/directory.tsx": "3b2ab0ffad348dc319a0c02e7eee8c9477f8ca7ba481ca16264a26e3126e20f2",
+    "design/step-01/source-hashes.json": "236fbd55bb8c2a0193a1b567be35963cf7e7c91fbf00edd6076ea1e89b319ba2",
+    "docs/checkpoint.md": "d1ad2832c2d69a4ef1e7a2f9a0065269c27d06a4cdecd393750a1c8ca9e3808d",
+    "docs/stage-05-08c-audit.md": "b8bc198aa953fe67d04416ba53d04ca32f0c48e9fb3da8a3b24a2dd30839ab40",
+    "output/phase-05-08c/after-1440.png": "59c7f31e86888d90a40c2fbe56d22b2c6badbf1fddf794310563d5a57ad3efbf",
+    "output/phase-05-08c/after-390.png": "89820f10e993482814ba7ef92f93470f80ddbf85d3fb20c21667cf5cce2130d8",
+    "output/phase-05-08c/after-768.png": "50b2cf47d23fb530194beec47c9ef2bea076890a3b260786506225183a883785",
+    "output/phase-05-08c/before-desktop.png": "b5d8af0be56c190dbdf8b74761acfec32d6c8ca82caf72f524eceb0056ac8b18",
+    "output/phase-05-08c/browser-check.txt": "d6c6cd0412169709cfcfab09316d88d22e074488373cb4e79563c4a532e40c69",
+    "output/phase-05-08c/browser-initial-check.txt": "e8544891490c1273dff88c8be3d663501aa83004172baa261520cc20a5efc99b",
+    "output/phase-05-08c/build-check.txt": "47bd09d9de33fb6a847f7bbc48fc92b27d1b5e2c35c83201ab21d409ea692468",
+    "output/phase-05-08c/deployment-check.txt": "0f7e68f51781645dda853ac4d4a7af162bab18a86bf8e4546589b2374edceab6",
+    "output/phase-05-08c/geometry.json": "4bd8a9d471039a90d8566f1e126b8818c6afae4328fe81e98ac80463de94cce7",
+    "output/phase-05-08c/inspect-covers.cjs": "e21616bd8bc4078fb926620252ff2ae40525aea68ba6e6fc7c74936fd5e655e5",
+    "output/phase-05-08c/library-inspection.png": "99796261832c04b344c89d323bcc31d8ec2c6fc8cad5229661341c02b412241b",
+    "output/phase-05-08c/study-unaffected.png": "430a32f95a869442183636c250082657d496f86d1faea7cc22997cad164f8f12",
+    "scripts/audit_project.py": "5d5c3980b8178034af09c629b63a5dd5fbc6bb394d2022e250d4b3c33d1c8352"
+  }
+}

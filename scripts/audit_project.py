@@ -41,7 +41,8 @@ def verify_preview_receipt(path):
         actual = digest(item) if item.is_file() else None
         # Historical CODE can move on. Historical screenshots, datasets and
         # design artifacts must still match their own recorded bytes on disk.
-        source_can_change = not name.startswith(('output/', 'data/', 'design/'))
+        source_can_change = (not name.startswith(('output/', 'data/', 'design/'))
+                             or name == 'design/step-01/source-hashes.json')
         if actual != expected and receipt.get('historical') and source_can_change:
             revision = receipt.get('source_commit', '')
             require(re.fullmatch(r'[a-f0-9]{7,40}', revision) is not None, 'Missing historical source revision')

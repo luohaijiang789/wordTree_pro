@@ -1,0 +1,122 @@
+[
+  {
+    "viewport": 1440,
+    "boxes": [
+      {
+        "viewBox": "0 0 900 560",
+        "width": 514,
+        "height": 319.8125,
+        "ratioError": 0.00004885675200316797,
+        "inside": true
+      },
+      {
+        "viewBox": "0 0 600 800",
+        "width": 229.6875,
+        "height": 306.25,
+        "ratioError": 0,
+        "inside": true
+      },
+      {
+        "viewBox": "0 0 900 560",
+        "width": 514,
+        "height": 319.8125,
+        "ratioError": 0.00004885675200316797,
+        "inside": true
+      },
+      {
+        "viewBox": "0 0 900 560",
+        "width": 514,
+        "height": 319.8125,
+        "ratioError": 0.00004885675200316797,
+        "inside": true
+      },
+      {
+        "viewBox": "0 0 900 560",
+        "width": 514,
+        "height": 319.8125,
+        "ratioError": 0.00004885675200316797,
+        "inside": true
+      }
+    ]
+  },
+  {
+    "viewport": 768,
+    "boxes": [
+      {
+        "viewBox": "0 0 900 560",
+        "width": 305,
+        "height": 189.765625,
+        "ratioError": 0.00010292301358583167,
+        "inside": true
+      },
+      {
+        "viewBox": "0 0 600 800",
+        "width": 131.71875,
+        "height": 175.625,
+        "ratioError": 0,
+        "inside": true
+      },
+      {
+        "viewBox": "0 0 900 560",
+        "width": 305,
+        "height": 189.765625,
+        "ratioError": 0.00010292301358583167,
+        "inside": true
+      },
+      {
+        "viewBox": "0 0 900 560",
+        "width": 305,
+        "height": 189.765625,
+        "ratioError": 0.00010292301358583167,
+        "inside": true
+      },
+      {
+        "viewBox": "0 0 900 560",
+        "width": 305,
+        "height": 189.765625,
+        "ratioError": 0.00010292301358583167,
+        "inside": true
+      }
+    ]
+  },
+  {
+    "viewport": 390,
+    "boxes": [
+      {
+        "viewBox": "0 0 900 560",
+        "width": 316,
+        "height": 196.609375,
+        "ratioError": 0.00010501697301346091,
+        "inside": true
+      },
+      {
+        "viewBox": "0 0 600 800",
+        "width": 136.875,
+        "height": 182.5,
+        "ratioError": 0,
+        "inside": true
+      },
+      {
+        "viewBox": "0 0 900 560",
+        "width": 316,
+        "height": 196.609375,
+        "ratioError": 0.00010501697301346091,
+        "inside": true
+      },
+      {
+        "viewBox": "0 0 900 560",
+        "width": 316,
+        "height": 196.609375,
+        "ratioError": 0.00010501697301346091,
+        "inside": true
+      },
+      {
+        "viewBox": "0 0 900 560",
+        "width": 316,
+        "height": 196.609375,
+        "ratioError": 0.00010501697301346091,
+        "inside": true
+      }
+    ]
+  }
+]

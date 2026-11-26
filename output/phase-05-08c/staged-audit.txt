@@ -1,0 +1,24 @@
+PASS: source/evidence hashes; exact .env-value/private-key scans; explicit staging without user data/runtime.
+PASS: git diff --cached --check.
+21 files excluding this report, 1834264 bytes, max 492520 bytes.
+  492520 output/phase-05-08c/library-inspection.png
+  284420 output/phase-05-08c/after-1440.png
+  267976 output/phase-05-08c/study-unaffected.png
+  261808 output/phase-05-08c/before-desktop.png
+  220903 output/phase-05-08c/after-390.png
+  204245 output/phase-05-08c/after-768.png
+   44464 apps/web/src/app/globals.css
+   21591 scripts/audit_project.py
+    9743 output/phase-05-08b/preview-manifest.json
+    5350 design/step-01/source-hashes.json
+    5032 apps/web/src/components/learning/directory.tsx
+    2889 output/phase-05-08c/inspect-covers.cjs
+    2862 docs/checkpoint.md
+    2666 output/phase-05-08c/geometry.json
+    2481 output/phase-05-08c/preview-manifest.json
+    2427 docs/stage-05-08c-audit.md
+    1251 output/phase-05-08c/build-check.txt
+     968 output/phase-05-08c/audit-check.txt
+     385 output/phase-05-08c/browser-initial-check.txt
+     209 output/phase-05-08c/browser-check.txt
+      74 output/phase-05-08c/deployment-check.txt

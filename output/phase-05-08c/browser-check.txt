@@ -1,0 +1,3 @@
+IELTS page: 雅思 · 语言与世界 course cards: 11
+PASS: 15 cover ratio/containment checks at 1440/768/390; no page overflow or browser errors.
+PASS: picture course entry and body selection remain usable.

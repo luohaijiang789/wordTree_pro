@@ -1,6 +1,6 @@
 {
   "version": "design-1.0",
-  "date": "2026-11-26",
+  "date": "2026-11-27",
   "hash": "sha256",
   "files": {
     ".gitignore": "4db5867fe137d66effbc4556e6528229d127ffe949708cfd7bbb72202ab8366f",
@@ -41,7 +41,7 @@
     "design/step-01/screens/T02-group-layouts.svg": "f1dc5229a5b4ff886d945996756ec9bc6c502b5806162867bfd8647a99cc5bb6",
     "design/step-01/validation.md": "02c1d54f55cd2b80637be15f0df1314cf6615288d0504c81ce37c699b7d5520e",
     "docs/architecture.md": "2ebc3a3038c001dcebdbb5d0a7a8b5038dd5b6913a3fd1fab6350054c30c0d70",
-    "docs/checkpoint.md": "0d2773d1f7fbfca278b8c33a9ed5fb944fdc417c3310db55c77e959ca81f8201",
+    "docs/checkpoint.md": "d1ad2832c2d69a4ef1e7a2f9a0065269c27d06a4cdecd393750a1c8ca9e3808d",
     "docs/design-decisions.md": "2d40ebbe5ebd41908bdaa867a7267b489e25baae4aa01dcd90fa2f72f4a87341",
     "docs/design.md": "40db8e6e7873043ab55a4718b0bbdd5e0c99363ba7921daf45dded42be731791",
     "docs/execution-plan.md": "43e132f0693290c8b7886c4448631397708f16381ba3cd21a1ce5c1525496856",
@@ -50,7 +50,7 @@
     "docs/research.md": "a127d4a9034300a82558e6a572b9509cbf9c886ed7a0d937e57a99d4eb451309",
     "docs/site-audit.md": "c168d82397bf8e4b8f1ccbf0bf89dd26e88b38479ca4d374ebc4ea847ada597d",
     "docs/stage-01-audit.md": "924b44a7d7ded1f6a0291b0e11d8b22fb5a76f66baa774c8ef02a3c6bafc088c",
-    "scripts/audit_project.py": "16d0b8d8f28608510368e1b59f3f4c772feb4f64211379b98e554bc9ab8cca08"
+    "scripts/audit_project.py": "5d5c3980b8178034af09c629b63a5dd5fbc6bb394d2022e250d4b3c33d1c8352"
   },
-  "maintenance_note": "Original design SVG/PNG bytes preserved. Maintained checkpoint/audit hashes updated only; actual current picture/concept UI evidence: output/phase-05-08b/preview-manifest.json. Historical screenshots remain archived."
+  "maintenance_note": "Original design SVG/PNG unchanged. Maintained source index updated for checkpoint/audit; current cover proportion evidence: output/phase-05-08c/preview-manifest.json."
 }

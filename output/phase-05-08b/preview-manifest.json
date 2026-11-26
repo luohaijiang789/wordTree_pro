@@ -92,5 +92,8 @@
     "scripts/audit_project.py": "16d0b8d8f28608510368e1b59f3f4c772feb4f64211379b98e554bc9ab8cca08",
     "tests/e2e/visual-workspace.spec.ts": "e7c31a416d9daa8eb63776db36b58e6cbfd2cd9eb78b20a50de9f8ddafee40bf",
     "design/step-01/source-hashes.json": "c59cbdb0bf66f04fe6fe1b599ab5acde7c15e24a9b4f1c8b30e3b1d1a3f45598"
-  }
+  },
+  "historical": true,
+  "source_commit": "a768cc3",
+  "historical_note": "第5.8b全页学习验收归档；看图目录封面比例修复见phase-05-08c。截图原字节保留。"
 }

@@ -1,0 +1,9 @@
+IELTS page: 雅思 · 语言与世界 course cards: 11
+locator.innerText: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('[aria-label="原始词表"] [role="status"]')[22m
+
+    at /home/admin/code/wordTree_pro/output/phase-05-08c/inspect-covers.cjs:34:88 {
+  log: [ `  - waiting for locator('[aria-label="原始词表"] [role="status"]')` ],
+  name: 'TimeoutError'
+}

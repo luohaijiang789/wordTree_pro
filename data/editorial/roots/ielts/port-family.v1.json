@@ -1,0 +1,1011 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "port-family",
+      "version": 1,
+      "title": "port：携带词族与方向前缀",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 port：核心是拉丁 portare“携带”，再分清可携带、跨处运送、带回/支撑和历史借入；港口 port、门 portal 来自别的词源，不并入本族。",
+      "senses": [
+        {
+          "word": "portable",
+          "pos": "adjective",
+          "definition_zh": "便于携带、可在不同地点使用的",
+          "definition_en": "Light or compact enough to be carried and used in different places.",
+          "example_en": "She carries a portable speaker in her backpack when she travels.",
+          "example_zh": "她旅行时背包里带着一个便携音箱。",
+          "prompt": "She carries a ___ speaker in her backpack when she travels.",
+          "answer": [
+            "portable"
+          ],
+          "sense_key": "portable-port-network",
+          "domain": "port-carry-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/portable"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "portability",
+          "pos": "noun",
+          "definition_zh": "便于携带、可移动的特性",
+          "definition_en": "The quality of being easy to carry or move.",
+          "example_en": "The portability of the device makes it popular with commuters.",
+          "example_zh": "这种设备的便携性使它受到通勤者欢迎。",
+          "prompt": "The ___ of the device makes it popular with commuters.",
+          "answer": [
+            "portability"
+          ],
+          "sense_key": "portability-port-network",
+          "domain": "port-carry-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/portability"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "porter",
+          "pos": "noun",
+          "definition_zh": "在车站、酒店等替人搬运行李或货物的人",
+          "definition_en": "A person employed to carry luggage or goods, especially at a station or hotel.",
+          "example_en": "A porter helped us carry the suitcases to our room.",
+          "example_zh": "一位行李员帮我们把行李箱搬到房间。",
+          "prompt": "A ___ helped us carry the suitcases to our room.",
+          "answer": [
+            "porter"
+          ],
+          "sense_key": "porter-port-network",
+          "domain": "port-carry-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/porter"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "transport",
+          "pos": "verb / noun",
+          "definition_zh": "把人或货物从一处运到另一处；运输",
+          "definition_en": "To carry people or goods from one place to another.",
+          "example_en": "Companies transport fresh food to supermarkets every morning.",
+          "example_zh": "公司每天早上把新鲜食品运到超市。",
+          "prompt": "Companies ___ fresh food to supermarkets every morning.",
+          "answer": [
+            "transport"
+          ],
+          "sense_key": "transport-port-network",
+          "domain": "port-carry-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/transport"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "transportation",
+          "pos": "noun",
+          "definition_zh": "运输；运输系统或交通工具",
+          "definition_en": "The act or system of carrying people or goods from one place to another.",
+          "example_en": "Public transportation is cheaper than driving in the city centre.",
+          "example_zh": "在市中心，公共交通比开车便宜。",
+          "prompt": "Public ___ is cheaper than driving in the city centre.",
+          "answer": [
+            "transportation"
+          ],
+          "sense_key": "transportation-port-network",
+          "domain": "port-carry-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/transportation"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "import",
+          "pos": "verb / noun",
+          "definition_zh": "把商品、数据等从外部带入本国或本系统；进口",
+          "definition_en": "To bring goods or data into a country or system from outside.",
+          "example_en": "Many countries import most of their coffee from Brazil.",
+          "example_zh": "许多国家的大部分咖啡从巴西进口。",
+          "prompt": "Many countries ___ most of their coffee from Brazil.",
+          "answer": [
+            "import"
+          ],
+          "sense_key": "import-port-network",
+          "domain": "port-carry-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/import"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "export",
+          "pos": "verb / noun",
+          "definition_zh": "把商品、数据等从本国或本系统送到外部；出口",
+          "definition_en": "To send goods or data out of a country or system.",
+          "example_en": "The company will export software to more than thirty countries.",
+          "example_zh": "这家公司将向三十多个国家出口软件。",
+          "prompt": "The company will ___ software to more than thirty countries.",
+          "answer": [
+            "export"
+          ],
+          "sense_key": "export-port-network",
+          "domain": "port-carry-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/export"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "deport",
+          "pos": "verb",
+          "definition_zh": "把外国人驱逐出境；放逐",
+          "definition_en": "To force a foreign person to leave a country.",
+          "example_en": "The government may deport him after his visa expires.",
+          "example_zh": "签证到期后，政府可能将他驱逐出境。",
+          "prompt": "The government may ___ him after his visa expires.",
+          "answer": [
+            "deport"
+          ],
+          "sense_key": "deport-port-network",
+          "domain": "port-carry-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/deport"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "deportation",
+          "pos": "noun",
+          "definition_zh": "驱逐出境；放逐",
+          "definition_en": "The act of forcing a foreign person to leave a country.",
+          "example_en": "The court stayed his deportation while it reviewed the case.",
+          "example_zh": "法院在复审案件期间暂缓了他的驱逐出境。",
+          "prompt": "The court stayed his ___ while it reviewed the case.",
+          "answer": [
+            "deportation"
+          ],
+          "sense_key": "deportation-port-network",
+          "domain": "port-carry-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/deportation"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "report",
+          "pos": "verb / noun",
+          "definition_zh": "把事件、情况或研究结果告诉他人；报告、报道",
+          "definition_en": "To tell someone about an event or situation, especially in an official or organized way.",
+          "example_en": "The committee will report its findings next week.",
+          "example_zh": "委员会下周将报告调查结果。",
+          "prompt": "The committee will ___ its findings next week.",
+          "answer": [
+            "report"
+          ],
+          "sense_key": "report-port-network",
+          "domain": "port-carry-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/report"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "reporter",
+          "pos": "noun",
+          "definition_zh": "记者；报道新闻的人",
+          "definition_en": "A person who gathers news and reports it.",
+          "example_en": "A reporter interviewed the scientists at the conference.",
+          "example_zh": "一名记者在会议上采访了这些科学家。",
+          "prompt": "A ___ interviewed the scientists at the conference.",
+          "answer": [
+            "reporter"
+          ],
+          "sense_key": "reporter-port-network",
+          "domain": "port-carry-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/reporter"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "support",
+          "pos": "verb / noun",
+          "definition_zh": "帮助某人或某事物维持、成功；从下方托住",
+          "definition_en": "To help someone or something succeed or continue; to hold something up from below.",
+          "example_en": "The scholarship can support students from low-income families.",
+          "example_zh": "这项奖学金可以支持来自低收入家庭的学生。",
+          "prompt": "The scholarship can ___ students from low-income families.",
+          "answer": [
+            "support"
+          ],
+          "sense_key": "support-port-network",
+          "domain": "port-carry-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/support"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "supportive",
+          "pos": "adjective",
+          "definition_zh": "给予支持、鼓励的",
+          "definition_en": "Giving help, encouragement, or approval.",
+          "example_en": "Her colleagues were supportive when she proposed the new plan.",
+          "example_zh": "她提出新计划时，同事们都很支持。",
+          "prompt": "Her colleagues were ___ when she proposed the new plan.",
+          "answer": [
+            "supportive"
+          ],
+          "sense_key": "supportive-port-network",
+          "domain": "port-carry-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/supportive"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "portfolio",
+          "pos": "noun",
+          "definition_zh": "作品集；投资组合；（旧）公文包",
+          "definition_en": "A collection of work, investments, or documents kept together.",
+          "example_en": "The designer sent a portfolio of recent projects to the client.",
+          "example_zh": "设计师把近期项目的作品集发给了客户。",
+          "prompt": "The designer sent a ___ of recent projects to the client.",
+          "answer": [
+            "portfolio"
+          ],
+          "sense_key": "portfolio-port-network",
+          "domain": "port-carry-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/portfolio"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "port：携带词族与方向前缀",
+        "focus": "port",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；历史借入单独标注，不把所有同形词都算作 portare 的后代。",
+        "nodes": [
+          {
+            "word": "portable",
+            "label": "便携的"
+          },
+          {
+            "word": "portability",
+            "label": "便携性"
+          },
+          {
+            "word": "porter",
+            "label": "行李员"
+          },
+          {
+            "word": "transport",
+            "label": "运输"
+          },
+          {
+            "word": "transportation",
+            "label": "运输系统"
+          },
+          {
+            "word": "import",
+            "label": "进口"
+          },
+          {
+            "word": "export",
+            "label": "出口"
+          },
+          {
+            "word": "deport",
+            "label": "驱逐出境"
+          },
+          {
+            "word": "deportation",
+            "label": "驱逐出境（名词）"
+          },
+          {
+            "word": "report",
+            "label": "报告"
+          },
+          {
+            "word": "reporter",
+            "label": "记者"
+          },
+          {
+            "word": "support",
+            "label": "支持"
+          },
+          {
+            "word": "supportive",
+            "label": "支持的"
+          },
+          {
+            "word": "portfolio",
+            "label": "作品集；组合"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "portable": {
+            "memory": "port（携带）+ -able（能……的）：能带着走的。",
+            "caution": "本课取物品便携义；软件语境里的“可移植”是另一层扩展，不改变这里的构词。",
+            "syllables": [
+              "por",
+              "ta",
+              "ble"
+            ],
+            "phonetic": "'pɒ:tәbl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "port",
+                "kind": "root",
+                "meaning": "携带"
+              },
+              {
+                "text": "able",
+                "kind": "suffix",
+                "meaning": "能……的"
+              }
+            ],
+            "origin_note": "portable 经古法语进入英语，可回溯到拉丁 portabilis；核心是 portare“携带”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/portable"
+            ]
+          },
+          "portability": {
+            "memory": "portable 把 -able 换成 -ability，得到“可携带的性质”。",
+            "caution": "拼写是 port + abil + ity，不是 portable 直接加 -ity；软件里也可指可移植性。",
+            "syllables": [
+              "por",
+              "ta",
+              "bil",
+              "i",
+              "ty"
+            ],
+            "phonetic": ".pɒ:tә'biliti",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "port",
+                "kind": "root",
+                "meaning": "携带"
+              },
+              {
+                "text": "abil",
+                "kind": "base",
+                "meaning": "able 的词干变化"
+              },
+              {
+                "text": "ity",
+                "kind": "suffix",
+                "meaning": "名词性质"
+              }
+            ],
+            "origin_note": "由 portable 加 -ity 形成，拼写中 able 变为 abil-；port 仍来自 portare“携带”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/portability"
+            ]
+          },
+          "porter": {
+            "memory": "port（携带）+ -er（做事的人）：替人搬运行李的人。",
+            "caution": "porter 还可指“门房、看门人”，那一义来自拉丁 porta“门”，不是 portare；本课只取搬运义。",
+            "syllables": [
+              "por",
+              "ter"
+            ],
+            "phonetic": "'pɒ:tә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "port",
+                "kind": "root",
+                "meaning": "携带"
+              },
+              {
+                "text": "er",
+                "kind": "suffix",
+                "meaning": "做事的人"
+              }
+            ],
+            "origin_note": "搬运义的 porter 经古法语 porteur 来自拉丁 portator，与 portare 相关；看门人义是另一个同形词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/porter"
+            ]
+          },
+          "transport": {
+            "memory": "trans-（跨越）+ port（携带）：把东西从一处带到另一处。",
+            "caution": "英式英语中 transport 也可作名词；美式口语更常用 transportation。",
+            "syllables": [
+              "trans",
+              "port"
+            ],
+            "phonetic": "træns'pɒ:t",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "trans",
+                "kind": "prefix",
+                "meaning": "跨越"
+              },
+              {
+                "text": "port",
+                "kind": "root",
+                "meaning": "携带"
+              }
+            ],
+            "origin_note": "来自拉丁 transportare，trans-“跨越”+ portare“携带”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/transport"
+            ]
+          },
+          "transportation": {
+            "memory": "transport + -ation：运输这件事或运输系统。",
+            "caution": "transportation 更常见于美式英语；英式英语常用 transport。",
+            "syllables": [
+              "trans",
+              "por",
+              "ta",
+              "tion"
+            ],
+            "phonetic": ".trænspә'teiʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "trans",
+                "kind": "prefix",
+                "meaning": "跨越"
+              },
+              {
+                "text": "port",
+                "kind": "root",
+                "meaning": "携带"
+              },
+              {
+                "text": "ation",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "由 transport 加 -ation 构成；词根仍是 portare“携带”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/transportation"
+            ]
+          },
+          "import": {
+            "memory": "im-（向内）+ port（携带）：把东西带进来。",
+            "caution": "import 也可作名词“进口品”；计算机里的“导入数据”是同一“带入”方向。",
+            "syllables": [
+              "im",
+              "port"
+            ],
+            "phonetic": "im'pɒ:t",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "im",
+                "kind": "prefix",
+                "meaning": "向内"
+              },
+              {
+                "text": "port",
+                "kind": "root",
+                "meaning": "携带"
+              }
+            ],
+            "origin_note": "来自拉丁 importare，in-“向内”+ portare“携带”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/import"
+            ]
+          },
+          "export": {
+            "memory": "ex-（向外）+ port（携带）：把东西带出去。",
+            "caution": "export 也可作名词“出口品”；与 import 方向相反，但都围绕 portare“携带”。",
+            "syllables": [
+              "ex",
+              "port"
+            ],
+            "phonetic": "ik'spɒ:t",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ex",
+                "kind": "prefix",
+                "meaning": "向外"
+              },
+              {
+                "text": "port",
+                "kind": "root",
+                "meaning": "携带"
+              }
+            ],
+            "origin_note": "来自拉丁 exportare，ex-“向外”+ portare“携带”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/export"
+            ]
+          },
+          "deport": {
+            "memory": "de-（离开）+ port（携带）：把人带走、遣送出境。",
+            "caution": "deport 还有“举止”的旧义（deport oneself），本课不取；现代常见义是驱逐出境。",
+            "syllables": [
+              "de",
+              "port"
+            ],
+            "phonetic": "di'pɒ:t",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "de",
+                "kind": "prefix",
+                "meaning": "离开"
+              },
+              {
+                "text": "port",
+                "kind": "root",
+                "meaning": "携带"
+              }
+            ],
+            "origin_note": "来自法语 déporter / 拉丁 deportare，de-“离开”+ portare“携带”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/deport"
+            ]
+          },
+          "deportation": {
+            "memory": "deport + -ation：驱逐出境这件事。",
+            "caution": "deportation 是法律/行政语境的名词；不要与“出口”exportation 混淆。",
+            "syllables": [
+              "de",
+              "por",
+              "ta",
+              "tion"
+            ],
+            "phonetic": ".di:pɒ:'teiʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "de",
+                "kind": "prefix",
+                "meaning": "离开"
+              },
+              {
+                "text": "port",
+                "kind": "root",
+                "meaning": "携带"
+              },
+              {
+                "text": "ation",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "由 deport 加 -ation 构成，词源仍回到拉丁 deportare。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/deportation"
+            ]
+          },
+          "report": {
+            "memory": "re-（回）+ port（携带）：把消息带回来 → 报告。",
+            "caution": "report 里的 re- 是“带回”，不是“再次”；不要解释成“再次携带”。",
+            "syllables": [
+              "re",
+              "port"
+            ],
+            "phonetic": "ri'pɒ:t",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "回"
+              },
+              {
+                "text": "port",
+                "kind": "root",
+                "meaning": "携带"
+              }
+            ],
+            "origin_note": "来自拉丁 reportare，re-“回”+ portare“携带”，原意是把消息带回来。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/report"
+            ]
+          },
+          "reporter": {
+            "memory": "report + -er：做报道的人。",
+            "caution": "reporter 是“报道者”，不是“重复携带的人”；re- 仍取“回/带回”方向。",
+            "syllables": [
+              "re",
+              "por",
+              "ter"
+            ],
+            "phonetic": "ri'pɒ:tә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "回"
+              },
+              {
+                "text": "port",
+                "kind": "root",
+                "meaning": "携带"
+              },
+              {
+                "text": "er",
+                "kind": "suffix",
+                "meaning": "做事的人"
+              }
+            ],
+            "origin_note": "由 report 加 -er 构成；report 来自拉丁 reportare。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/reporter"
+            ]
+          },
+          "support": {
+            "memory": "sup-（sub- 的拼写变体，表示“在下”）+ port（携带）：从下面托住 → 支持。",
+            "caution": "sup- 不是 super-；support 不是“超级携带”。",
+            "syllables": [
+              "sup",
+              "port"
+            ],
+            "phonetic": "sә'pɒ:t",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sup",
+                "kind": "prefix",
+                "meaning": "sub- 的拼写变体，表示在下"
+              },
+              {
+                "text": "port",
+                "kind": "root",
+                "meaning": "携带"
+              }
+            ],
+            "origin_note": "来自拉丁 supportare，sub-“在下”+ portare“携带”，有“从下面托住”的意象。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/support"
+            ]
+          },
+          "supportive": {
+            "memory": "support + -ive：具有支持性质的。",
+            "caution": "supportive 常形容人或态度；描述制度/证据时也可用，但要注意搭配。",
+            "syllables": [
+              "sup",
+              "por",
+              "tive"
+            ],
+            "phonetic": "sә'pɔ:tiv",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sup",
+                "kind": "prefix",
+                "meaning": "sub- 的拼写变体，表示在下"
+              },
+              {
+                "text": "port",
+                "kind": "root",
+                "meaning": "携带"
+              },
+              {
+                "text": "ive",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ],
+            "origin_note": "由 support 加 -ive 构成；support 来自拉丁 supportare。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/supportive"
+            ]
+          },
+          "portfolio": {
+            "memory": "把作品像文件一样收在一起：portfolio 就是“作品集/组合”。",
+            "caution": "portfolio 是从意大利语整体借入的词，不要当作现代英语里随意用 port + folio 造词的模板；港口 port 也与它无关。",
+            "syllables": [
+              "port",
+              "fo",
+              "li",
+              "o"
+            ],
+            "phonetic": "pɒ:t'fәuliәu",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "port",
+                "kind": "root",
+                "meaning": "携带"
+              },
+              {
+                "text": "folio",
+                "kind": "base",
+                "meaning": "纸张；叶（意大利语 foglio）"
+              }
+            ],
+            "origin_note": "portfolio 借自意大利语 portafoglio，由 portare“携带”和 foglio“纸张”组成；英语把整词借入，不是现代 port+folio 的自由组合。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/portfolio"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "port-root",
+          "nodes": [
+            {
+              "id": "port-root",
+              "kind": "root",
+              "title": "port",
+              "meaning": "携带 · portare"
+            },
+            {
+              "id": "carry-rule",
+              "kind": "rule",
+              "title": "可携带",
+              "meaning": "port + -able / -er"
+            },
+            {
+              "id": "across-rule",
+              "kind": "rule",
+              "title": "跨处运送",
+              "meaning": "trans- / im- / ex- / de- + port"
+            },
+            {
+              "id": "back-rule",
+              "kind": "rule",
+              "title": "带回与支撑",
+              "meaning": "re- / sub- + port"
+            },
+            {
+              "id": "history-rule",
+              "kind": "rule",
+              "title": "历史借入",
+              "meaning": "整体借入，不按现代拼接"
+            },
+            {
+              "id": "portable",
+              "kind": "word",
+              "word": "portable"
+            },
+            {
+              "id": "portability",
+              "kind": "word",
+              "word": "portability"
+            },
+            {
+              "id": "porter",
+              "kind": "word",
+              "word": "porter"
+            },
+            {
+              "id": "transport",
+              "kind": "word",
+              "word": "transport"
+            },
+            {
+              "id": "transportation",
+              "kind": "word",
+              "word": "transportation"
+            },
+            {
+              "id": "import",
+              "kind": "word",
+              "word": "import"
+            },
+            {
+              "id": "export",
+              "kind": "word",
+              "word": "export"
+            },
+            {
+              "id": "deport",
+              "kind": "word",
+              "word": "deport"
+            },
+            {
+              "id": "deportation",
+              "kind": "word",
+              "word": "deportation"
+            },
+            {
+              "id": "report",
+              "kind": "word",
+              "word": "report"
+            },
+            {
+              "id": "reporter",
+              "kind": "word",
+              "word": "reporter"
+            },
+            {
+              "id": "support",
+              "kind": "word",
+              "word": "support"
+            },
+            {
+              "id": "supportive",
+              "kind": "word",
+              "word": "supportive"
+            },
+            {
+              "id": "portfolio",
+              "kind": "word",
+              "word": "portfolio"
+            }
+          ],
+          "edges": [
+            {
+              "source": "port-root",
+              "target": "carry-rule",
+              "label": "能携带 · 搬运",
+              "explanation": "port 的核心义是“携带”。先看可以直接带着走的人或物。",
+              "basis": "grouping"
+            },
+            {
+              "source": "port-root",
+              "target": "across-rule",
+              "label": "跨越 · 进出 · 离开",
+              "explanation": "加上方向前缀后，携带的方向发生变化：跨越、向内、向外或离开。",
+              "basis": "grouping"
+            },
+            {
+              "source": "port-root",
+              "target": "back-rule",
+              "label": "带回 · 从下托住",
+              "explanation": "re- 表示“回”，sub- 表示“在下”；两词都用 port 的“携带”意象，但方向和意象不同。",
+              "basis": "grouping"
+            },
+            {
+              "source": "port-root",
+              "target": "history-rule",
+              "label": "历史形式",
+              "explanation": "有些词是整体借入，不能按现代英语前缀规则随意拆分；单独放在历史分支。",
+              "basis": "grouping"
+            },
+            {
+              "source": "carry-rule",
+              "target": "portable",
+              "label": "port + -able",
+              "explanation": "port“携带”加 -able“能……的”，得到“能携带的、便携的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "portable",
+              "target": "portability",
+              "label": "portable → -ability",
+              "explanation": "形容词 portable 对应名词 portability；拼写中 able 变为 abil-，再加 -ity。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "carry-rule",
+              "target": "porter",
+              "label": "port + -er",
+              "explanation": "port“携带”加 -er“做事的人”，得到替人搬运行李的人。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "across-rule",
+              "target": "transport",
+              "label": "trans- + port",
+              "explanation": "trans- 表示“跨越”，transport 把人或物从一处运到另一处。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "transport",
+              "target": "transportation",
+              "label": "transport + -ation",
+              "explanation": "transport 加 -ation 构成名词，表示运输行为或运输系统。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "across-rule",
+              "target": "import",
+              "label": "im- + port",
+              "explanation": "im- 是 in- 在 p 前的拼写变体，表示“向内”；import 把东西带进来。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "across-rule",
+              "target": "export",
+              "label": "ex- + port",
+              "explanation": "ex- 表示“向外”；export 把东西带出去。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "across-rule",
+              "target": "deport",
+              "label": "de- + port",
+              "explanation": "de- 表示“离开”；deport 把人带走、遣送出境。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "deport",
+              "target": "deportation",
+              "label": "deport + -ation",
+              "explanation": "deport 加 -ation 构成名词，表示驱逐出境这一行为。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "back-rule",
+              "target": "report",
+              "label": "re- + port（带回）",
+              "explanation": "re- 在这里是“回”，不是“再次”；report 原意是把消息带回来。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "report",
+              "target": "reporter",
+              "label": "report + -er",
+              "explanation": "report 加 -er，表示做报道的人。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "back-rule",
+              "target": "support",
+              "label": "sup- + port（从下托住）",
+              "explanation": "sup- 是 sub- 的拼写变体，表示“在下”；support 有从下面托住的意象。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "support",
+              "target": "supportive",
+              "label": "support + -ive",
+              "explanation": "support 加 -ive，表示具有支持、鼓励性质的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "history-rule",
+              "target": "portfolio",
+              "label": "意大利语整体借入",
+              "explanation": "portfolio 借自意大利语 portafoglio；虽然含有 portare 和 foglio 的成分，但英语是整词借入，不能当作现代 port+folio 的自由组合。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/portfolio"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "port 词族的核心是拉丁 portare“携带”。英语中的 portable、report 等经法语或拉丁语进入，现代 import/export/transport 等可借方向前缀理解；港口 port 来自 portus，门 portal 来自 porta，不并入本族。",
+          "stages": [
+            {
+              "label": "拉丁 portare",
+              "meaning": "携带、运送"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "portable、porter、report、support 等进入英语"
+            },
+            {
+              "label": "方向前缀重组",
+              "meaning": "im-、ex-、trans-、de- 等与 port 形成现代学习关联"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/portable",
+            "https://en.wiktionary.org/wiki/report",
+            "https://en.wiktionary.org/wiki/support",
+            "https://en.wiktionary.org/wiki/portfolio"
+          ]
+        }
+      }
+    }
+  ]
+}

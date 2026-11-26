@@ -1,0 +1,1434 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "toefl",
+      "slug": "bio-family",
+      "version": 6,
+      "title": "bio-：生命科学、生命系统与生命记述",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 bio-：先分清生命科学学科、生命系统与过程、生命相关物质和生命记述；bio- 是组合形式，不是所有词都能按 bio + 后缀机械拆解。",
+      "senses": [
+        {
+          "word": "biology",
+          "pos": "noun",
+          "definition_zh": "生物学；研究生命现象与生物体的自然科学",
+          "definition_en": "The scientific study of living things and life processes.",
+          "example_en": "She studied biology at university.",
+          "example_zh": "她在大学学习生物学。",
+          "prompt": "She studied ___ at university.",
+          "answer": [
+            "biology"
+          ],
+          "sense_key": "biology-bio-life-network",
+          "domain": "bio-life-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/biology"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "biological",
+          "pos": "adjective",
+          "definition_zh": "生物的；生物学的",
+          "definition_en": "Relating to living things or to biology.",
+          "example_en": "The lab studies the biological effects of pollution.",
+          "example_zh": "实验室研究污染的生物学影响。",
+          "prompt": "The lab studies the ___ effects of pollution.",
+          "answer": [
+            "biological"
+          ],
+          "sense_key": "biological-bio-life-network",
+          "domain": "bio-life-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/biological"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "biologist",
+          "pos": "noun",
+          "definition_zh": "生物学家",
+          "definition_en": "A scientist who studies living things.",
+          "example_en": "The biologist collected samples from the river.",
+          "example_zh": "生物学家从河里采集了样本。",
+          "prompt": "The ___ collected samples from the river.",
+          "answer": [
+            "biologist"
+          ],
+          "sense_key": "biologist-bio-life-network",
+          "domain": "bio-life-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/biologist"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "biochemistry",
+          "pos": "noun",
+          "definition_zh": "生物化学",
+          "definition_en": "The chemistry of living things and life processes.",
+          "example_en": "Biochemistry helps explain how cells use energy.",
+          "example_zh": "生物化学帮助解释细胞如何利用能量。",
+          "prompt": "___ helps explain how cells use energy.",
+          "answer": [
+            "biochemistry"
+          ],
+          "sense_key": "biochemistry-bio-life-network",
+          "domain": "bio-life-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/biochemistry"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "biotechnology",
+          "pos": "noun",
+          "definition_zh": "生物技术；生物工艺学",
+          "definition_en": "The use of living systems or organisms to make products or solve problems.",
+          "example_en": "Biotechnology is used to develop new medicines.",
+          "example_zh": "生物技术被用于开发新药。",
+          "prompt": "___ is used to develop new medicines.",
+          "answer": [
+            "biotechnology"
+          ],
+          "sense_key": "biotechnology-bio-life-network",
+          "domain": "bio-life-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/biotechnology"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "microbiology",
+          "pos": "noun",
+          "definition_zh": "微生物学",
+          "definition_en": "The study of very small living things, such as bacteria and viruses.",
+          "example_en": "Microbiology examines bacteria and viruses.",
+          "example_zh": "微生物学研究细菌和病毒。",
+          "prompt": "___ examines bacteria and viruses.",
+          "answer": [
+            "microbiology"
+          ],
+          "sense_key": "microbiology-bio-life-network",
+          "domain": "bio-life-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/microbiology"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "bioinformatics",
+          "pos": "noun",
+          "definition_zh": "生物信息学",
+          "definition_en": "The use of computers and statistics to analyze biological data.",
+          "example_en": "Bioinformatics helps researchers compare large genetic datasets.",
+          "example_zh": "生物信息学帮助研究人员比较大型基因数据集。",
+          "prompt": "___ helps researchers compare large genetic datasets.",
+          "answer": [
+            "bioinformatics"
+          ],
+          "sense_key": "bioinformatics-bio-life-network",
+          "domain": "bio-life-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/bioinformatics"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "biophysics",
+          "pos": "noun",
+          "definition_zh": "生物物理学",
+          "definition_en": "The study of biological systems using the methods of physics.",
+          "example_en": "Biophysics explores how forces affect cells.",
+          "example_zh": "生物物理学研究力如何影响细胞。",
+          "prompt": "___ explores how forces affect cells.",
+          "answer": [
+            "biophysics"
+          ],
+          "sense_key": "biophysics-bio-life-network",
+          "domain": "bio-life-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/biophysics"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "biosphere",
+          "pos": "noun",
+          "definition_zh": "生物圈",
+          "definition_en": "The parts of Earth where life exists.",
+          "example_en": "Climate change affects the entire biosphere.",
+          "example_zh": "气候变化影响整个生物圈。",
+          "prompt": "Climate change affects the entire ___.",
+          "answer": [
+            "biosphere"
+          ],
+          "sense_key": "biosphere-bio-life-network",
+          "domain": "bio-life-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/biosphere"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "biodiversity",
+          "pos": "noun",
+          "definition_zh": "生物多样性",
+          "definition_en": "The variety of living things in a particular place or on Earth.",
+          "example_en": "The rainforest is known for its rich biodiversity.",
+          "example_zh": "雨林以其丰富的生物多样性闻名。",
+          "prompt": "The rainforest is known for its rich ___.",
+          "answer": [
+            "biodiversity"
+          ],
+          "sense_key": "biodiversity-bio-life-network",
+          "domain": "bio-life-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/biodiversity"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "biomass",
+          "pos": "noun",
+          "definition_zh": "生物量；生物质",
+          "definition_en": "The total mass of living things in an area, or material from living things used as fuel.",
+          "example_en": "The forest produces a large amount of biomass.",
+          "example_zh": "这片森林产生大量生物量。",
+          "prompt": "The forest produces a large amount of ___.",
+          "answer": [
+            "biomass"
+          ],
+          "sense_key": "biomass-bio-life-network",
+          "domain": "bio-life-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/biomass"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "biofuel",
+          "pos": "noun",
+          "definition_zh": "生物燃料",
+          "definition_en": "Fuel made from living or recently living material.",
+          "example_en": "The buses run on biofuel made from plant waste.",
+          "example_zh": "这些公交车使用由植物废料制成的生物燃料。",
+          "prompt": "The buses run on ___ made from plant waste.",
+          "answer": [
+            "biofuel"
+          ],
+          "sense_key": "biofuel-bio-life-network",
+          "domain": "bio-life-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/biofuel"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "biodegradable",
+          "pos": "adjective",
+          "definition_zh": "可生物降解的",
+          "definition_en": "Able to be broken down by living organisms.",
+          "example_en": "The packaging is biodegradable and breaks down quickly.",
+          "example_zh": "这种包装可生物降解，分解得很快。",
+          "prompt": "The packaging is ___ and breaks down quickly.",
+          "answer": [
+            "biodegradable"
+          ],
+          "sense_key": "biodegradable-bio-life-network",
+          "domain": "bio-life-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/biodegradable"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "biosynthesis",
+          "pos": "noun",
+          "definition_zh": "生物合成",
+          "definition_en": "The production of substances by living organisms.",
+          "example_en": "Plants use biosynthesis to make complex molecules.",
+          "example_zh": "植物利用生物合成制造复杂分子。",
+          "prompt": "Plants use ___ to make complex molecules.",
+          "answer": [
+            "biosynthesis"
+          ],
+          "sense_key": "biosynthesis-bio-life-network",
+          "domain": "bio-life-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/biosynthesis"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "antibiotic",
+          "pos": "noun / adjective",
+          "definition_zh": "抗生素；抗生的",
+          "definition_en": "A medicine that kills bacteria or stops them from growing.",
+          "example_en": "The doctor prescribed an antibiotic for the infection.",
+          "example_zh": "医生为感染开了抗生素。",
+          "prompt": "The doctor prescribed an ___ for the infection.",
+          "answer": [
+            "antibiotic"
+          ],
+          "sense_key": "antibiotic-bio-life-network",
+          "domain": "bio-life-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/antibiotic"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "probiotic",
+          "pos": "noun / adjective",
+          "definition_zh": "益生菌；益生菌的",
+          "definition_en": "A food or supplement containing helpful bacteria.",
+          "example_en": "Yogurt contains probiotic bacteria that support digestion.",
+          "example_zh": "酸奶含有有助于消化的益生菌。",
+          "prompt": "Yogurt contains ___ bacteria that support digestion.",
+          "answer": [
+            "probiotic"
+          ],
+          "sense_key": "probiotic-bio-life-network",
+          "domain": "bio-life-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/probiotic"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "symbiosis",
+          "pos": "noun",
+          "definition_zh": "共生；共生关系",
+          "definition_en": "A close and long-term relationship between different organisms.",
+          "example_en": "The coral and algae live in symbiosis.",
+          "example_zh": "珊瑚和藻类以共生关系生活。",
+          "prompt": "The coral and algae live in ___.",
+          "answer": [
+            "symbiosis"
+          ],
+          "sense_key": "symbiosis-bio-life-network",
+          "domain": "bio-life-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/symbiosis"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "symbiotic",
+          "pos": "adjective",
+          "definition_zh": "共生的",
+          "definition_en": "Relating to symbiosis.",
+          "example_en": "The bacteria have a symbiotic relationship with the plant.",
+          "example_zh": "这些细菌与植物有共生关系。",
+          "prompt": "The bacteria have a ___ relationship with the plant.",
+          "answer": [
+            "symbiotic"
+          ],
+          "sense_key": "symbiotic-bio-life-network",
+          "domain": "bio-life-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/symbiotic"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "biography",
+          "pos": "noun",
+          "definition_zh": "传记",
+          "definition_en": "The story of a person’s life written by someone else.",
+          "example_en": "She wrote a biography of the scientist.",
+          "example_zh": "她写了这位科学家的传记。",
+          "prompt": "She wrote a ___ of the scientist.",
+          "answer": [
+            "biography"
+          ],
+          "sense_key": "biography-bio-life-network",
+          "domain": "bio-life-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/biography"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "autobiography",
+          "pos": "noun",
+          "definition_zh": "自传",
+          "definition_en": "The story of a person’s life written by that person.",
+          "example_en": "His autobiography describes his childhood in the countryside.",
+          "example_zh": "他的自传描写了他在乡下的童年。",
+          "prompt": "His ___ describes his childhood in the countryside.",
+          "answer": [
+            "autobiography"
+          ],
+          "sense_key": "autobiography-bio-life-network",
+          "domain": "bio-life-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/autobiography"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "bio-：生命科学、生命系统与生命记述",
+        "focus": "bio-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；bio- 是组合形式，不能把所有词都机械拆成 bio + 后缀。",
+        "nodes": [
+          {
+            "word": "biology",
+            "label": "生物学"
+          },
+          {
+            "word": "biological",
+            "label": "生物的"
+          },
+          {
+            "word": "biologist",
+            "label": "生物学家"
+          },
+          {
+            "word": "biochemistry",
+            "label": "生物化学"
+          },
+          {
+            "word": "biotechnology",
+            "label": "生物技术"
+          },
+          {
+            "word": "microbiology",
+            "label": "微生物学"
+          },
+          {
+            "word": "bioinformatics",
+            "label": "生物信息学"
+          },
+          {
+            "word": "biophysics",
+            "label": "生物物理学"
+          },
+          {
+            "word": "biosphere",
+            "label": "生物圈"
+          },
+          {
+            "word": "biodiversity",
+            "label": "生物多样性"
+          },
+          {
+            "word": "biomass",
+            "label": "生物量"
+          },
+          {
+            "word": "biofuel",
+            "label": "生物燃料"
+          },
+          {
+            "word": "biodegradable",
+            "label": "可生物降解的"
+          },
+          {
+            "word": "biosynthesis",
+            "label": "生物合成"
+          },
+          {
+            "word": "antibiotic",
+            "label": "抗生素"
+          },
+          {
+            "word": "probiotic",
+            "label": "益生菌"
+          },
+          {
+            "word": "symbiosis",
+            "label": "共生"
+          },
+          {
+            "word": "symbiotic",
+            "label": "共生的"
+          },
+          {
+            "word": "biography",
+            "label": "传记"
+          },
+          {
+            "word": "autobiography",
+            "label": "自传"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "biology": {
+            "memory": "bio-（生命）+ -logy（学科）：研究生命的学科。",
+            "caution": "biology 指学科；具体“生物”常用 living things 或 organisms，不要一律用 biology 代替。",
+            "syllables": [
+              "bi",
+              "ol",
+              "o",
+              "gy"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "来自希腊 bios“生命”+ -logia“研究、论述”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/biology"
+            ],
+            "phonetic": "bai'ɒlәdʒi",
+            "parts": [
+              {
+                "text": "bio",
+                "kind": "root",
+                "meaning": "生命"
+              },
+              {
+                "text": "logy",
+                "kind": "suffix",
+                "meaning": "学科；研究"
+              }
+            ]
+          },
+          "biological": {
+            "memory": "biology 的形容词形式：与生物或生物学有关的。",
+            "caution": "biological 也可指“亲生的”，如 biological parent；本课取生物学义。",
+            "syllables": [
+              "bi",
+              "o",
+              "log",
+              "i",
+              "cal"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "由 biology 加 -ical 构成；词根仍是希腊 bios“生命”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/biological"
+            ],
+            "phonetic": ".baiәu'lɒdʒikәl",
+            "parts": [
+              {
+                "text": "bio",
+                "kind": "root",
+                "meaning": "生命"
+              },
+              {
+                "text": "log",
+                "kind": "root",
+                "meaning": "研究"
+              },
+              {
+                "text": "ical",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ]
+          },
+          "biologist": {
+            "memory": "biology + -ist：研究生物的人。",
+            "caution": "biologist 是人；biology 是学科，biological 是形容词，注意词性。",
+            "syllables": [
+              "bi",
+              "ol",
+              "o",
+              "gist"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "由 biology 加 -ist 构成；词根仍是希腊 bios“生命”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/biologist"
+            ],
+            "phonetic": "bai'ɒlәdʒist",
+            "parts": [
+              {
+                "text": "bio",
+                "kind": "root",
+                "meaning": "生命"
+              },
+              {
+                "text": "log",
+                "kind": "root",
+                "meaning": "研究"
+              },
+              {
+                "text": "ist",
+                "kind": "suffix",
+                "meaning": "从事……的人"
+              }
+            ]
+          },
+          "biochemistry": {
+            "memory": "bio-（生命）+ chemistry（化学）：研究生命过程的化学。",
+            "caution": "biochemistry 是学科名；不要把它拆成 bio + chemistry 后理解成“生物和化学的简单相加”。",
+            "syllables": [
+              "bi",
+              "o",
+              "chem",
+              "is",
+              "try"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "由 bio- 加 chemistry 构成；bio- 来自希腊 bios“生命”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/biochemistry"
+            ],
+            "phonetic": ".baiәu'kemistri",
+            "parts": [
+              {
+                "text": "bio",
+                "kind": "root",
+                "meaning": "生命"
+              },
+              {
+                "text": "chemistry",
+                "kind": "base",
+                "meaning": "化学"
+              }
+            ]
+          },
+          "biotechnology": {
+            "memory": "bio-（生命）+ technology（技术）：利用生命系统的技术。",
+            "caution": "biotechnology 是领域名；具体技术要看语境，不能把所有“生物+技术”都当作同一项技术。",
+            "syllables": [
+              "bi",
+              "o",
+              "tech",
+              "nol",
+              "o",
+              "gy"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "由 bio- 加 technology 构成；bio- 来自希腊 bios“生命”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/biotechnology"
+            ],
+            "phonetic": ".baiәutek'nɔlәdʒi",
+            "parts": [
+              {
+                "text": "bio",
+                "kind": "root",
+                "meaning": "生命"
+              },
+              {
+                "text": "technology",
+                "kind": "base",
+                "meaning": "技术"
+              }
+            ]
+          },
+          "microbiology": {
+            "memory": "micro-（微小）+ biology（生物学）：研究微生物的学科。",
+            "caution": "microbiology 是学科；microbe 是微生物，microbiologist 是微生物学家，注意词性。",
+            "syllables": [
+              "mi",
+              "cro",
+              "bi",
+              "ol",
+              "o",
+              "gy"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "由 micro- 加 biology 构成；micro- 来自希腊 mikros“小”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/microbiology"
+            ],
+            "phonetic": "maikrәjbai'ɔlәdʒi",
+            "parts": [
+              {
+                "text": "micro",
+                "kind": "prefix",
+                "meaning": "微小"
+              },
+              {
+                "text": "bio",
+                "kind": "root",
+                "meaning": "生命"
+              },
+              {
+                "text": "logy",
+                "kind": "suffix",
+                "meaning": "学科"
+              }
+            ]
+          },
+          "bioinformatics": {
+            "memory": "bio-（生命）+ informatics（信息学）：用计算和统计处理生物数据。",
+            "caution": "bioinformatics 是交叉学科；不要把它理解为“生物学的全部”，它强调数据和计算方法。",
+            "syllables": [
+              "bi",
+              "o",
+              "in",
+              "for",
+              "mat",
+              "ics"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "由 bio- 加 informatics 构成；bio- 来自希腊 bios“生命”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/bioinformatics"
+            ],
+            "phonetic": "bi:əʊɪn'fɔ:mətɪks",
+            "parts": [
+              {
+                "text": "bio",
+                "kind": "root",
+                "meaning": "生命"
+              },
+              {
+                "text": "informatics",
+                "kind": "base",
+                "meaning": "信息学"
+              }
+            ]
+          },
+          "biophysics": {
+            "memory": "bio-（生命）+ physics（物理学）：用物理学方法研究生命系统。",
+            "caution": "biophysics 是交叉学科；与 biochemistry 不同，它更关注物理过程和力。",
+            "syllables": [
+              "bi",
+              "o",
+              "phys",
+              "ics"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "由 bio- 加 physics 构成；bio- 来自希腊 bios“生命”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/biophysics"
+            ],
+            "phonetic": ".baiәu'fiziks",
+            "parts": [
+              {
+                "text": "bio",
+                "kind": "root",
+                "meaning": "生命"
+              },
+              {
+                "text": "physics",
+                "kind": "base",
+                "meaning": "物理学"
+              }
+            ]
+          },
+          "biosphere": {
+            "memory": "bio-（生命）+ sphere（球/范围）：生命存在的地球范围。",
+            "caution": "biosphere 指生命存在的整体范围，不是某一个生态系统；不要与 habitat 混用。",
+            "syllables": [
+              "bi",
+              "o",
+              "sphere"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "由 bio- 加 sphere 构成；bio- 来自希腊 bios“生命”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/biosphere"
+            ],
+            "phonetic": "'baiәsfiә",
+            "parts": [
+              {
+                "text": "bio",
+                "kind": "root",
+                "meaning": "生命"
+              },
+              {
+                "text": "sphere",
+                "kind": "root",
+                "meaning": "球；范围"
+              }
+            ]
+          },
+          "biodiversity": {
+            "memory": "bio-（生命）+ diversity（多样性）：生命种类的多样。",
+            "caution": "biodiversity 是整体概念，常与生态系统、物种和基因三个层面相关；不要只理解为“动物很多”。ECDICT 快照无本词记音，本课暂不冒充已核对 IPA。",
+            "syllables": [
+              "bi",
+              "o",
+              "di",
+              "ver",
+              "si",
+              "ty"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "由 bio- 加 diversity 构成；bio- 来自希腊 bios“生命”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/biodiversity"
+            ],
+            "parts": [
+              {
+                "text": "bio",
+                "kind": "root",
+                "meaning": "生命"
+              },
+              {
+                "text": "diversity",
+                "kind": "base",
+                "meaning": "多样性"
+              }
+            ]
+          },
+          "biomass": {
+            "memory": "bio-（生命）+ mass（质量/物质）：生物体的总量或生物质。",
+            "caution": "biomass 可指生态学上的生物量，也可指用作燃料的生物质；语境不同。",
+            "syllables": [
+              "bi",
+              "o",
+              "mass"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "由 bio- 加 mass 构成；bio- 来自希腊 bios“生命”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/biomass"
+            ],
+            "phonetic": "'baiәumæs",
+            "parts": [
+              {
+                "text": "bio",
+                "kind": "root",
+                "meaning": "生命"
+              },
+              {
+                "text": "mass",
+                "kind": "base",
+                "meaning": "质量；物质"
+              }
+            ]
+          },
+          "biofuel": {
+            "memory": "bio-（生命）+ fuel（燃料）：来自生物材料的燃料。",
+            "caution": "biofuel 是一类燃料的总称，不等于“所有生物材料都能直接当燃料”。",
+            "syllables": [
+              "bi",
+              "o",
+              "fuel"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "由 bio- 加 fuel 构成；bio- 来自希腊 bios“生命”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/biofuel"
+            ],
+            "phonetic": "baiәu'fju:әl",
+            "parts": [
+              {
+                "text": "bio",
+                "kind": "root",
+                "meaning": "生命"
+              },
+              {
+                "text": "fuel",
+                "kind": "base",
+                "meaning": "燃料"
+              }
+            ]
+          },
+          "biodegradable": {
+            "memory": "bio-（生命）+ degrad(e)（降解）+ -able（能……的）：能被生物分解的。",
+            "caution": "biodegradable 表示可被生物分解，不表示在任何环境里都很快消失；条件很重要。",
+            "syllables": [
+              "bi",
+              "o",
+              "de",
+              "grad",
+              "a",
+              "ble"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "由 bio- 加 degradable 构成；bio- 来自希腊 bios“生命”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/biodegradable"
+            ],
+            "phonetic": ".baiәudi'greidәbl",
+            "parts": [
+              {
+                "text": "bio",
+                "kind": "root",
+                "meaning": "生命"
+              },
+              {
+                "text": "degrad",
+                "kind": "base",
+                "meaning": "降解"
+              },
+              {
+                "text": "able",
+                "kind": "suffix",
+                "meaning": "能……的"
+              }
+            ]
+          },
+          "biosynthesis": {
+            "memory": "bio-（生命）+ synthesis（合成）：生物体内的合成过程。",
+            "caution": "biosynthesis 是生物体内进行的合成；不要与实验室里的化学合成混为一谈。",
+            "syllables": [
+              "bi",
+              "o",
+              "syn",
+              "the",
+              "sis"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "由 bio- 加 synthesis 构成；synthesis 来自希腊 syn- + thesis。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/biosynthesis"
+            ],
+            "phonetic": ".baiәu'sinθisis",
+            "parts": [
+              {
+                "text": "bio",
+                "kind": "root",
+                "meaning": "生命"
+              },
+              {
+                "text": "synthesis",
+                "kind": "base",
+                "meaning": "合成"
+              }
+            ]
+          },
+          "antibiotic": {
+            "memory": "anti-（对抗）+ bio（生命）+ -tic：对抗微生物生命的药物。",
+            "caution": "antibiotic 主要针对细菌，不针对病毒；日常说“消炎药”不等同于抗生素。",
+            "syllables": [
+              "an",
+              "ti",
+              "bi",
+              "ot",
+              "ic"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "由 anti- + bio- + -tic 构成；bio- 来自希腊 bios“生命”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/antibiotic"
+            ],
+            "phonetic": ".æntibai'ɒtik",
+            "parts": [
+              {
+                "text": "anti",
+                "kind": "prefix",
+                "meaning": "反对；对抗"
+              },
+              {
+                "text": "bio",
+                "kind": "root",
+                "meaning": "生命"
+              },
+              {
+                "text": "tic",
+                "kind": "suffix",
+                "meaning": "形容词/名词形式"
+              }
+            ]
+          },
+          "probiotic": {
+            "memory": "pro-（支持/为了）+ bio（生命）+ -tic：支持生命/有益菌群的。",
+            "caution": "probiotic 指补充有益微生物的产品或成分；它不是“所有细菌都有益”的意思。",
+            "syllables": [
+              "pro",
+              "bi",
+              "ot",
+              "ic"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "由 pro- + bio- + -tic 构成；bio- 来自希腊 bios“生命”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/probiotic"
+            ],
+            "phonetic": "prә,bai'ɔtik",
+            "parts": [
+              {
+                "text": "pro",
+                "kind": "prefix",
+                "meaning": "支持；为了"
+              },
+              {
+                "text": "bio",
+                "kind": "root",
+                "meaning": "生命"
+              },
+              {
+                "text": "tic",
+                "kind": "suffix",
+                "meaning": "形容词/名词形式"
+              }
+            ]
+          },
+          "symbiosis": {
+            "memory": "sym-（共同）+ bio（生命）+ -sis：不同生物共同生活的关系。",
+            "caution": "symbiosis 是中性术语，关系可能是互利，也可能对一方有利、对另一方无害或有害；不要一律理解为“互相帮助”。",
+            "syllables": [
+              "sym",
+              "bi",
+              "o",
+              "sis"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "由希腊 syn-“共同”+ bios“生命”+ -sis 构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/symbiosis"
+            ],
+            "phonetic": ".simbai'әusis",
+            "parts": [
+              {
+                "text": "sym",
+                "kind": "prefix",
+                "meaning": "共同"
+              },
+              {
+                "text": "bio",
+                "kind": "root",
+                "meaning": "生命"
+              },
+              {
+                "text": "sis",
+                "kind": "suffix",
+                "meaning": "状态；过程"
+              }
+            ]
+          },
+          "symbiotic": {
+            "memory": "symbiosis 的形容词形式：与共生有关的。",
+            "caution": "symbiotic 描述关系，不自动说明双方都受益；具体利益方向要看语境。",
+            "syllables": [
+              "sym",
+              "bi",
+              "ot",
+              "ic"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "由 symbiosis 加 -tic 构成；sym- + bios。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/symbiotic"
+            ],
+            "phonetic": ".simbai'ɒtik",
+            "parts": [
+              {
+                "text": "sym",
+                "kind": "prefix",
+                "meaning": "共同"
+              },
+              {
+                "text": "bio",
+                "kind": "root",
+                "meaning": "生命"
+              },
+              {
+                "text": "tic",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ]
+          },
+          "biography": {
+            "memory": "bio-（生平）+ -graphy（书写）：记录一个人一生的书。",
+            "caution": "biography 是他人写的传记；autobiography 是本人自传，注意区分。这里的 bio- 指“生平”，不是“生物学”。",
+            "syllables": [
+              "bi",
+              "og",
+              "ra",
+              "phy"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "来自希腊 bios“生命、生平”+ -graphia“书写”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/biography"
+            ],
+            "phonetic": "bai'ɒgrәfi",
+            "parts": [
+              {
+                "text": "bio",
+                "kind": "root",
+                "meaning": "生命；生平"
+              },
+              {
+                "text": "graphy",
+                "kind": "suffix",
+                "meaning": "书写；记录"
+              }
+            ]
+          },
+          "autobiography": {
+            "memory": "auto-（自己）+ bio（生平）+ -graphy（书写）：自己写自己的生平。",
+            "caution": "autobiography 是自传；biography 是他人写的传记；autobiographical 是形容词。",
+            "syllables": [
+              "au",
+              "to",
+              "bi",
+              "og",
+              "ra",
+              "phy"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "由 auto- + bio- + -graphy 构成；bio- 指“生平”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/autobiography"
+            ],
+            "phonetic": ".ɒ:tәubai'ɒgrәfi",
+            "parts": [
+              {
+                "text": "auto",
+                "kind": "prefix",
+                "meaning": "自己"
+              },
+              {
+                "text": "bio",
+                "kind": "root",
+                "meaning": "生平"
+              },
+              {
+                "text": "graphy",
+                "kind": "suffix",
+                "meaning": "书写；记录"
+              }
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "bio-root",
+          "nodes": [
+            {
+              "id": "bio-root",
+              "kind": "root",
+              "title": "bio-",
+              "meaning": "生命 · bios"
+            },
+            {
+              "id": "science-rule",
+              "kind": "rule",
+              "title": "生命科学学科",
+              "meaning": "biology 及其学科分支"
+            },
+            {
+              "id": "systems-rule",
+              "kind": "rule",
+              "title": "生命系统 · 过程",
+              "meaning": "生物圈、多样性、物质与共生"
+            },
+            {
+              "id": "products-rule",
+              "kind": "rule",
+              "title": "生命相关物质",
+              "meaning": "抗生素与益生菌"
+            },
+            {
+              "id": "writing-rule",
+              "kind": "rule",
+              "title": "生命记述",
+              "meaning": "biography / autobiography"
+            },
+            {
+              "id": "biology",
+              "kind": "word",
+              "word": "biology"
+            },
+            {
+              "id": "biological",
+              "kind": "word",
+              "word": "biological"
+            },
+            {
+              "id": "biologist",
+              "kind": "word",
+              "word": "biologist"
+            },
+            {
+              "id": "biochemistry",
+              "kind": "word",
+              "word": "biochemistry"
+            },
+            {
+              "id": "biotechnology",
+              "kind": "word",
+              "word": "biotechnology"
+            },
+            {
+              "id": "microbiology",
+              "kind": "word",
+              "word": "microbiology"
+            },
+            {
+              "id": "bioinformatics",
+              "kind": "word",
+              "word": "bioinformatics"
+            },
+            {
+              "id": "biophysics",
+              "kind": "word",
+              "word": "biophysics"
+            },
+            {
+              "id": "biosphere",
+              "kind": "word",
+              "word": "biosphere"
+            },
+            {
+              "id": "biodiversity",
+              "kind": "word",
+              "word": "biodiversity"
+            },
+            {
+              "id": "biomass",
+              "kind": "word",
+              "word": "biomass"
+            },
+            {
+              "id": "biofuel",
+              "kind": "word",
+              "word": "biofuel"
+            },
+            {
+              "id": "biodegradable",
+              "kind": "word",
+              "word": "biodegradable"
+            },
+            {
+              "id": "biosynthesis",
+              "kind": "word",
+              "word": "biosynthesis"
+            },
+            {
+              "id": "antibiotic",
+              "kind": "word",
+              "word": "antibiotic"
+            },
+            {
+              "id": "probiotic",
+              "kind": "word",
+              "word": "probiotic"
+            },
+            {
+              "id": "symbiosis",
+              "kind": "word",
+              "word": "symbiosis"
+            },
+            {
+              "id": "symbiotic",
+              "kind": "word",
+              "word": "symbiotic"
+            },
+            {
+              "id": "biography",
+              "kind": "word",
+              "word": "biography"
+            },
+            {
+              "id": "autobiography",
+              "kind": "word",
+              "word": "autobiography"
+            }
+          ],
+          "edges": [
+            {
+              "source": "bio-root",
+              "target": "science-rule",
+              "label": "研究生命的学科",
+              "explanation": "bio- 与 -logy、chemistry、physics、informatics 等组合，形成生命科学学科。",
+              "basis": "grouping"
+            },
+            {
+              "source": "bio-root",
+              "target": "systems-rule",
+              "label": "生命系统 · 过程",
+              "explanation": "bio- 与 sphere、diversity、mass、fuel、synthesis 等组合，描述生命存在的范围、物质和过程。",
+              "basis": "grouping"
+            },
+            {
+              "source": "bio-root",
+              "target": "products-rule",
+              "label": "生命相关物质",
+              "explanation": "antibiotic、probiotic 用 bio- 表示与微生物生命有关。",
+              "basis": "grouping"
+            },
+            {
+              "source": "bio-root",
+              "target": "writing-rule",
+              "label": "生命记述",
+              "explanation": "biography 的 bio- 指“生平”，不是生命科学；这是同形组合成分的不同义域。",
+              "basis": "grouping"
+            },
+            {
+              "source": "science-rule",
+              "target": "biology",
+              "label": "bio + -logy",
+              "explanation": "研究生命的学科。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "biology",
+              "target": "biological",
+              "label": "biology + -ical",
+              "explanation": "biology 的形容词形式。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "biology",
+              "target": "biologist",
+              "label": "biology + -ist",
+              "explanation": "研究生物的科学家。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "science-rule",
+              "target": "biochemistry",
+              "label": "bio + chemistry",
+              "explanation": "研究生命过程的化学。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "science-rule",
+              "target": "biotechnology",
+              "label": "bio + technology",
+              "explanation": "利用生命系统的技术。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "science-rule",
+              "target": "microbiology",
+              "label": "micro + biology",
+              "explanation": "研究微生物的学科。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "science-rule",
+              "target": "bioinformatics",
+              "label": "bio + informatics",
+              "explanation": "用计算和统计处理生物数据。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "science-rule",
+              "target": "biophysics",
+              "label": "bio + physics",
+              "explanation": "用物理学方法研究生命系统。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "systems-rule",
+              "target": "biosphere",
+              "label": "bio + sphere",
+              "explanation": "生命存在的地球范围。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "systems-rule",
+              "target": "biodiversity",
+              "label": "bio + diversity",
+              "explanation": "生命种类的多样性。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "systems-rule",
+              "target": "biomass",
+              "label": "bio + mass",
+              "explanation": "生物体的总质量或生物质。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "systems-rule",
+              "target": "biofuel",
+              "label": "bio + fuel",
+              "explanation": "来自生物材料的燃料。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "systems-rule",
+              "target": "biodegradable",
+              "label": "bio + degradable",
+              "explanation": "能被生物分解的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "systems-rule",
+              "target": "biosynthesis",
+              "label": "bio + synthesis",
+              "explanation": "生物体内的合成过程。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "systems-rule",
+              "target": "symbiosis",
+              "label": "sym + bio + -sis",
+              "explanation": "不同生物共同生活的长期关系。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "symbiosis",
+              "target": "symbiotic",
+              "label": "symbiosis + -tic",
+              "explanation": "与共生关系有关的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "products-rule",
+              "target": "antibiotic",
+              "label": "anti + bio + -tic",
+              "explanation": "对抗微生物生命的药物。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "products-rule",
+              "target": "probiotic",
+              "label": "pro + bio + -tic",
+              "explanation": "支持有益微生物的产品或成分。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "writing-rule",
+              "target": "biography",
+              "label": "bio + -graphy",
+              "explanation": "记录一个人生平的传记。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "writing-rule",
+              "target": "autobiography",
+              "label": "auto + bio + -graphy",
+              "explanation": "本人写自己生平的传记。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "bio- 来自希腊 bios“生命”，是组合形式。生命科学学科、生命系统与过程、生命相关物质都围绕“生命”；biography/autobiography 的 bio- 指“生平、生命记述”，和生命科学同形但义域不同。",
+          "stages": [
+            {
+              "label": "希腊 bios",
+              "meaning": "生命；生平"
+            },
+            {
+              "label": "学科与系统",
+              "meaning": "biology、biosphere、biodiversity 等"
+            },
+            {
+              "label": "生命记述",
+              "meaning": "biography、autobiography 指生平记录"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/biology",
+            "https://en.wiktionary.org/wiki/biography",
+            "https://en.wiktionary.org/wiki/antibiotic",
+            "https://en.wiktionary.org/wiki/symbiosis"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1480 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "spect-family",
+      "version": 1,
+      "title": "spect：看与视角词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 spect/spec：核心是拉丁 specere“看”，再分清向内检查、观看景象、前后视角、回看尊重、从下怀疑和向内自省；不要把每个含 spect 的词都硬套成同一条现代构词规则。",
+      "senses": [
+        {
+          "word": "inspect",
+          "pos": "verb",
+          "definition_zh": "仔细检查；审视",
+          "definition_en": "To examine something carefully, especially in order to find problems or learn facts.",
+          "example_en": "The mechanic inspected the brakes before returning the car.",
+          "example_zh": "机械师在把车交还车主前检查了刹车。",
+          "prompt": "The mechanic will ___ the brakes before returning the car.",
+          "answer": [
+            "inspect"
+          ],
+          "sense_key": "inspect-spect-network",
+          "domain": "spect-look-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/inspect"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "inspection",
+          "pos": "noun",
+          "definition_zh": "检查；检验",
+          "definition_en": "The act of examining something carefully.",
+          "example_en": "The safety inspection found no problems.",
+          "example_zh": "安全检查没有发现问题。",
+          "prompt": "The safety ___ found no problems.",
+          "answer": [
+            "inspection"
+          ],
+          "sense_key": "inspection-spect-network",
+          "domain": "spect-look-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/inspection"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "inspector",
+          "pos": "noun",
+          "definition_zh": "检查员；巡视员",
+          "definition_en": "A person whose job is to check that rules are followed or that things are in good condition.",
+          "example_en": "The inspector checked the restaurant kitchen.",
+          "example_zh": "检查员检查了餐馆厨房。",
+          "prompt": "The ___ checked the restaurant kitchen.",
+          "answer": [
+            "inspector"
+          ],
+          "sense_key": "inspector-spect-network",
+          "domain": "spect-look-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/inspector"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "spectator",
+          "pos": "noun",
+          "definition_zh": "观众；旁观者",
+          "definition_en": "A person who watches an event, especially a sports event.",
+          "example_en": "Thousands of spectators cheered as the runners crossed the line.",
+          "example_zh": "选手冲过终点线时，数千名观众欢呼起来。",
+          "prompt": "Thousands of ___ cheered as the runners crossed the line.",
+          "answer": [
+            "spectator"
+          ],
+          "sense_key": "spectator-spect-network",
+          "domain": "spect-look-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/spectator"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "spectacle",
+          "pos": "noun",
+          "definition_zh": "景象；奇观；壮观场面",
+          "definition_en": "A striking or impressive sight or event.",
+          "example_en": "The fireworks over the river were a magnificent spectacle.",
+          "example_zh": "河上的烟花是一幅壮观的景象。",
+          "prompt": "The fireworks over the river were a magnificent ___.",
+          "answer": [
+            "spectacle"
+          ],
+          "sense_key": "spectacle-spect-network",
+          "domain": "spect-look-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/spectacle"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "spectacular",
+          "pos": "adjective",
+          "definition_zh": "壮观的；惊人的",
+          "definition_en": "Very impressive or dramatic.",
+          "example_en": "The team made a spectacular comeback in the final minutes.",
+          "example_zh": "这支队伍在最后几分钟完成了惊人的逆转。",
+          "prompt": "The team made a ___ comeback in the final minutes.",
+          "answer": [
+            "spectacular"
+          ],
+          "sense_key": "spectacular-spect-network",
+          "domain": "spect-look-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/spectacular"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "perspective",
+          "pos": "noun",
+          "definition_zh": "视角；观点；透视法",
+          "definition_en": "A particular way of viewing or thinking about something.",
+          "example_en": "The documentary offers a fresh perspective on city life.",
+          "example_zh": "这部纪录片提供了看待城市生活的新视角。",
+          "prompt": "The documentary offers a fresh ___ on city life.",
+          "answer": [
+            "perspective"
+          ],
+          "sense_key": "perspective-spect-network",
+          "domain": "spect-look-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/perspective"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "prospect",
+          "pos": "noun",
+          "definition_zh": "前景；可能性；景象",
+          "definition_en": "The possibility that something good will happen; a view ahead.",
+          "example_en": "The prospect of working abroad excited her.",
+          "example_zh": "到国外工作的前景让她很兴奋。",
+          "prompt": "The ___ of working abroad excited her.",
+          "answer": [
+            "prospect"
+          ],
+          "sense_key": "prospect-spect-network",
+          "domain": "spect-look-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/prospect"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "prospective",
+          "pos": "adjective",
+          "definition_zh": "预期的；未来可能的",
+          "definition_en": "Expected or likely to happen in the future.",
+          "example_en": "Prospective students visited the campus last week.",
+          "example_zh": "有意向的学生上周参观了校园。",
+          "prompt": "___ students visited the campus last week.",
+          "answer": [
+            "prospective"
+          ],
+          "sense_key": "prospective-spect-network",
+          "domain": "spect-look-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/prospective"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "retrospect",
+          "pos": "noun",
+          "definition_zh": "回顾；回想",
+          "definition_en": "A look back at past events.",
+          "example_en": "In retrospect, the decision was a mistake.",
+          "example_zh": "回想起来，那个决定是个错误。",
+          "prompt": "In ___, the decision was a mistake.",
+          "answer": [
+            "retrospect"
+          ],
+          "sense_key": "retrospect-spect-network",
+          "domain": "spect-look-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/retrospect"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "retrospective",
+          "pos": "adjective / noun",
+          "definition_zh": "回顾的；回顾展",
+          "definition_en": "Looking back at past events; an exhibition of an artist’s past work.",
+          "example_en": "The gallery held a retrospective of the artist’s work.",
+          "example_zh": "画廊举办了这位艺术家作品的回顾展。",
+          "prompt": "The gallery held a ___ of the artist’s work.",
+          "answer": [
+            "retrospective"
+          ],
+          "sense_key": "retrospective-spect-network",
+          "domain": "spect-look-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/retrospective"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "respect",
+          "pos": "verb",
+          "definition_zh": "尊重；尊敬",
+          "definition_en": "To admire someone or something because of their qualities or achievements.",
+          "example_en": "I respect her willingness to admit mistakes.",
+          "example_zh": "我尊重她承认错误的勇气。",
+          "prompt": "I ___ her willingness to admit mistakes.",
+          "answer": [
+            "respect"
+          ],
+          "sense_key": "respect-spect-network",
+          "domain": "spect-look-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/respect"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "respectful",
+          "pos": "adjective",
+          "definition_zh": "表示尊敬的；恭敬的",
+          "definition_en": "Showing respect.",
+          "example_en": "The students were respectful during the ceremony.",
+          "example_zh": "学生们在仪式上表现得很恭敬。",
+          "prompt": "The students were ___ during the ceremony.",
+          "answer": [
+            "respectful"
+          ],
+          "sense_key": "respectful-spect-network",
+          "domain": "spect-look-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/respectful"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "disrespect",
+          "pos": "noun",
+          "definition_zh": "不敬；无礼",
+          "definition_en": "Lack of respect; rude behavior.",
+          "example_en": "He showed disrespect by interrupting the speaker.",
+          "example_zh": "他打断演讲者，表现出不敬。",
+          "prompt": "He showed ___ by interrupting the speaker.",
+          "answer": [
+            "disrespect"
+          ],
+          "sense_key": "disrespect-spect-network",
+          "domain": "spect-look-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/disrespect"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "suspect",
+          "pos": "verb",
+          "definition_zh": "怀疑；觉得（某事）可能属实",
+          "definition_en": "To believe that something is probably true, especially something bad.",
+          "example_en": "The police suspect that the fire was started deliberately.",
+          "example_zh": "警方怀疑这场火灾是故意纵火。",
+          "prompt": "The police ___ that the fire was started deliberately.",
+          "answer": [
+            "suspect"
+          ],
+          "sense_key": "suspect-spect-network",
+          "domain": "spect-look-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/suspect"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "suspicion",
+          "pos": "noun",
+          "definition_zh": "怀疑；嫌疑",
+          "definition_en": "A feeling that something is probably true, especially something bad.",
+          "example_en": "Her explanation raised suspicion among the investigators.",
+          "example_zh": "她的解释引起了调查人员的怀疑。",
+          "prompt": "Her explanation raised ___ among the investigators.",
+          "answer": [
+            "suspicion"
+          ],
+          "sense_key": "suspicion-spect-network",
+          "domain": "spect-look-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/suspicion"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "suspicious",
+          "pos": "adjective",
+          "definition_zh": "可疑的；多疑的",
+          "definition_en": "Feeling or showing that you think something is wrong.",
+          "example_en": "The guard became suspicious when the alarm went off twice.",
+          "example_zh": "警报响了两次后，警卫起了疑心。",
+          "prompt": "The guard became ___ when the alarm went off twice.",
+          "answer": [
+            "suspicious"
+          ],
+          "sense_key": "suspicious-spect-network",
+          "domain": "spect-look-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/suspicious"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "introspect",
+          "pos": "verb",
+          "definition_zh": "内省；反省",
+          "definition_en": "To examine your own thoughts and feelings.",
+          "example_en": "She took a quiet walk to introspect after the argument.",
+          "example_zh": "争论之后，她安静地散步，反省自己。",
+          "prompt": "She took a quiet walk to ___ after the argument.",
+          "answer": [
+            "introspect"
+          ],
+          "sense_key": "introspect-spect-network",
+          "domain": "spect-look-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/introspect"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "introspection",
+          "pos": "noun",
+          "definition_zh": "内省；反省",
+          "definition_en": "The examination of your own thoughts and feelings.",
+          "example_en": "His diary is a record of quiet introspection.",
+          "example_zh": "他的日记记录了安静的内省。",
+          "prompt": "His diary is a record of quiet ___.",
+          "answer": [
+            "introspection"
+          ],
+          "sense_key": "introspection-spect-network",
+          "domain": "spect-look-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/introspection"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "speculate",
+          "pos": "verb",
+          "definition_zh": "推测；猜测",
+          "definition_en": "To form ideas or guesses without firm evidence.",
+          "example_en": "Journalists speculated about the cause of the sudden resignation.",
+          "example_zh": "记者们推测突然辞职的原因。",
+          "prompt": "Journalists ___ about the cause of the sudden resignation.",
+          "answer": [
+            "speculate"
+          ],
+          "sense_key": "speculate-spect-network",
+          "domain": "spect-look-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/speculate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "speculation",
+          "pos": "noun",
+          "definition_zh": "推测；猜测",
+          "definition_en": "Guessing or forming ideas without firm evidence.",
+          "example_en": "The announcement ended months of speculation.",
+          "example_zh": "这项声明结束了数月来的猜测。",
+          "prompt": "The announcement ended months of ___.",
+          "answer": [
+            "speculation"
+          ],
+          "sense_key": "speculation-spect-network",
+          "domain": "spect-look-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/speculation"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "spect：看与视角词族",
+        "focus": "spect",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；suspect/suspicion 的词干变化、spectacular 与 spectacle 的关系都在边上说明，不把同形词当成同一条历史派生链。",
+        "nodes": [
+          {
+            "word": "inspect",
+            "label": "仔细检查"
+          },
+          {
+            "word": "inspection",
+            "label": "检查"
+          },
+          {
+            "word": "inspector",
+            "label": "检查员"
+          },
+          {
+            "word": "spectator",
+            "label": "观众"
+          },
+          {
+            "word": "spectacle",
+            "label": "景象"
+          },
+          {
+            "word": "spectacular",
+            "label": "壮观的"
+          },
+          {
+            "word": "perspective",
+            "label": "视角"
+          },
+          {
+            "word": "prospect",
+            "label": "前景"
+          },
+          {
+            "word": "prospective",
+            "label": "未来的"
+          },
+          {
+            "word": "retrospect",
+            "label": "回顾"
+          },
+          {
+            "word": "retrospective",
+            "label": "回顾的；回顾展"
+          },
+          {
+            "word": "respect",
+            "label": "尊重"
+          },
+          {
+            "word": "respectful",
+            "label": "恭敬的"
+          },
+          {
+            "word": "disrespect",
+            "label": "不敬"
+          },
+          {
+            "word": "suspect",
+            "label": "怀疑"
+          },
+          {
+            "word": "suspicion",
+            "label": "怀疑（名词）"
+          },
+          {
+            "word": "suspicious",
+            "label": "可疑的；多疑的"
+          },
+          {
+            "word": "introspect",
+            "label": "内省"
+          },
+          {
+            "word": "introspection",
+            "label": "内省（名词）"
+          },
+          {
+            "word": "speculate",
+            "label": "推测"
+          },
+          {
+            "word": "speculation",
+            "label": "推测（名词）"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "inspect": {
+            "memory": "in-（向内）+ spect（看）：往里看 → 仔细检查。",
+            "caution": "inspect 强调仔细查看，不必然已经发现问题；不要与 suspicion“怀疑”混为一谈。",
+            "syllables": [
+              "in",
+              "spect"
+            ],
+            "phonetic": "in'spekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "向内"
+              },
+              {
+                "text": "spect",
+                "kind": "root",
+                "meaning": "看"
+              }
+            ],
+            "origin_note": "来自拉丁 inspicere，in-“向内”+ specere“看”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/inspect"
+            ]
+          },
+          "inspection": {
+            "memory": "inspect + -ion：检查这件事。",
+            "caution": "inspection 是“检查”这件事；inspector 是“检查员”，不要用 inspection 指人。",
+            "syllables": [
+              "in",
+              "spec",
+              "tion"
+            ],
+            "phonetic": "in'spekʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "向内"
+              },
+              {
+                "text": "spect",
+                "kind": "root",
+                "meaning": "看"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "由 inspect 加 -ion 构成；inspect 来自拉丁 inspicere。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/inspection"
+            ]
+          },
+          "inspector": {
+            "memory": "inspect + -or：做检查的人。",
+            "caution": "inspector 是人；inspection 是检查行为或结果，注意词性区别。",
+            "syllables": [
+              "in",
+              "spec",
+              "tor"
+            ],
+            "phonetic": "in'spektә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "向内"
+              },
+              {
+                "text": "spect",
+                "kind": "root",
+                "meaning": "看"
+              },
+              {
+                "text": "or",
+                "kind": "suffix",
+                "meaning": "做事的人"
+              }
+            ],
+            "origin_note": "由 inspect 加 -or 构成，表示执行检查的人。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/inspector"
+            ]
+          },
+          "spectator": {
+            "memory": "spect（看）+ -ator（人）：观看事件的人。",
+            "caution": "spectator 是观看者；spectacle 是被观看的景象/场面，不要混用。",
+            "syllables": [
+              "spec",
+              "ta",
+              "tor"
+            ],
+            "phonetic": "spek'teitә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "spect",
+                "kind": "root",
+                "meaning": "看"
+              },
+              {
+                "text": "ator",
+                "kind": "suffix",
+                "meaning": "观看的人"
+              }
+            ],
+            "origin_note": "来自拉丁 spectator，源于 spectare“观看”，与 specere“看”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/spectator"
+            ]
+          },
+          "spectacle": {
+            "memory": "spect（看）+ -acle（事物）：被人观看的场面。",
+            "caution": "spectacle 可指壮观场面，也可指眼镜（旧义/复数）；本课取场面义。",
+            "syllables": [
+              "spec",
+              "ta",
+              "cle"
+            ],
+            "phonetic": "'spektәkl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "spect",
+                "kind": "root",
+                "meaning": "看"
+              },
+              {
+                "text": "acle",
+                "kind": "suffix",
+                "meaning": "被看的事物"
+              }
+            ],
+            "origin_note": "来自拉丁 spectaculum“表演、景象”，源于 spectare“观看”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/spectacle"
+            ]
+          },
+          "spectacular": {
+            "memory": "spect（看）+ -acular：值得一看的 → 壮观的。",
+            "caution": "spectacular 是形容词；spectacle 是名词。拼写是 spect + acular，不是 spect + icular。",
+            "syllables": [
+              "spec",
+              "tac",
+              "u",
+              "lar"
+            ],
+            "phonetic": "spek'tækjulә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "spect",
+                "kind": "root",
+                "meaning": "看"
+              },
+              {
+                "text": "acular",
+                "kind": "suffix",
+                "meaning": "像景象一样的"
+              }
+            ],
+            "origin_note": "由拉丁 spectaculum 相关形式进入英语，核心仍是“观看、景象”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/spectacular"
+            ]
+          },
+          "perspective": {
+            "memory": "per-（透过）+ spect（看）+ -ive：透过某处看事物的角度。",
+            "caution": "perspective 也可指透视法；本课取观点/视角义。不要与 prospective“未来的”混淆。",
+            "syllables": [
+              "per",
+              "spec",
+              "tive"
+            ],
+            "phonetic": "pә'spektiv",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "per",
+                "kind": "prefix",
+                "meaning": "穿过；透过"
+              },
+              {
+                "text": "spect",
+                "kind": "root",
+                "meaning": "看"
+              },
+              {
+                "text": "ive",
+                "kind": "suffix",
+                "meaning": "形容词/名词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 perspicere“看透”，per-“透过”+ specere“看”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/perspective"
+            ]
+          },
+          "prospect": {
+            "memory": "pro-（向前）+ spect（看）：向前看到的景象 → 前景。",
+            "caution": "prospect 作名词常指前景/可能性；作动词可指勘探，本课不取。",
+            "syllables": [
+              "pros",
+              "pect"
+            ],
+            "phonetic": "'prɒspekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pro",
+                "kind": "prefix",
+                "meaning": "向前"
+              },
+              {
+                "text": "spect",
+                "kind": "root",
+                "meaning": "看"
+              }
+            ],
+            "origin_note": "来自拉丁 prospectus“远景”，pro-“向前”+ specere“看”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/prospect"
+            ]
+          },
+          "prospective": {
+            "memory": "prospect + -ive：与“向前看”的前景有关 → 未来的、预期的。",
+            "caution": "prospective 常修饰学生、客户、买家等；不要与 perspective（视角）混淆。",
+            "syllables": [
+              "pros",
+              "pec",
+              "tive"
+            ],
+            "phonetic": "prәs'pektiv",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pro",
+                "kind": "prefix",
+                "meaning": "向前"
+              },
+              {
+                "text": "spect",
+                "kind": "root",
+                "meaning": "看"
+              },
+              {
+                "text": "ive",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ],
+            "origin_note": "由 prospect 加 -ive 构成；prospect 来自拉丁 prospectus。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/prospective"
+            ]
+          },
+          "retrospect": {
+            "memory": "retro-（向后）+ spect（看）：回头看 → 回顾。",
+            "caution": "retrospect 常用于 in retrospect；不要与 prospect（向前看）混淆。",
+            "syllables": [
+              "ret",
+              "ro",
+              "spect"
+            ],
+            "phonetic": "'retrәspekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "retro",
+                "kind": "prefix",
+                "meaning": "向后"
+              },
+              {
+                "text": "spect",
+                "kind": "root",
+                "meaning": "看"
+              }
+            ],
+            "origin_note": "来自拉丁 retrospectus，retro-“向后”+ specere“看”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/retrospect"
+            ]
+          },
+          "retrospective": {
+            "memory": "retrospect + -ive：向后看的 → 回顾的；也可作名词“回顾展”。",
+            "caution": "retrospective 可作形容词或名词；本课取回顾展/回顾的义。",
+            "syllables": [
+              "ret",
+              "ro",
+              "spec",
+              "tive"
+            ],
+            "phonetic": ".retrә'spektiv",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "retro",
+                "kind": "prefix",
+                "meaning": "向后"
+              },
+              {
+                "text": "spect",
+                "kind": "root",
+                "meaning": "看"
+              },
+              {
+                "text": "ive",
+                "kind": "suffix",
+                "meaning": "形容词/名词形式"
+              }
+            ],
+            "origin_note": "由 retrospect 加 -ive 构成；核心仍是 retro- + specere“向后看”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/retrospective"
+            ]
+          },
+          "respect": {
+            "memory": "re-（回/向上）+ spect（看）：带着敬意去看 → 尊重。",
+            "caution": "respect 里的 re- 是“回/向上看”，不是“再次”；不要解释成“再次看”。",
+            "syllables": [
+              "re",
+              "spect"
+            ],
+            "phonetic": "ri'spekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "回；向上"
+              },
+              {
+                "text": "spect",
+                "kind": "root",
+                "meaning": "看"
+              }
+            ],
+            "origin_note": "来自拉丁 respicere“回头看、注意”，re-“回”+ specere“看”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/respect"
+            ]
+          },
+          "respectful": {
+            "memory": "respect + -ful：充满敬意的。",
+            "caution": "respectful 是“表示尊敬的”；respectable 是“体面的”，respect 是动词/名词，三者不同。",
+            "syllables": [
+              "re",
+              "spect",
+              "ful"
+            ],
+            "phonetic": "ri'spektful",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "回；向上"
+              },
+              {
+                "text": "spect",
+                "kind": "root",
+                "meaning": "看"
+              },
+              {
+                "text": "ful",
+                "kind": "suffix",
+                "meaning": "充满……的"
+              }
+            ],
+            "origin_note": "由 respect 加 -ful 构成；respect 来自拉丁 respicere。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/respectful"
+            ]
+          },
+          "disrespect": {
+            "memory": "dis-（否定）+ respect：不尊重。",
+            "caution": "disrespect 是名词/动词；disrespectful 是形容词，注意词性。",
+            "syllables": [
+              "dis",
+              "re",
+              "spect"
+            ],
+            "phonetic": ".disri'spekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dis",
+                "kind": "prefix",
+                "meaning": "否定；相反"
+              },
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "回；向上"
+              },
+              {
+                "text": "spect",
+                "kind": "root",
+                "meaning": "看"
+              }
+            ],
+            "origin_note": "由 dis- 加 respect 构成；respect 来自拉丁 respicere。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/disrespect"
+            ]
+          },
+          "suspect": {
+            "memory": "sus- 来自 sub-“在下”，spect 是“看”：从下往上看 → 怀疑。",
+            "caution": "suspect 里的 sus- 是 sub- 的拼写变化，不要把 sus + pect 讲成现代英语的固定规则；本课把 suspect 作为整体词基。",
+            "syllables": [
+              "sus",
+              "pect"
+            ],
+            "phonetic": "sә'spekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "suspect",
+                "kind": "base",
+                "meaning": "suspect 整体词基"
+              }
+            ],
+            "origin_note": "来自拉丁 suspicere“向上看、怀疑”，sub-“在下”+ specere“看”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/suspect"
+            ]
+          },
+          "suspicion": {
+            "memory": "suspect 的名词对应 suspicion：怀疑的感觉。",
+            "caution": "拼写是 suspic- + -ion，不是 suspect + ion；suspicion 是名词，suspect 是动词/名词。",
+            "syllables": [
+              "sus",
+              "pi",
+              "cion"
+            ],
+            "phonetic": "sә'spiʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "suspic",
+                "kind": "base",
+                "meaning": "suspect 的词干变化"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 suspicio，与 suspicere“向上看、怀疑”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/suspicion"
+            ]
+          },
+          "suspicious": {
+            "memory": "suspicion 的形容词形式：感到可疑的。",
+            "caution": "suspicious 可形容人“多疑的”或事物“可疑的”；注意与 suspect 的词性差别。",
+            "syllables": [
+              "sus",
+              "pi",
+              "cious"
+            ],
+            "phonetic": "sә'spiʃәs",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "suspic",
+                "kind": "base",
+                "meaning": "suspect 的词干变化"
+              },
+              {
+                "text": "ious",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 suspiciosus，与 suspicere“怀疑”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/suspicious"
+            ]
+          },
+          "introspect": {
+            "memory": "intro-（向内）+ spect（看）：往自己内部看 → 内省。",
+            "caution": "introspect 是动词；introspection 是名词；intro- 表示向内。",
+            "syllables": [
+              "in",
+              "tro",
+              "spect"
+            ],
+            "phonetic": ",intrәu'spekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "intro",
+                "kind": "prefix",
+                "meaning": "向内"
+              },
+              {
+                "text": "spect",
+                "kind": "root",
+                "meaning": "看"
+              }
+            ],
+            "origin_note": "来自拉丁 introspicere，intro-“向内”+ specere“看”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/introspect"
+            ]
+          },
+          "introspection": {
+            "memory": "introspect + -ion：向内看这件事。",
+            "caution": "introspection 是名词；不要与 inspection（检查外部事物）混淆。",
+            "syllables": [
+              "in",
+              "tro",
+              "spec",
+              "tion"
+            ],
+            "phonetic": ",intrәu'spekʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "intro",
+                "kind": "prefix",
+                "meaning": "向内"
+              },
+              {
+                "text": "spect",
+                "kind": "root",
+                "meaning": "看"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "由 introspect 加 -ion 构成；introspect 来自拉丁 introspicere。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/introspection"
+            ]
+          },
+          "speculate": {
+            "memory": "specul-（瞭望、观察）+ -ate：从观察出发作推测。",
+            "caution": "speculate 也可指投机买卖；本课取推测义。词源与 specere“看”相关，但现代义已扩展。",
+            "syllables": [
+              "spec",
+              "u",
+              "late"
+            ],
+            "phonetic": "'spekjuleit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "specul",
+                "kind": "root",
+                "meaning": "观察；瞭望"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 speculari“观察、窥探”，与 specere“看”相关；金融“投机”义是后来的扩展。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/speculate"
+            ]
+          },
+          "speculation": {
+            "memory": "speculate + -ation：推测这件事。",
+            "caution": "speculation 是名词；speculate 是动词；金融语境还可指投机。",
+            "syllables": [
+              "spec",
+              "u",
+              "la",
+              "tion"
+            ],
+            "phonetic": ".spekju'leiʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "specul",
+                "kind": "root",
+                "meaning": "观察；瞭望"
+              },
+              {
+                "text": "ation",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "由 speculate 加 -ation 构成；词源与拉丁 speculari“观察”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/speculation"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "spect-root",
+          "nodes": [
+            {
+              "id": "spect-root",
+              "kind": "root",
+              "title": "spect",
+              "meaning": "看 · specere"
+            },
+            {
+              "id": "look-into",
+              "kind": "rule",
+              "title": "向内看",
+              "meaning": "in- + spect：检查"
+            },
+            {
+              "id": "watch",
+              "kind": "rule",
+              "title": "观看 · 景象",
+              "meaning": "spect + -ator / -acle"
+            },
+            {
+              "id": "viewpoint",
+              "kind": "rule",
+              "title": "视角 · 前看/后看",
+              "meaning": "per- / pro- / retro- + spect"
+            },
+            {
+              "id": "respect-rule",
+              "kind": "rule",
+              "title": "回看 · 尊重",
+              "meaning": "re- + spect；dis- 否定"
+            },
+            {
+              "id": "suspect-rule",
+              "kind": "rule",
+              "title": "从下看 · 怀疑",
+              "meaning": "sub- 的拼写变化 + specere"
+            },
+            {
+              "id": "inward",
+              "kind": "rule",
+              "title": "向内看 · 内省",
+              "meaning": "intro- / specul-"
+            },
+            {
+              "id": "inspect",
+              "kind": "word",
+              "word": "inspect"
+            },
+            {
+              "id": "inspection",
+              "kind": "word",
+              "word": "inspection"
+            },
+            {
+              "id": "inspector",
+              "kind": "word",
+              "word": "inspector"
+            },
+            {
+              "id": "spectator",
+              "kind": "word",
+              "word": "spectator"
+            },
+            {
+              "id": "spectacle",
+              "kind": "word",
+              "word": "spectacle"
+            },
+            {
+              "id": "spectacular",
+              "kind": "word",
+              "word": "spectacular"
+            },
+            {
+              "id": "perspective",
+              "kind": "word",
+              "word": "perspective"
+            },
+            {
+              "id": "prospect",
+              "kind": "word",
+              "word": "prospect"
+            },
+            {
+              "id": "prospective",
+              "kind": "word",
+              "word": "prospective"
+            },
+            {
+              "id": "retrospect",
+              "kind": "word",
+              "word": "retrospect"
+            },
+            {
+              "id": "retrospective",
+              "kind": "word",
+              "word": "retrospective"
+            },
+            {
+              "id": "respect",
+              "kind": "word",
+              "word": "respect"
+            },
+            {
+              "id": "respectful",
+              "kind": "word",
+              "word": "respectful"
+            },
+            {
+              "id": "disrespect",
+              "kind": "word",
+              "word": "disrespect"
+            },
+            {
+              "id": "suspect",
+              "kind": "word",
+              "word": "suspect"
+            },
+            {
+              "id": "suspicion",
+              "kind": "word",
+              "word": "suspicion"
+            },
+            {
+              "id": "suspicious",
+              "kind": "word",
+              "word": "suspicious"
+            },
+            {
+              "id": "introspect",
+              "kind": "word",
+              "word": "introspect"
+            },
+            {
+              "id": "introspection",
+              "kind": "word",
+              "word": "introspection"
+            },
+            {
+              "id": "speculate",
+              "kind": "word",
+              "word": "speculate"
+            },
+            {
+              "id": "speculation",
+              "kind": "word",
+              "word": "speculation"
+            }
+          ],
+          "edges": [
+            {
+              "source": "spect-root",
+              "target": "look-into",
+              "label": "向内看 · 检查",
+              "explanation": "in- 表示“向内”。把“看”的方向指向内部，就是检查、审视。",
+              "basis": "grouping"
+            },
+            {
+              "source": "spect-root",
+              "target": "watch",
+              "label": "观看 · 景象",
+              "explanation": "spect 直接表示“看”，可以指观看的人、被看的场面或值得一看的特征。",
+              "basis": "grouping"
+            },
+            {
+              "source": "spect-root",
+              "target": "viewpoint",
+              "label": "视角 · 前看/后看",
+              "explanation": "per-、pro-、retro- 改变看的方向，形成视角、前景和回顾。",
+              "basis": "grouping"
+            },
+            {
+              "source": "spect-root",
+              "target": "respect-rule",
+              "label": "回看 · 尊重",
+              "explanation": "re- 表示“回/向上”，带着敬意去看就是尊重；dis- 加在前面表示不敬。",
+              "basis": "grouping"
+            },
+            {
+              "source": "spect-root",
+              "target": "suspect-rule",
+              "label": "从下看 · 怀疑",
+              "explanation": "sus- 是 sub- 的拼写变化。从下往上看，引申为怀疑、猜疑。",
+              "basis": "grouping"
+            },
+            {
+              "source": "spect-root",
+              "target": "inward",
+              "label": "向内看 · 内省",
+              "explanation": "intro- 和 specul- 都把“看”指向内部或观察，形成内省和推测。",
+              "basis": "grouping"
+            },
+            {
+              "source": "look-into",
+              "target": "inspect",
+              "label": "in- + spect",
+              "explanation": "in-“向内”+ spect“看”，得到仔细检查。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "inspect",
+              "target": "inspection",
+              "label": "inspect + -ion",
+              "explanation": "inspect 加 -ion 构成名词，表示检查行为。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "inspect",
+              "target": "inspector",
+              "label": "inspect + -or",
+              "explanation": "inspect 加 -or 表示执行检查的人。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "watch",
+              "target": "spectator",
+              "label": "spect + -ator",
+              "explanation": "spect“看”加 -ator“人”，表示观看者。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "watch",
+              "target": "spectacle",
+              "label": "spect + -acle",
+              "explanation": "spect“看”加 -acle“事物”，表示被观看的景象或场面。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "spectacle",
+              "target": "spectacular",
+              "label": "spectacle → -acular",
+              "explanation": "spectacular 与 spectacle 同源，表示“像壮观景象一样的”，是形容词。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "viewpoint",
+              "target": "perspective",
+              "label": "per- + spect + -ive",
+              "explanation": "per-“透过”+ spect“看”，得到透过某处看事物的视角。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "viewpoint",
+              "target": "prospect",
+              "label": "pro- + spect",
+              "explanation": "pro-“向前”+ spect“看”，向前看到的景象就是前景。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "prospect",
+              "target": "prospective",
+              "label": "prospect + -ive",
+              "explanation": "prospect 加 -ive，表示与未来前景有关的、预期的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "viewpoint",
+              "target": "retrospect",
+              "label": "retro- + spect",
+              "explanation": "retro-“向后”+ spect“看”，回头看就是回顾。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "retrospect",
+              "target": "retrospective",
+              "label": "retrospect + -ive",
+              "explanation": "retrospect 加 -ive，表示回顾的；也可作名词“回顾展”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "respect-rule",
+              "target": "respect",
+              "label": "re- + spect（回看）",
+              "explanation": "re-“回/向上”+ spect“看”，带着敬意回看就是尊重。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "respect",
+              "target": "respectful",
+              "label": "respect + -ful",
+              "explanation": "respect 加 -ful，表示充满敬意的、恭敬的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "respect",
+              "target": "disrespect",
+              "label": "dis- + respect",
+              "explanation": "dis- 表示否定或相反，加在 respect 前表示不敬。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "suspect-rule",
+              "target": "suspect",
+              "label": "sus- + spect",
+              "explanation": "sus- 是 sub- 的拼写变化，“从下往上看”引申为怀疑；本课把 suspect 作为整体词基。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "suspect",
+              "target": "suspicion",
+              "label": "suspic- + -ion",
+              "explanation": "suspect 的名词对应是 suspicion，拼写中词干变为 suspic-。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "suspect",
+              "target": "suspicious",
+              "label": "suspic- + -ious",
+              "explanation": "suspicion 的形容词形式是 suspicious，表示感到可疑的或多疑的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "inward",
+              "target": "introspect",
+              "label": "intro- + spect",
+              "explanation": "intro-“向内”+ spect“看”，往自己内部看就是内省。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "introspect",
+              "target": "introspection",
+              "label": "introspect + -ion",
+              "explanation": "introspect 加 -ion 构成名词，表示内省行为。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "inward",
+              "target": "speculate",
+              "label": "specul- + -ate",
+              "explanation": "specul- 与“观察、瞭望”相关，加 -ate 构成动词，表示从观察出发作推测。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "speculate",
+              "target": "speculation",
+              "label": "speculate + -ation",
+              "explanation": "speculate 加 -ation 构成名词，表示推测或猜测。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "spect/spec 词族的核心是拉丁 specere“看”。inspect、perspective、prospect、retrospect、respect、suspect、introspect、speculate 都围绕“看的方向”发展出不同意义；现代英语中有些词是整体借入，不能把每条箭头都当成英语内部的直接派生。",
+          "stages": [
+            {
+              "label": "拉丁 specere",
+              "meaning": "看；观察"
+            },
+            {
+              "label": "方向前缀",
+              "meaning": "in-、per-、pro-、retro-、re-、sub-、intro- 改变看的方向"
+            },
+            {
+              "label": "现代词形",
+              "meaning": "inspection、spectator、perspective 等形成现代词族"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/inspect",
+            "https://en.wiktionary.org/wiki/perspective",
+            "https://en.wiktionary.org/wiki/respect",
+            "https://en.wiktionary.org/wiki/suspect"
+          ]
+        }
+      }
+    }
+  ]
+}

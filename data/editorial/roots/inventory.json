@@ -1,0 +1,6414 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-11-26",
+  "status": "planning-inventory",
+  "disclaimer": "这是项目自建的教学规划清单，不是官方考纲，也不是已审核课程。词根归属、历史来源和词单必须逐族核对；只有 status=published 的课程才已上线。",
+  "counts": {
+    "total": 280,
+    "prefix": 56,
+    "suffix": 45,
+    "root": 179,
+    "by_status": {
+      "inventory": 273,
+      "published": 5,
+      "draft": 2
+    }
+  },
+  "entries": [
+    {
+      "form": "un-",
+      "type": "prefix",
+      "meaning_zh": "不；相反",
+      "origin": "古英语",
+      "candidate_words": [
+        "unhappy",
+        "unable",
+        "unfair",
+        "unlock",
+        "unpack",
+        "unknown"
+      ],
+      "id": "un-prefix",
+      "planned_slug": "un-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "re-",
+      "type": "prefix",
+      "meaning_zh": "再次；回到",
+      "origin": "拉丁",
+      "candidate_words": [
+        "rewrite",
+        "rebuild",
+        "return",
+        "review",
+        "react",
+        "remove"
+      ],
+      "id": "re-prefix",
+      "planned_slug": "re-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "published",
+      "notes": "已发布 re-prefix v5；扩展草稿 re-expanded 未审核，不直接采用。"
+    },
+    {
+      "form": "pre-",
+      "type": "prefix",
+      "meaning_zh": "在……之前",
+      "origin": "拉丁",
+      "candidate_words": [
+        "predict",
+        "prepare",
+        "preview",
+        "prevent",
+        "prehistoric",
+        "precede"
+      ],
+      "id": "pre-prefix",
+      "planned_slug": "pre-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "pro-",
+      "type": "prefix",
+      "meaning_zh": "向前；支持",
+      "origin": "拉丁",
+      "candidate_words": [
+        "progress",
+        "promote",
+        "project",
+        "propose",
+        "protect",
+        "produce"
+      ],
+      "id": "pro-prefix",
+      "planned_slug": "pro-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "post-",
+      "type": "prefix",
+      "meaning_zh": "在……之后",
+      "origin": "拉丁",
+      "candidate_words": [
+        "postpone",
+        "postwar",
+        "postgraduate",
+        "postscript",
+        "postnatal"
+      ],
+      "id": "post-prefix",
+      "planned_slug": "post-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "inter-",
+      "type": "prefix",
+      "meaning_zh": "在……之间",
+      "origin": "拉丁",
+      "candidate_words": [
+        "international",
+        "interact",
+        "interrupt",
+        "interval",
+        "interface",
+        "intervene"
+      ],
+      "id": "inter-prefix",
+      "planned_slug": "inter-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "intra-",
+      "type": "prefix",
+      "meaning_zh": "在……内部",
+      "origin": "拉丁",
+      "candidate_words": [
+        "intranet",
+        "intravenous",
+        "intramural",
+        "intraday"
+      ],
+      "id": "intra-prefix",
+      "planned_slug": "intra-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "trans-",
+      "type": "prefix",
+      "meaning_zh": "跨越；转变",
+      "origin": "拉丁",
+      "candidate_words": [
+        "transport",
+        "translate",
+        "transform",
+        "transfer",
+        "transmit",
+        "transparent"
+      ],
+      "id": "trans-prefix",
+      "planned_slug": "trans-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "sub-",
+      "type": "prefix",
+      "meaning_zh": "在下；次级",
+      "origin": "拉丁",
+      "candidate_words": [
+        "submarine",
+        "subway",
+        "subset",
+        "submit",
+        "support",
+        "suspend"
+      ],
+      "id": "sub-prefix",
+      "planned_slug": "sub-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "super-",
+      "type": "prefix",
+      "meaning_zh": "在上；超过",
+      "origin": "拉丁",
+      "candidate_words": [
+        "supermarket",
+        "supervise",
+        "superior",
+        "supernatural",
+        "supersede"
+      ],
+      "id": "super-prefix",
+      "planned_slug": "super-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "sur-",
+      "type": "prefix",
+      "meaning_zh": "在上；超过",
+      "origin": "法语/拉丁",
+      "candidate_words": [
+        "surface",
+        "surpass",
+        "surround",
+        "surplus",
+        "survey"
+      ],
+      "id": "sur-prefix",
+      "planned_slug": "sur-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "anti-",
+      "type": "prefix",
+      "meaning_zh": "反对；对抗",
+      "origin": "希腊",
+      "candidate_words": [
+        "antibiotic",
+        "antisocial",
+        "antidote",
+        "antibody",
+        "antiwar"
+      ],
+      "id": "anti-prefix",
+      "planned_slug": "anti-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "auto-",
+      "type": "prefix",
+      "meaning_zh": "自己；自动",
+      "origin": "希腊",
+      "candidate_words": [
+        "automatic",
+        "automobile",
+        "autobiography",
+        "autonomy",
+        "autopilot"
+      ],
+      "id": "auto-prefix",
+      "planned_slug": "auto-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "co-/con-/com-",
+      "type": "prefix",
+      "meaning_zh": "共同；一起",
+      "origin": "拉丁",
+      "candidate_words": [
+        "cooperate",
+        "connect",
+        "combine",
+        "collect",
+        "community",
+        "compress"
+      ],
+      "id": "co-con-com-prefix",
+      "planned_slug": "co-con-com-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "de-",
+      "type": "prefix",
+      "meaning_zh": "向下；离开；去除",
+      "origin": "拉丁",
+      "candidate_words": [
+        "decrease",
+        "depart",
+        "decode",
+        "defrost",
+        "devalue",
+        "deform"
+      ],
+      "id": "de-prefix",
+      "planned_slug": "de-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "dis-",
+      "type": "prefix",
+      "meaning_zh": "不；分开；相反",
+      "origin": "拉丁",
+      "candidate_words": [
+        "disagree",
+        "disappear",
+        "disconnect",
+        "dishonest",
+        "dismiss",
+        "distribute"
+      ],
+      "id": "dis-prefix",
+      "planned_slug": "dis-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "in-/im-/il-/ir-",
+      "type": "prefix",
+      "meaning_zh": "不；否定",
+      "origin": "拉丁",
+      "candidate_words": [
+        "invisible",
+        "impossible",
+        "illegal",
+        "irregular",
+        "incorrect",
+        "impatient"
+      ],
+      "id": "in-im-il-ir-prefix",
+      "planned_slug": "in-im-il-ir-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "en-/em-",
+      "type": "prefix",
+      "meaning_zh": "使成为；放入",
+      "origin": "法语/拉丁",
+      "candidate_words": [
+        "enable",
+        "enrich",
+        "enlarge",
+        "empower",
+        "embrace",
+        "embed"
+      ],
+      "id": "en-em-prefix",
+      "planned_slug": "en-em-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "ex-/e-",
+      "type": "prefix",
+      "meaning_zh": "向外；前任",
+      "origin": "拉丁",
+      "candidate_words": [
+        "export",
+        "exit",
+        "exclude",
+        "extract",
+        "exhale",
+        "ex-president"
+      ],
+      "id": "ex-e-prefix",
+      "planned_slug": "ex-e-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "extra-",
+      "type": "prefix",
+      "meaning_zh": "在……之外；额外",
+      "origin": "拉丁",
+      "candidate_words": [
+        "extraordinary",
+        "extracurricular",
+        "extrajudicial",
+        "extraterrestrial"
+      ],
+      "id": "extra-prefix",
+      "planned_slug": "extra-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "fore-",
+      "type": "prefix",
+      "meaning_zh": "在前；预先",
+      "origin": "古英语",
+      "candidate_words": [
+        "forecast",
+        "forehead",
+        "foreground",
+        "foresee",
+        "foreword"
+      ],
+      "id": "fore-prefix",
+      "planned_slug": "fore-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "hyper-",
+      "type": "prefix",
+      "meaning_zh": "过度；超过",
+      "origin": "希腊",
+      "candidate_words": [
+        "hyperactive",
+        "hypertension",
+        "hyperlink",
+        "hypersensitive"
+      ],
+      "id": "hyper-prefix",
+      "planned_slug": "hyper-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "hypo-",
+      "type": "prefix",
+      "meaning_zh": "在下；不足",
+      "origin": "希腊",
+      "candidate_words": [
+        "hypothesis",
+        "hypocrisy",
+        "hypodermic",
+        "hypothermia"
+      ],
+      "id": "hypo-prefix",
+      "planned_slug": "hypo-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "macro-",
+      "type": "prefix",
+      "meaning_zh": "大；宏观",
+      "origin": "希腊",
+      "candidate_words": [
+        "macroeconomics",
+        "macrocosm",
+        "macro-level"
+      ],
+      "id": "macro-prefix",
+      "planned_slug": "macro-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "micro-",
+      "type": "prefix",
+      "meaning_zh": "小；微观",
+      "origin": "希腊",
+      "candidate_words": [
+        "microscope",
+        "microphone",
+        "microchip",
+        "microwave",
+        "microbiology"
+      ],
+      "id": "micro-prefix",
+      "planned_slug": "micro-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "mega-",
+      "type": "prefix",
+      "meaning_zh": "大；百万",
+      "origin": "希腊",
+      "candidate_words": [
+        "megaphone",
+        "megabyte",
+        "megacity",
+        "mega-project"
+      ],
+      "id": "mega-prefix",
+      "planned_slug": "mega-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "mini-",
+      "type": "prefix",
+      "meaning_zh": "小；迷你",
+      "origin": "拉丁",
+      "candidate_words": [
+        "miniskirt",
+        "minibus",
+        "minimum",
+        "miniature"
+      ],
+      "id": "mini-prefix",
+      "planned_slug": "mini-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "mono-",
+      "type": "prefix",
+      "meaning_zh": "一个；单一",
+      "origin": "希腊",
+      "candidate_words": [
+        "monologue",
+        "monopoly",
+        "monotone",
+        "monorail",
+        "monoculture"
+      ],
+      "id": "mono-prefix",
+      "planned_slug": "mono-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "multi-",
+      "type": "prefix",
+      "meaning_zh": "多；多个",
+      "origin": "拉丁",
+      "candidate_words": [
+        "multimedia",
+        "multilingual",
+        "multiple",
+        "multiply",
+        "multicultural"
+      ],
+      "id": "multi-prefix",
+      "planned_slug": "multi-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "bi-",
+      "type": "prefix",
+      "meaning_zh": "二；双",
+      "origin": "拉丁",
+      "candidate_words": [
+        "bicycle",
+        "bilingual",
+        "bilateral",
+        "binary",
+        "biennial"
+      ],
+      "id": "bi-prefix",
+      "planned_slug": "bi-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "tri-",
+      "type": "prefix",
+      "meaning_zh": "三",
+      "origin": "拉丁/希腊",
+      "candidate_words": [
+        "triangle",
+        "tricycle",
+        "trilogy",
+        "triple",
+        "trilingual"
+      ],
+      "id": "tri-prefix",
+      "planned_slug": "tri-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "uni-",
+      "type": "prefix",
+      "meaning_zh": "一；单一",
+      "origin": "拉丁",
+      "candidate_words": [
+        "uniform",
+        "unite",
+        "universe",
+        "unilateral",
+        "unicorn"
+      ],
+      "id": "uni-prefix",
+      "planned_slug": "uni-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "semi-",
+      "type": "prefix",
+      "meaning_zh": "半；部分",
+      "origin": "拉丁",
+      "candidate_words": [
+        "semicircle",
+        "semifinal",
+        "semi-automatic",
+        "semicolon"
+      ],
+      "id": "semi-prefix",
+      "planned_slug": "semi-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "mis-",
+      "type": "prefix",
+      "meaning_zh": "错误地；坏",
+      "origin": "古英语",
+      "candidate_words": [
+        "mistake",
+        "misunderstand",
+        "mislead",
+        "misuse",
+        "mispronounce"
+      ],
+      "id": "mis-prefix",
+      "planned_slug": "mis-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "over-",
+      "type": "prefix",
+      "meaning_zh": "过度；在上",
+      "origin": "古英语",
+      "candidate_words": [
+        "overwork",
+        "overestimate",
+        "overlook",
+        "overcome",
+        "overseas"
+      ],
+      "id": "over-prefix",
+      "planned_slug": "over-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "under-",
+      "type": "prefix",
+      "meaning_zh": "不足；在下",
+      "origin": "古英语",
+      "candidate_words": [
+        "underpay",
+        "underestimate",
+        "underground",
+        "underwear",
+        "underdeveloped"
+      ],
+      "id": "under-prefix",
+      "planned_slug": "under-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "out-",
+      "type": "prefix",
+      "meaning_zh": "超过；向外",
+      "origin": "古英语",
+      "candidate_words": [
+        "outperform",
+        "outnumber",
+        "outlive",
+        "outdoor",
+        "output"
+      ],
+      "id": "out-prefix",
+      "planned_slug": "out-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "non-",
+      "type": "prefix",
+      "meaning_zh": "不；非",
+      "origin": "拉丁",
+      "candidate_words": [
+        "nonsense",
+        "nonstop",
+        "nonprofit",
+        "nonverbal",
+        "nonfiction"
+      ],
+      "id": "non-prefix",
+      "planned_slug": "non-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "a-/an-",
+      "type": "prefix",
+      "meaning_zh": "不；无",
+      "origin": "希腊",
+      "candidate_words": [
+        "atypical",
+        "anonymous",
+        "anarchy",
+        "atheist",
+        "apathy",
+        "amoral"
+      ],
+      "id": "a-an-prefix",
+      "planned_slug": "a-an-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "ante-",
+      "type": "prefix",
+      "meaning_zh": "在……之前",
+      "origin": "拉丁",
+      "candidate_words": [
+        "antecedent",
+        "anteroom",
+        "antebellum",
+        "antedate"
+      ],
+      "id": "ante-prefix",
+      "planned_slug": "ante-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "circum-",
+      "type": "prefix",
+      "meaning_zh": "环绕",
+      "origin": "拉丁",
+      "candidate_words": [
+        "circumstance",
+        "circumference",
+        "circumvent",
+        "circumnavigate"
+      ],
+      "id": "circum-prefix",
+      "planned_slug": "circum-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "contra-",
+      "type": "prefix",
+      "meaning_zh": "反对；相反",
+      "origin": "拉丁",
+      "candidate_words": [
+        "contradict",
+        "contrast",
+        "contracept",
+        "contraband"
+      ],
+      "id": "contra-prefix",
+      "planned_slug": "contra-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "counter-",
+      "type": "prefix",
+      "meaning_zh": "反对；对应",
+      "origin": "法语/拉丁",
+      "candidate_words": [
+        "counterattack",
+        "counterpart",
+        "counterexample",
+        "counterproductive"
+      ],
+      "id": "counter-prefix",
+      "planned_slug": "counter-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "dia-",
+      "type": "prefix",
+      "meaning_zh": "穿过；横跨",
+      "origin": "希腊",
+      "candidate_words": [
+        "dialogue",
+        "diameter",
+        "diagnose",
+        "diagonal",
+        "diaphragm"
+      ],
+      "id": "dia-prefix",
+      "planned_slug": "dia-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "dys-",
+      "type": "prefix",
+      "meaning_zh": "坏；困难",
+      "origin": "希腊",
+      "candidate_words": [
+        "dysfunction",
+        "dyslexia",
+        "dysentery",
+        "dystopia"
+      ],
+      "id": "dys-prefix",
+      "planned_slug": "dys-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "epi-",
+      "type": "prefix",
+      "meaning_zh": "在上；附加",
+      "origin": "希腊",
+      "candidate_words": [
+        "epidemic",
+        "epidermis",
+        "epilogue",
+        "epigraph",
+        "episode"
+      ],
+      "id": "epi-prefix",
+      "planned_slug": "epi-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "eu-",
+      "type": "prefix",
+      "meaning_zh": "好；善",
+      "origin": "希腊",
+      "candidate_words": [
+        "euphemism",
+        "euphoria",
+        "eulogy",
+        "eugenics"
+      ],
+      "id": "eu-prefix",
+      "planned_slug": "eu-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "pan-",
+      "type": "prefix",
+      "meaning_zh": "全部",
+      "origin": "希腊",
+      "candidate_words": [
+        "pandemic",
+        "panorama",
+        "pantheon",
+        "Pan-American"
+      ],
+      "id": "pan-prefix",
+      "planned_slug": "pan-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "para-",
+      "type": "prefix",
+      "meaning_zh": "旁边；超越",
+      "origin": "希腊",
+      "candidate_words": [
+        "parallel",
+        "paragraph",
+        "paramedic",
+        "paradox",
+        "paranormal"
+      ],
+      "id": "para-prefix",
+      "planned_slug": "para-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "peri-",
+      "type": "prefix",
+      "meaning_zh": "周围",
+      "origin": "希腊",
+      "candidate_words": [
+        "perimeter",
+        "period",
+        "periscope",
+        "peripheral"
+      ],
+      "id": "peri-prefix",
+      "planned_slug": "peri-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "poly-",
+      "type": "prefix",
+      "meaning_zh": "多",
+      "origin": "希腊",
+      "candidate_words": [
+        "polygon",
+        "polyglot",
+        "polytechnic",
+        "polymer",
+        "polygamy"
+      ],
+      "id": "poly-prefix",
+      "planned_slug": "poly-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "syn-/sym-",
+      "type": "prefix",
+      "meaning_zh": "共同；一起",
+      "origin": "希腊",
+      "candidate_words": [
+        "sympathy",
+        "symphony",
+        "synonym",
+        "synthesis",
+        "symmetry",
+        "synchronize"
+      ],
+      "id": "syn-sym-prefix",
+      "planned_slug": "syn-sym-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "tele-",
+      "type": "prefix",
+      "meaning_zh": "远",
+      "origin": "希腊",
+      "candidate_words": [
+        "telephone",
+        "television",
+        "telescope",
+        "telecommunication",
+        "telepathy"
+      ],
+      "id": "tele-prefix",
+      "planned_slug": "tele-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "ultra-",
+      "type": "prefix",
+      "meaning_zh": "超过；极端",
+      "origin": "拉丁",
+      "candidate_words": [
+        "ultraviolet",
+        "ultrasonic",
+        "ultramodern",
+        "ultraconservative"
+      ],
+      "id": "ultra-prefix",
+      "planned_slug": "ultra-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "vice-",
+      "type": "prefix",
+      "meaning_zh": "副；代理",
+      "origin": "拉丁",
+      "candidate_words": [
+        "vice-president",
+        "viceroy",
+        "vice-chancellor"
+      ],
+      "id": "vice-prefix",
+      "planned_slug": "vice-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "be-",
+      "type": "prefix",
+      "meaning_zh": "使；围绕",
+      "origin": "古英语",
+      "candidate_words": [
+        "belittle",
+        "becalm",
+        "besiege",
+        "bewitch"
+      ],
+      "id": "be-prefix",
+      "planned_slug": "be-prefix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-able/-ible",
+      "type": "suffix",
+      "meaning_zh": "能……的；可……的",
+      "origin": "拉丁",
+      "candidate_words": [
+        "readable",
+        "washable",
+        "possible",
+        "visible",
+        "flexible",
+        "responsible"
+      ],
+      "id": "able-ible-suffix",
+      "planned_slug": "able-ible-suffix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "published",
+      "notes": "已发布 ielts/able-family v5；独立词 able 与后缀 -able 同树。"
+    },
+    {
+      "form": "-al",
+      "type": "suffix",
+      "meaning_zh": "与……有关的",
+      "origin": "拉丁",
+      "candidate_words": [
+        "national",
+        "natural",
+        "personal",
+        "cultural",
+        "arrival",
+        "approval"
+      ],
+      "id": "al-suffix",
+      "planned_slug": "al-suffix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ance/-ence",
+      "type": "suffix",
+      "meaning_zh": "状态；性质",
+      "origin": "拉丁",
+      "candidate_words": [
+        "importance",
+        "performance",
+        "difference",
+        "independence",
+        "confidence"
+      ],
+      "id": "ance-ence-suffix",
+      "planned_slug": "ance-ence-suffix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ant/-ent",
+      "type": "suffix",
+      "meaning_zh": "人/物；具有……的",
+      "origin": "拉丁",
+      "candidate_words": [
+        "assistant",
+        "immigrant",
+        "dependent",
+        "different",
+        "important"
+      ],
+      "id": "ant-ent-suffix",
+      "planned_slug": "ant-ent-suffix",
+      "priority": 1,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ary",
+      "type": "suffix",
+      "meaning_zh": "与……有关的；场所",
+      "origin": "拉丁",
+      "candidate_words": [
+        "library",
+        "dictionary",
+        "military",
+        "necessary",
+        "contrary"
+      ],
+      "id": "ary-suffix",
+      "planned_slug": "ary-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ate",
+      "type": "suffix",
+      "meaning_zh": "使……；具有……的",
+      "origin": "拉丁",
+      "candidate_words": [
+        "activate",
+        "calculate",
+        "separate",
+        "fortunate",
+        "graduate"
+      ],
+      "id": "ate-suffix",
+      "planned_slug": "ate-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-dom",
+      "type": "suffix",
+      "meaning_zh": "状态；领域",
+      "origin": "古英语",
+      "candidate_words": [
+        "freedom",
+        "kingdom",
+        "wisdom",
+        "boredom",
+        "officialdom"
+      ],
+      "id": "dom-suffix",
+      "planned_slug": "dom-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ee",
+      "type": "suffix",
+      "meaning_zh": "被……的人",
+      "origin": "法语",
+      "candidate_words": [
+        "employee",
+        "interviewee",
+        "trainee",
+        "refugee",
+        "nominee"
+      ],
+      "id": "ee-suffix",
+      "planned_slug": "ee-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-en",
+      "type": "suffix",
+      "meaning_zh": "使……；由……制成",
+      "origin": "古英语",
+      "candidate_words": [
+        "strengthen",
+        "widen",
+        "wooden",
+        "golden",
+        "frozen"
+      ],
+      "id": "en-suffix",
+      "planned_slug": "en-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-er/-or",
+      "type": "suffix",
+      "meaning_zh": "做……的人/物",
+      "origin": "古英语/拉丁",
+      "candidate_words": [
+        "teacher",
+        "actor",
+        "computer",
+        "driver",
+        "creator"
+      ],
+      "id": "er-or-suffix",
+      "planned_slug": "er-or-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ery/-ry",
+      "type": "suffix",
+      "meaning_zh": "场所；行为",
+      "origin": "法语/拉丁",
+      "candidate_words": [
+        "bakery",
+        "brewery",
+        "surgery",
+        "machinery",
+        "bravery"
+      ],
+      "id": "ery-ry-suffix",
+      "planned_slug": "ery-ry-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ful",
+      "type": "suffix",
+      "meaning_zh": "充满……的",
+      "origin": "古英语",
+      "candidate_words": [
+        "useful",
+        "helpful",
+        "beautiful",
+        "careful",
+        "powerful"
+      ],
+      "id": "ful-suffix",
+      "planned_slug": "ful-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-fy/-ify",
+      "type": "suffix",
+      "meaning_zh": "使……化",
+      "origin": "拉丁",
+      "candidate_words": [
+        "simplify",
+        "clarify",
+        "classify",
+        "beautify",
+        "electrify"
+      ],
+      "id": "fy-ify-suffix",
+      "planned_slug": "fy-ify-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-hood",
+      "type": "suffix",
+      "meaning_zh": "状态；时期",
+      "origin": "古英语",
+      "candidate_words": [
+        "childhood",
+        "neighborhood",
+        "adulthood",
+        "brotherhood"
+      ],
+      "id": "hood-suffix",
+      "planned_slug": "hood-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ic",
+      "type": "suffix",
+      "meaning_zh": "与……有关的",
+      "origin": "希腊/拉丁",
+      "candidate_words": [
+        "basic",
+        "historic",
+        "economic",
+        "scientific",
+        "dramatic"
+      ],
+      "id": "ic-suffix",
+      "planned_slug": "ic-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ion/-tion/-sion",
+      "type": "suffix",
+      "meaning_zh": "行为；状态",
+      "origin": "拉丁",
+      "candidate_words": [
+        "action",
+        "education",
+        "decision",
+        "invention",
+        "discussion"
+      ],
+      "id": "ion-tion-sion-suffix",
+      "planned_slug": "ion-tion-sion-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ish",
+      "type": "suffix",
+      "meaning_zh": "有点……的；像……的",
+      "origin": "古英语",
+      "candidate_words": [
+        "childish",
+        "reddish",
+        "foolish",
+        "British",
+        "selfish"
+      ],
+      "id": "ish-suffix",
+      "planned_slug": "ish-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ism",
+      "type": "suffix",
+      "meaning_zh": "主义；体系",
+      "origin": "希腊/拉丁",
+      "candidate_words": [
+        "capitalism",
+        "realism",
+        "tourism",
+        "criticism",
+        "patriotism"
+      ],
+      "id": "ism-suffix",
+      "planned_slug": "ism-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ist",
+      "type": "suffix",
+      "meaning_zh": "做……的人",
+      "origin": "希腊/拉丁",
+      "candidate_words": [
+        "artist",
+        "scientist",
+        "journalist",
+        "tourist",
+        "economist"
+      ],
+      "id": "ist-suffix",
+      "planned_slug": "ist-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ity/-ty",
+      "type": "suffix",
+      "meaning_zh": "性质；状态",
+      "origin": "拉丁",
+      "candidate_words": [
+        "ability",
+        "activity",
+        "reality",
+        "safety",
+        "diversity"
+      ],
+      "id": "ity-ty-suffix",
+      "planned_slug": "ity-ty-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ive",
+      "type": "suffix",
+      "meaning_zh": "具有……性质的",
+      "origin": "拉丁",
+      "candidate_words": [
+        "active",
+        "creative",
+        "effective",
+        "expensive",
+        "sensitive"
+      ],
+      "id": "ive-suffix",
+      "planned_slug": "ive-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ize/-ise",
+      "type": "suffix",
+      "meaning_zh": "使……化",
+      "origin": "希腊/拉丁",
+      "candidate_words": [
+        "organize",
+        "realize",
+        "modernize",
+        "criticize",
+        "globalize"
+      ],
+      "id": "ize-ise-suffix",
+      "planned_slug": "ize-ise-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-less",
+      "type": "suffix",
+      "meaning_zh": "没有……的",
+      "origin": "古英语",
+      "candidate_words": [
+        "hopeless",
+        "careless",
+        "endless",
+        "useless",
+        "homeless"
+      ],
+      "id": "less-suffix",
+      "planned_slug": "less-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-let",
+      "type": "suffix",
+      "meaning_zh": "小……",
+      "origin": "法语",
+      "candidate_words": [
+        "booklet",
+        "droplet",
+        "piglet",
+        "leaflet",
+        "bracelet"
+      ],
+      "id": "let-suffix",
+      "planned_slug": "let-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ly",
+      "type": "suffix",
+      "meaning_zh": "以……方式；像……的",
+      "origin": "古英语",
+      "candidate_words": [
+        "quickly",
+        "carefully",
+        "friendly",
+        "daily",
+        "likely"
+      ],
+      "id": "ly-suffix",
+      "planned_slug": "ly-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ment",
+      "type": "suffix",
+      "meaning_zh": "行为；结果",
+      "origin": "拉丁",
+      "candidate_words": [
+        "development",
+        "government",
+        "agreement",
+        "movement",
+        "argument"
+      ],
+      "id": "ment-suffix",
+      "planned_slug": "ment-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ness",
+      "type": "suffix",
+      "meaning_zh": "状态；性质",
+      "origin": "古英语",
+      "candidate_words": [
+        "happiness",
+        "darkness",
+        "kindness",
+        "weakness",
+        "awareness"
+      ],
+      "id": "ness-suffix",
+      "planned_slug": "ness-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ous",
+      "type": "suffix",
+      "meaning_zh": "充满……的",
+      "origin": "拉丁",
+      "candidate_words": [
+        "dangerous",
+        "famous",
+        "nervous",
+        "obvious",
+        "generous"
+      ],
+      "id": "ous-suffix",
+      "planned_slug": "ous-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ship",
+      "type": "suffix",
+      "meaning_zh": "状态；关系",
+      "origin": "古英语",
+      "candidate_words": [
+        "friendship",
+        "leadership",
+        "citizenship",
+        "relationship",
+        "hardship"
+      ],
+      "id": "ship-suffix",
+      "planned_slug": "ship-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ward",
+      "type": "suffix",
+      "meaning_zh": "向……方向",
+      "origin": "古英语",
+      "candidate_words": [
+        "forward",
+        "backward",
+        "upward",
+        "homeward",
+        "eastward"
+      ],
+      "id": "ward-suffix",
+      "planned_slug": "ward-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-wise",
+      "type": "suffix",
+      "meaning_zh": "方式；方向",
+      "origin": "古英语",
+      "candidate_words": [
+        "clockwise",
+        "likewise",
+        "otherwise",
+        "streetwise"
+      ],
+      "id": "wise-suffix",
+      "planned_slug": "wise-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-y",
+      "type": "suffix",
+      "meaning_zh": "具有……特征的",
+      "origin": "古英语",
+      "candidate_words": [
+        "rainy",
+        "healthy",
+        "noisy",
+        "sleepy",
+        "wealthy"
+      ],
+      "id": "y-suffix",
+      "planned_slug": "y-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-age",
+      "type": "suffix",
+      "meaning_zh": "行为；状态；场所",
+      "origin": "法语/拉丁",
+      "candidate_words": [
+        "marriage",
+        "package",
+        "shortage",
+        "storage",
+        "voyage"
+      ],
+      "id": "age-suffix",
+      "planned_slug": "age-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ancy/-ency",
+      "type": "suffix",
+      "meaning_zh": "状态；性质",
+      "origin": "拉丁",
+      "candidate_words": [
+        "frequency",
+        "efficiency",
+        "vacancy",
+        "agency",
+        "emergency"
+      ],
+      "id": "ancy-ency-suffix",
+      "planned_slug": "ancy-ency-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-arian",
+      "type": "suffix",
+      "meaning_zh": "人；信奉……的人",
+      "origin": "拉丁",
+      "candidate_words": [
+        "librarian",
+        "vegetarian",
+        "humanitarian",
+        "disciplinarian"
+      ],
+      "id": "arian-suffix",
+      "planned_slug": "arian-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-cide",
+      "type": "suffix",
+      "meaning_zh": "杀……",
+      "origin": "拉丁",
+      "candidate_words": [
+        "suicide",
+        "homicide",
+        "pesticide",
+        "genocide",
+        "fratricide"
+      ],
+      "id": "cide-suffix",
+      "planned_slug": "cide-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-ectomy",
+      "type": "suffix",
+      "meaning_zh": "切除手术",
+      "origin": "希腊",
+      "candidate_words": [
+        "appendectomy",
+        "tonsillectomy",
+        "hysterectomy"
+      ],
+      "id": "ectomy-suffix",
+      "planned_slug": "ectomy-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-graphy",
+      "type": "suffix",
+      "meaning_zh": "书写；记录",
+      "origin": "希腊",
+      "candidate_words": [
+        "biography",
+        "geography",
+        "photography",
+        "bibliography"
+      ],
+      "id": "graphy-suffix",
+      "planned_slug": "graphy-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-logy",
+      "type": "suffix",
+      "meaning_zh": "学科；研究",
+      "origin": "希腊",
+      "candidate_words": [
+        "biology",
+        "psychology",
+        "sociology",
+        "technology",
+        "ecology"
+      ],
+      "id": "logy-suffix",
+      "planned_slug": "logy-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-meter",
+      "type": "suffix",
+      "meaning_zh": "测量仪器",
+      "origin": "希腊",
+      "candidate_words": [
+        "thermometer",
+        "barometer",
+        "speedometer",
+        "kilometer",
+        "parameter"
+      ],
+      "id": "meter-suffix",
+      "planned_slug": "meter-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-phobia",
+      "type": "suffix",
+      "meaning_zh": "恐惧",
+      "origin": "希腊",
+      "candidate_words": [
+        "claustrophobia",
+        "xenophobia",
+        "arachnophobia",
+        "agoraphobia"
+      ],
+      "id": "phobia-suffix",
+      "planned_slug": "phobia-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-scope",
+      "type": "suffix",
+      "meaning_zh": "观看仪器",
+      "origin": "希腊",
+      "candidate_words": [
+        "telescope",
+        "microscope",
+        "periscope",
+        "stethoscope"
+      ],
+      "id": "scope-suffix",
+      "planned_slug": "scope-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-thesis",
+      "type": "suffix",
+      "meaning_zh": "放置；论点",
+      "origin": "希腊",
+      "candidate_words": [
+        "hypothesis",
+        "synthesis",
+        "thesis",
+        "parenthesis"
+      ],
+      "id": "thesis-suffix",
+      "planned_slug": "thesis-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-tomy",
+      "type": "suffix",
+      "meaning_zh": "切割",
+      "origin": "希腊",
+      "candidate_words": [
+        "anatomy",
+        "dichotomy",
+        "lobotomy"
+      ],
+      "id": "tomy-suffix",
+      "planned_slug": "tomy-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "-vore",
+      "type": "suffix",
+      "meaning_zh": "吃……的动物",
+      "origin": "拉丁",
+      "candidate_words": [
+        "carnivore",
+        "herbivore",
+        "omnivore",
+        "insectivore"
+      ],
+      "id": "vore-suffix",
+      "planned_slug": "vore-suffix",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "act",
+      "type": "root",
+      "meaning_zh": "做；行动",
+      "origin": "拉丁",
+      "candidate_words": [
+        "act",
+        "action",
+        "agent",
+        "agenda",
+        "agile",
+        "enact"
+      ],
+      "id": "act-root",
+      "planned_slug": "act-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "published",
+      "notes": "已发布 ielts/act-family v5。"
+    },
+    {
+      "form": "aud",
+      "type": "root",
+      "meaning_zh": "听",
+      "origin": "拉丁",
+      "candidate_words": [
+        "audio",
+        "audience",
+        "audit",
+        "auditory",
+        "inaudible"
+      ],
+      "id": "aud-root",
+      "planned_slug": "aud-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "bene",
+      "type": "root",
+      "meaning_zh": "好；善",
+      "origin": "拉丁",
+      "candidate_words": [
+        "benefit",
+        "benevolent",
+        "beneficial",
+        "benediction"
+      ],
+      "id": "bene-root",
+      "planned_slug": "bene-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "cap/cept/cip",
+      "type": "root",
+      "meaning_zh": "拿；抓；取",
+      "origin": "拉丁",
+      "candidate_words": [
+        "capture",
+        "accept",
+        "concept",
+        "intercept",
+        "participate",
+        "capable"
+      ],
+      "id": "cap-cept-cip-root",
+      "planned_slug": "cap-cept-cip-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "ced/cess",
+      "type": "root",
+      "meaning_zh": "走；让出",
+      "origin": "拉丁",
+      "candidate_words": [
+        "proceed",
+        "exceed",
+        "access",
+        "process",
+        "recede",
+        "concede"
+      ],
+      "id": "ced-cess-root",
+      "planned_slug": "ced-cess-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "cent",
+      "type": "root",
+      "meaning_zh": "百",
+      "origin": "拉丁",
+      "candidate_words": [
+        "century",
+        "percent",
+        "centipede",
+        "centennial",
+        "centimeter"
+      ],
+      "id": "cent-root",
+      "planned_slug": "cent-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "cern/cret",
+      "type": "root",
+      "meaning_zh": "分开；观察",
+      "origin": "拉丁",
+      "candidate_words": [
+        "discern",
+        "secret",
+        "certain",
+        "discriminate",
+        "excrete"
+      ],
+      "id": "cern-cret-root",
+      "planned_slug": "cern-cret-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "civ",
+      "type": "root",
+      "meaning_zh": "公民",
+      "origin": "拉丁",
+      "candidate_words": [
+        "civil",
+        "civilian",
+        "civilization",
+        "civic",
+        "civics"
+      ],
+      "id": "civ-root",
+      "planned_slug": "civ-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "clam/claim",
+      "type": "root",
+      "meaning_zh": "喊",
+      "origin": "拉丁",
+      "candidate_words": [
+        "exclaim",
+        "proclaim",
+        "claim",
+        "clamor",
+        "acclaim"
+      ],
+      "id": "clam-claim-root",
+      "planned_slug": "clam-claim-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "clar",
+      "type": "root",
+      "meaning_zh": "清楚",
+      "origin": "拉丁",
+      "candidate_words": [
+        "clarify",
+        "clarity",
+        "declare",
+        "clarification",
+        "clairvoyant"
+      ],
+      "id": "clar-root",
+      "planned_slug": "clar-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "cogn",
+      "type": "root",
+      "meaning_zh": "知道",
+      "origin": "拉丁",
+      "candidate_words": [
+        "recognize",
+        "cognitive",
+        "cognition",
+        "incognito",
+        "diagnose"
+      ],
+      "id": "cogn-root",
+      "planned_slug": "cogn-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "corp",
+      "type": "root",
+      "meaning_zh": "身体",
+      "origin": "拉丁",
+      "candidate_words": [
+        "corporation",
+        "corpse",
+        "corporal",
+        "incorporate",
+        "corpulent"
+      ],
+      "id": "corp-root",
+      "planned_slug": "corp-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "cred",
+      "type": "root",
+      "meaning_zh": "相信",
+      "origin": "拉丁",
+      "candidate_words": [
+        "credit",
+        "credible",
+        "incredible",
+        "credential",
+        "creed"
+      ],
+      "id": "cred-root",
+      "planned_slug": "cred-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "cresc/cret",
+      "type": "root",
+      "meaning_zh": "生长",
+      "origin": "拉丁",
+      "candidate_words": [
+        "increase",
+        "decrease",
+        "crescent",
+        "concrete",
+        "accretion"
+      ],
+      "id": "cresc-cret-root",
+      "planned_slug": "cresc-cret-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "cur/curr",
+      "type": "root",
+      "meaning_zh": "跑",
+      "origin": "拉丁",
+      "candidate_words": [
+        "current",
+        "occur",
+        "recur",
+        "excursion",
+        "cursor",
+        "curriculum"
+      ],
+      "id": "cur-curr-root",
+      "planned_slug": "cur-curr-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "dic/dict",
+      "type": "root",
+      "meaning_zh": "说",
+      "origin": "拉丁",
+      "candidate_words": [
+        "dictionary",
+        "predict",
+        "contradict",
+        "dictate",
+        "verdict",
+        "addict"
+      ],
+      "id": "dic-dict-root",
+      "planned_slug": "dic-dict-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "duc/duct",
+      "type": "root",
+      "meaning_zh": "引导",
+      "origin": "拉丁",
+      "candidate_words": [
+        "conduct",
+        "produce",
+        "reduce",
+        "introduce",
+        "education",
+        "duct"
+      ],
+      "id": "duc-duct-root",
+      "planned_slug": "duc-duct-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "fac/fect",
+      "type": "root",
+      "meaning_zh": "做；造",
+      "origin": "拉丁",
+      "candidate_words": [
+        "factory",
+        "fact",
+        "affect",
+        "effect",
+        "perfect",
+        "manufacture"
+      ],
+      "id": "fac-fect-root",
+      "planned_slug": "fac-fect-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "fer",
+      "type": "root",
+      "meaning_zh": "携带；承受",
+      "origin": "拉丁",
+      "candidate_words": [
+        "transfer",
+        "offer",
+        "prefer",
+        "refer",
+        "suffer",
+        "fertile"
+      ],
+      "id": "fer-root",
+      "planned_slug": "fer-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "fid",
+      "type": "root",
+      "meaning_zh": "信任",
+      "origin": "拉丁",
+      "candidate_words": [
+        "confidence",
+        "fidelity",
+        "infidel",
+        "fiduciary"
+      ],
+      "id": "fid-root",
+      "planned_slug": "fid-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "fin",
+      "type": "root",
+      "meaning_zh": "结束；界限",
+      "origin": "拉丁",
+      "candidate_words": [
+        "final",
+        "finish",
+        "define",
+        "infinite",
+        "confine",
+        "finance"
+      ],
+      "id": "fin-root",
+      "planned_slug": "fin-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "firm",
+      "type": "root",
+      "meaning_zh": "坚固",
+      "origin": "拉丁",
+      "candidate_words": [
+        "firm",
+        "confirm",
+        "affirm",
+        "infirm",
+        "firmament"
+      ],
+      "id": "firm-root",
+      "planned_slug": "firm-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "flect/flex",
+      "type": "root",
+      "meaning_zh": "弯曲",
+      "origin": "拉丁",
+      "candidate_words": [
+        "reflect",
+        "deflect",
+        "flexible",
+        "inflection",
+        "reflex"
+      ],
+      "id": "flect-flex-root",
+      "planned_slug": "flect-flex-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "flu",
+      "type": "root",
+      "meaning_zh": "流",
+      "origin": "拉丁",
+      "candidate_words": [
+        "fluent",
+        "influence",
+        "fluid",
+        "flush",
+        "superfluous"
+      ],
+      "id": "flu-root",
+      "planned_slug": "flu-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "form",
+      "type": "root",
+      "meaning_zh": "形状；形成",
+      "origin": "拉丁",
+      "candidate_words": [
+        "form",
+        "format",
+        "inform",
+        "transform",
+        "uniform",
+        "formula"
+      ],
+      "id": "form-root",
+      "planned_slug": "form-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "fort",
+      "type": "root",
+      "meaning_zh": "强",
+      "origin": "拉丁",
+      "candidate_words": [
+        "fortress",
+        "fortify",
+        "effort",
+        "comfort",
+        "fortune"
+      ],
+      "id": "fort-root",
+      "planned_slug": "fort-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "frag/fract",
+      "type": "root",
+      "meaning_zh": "打破",
+      "origin": "拉丁",
+      "candidate_words": [
+        "fragment",
+        "fracture",
+        "fragile",
+        "fraction"
+      ],
+      "id": "frag-fract-root",
+      "planned_slug": "frag-fract-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "gen",
+      "type": "root",
+      "meaning_zh": "出生；种类",
+      "origin": "拉丁/希腊",
+      "candidate_words": [
+        "generate",
+        "gene",
+        "genetic",
+        "generation",
+        "genus",
+        "indigenous"
+      ],
+      "id": "gen-root",
+      "planned_slug": "gen-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "grad/gress",
+      "type": "root",
+      "meaning_zh": "步；走",
+      "origin": "拉丁",
+      "candidate_words": [
+        "grade",
+        "gradual",
+        "progress",
+        "congress",
+        "degree",
+        "ingredient"
+      ],
+      "id": "grad-gress-root",
+      "planned_slug": "grad-gress-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "grat",
+      "type": "root",
+      "meaning_zh": "令人愉快；感谢",
+      "origin": "拉丁",
+      "candidate_words": [
+        "grateful",
+        "gratitude",
+        "congratulate",
+        "gratify",
+        "grace"
+      ],
+      "id": "grat-root",
+      "planned_slug": "grat-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "hab/hibit",
+      "type": "root",
+      "meaning_zh": "持有；拥有",
+      "origin": "拉丁",
+      "candidate_words": [
+        "habit",
+        "inhabit",
+        "inhibit",
+        "exhibit",
+        "prohibit"
+      ],
+      "id": "hab-hibit-root",
+      "planned_slug": "hab-hibit-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "ject",
+      "type": "root",
+      "meaning_zh": "投；扔",
+      "origin": "拉丁",
+      "candidate_words": [
+        "project",
+        "reject",
+        "inject",
+        "object",
+        "subject",
+        "eject"
+      ],
+      "id": "ject-root",
+      "planned_slug": "ject-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "jud",
+      "type": "root",
+      "meaning_zh": "判断",
+      "origin": "拉丁",
+      "candidate_words": [
+        "judge",
+        "judicial",
+        "prejudice",
+        "adjudicate",
+        "judgment"
+      ],
+      "id": "jud-root",
+      "planned_slug": "jud-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "junct",
+      "type": "root",
+      "meaning_zh": "连接",
+      "origin": "拉丁",
+      "candidate_words": [
+        "junction",
+        "conjunction",
+        "juncture",
+        "injunction"
+      ],
+      "id": "junct-root",
+      "planned_slug": "junct-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "lect/leg",
+      "type": "root",
+      "meaning_zh": "选择；读",
+      "origin": "拉丁",
+      "candidate_words": [
+        "select",
+        "collect",
+        "elect",
+        "lecture",
+        "legend",
+        "intelligent"
+      ],
+      "id": "lect-leg-root",
+      "planned_slug": "lect-leg-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "liber",
+      "type": "root",
+      "meaning_zh": "自由",
+      "origin": "拉丁",
+      "candidate_words": [
+        "liberty",
+        "liberal",
+        "liberate",
+        "deliberate"
+      ],
+      "id": "liber-root",
+      "planned_slug": "liber-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "liter",
+      "type": "root",
+      "meaning_zh": "文字",
+      "origin": "拉丁",
+      "candidate_words": [
+        "literature",
+        "literal",
+        "literacy",
+        "illiterate",
+        "alliteration"
+      ],
+      "id": "liter-root",
+      "planned_slug": "liter-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "loc",
+      "type": "root",
+      "meaning_zh": "地方",
+      "origin": "拉丁",
+      "candidate_words": [
+        "location",
+        "local",
+        "locate",
+        "allocate",
+        "dislocate"
+      ],
+      "id": "loc-root",
+      "planned_slug": "loc-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "loqu/log",
+      "type": "root",
+      "meaning_zh": "说话；言语",
+      "origin": "拉丁/希腊",
+      "candidate_words": [
+        "eloquent",
+        "dialogue",
+        "monologue",
+        "logic",
+        "loquacious",
+        "prologue"
+      ],
+      "id": "loqu-log-root",
+      "planned_slug": "loqu-log-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "magn",
+      "type": "root",
+      "meaning_zh": "大",
+      "origin": "拉丁",
+      "candidate_words": [
+        "magnify",
+        "magnitude",
+        "magnificent",
+        "magnate",
+        "magnum"
+      ],
+      "id": "magn-root",
+      "planned_slug": "magn-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "man",
+      "type": "root",
+      "meaning_zh": "手",
+      "origin": "拉丁",
+      "candidate_words": [
+        "manual",
+        "manage",
+        "manufacture",
+        "manuscript",
+        "manipulate",
+        "manifest"
+      ],
+      "id": "man-root",
+      "planned_slug": "man-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "mand",
+      "type": "root",
+      "meaning_zh": "命令",
+      "origin": "拉丁",
+      "candidate_words": [
+        "command",
+        "demand",
+        "mandate",
+        "recommend",
+        "mandatory"
+      ],
+      "id": "mand-root",
+      "planned_slug": "mand-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "mater/matr",
+      "type": "root",
+      "meaning_zh": "母亲",
+      "origin": "拉丁",
+      "candidate_words": [
+        "maternal",
+        "maternity",
+        "matriarch",
+        "matrix"
+      ],
+      "id": "mater-matr-root",
+      "planned_slug": "mater-matr-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "med",
+      "type": "root",
+      "meaning_zh": "中间",
+      "origin": "拉丁",
+      "candidate_words": [
+        "medium",
+        "mediate",
+        "medieval",
+        "intermediate",
+        "median"
+      ],
+      "id": "med-root",
+      "planned_slug": "med-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "memor",
+      "type": "root",
+      "meaning_zh": "记忆",
+      "origin": "拉丁",
+      "candidate_words": [
+        "memory",
+        "memorial",
+        "memorize",
+        "commemorate",
+        "memorable"
+      ],
+      "id": "memor-root",
+      "planned_slug": "memor-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "migr",
+      "type": "root",
+      "meaning_zh": "迁移",
+      "origin": "拉丁",
+      "candidate_words": [
+        "migrate",
+        "immigrant",
+        "emigrate",
+        "migration",
+        "migratory"
+      ],
+      "id": "migr-root",
+      "planned_slug": "migr-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "mit/miss",
+      "type": "root",
+      "meaning_zh": "送；派",
+      "origin": "拉丁",
+      "candidate_words": [
+        "submit",
+        "transmit",
+        "mission",
+        "dismiss",
+        "permit",
+        "missile"
+      ],
+      "id": "mit-miss-root",
+      "planned_slug": "mit-miss-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "mob/mot/mov",
+      "type": "root",
+      "meaning_zh": "移动",
+      "origin": "拉丁",
+      "candidate_words": [
+        "mobile",
+        "motion",
+        "promote",
+        "emotion",
+        "remove",
+        "motive"
+      ],
+      "id": "mob-mot-mov-root",
+      "planned_slug": "mob-mot-mov-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "mon",
+      "type": "root",
+      "meaning_zh": "警告；提醒",
+      "origin": "拉丁",
+      "candidate_words": [
+        "monitor",
+        "admonish",
+        "monument",
+        "monster"
+      ],
+      "id": "mon-root",
+      "planned_slug": "mon-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "mor/mort",
+      "type": "root",
+      "meaning_zh": "死",
+      "origin": "拉丁",
+      "candidate_words": [
+        "mortal",
+        "immortal",
+        "mortality",
+        "mortuary",
+        "mortify"
+      ],
+      "id": "mor-mort-root",
+      "planned_slug": "mor-mort-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "mut",
+      "type": "root",
+      "meaning_zh": "改变",
+      "origin": "拉丁",
+      "candidate_words": [
+        "mutate",
+        "mutation",
+        "commute",
+        "immutable"
+      ],
+      "id": "mut-root",
+      "planned_slug": "mut-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "nat",
+      "type": "root",
+      "meaning_zh": "出生",
+      "origin": "拉丁",
+      "candidate_words": [
+        "native",
+        "nature",
+        "nation",
+        "innate",
+        "prenatal"
+      ],
+      "id": "nat-root",
+      "planned_slug": "nat-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "nav",
+      "type": "root",
+      "meaning_zh": "船；航行",
+      "origin": "拉丁",
+      "candidate_words": [
+        "navy",
+        "navigate",
+        "naval",
+        "navigation",
+        "circumnavigate"
+      ],
+      "id": "nav-root",
+      "planned_slug": "nav-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "nom",
+      "type": "root",
+      "meaning_zh": "名字",
+      "origin": "拉丁/希腊",
+      "candidate_words": [
+        "nominate",
+        "synonym",
+        "antonym",
+        "anonymous",
+        "pseudonym"
+      ],
+      "id": "nom-root",
+      "planned_slug": "nom-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "nov",
+      "type": "root",
+      "meaning_zh": "新",
+      "origin": "拉丁",
+      "candidate_words": [
+        "novel",
+        "innovate",
+        "renovate",
+        "novice",
+        "novelty"
+      ],
+      "id": "nov-root",
+      "planned_slug": "nov-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "oper",
+      "type": "root",
+      "meaning_zh": "工作",
+      "origin": "拉丁",
+      "candidate_words": [
+        "operate",
+        "operation",
+        "cooperate",
+        "opera",
+        "operational"
+      ],
+      "id": "oper-root",
+      "planned_slug": "oper-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "pac",
+      "type": "root",
+      "meaning_zh": "和平",
+      "origin": "拉丁",
+      "candidate_words": [
+        "pacific",
+        "pacify",
+        "pacifist",
+        "pacifier"
+      ],
+      "id": "pac-root",
+      "planned_slug": "pac-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "par",
+      "type": "root",
+      "meaning_zh": "相等；准备",
+      "origin": "拉丁",
+      "candidate_words": [
+        "compare",
+        "pair",
+        "parity",
+        "prepare",
+        "repair"
+      ],
+      "id": "par-root",
+      "planned_slug": "par-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "pass",
+      "type": "root",
+      "meaning_zh": "步；通过",
+      "origin": "拉丁",
+      "candidate_words": [
+        "passage",
+        "passenger",
+        "passport",
+        "pass",
+        "bypass"
+      ],
+      "id": "pass-root",
+      "planned_slug": "pass-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "pat/pass",
+      "type": "root",
+      "meaning_zh": "感觉；承受",
+      "origin": "拉丁",
+      "candidate_words": [
+        "patient",
+        "passion",
+        "sympathy",
+        "pathetic",
+        "compatible"
+      ],
+      "id": "pat-pass-root",
+      "planned_slug": "pat-pass-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "pater/patr",
+      "type": "root",
+      "meaning_zh": "父亲",
+      "origin": "拉丁",
+      "candidate_words": [
+        "paternal",
+        "paternity",
+        "patriarch",
+        "patron",
+        "patriotism"
+      ],
+      "id": "pater-patr-root",
+      "planned_slug": "pater-patr-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "ped",
+      "type": "root",
+      "meaning_zh": "脚",
+      "origin": "拉丁",
+      "candidate_words": [
+        "pedal",
+        "pedestrian",
+        "pedicure",
+        "pedometer",
+        "expedite"
+      ],
+      "id": "ped-root",
+      "planned_slug": "ped-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "拉丁 ped 脚与希腊 ped 儿童分开，避免混族。"
+    },
+    {
+      "form": "pel/puls",
+      "type": "root",
+      "meaning_zh": "驱动；推",
+      "origin": "拉丁",
+      "candidate_words": [
+        "expel",
+        "compel",
+        "propel",
+        "pulse",
+        "impulse",
+        "repulsive"
+      ],
+      "id": "pel-puls-root",
+      "planned_slug": "pel-puls-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "pend/pens",
+      "type": "root",
+      "meaning_zh": "悬挂；称量",
+      "origin": "拉丁",
+      "candidate_words": [
+        "depend",
+        "pendant",
+        "suspend",
+        "pension",
+        "expense",
+        "compensate"
+      ],
+      "id": "pend-pens-root",
+      "planned_slug": "pend-pens-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "port",
+      "type": "root",
+      "meaning_zh": "携带",
+      "origin": "拉丁",
+      "candidate_words": [
+        "portable",
+        "transport",
+        "import",
+        "export",
+        "report",
+        "support"
+      ],
+      "id": "port-root",
+      "planned_slug": "port-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/port-family.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
+    },
+    {
+      "form": "pos/pon",
+      "type": "root",
+      "meaning_zh": "放置",
+      "origin": "拉丁",
+      "candidate_words": [
+        "position",
+        "compose",
+        "deposit",
+        "propose",
+        "component",
+        "postpone"
+      ],
+      "id": "pos-pon-root",
+      "planned_slug": "pos-pon-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "prehend",
+      "type": "root",
+      "meaning_zh": "抓住",
+      "origin": "拉丁",
+      "candidate_words": [
+        "comprehend",
+        "apprehend",
+        "prehensile",
+        "comprehension"
+      ],
+      "id": "prehend-root",
+      "planned_slug": "prehend-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "prim",
+      "type": "root",
+      "meaning_zh": "第一",
+      "origin": "拉丁",
+      "candidate_words": [
+        "primary",
+        "prime",
+        "primitive",
+        "principle",
+        "primeval"
+      ],
+      "id": "prim-root",
+      "planned_slug": "prim-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "priv",
+      "type": "root",
+      "meaning_zh": "私人的；剥夺",
+      "origin": "拉丁",
+      "candidate_words": [
+        "private",
+        "privilege",
+        "deprive",
+        "privacy",
+        "privation"
+      ],
+      "id": "priv-root",
+      "planned_slug": "priv-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "prob",
+      "type": "root",
+      "meaning_zh": "测试；证明",
+      "origin": "拉丁",
+      "candidate_words": [
+        "probable",
+        "probe",
+        "probation",
+        "approve",
+        "reprobate"
+      ],
+      "id": "prob-root",
+      "planned_slug": "prob-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "pugn",
+      "type": "root",
+      "meaning_zh": "打斗",
+      "origin": "拉丁",
+      "candidate_words": [
+        "pugnacious",
+        "impugn",
+        "repugnant",
+        "pugilist"
+      ],
+      "id": "pugn-root",
+      "planned_slug": "pugn-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "punct",
+      "type": "root",
+      "meaning_zh": "点；刺",
+      "origin": "拉丁",
+      "candidate_words": [
+        "punctual",
+        "punctuation",
+        "puncture",
+        "compunction"
+      ],
+      "id": "punct-root",
+      "planned_slug": "punct-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "quer/quir",
+      "type": "root",
+      "meaning_zh": "询问；寻求",
+      "origin": "拉丁",
+      "candidate_words": [
+        "query",
+        "inquire",
+        "require",
+        "conquest",
+        "exquisite"
+      ],
+      "id": "quer-quir-root",
+      "planned_slug": "quer-quir-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "rad/ras",
+      "type": "root",
+      "meaning_zh": "刮；根",
+      "origin": "拉丁",
+      "candidate_words": [
+        "eradicate",
+        "radical",
+        "erase",
+        "abrade",
+        "radish"
+      ],
+      "id": "rad-ras-root",
+      "planned_slug": "rad-ras-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "rect/reg",
+      "type": "root",
+      "meaning_zh": "直；统治",
+      "origin": "拉丁",
+      "candidate_words": [
+        "correct",
+        "direct",
+        "regular",
+        "region",
+        "regime",
+        "rectangle"
+      ],
+      "id": "rect-reg-root",
+      "planned_slug": "rect-reg-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "rid/ris",
+      "type": "root",
+      "meaning_zh": "笑",
+      "origin": "拉丁",
+      "candidate_words": [
+        "ridiculous",
+        "ridicule",
+        "derision",
+        "risible"
+      ],
+      "id": "rid-ris-root",
+      "planned_slug": "rid-ris-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "rog",
+      "type": "root",
+      "meaning_zh": "询问；要求",
+      "origin": "拉丁",
+      "candidate_words": [
+        "interrogate",
+        "prerogative",
+        "derogatory",
+        "surrogate"
+      ],
+      "id": "rog-root",
+      "planned_slug": "rog-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "rupt",
+      "type": "root",
+      "meaning_zh": "破裂",
+      "origin": "拉丁",
+      "candidate_words": [
+        "interrupt",
+        "disrupt",
+        "erupt",
+        "corrupt",
+        "rupture",
+        "bankrupt"
+      ],
+      "id": "rupt-root",
+      "planned_slug": "rupt-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "scrib/script",
+      "type": "root",
+      "meaning_zh": "写",
+      "origin": "拉丁",
+      "candidate_words": [
+        "describe",
+        "prescribe",
+        "manuscript",
+        "script",
+        "subscribe",
+        "transcript"
+      ],
+      "id": "scrib-script-root",
+      "planned_slug": "scrib-script-family",
+      "priority": 2,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "sect",
+      "type": "root",
+      "meaning_zh": "切",
+      "origin": "拉丁",
+      "candidate_words": [
+        "section",
+        "insect",
+        "dissect",
+        "sector",
+        "bisect"
+      ],
+      "id": "sect-root",
+      "planned_slug": "sect-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "sed/sess",
+      "type": "root",
+      "meaning_zh": "坐",
+      "origin": "拉丁",
+      "candidate_words": [
+        "session",
+        "sediment",
+        "preside",
+        "reside",
+        "possess",
+        "assess"
+      ],
+      "id": "sed-sess-root",
+      "planned_slug": "sed-sess-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "sent/sens",
+      "type": "root",
+      "meaning_zh": "感觉",
+      "origin": "拉丁",
+      "candidate_words": [
+        "sense",
+        "sensitive",
+        "consent",
+        "resent",
+        "sentiment",
+        "sensation"
+      ],
+      "id": "sent-sens-root",
+      "planned_slug": "sent-sens-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "sequ/secu",
+      "type": "root",
+      "meaning_zh": "跟随",
+      "origin": "拉丁",
+      "candidate_words": [
+        "sequence",
+        "consequence",
+        "sequel",
+        "consecutive",
+        "execute",
+        "pursue"
+      ],
+      "id": "sequ-secu-root",
+      "planned_slug": "sequ-secu-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "serv",
+      "type": "root",
+      "meaning_zh": "服务；保存",
+      "origin": "拉丁",
+      "candidate_words": [
+        "service",
+        "servant",
+        "preserve",
+        "reserve",
+        "observe",
+        "conserve"
+      ],
+      "id": "serv-root",
+      "planned_slug": "serv-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "sim/sem",
+      "type": "root",
+      "meaning_zh": "相同",
+      "origin": "拉丁",
+      "candidate_words": [
+        "similar",
+        "simulate",
+        "simultaneous",
+        "resemble",
+        "semblance"
+      ],
+      "id": "sim-sem-root",
+      "planned_slug": "sim-sem-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "sist/stat",
+      "type": "root",
+      "meaning_zh": "站立",
+      "origin": "拉丁",
+      "candidate_words": [
+        "assist",
+        "insist",
+        "resist",
+        "exist",
+        "statue",
+        "stable",
+        "constant"
+      ],
+      "id": "sist-stat-root",
+      "planned_slug": "sist-stat-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "sol",
+      "type": "root",
+      "meaning_zh": "独自；太阳",
+      "origin": "拉丁",
+      "candidate_words": [
+        "solo",
+        "solitary",
+        "solitude",
+        "desolate",
+        "solar"
+      ],
+      "id": "sol-root",
+      "planned_slug": "sol-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "solv/solut",
+      "type": "root",
+      "meaning_zh": "松开；解决",
+      "origin": "拉丁",
+      "candidate_words": [
+        "solve",
+        "solution",
+        "dissolve",
+        "resolve",
+        "absolute",
+        "solvent"
+      ],
+      "id": "solv-solut-root",
+      "planned_slug": "solv-solut-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "son",
+      "type": "root",
+      "meaning_zh": "声音",
+      "origin": "拉丁",
+      "candidate_words": [
+        "sonic",
+        "sonata",
+        "resonance",
+        "dissonance"
+      ],
+      "id": "son-root",
+      "planned_slug": "son-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "spec/spect",
+      "type": "root",
+      "meaning_zh": "看",
+      "origin": "拉丁",
+      "candidate_words": [
+        "inspect",
+        "spectator",
+        "perspective",
+        "respect",
+        "suspect",
+        "spectrum"
+      ],
+      "id": "spec-spect-root",
+      "planned_slug": "spec-spect-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/spect-family.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
+    },
+    {
+      "form": "spir",
+      "type": "root",
+      "meaning_zh": "呼吸",
+      "origin": "拉丁",
+      "candidate_words": [
+        "spirit",
+        "inspire",
+        "expire",
+        "respiration",
+        "conspiracy"
+      ],
+      "id": "spir-root",
+      "planned_slug": "spir-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "string/strict",
+      "type": "root",
+      "meaning_zh": "拉紧",
+      "origin": "拉丁",
+      "candidate_words": [
+        "strict",
+        "restrict",
+        "constrict",
+        "stringent",
+        "strain"
+      ],
+      "id": "string-strict-root",
+      "planned_slug": "string-strict-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "stru/struct",
+      "type": "root",
+      "meaning_zh": "建造",
+      "origin": "拉丁",
+      "candidate_words": [
+        "structure",
+        "construct",
+        "instruct",
+        "instrument",
+        "obstruct"
+      ],
+      "id": "stru-struct-root",
+      "planned_slug": "stru-struct-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "sum/sumpt",
+      "type": "root",
+      "meaning_zh": "拿；取",
+      "origin": "拉丁",
+      "candidate_words": [
+        "assume",
+        "consume",
+        "resume",
+        "presume",
+        "summary",
+        "sumptuous"
+      ],
+      "id": "sum-sumpt-root",
+      "planned_slug": "sum-sumpt-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "tang/tact",
+      "type": "root",
+      "meaning_zh": "触摸",
+      "origin": "拉丁",
+      "candidate_words": [
+        "tangent",
+        "contact",
+        "tactile",
+        "tangible",
+        "intact"
+      ],
+      "id": "tang-tact-root",
+      "planned_slug": "tang-tact-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "ten/tain/tent",
+      "type": "root",
+      "meaning_zh": "握持",
+      "origin": "拉丁",
+      "candidate_words": [
+        "tenant",
+        "contain",
+        "maintain",
+        "retain",
+        "tension",
+        "tent"
+      ],
+      "id": "ten-tain-tent-root",
+      "planned_slug": "ten-tain-tent-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "tend/tens",
+      "type": "root",
+      "meaning_zh": "伸展",
+      "origin": "拉丁",
+      "candidate_words": [
+        "tend",
+        "tension",
+        "extend",
+        "intense",
+        "attend",
+        "pretend"
+      ],
+      "id": "tend-tens-root",
+      "planned_slug": "tend-tens-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "termin",
+      "type": "root",
+      "meaning_zh": "结束；界限",
+      "origin": "拉丁",
+      "candidate_words": [
+        "terminal",
+        "terminate",
+        "determine",
+        "interminable",
+        "terminology"
+      ],
+      "id": "termin-root",
+      "planned_slug": "termin-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "terr",
+      "type": "root",
+      "meaning_zh": "土地",
+      "origin": "拉丁",
+      "candidate_words": [
+        "territory",
+        "terrain",
+        "terrestrial",
+        "subterranean",
+        "Mediterranean"
+      ],
+      "id": "terr-root",
+      "planned_slug": "terr-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "test",
+      "type": "root",
+      "meaning_zh": "见证",
+      "origin": "拉丁",
+      "candidate_words": [
+        "testify",
+        "testimony",
+        "test",
+        "protest",
+        "contest",
+        "testament"
+      ],
+      "id": "test-root",
+      "planned_slug": "test-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "text",
+      "type": "root",
+      "meaning_zh": "编织",
+      "origin": "拉丁",
+      "candidate_words": [
+        "text",
+        "textile",
+        "context",
+        "texture",
+        "pretext"
+      ],
+      "id": "text-root",
+      "planned_slug": "text-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "tort",
+      "type": "root",
+      "meaning_zh": "扭曲",
+      "origin": "拉丁",
+      "candidate_words": [
+        "torture",
+        "distort",
+        "retort",
+        "extort",
+        "contort"
+      ],
+      "id": "tort-root",
+      "planned_slug": "tort-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "tract",
+      "type": "root",
+      "meaning_zh": "拉；拖",
+      "origin": "拉丁",
+      "candidate_words": [
+        "attract",
+        "contract",
+        "extract",
+        "distract",
+        "tractor",
+        "abstract"
+      ],
+      "id": "tract-root",
+      "planned_slug": "tract-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "trib",
+      "type": "root",
+      "meaning_zh": "给予；分配",
+      "origin": "拉丁",
+      "candidate_words": [
+        "tribute",
+        "contribute",
+        "distribute",
+        "attribute",
+        "retribution"
+      ],
+      "id": "trib-root",
+      "planned_slug": "trib-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "trud/trus",
+      "type": "root",
+      "meaning_zh": "推",
+      "origin": "拉丁",
+      "candidate_words": [
+        "intrude",
+        "extrude",
+        "protrude",
+        "obtrude",
+        "abstruse"
+      ],
+      "id": "trud-trus-root",
+      "planned_slug": "trud-trus-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "turb",
+      "type": "root",
+      "meaning_zh": "扰乱",
+      "origin": "拉丁",
+      "candidate_words": [
+        "disturb",
+        "turbulent",
+        "turbine",
+        "perturb"
+      ],
+      "id": "turb-root",
+      "planned_slug": "turb-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "umbr",
+      "type": "root",
+      "meaning_zh": "阴影",
+      "origin": "拉丁",
+      "candidate_words": [
+        "umbrella",
+        "umbrage",
+        "penumbra",
+        "somber"
+      ],
+      "id": "umbr-root",
+      "planned_slug": "umbr-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "und",
+      "type": "root",
+      "meaning_zh": "波浪",
+      "origin": "拉丁",
+      "candidate_words": [
+        "undulate",
+        "inundate",
+        "abundant",
+        "redundant"
+      ],
+      "id": "und-root",
+      "planned_slug": "und-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "urb",
+      "type": "root",
+      "meaning_zh": "城市",
+      "origin": "拉丁",
+      "candidate_words": [
+        "urban",
+        "suburb",
+        "urbane",
+        "urbanization"
+      ],
+      "id": "urb-root",
+      "planned_slug": "urb-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "vac",
+      "type": "root",
+      "meaning_zh": "空",
+      "origin": "拉丁",
+      "candidate_words": [
+        "vacant",
+        "vacation",
+        "vacuum",
+        "evacuate",
+        "vacate"
+      ],
+      "id": "vac-root",
+      "planned_slug": "vac-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "vad/vas",
+      "type": "root",
+      "meaning_zh": "走",
+      "origin": "拉丁",
+      "candidate_words": [
+        "invade",
+        "evade",
+        "pervade",
+        "pervasive",
+        "evasion"
+      ],
+      "id": "vad-vas-root",
+      "planned_slug": "vad-vas-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "val",
+      "type": "root",
+      "meaning_zh": "价值；力量",
+      "origin": "拉丁",
+      "candidate_words": [
+        "value",
+        "valid",
+        "valor",
+        "prevail",
+        "equivalent"
+      ],
+      "id": "val-root",
+      "planned_slug": "val-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "ven/vent",
+      "type": "root",
+      "meaning_zh": "来",
+      "origin": "拉丁",
+      "candidate_words": [
+        "invent",
+        "prevent",
+        "convene",
+        "event",
+        "adventure",
+        "revenue"
+      ],
+      "id": "ven-vent-root",
+      "planned_slug": "ven-vent-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "ver",
+      "type": "root",
+      "meaning_zh": "真实",
+      "origin": "拉丁",
+      "candidate_words": [
+        "verify",
+        "veracity",
+        "aver",
+        "veritable"
+      ],
+      "id": "ver-root",
+      "planned_slug": "ver-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "verb",
+      "type": "root",
+      "meaning_zh": "词；言语",
+      "origin": "拉丁",
+      "candidate_words": [
+        "verb",
+        "verbal",
+        "verbose",
+        "proverb",
+        "verbatim"
+      ],
+      "id": "verb-root",
+      "planned_slug": "verb-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "vert/vers",
+      "type": "root",
+      "meaning_zh": "转",
+      "origin": "拉丁",
+      "candidate_words": [
+        "convert",
+        "reverse",
+        "universe",
+        "version",
+        "versatile",
+        "avert"
+      ],
+      "id": "vert-vers-root",
+      "planned_slug": "vert-vers-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "vid/vis",
+      "type": "root",
+      "meaning_zh": "看",
+      "origin": "拉丁",
+      "candidate_words": [
+        "video",
+        "visible",
+        "vision",
+        "visit",
+        "evident",
+        "supervise"
+      ],
+      "id": "vid-vis-root",
+      "planned_slug": "vid-vis-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "vinc/vict",
+      "type": "root",
+      "meaning_zh": "征服",
+      "origin": "拉丁",
+      "candidate_words": [
+        "convince",
+        "victory",
+        "invincible",
+        "convict",
+        "evict"
+      ],
+      "id": "vinc-vict-root",
+      "planned_slug": "vinc-vict-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "viv/vit",
+      "type": "root",
+      "meaning_zh": "生命",
+      "origin": "拉丁",
+      "candidate_words": [
+        "vivid",
+        "survive",
+        "revive",
+        "vital",
+        "vitamin",
+        "vivacious"
+      ],
+      "id": "viv-vit-root",
+      "planned_slug": "viv-vit-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "voc/vok",
+      "type": "root",
+      "meaning_zh": "叫；声音",
+      "origin": "拉丁",
+      "candidate_words": [
+        "voice",
+        "vocal",
+        "vocation",
+        "invoke",
+        "provoke",
+        "advocate"
+      ],
+      "id": "voc-vok-root",
+      "planned_slug": "voc-vok-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "vol",
+      "type": "root",
+      "meaning_zh": "意愿",
+      "origin": "拉丁",
+      "candidate_words": [
+        "volunteer",
+        "voluntary",
+        "volition",
+        "malevolent"
+      ],
+      "id": "vol-root",
+      "planned_slug": "vol-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "volv/volut",
+      "type": "root",
+      "meaning_zh": "滚动",
+      "origin": "拉丁",
+      "candidate_words": [
+        "revolve",
+        "evolve",
+        "involve",
+        "revolution",
+        "volume"
+      ],
+      "id": "volv-volut-root",
+      "planned_slug": "volv-volut-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "poss",
+      "type": "root",
+      "meaning_zh": "能够",
+      "origin": "拉丁",
+      "candidate_words": [
+        "possible",
+        "possibility",
+        "impossible",
+        "potent",
+        "potential"
+      ],
+      "id": "poss-root",
+      "planned_slug": "poss-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "published",
+      "notes": "已发布 ielts/possible-family v5。"
+    },
+    {
+      "form": "anthrop",
+      "type": "root",
+      "meaning_zh": "人类",
+      "origin": "希腊",
+      "candidate_words": [
+        "anthropology",
+        "anthropologist",
+        "philanthropy",
+        "misanthropy"
+      ],
+      "id": "anthrop-root",
+      "planned_slug": "anthrop-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "arch",
+      "type": "root",
+      "meaning_zh": "首领；统治",
+      "origin": "希腊",
+      "candidate_words": [
+        "architect",
+        "monarchy",
+        "anarchy",
+        "hierarchy",
+        "archive"
+      ],
+      "id": "arch-root",
+      "planned_slug": "arch-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "astro/aster",
+      "type": "root",
+      "meaning_zh": "星",
+      "origin": "希腊",
+      "candidate_words": [
+        "astronomy",
+        "astronaut",
+        "asteroid",
+        "disaster",
+        "asterisk"
+      ],
+      "id": "astro-aster-root",
+      "planned_slug": "astro-aster-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "bio",
+      "type": "root",
+      "meaning_zh": "生命",
+      "origin": "希腊",
+      "candidate_words": [
+        "biology",
+        "biography",
+        "biodiversity",
+        "antibiotic",
+        "symbiosis"
+      ],
+      "id": "bio-root",
+      "planned_slug": "bio-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "published",
+      "notes": "已发布 toefl/bio-family v5；bio-expanded 草稿未审核，不直接采用。"
+    },
+    {
+      "form": "chron",
+      "type": "root",
+      "meaning_zh": "时间",
+      "origin": "希腊",
+      "candidate_words": [
+        "chronic",
+        "chronology",
+        "synchronize",
+        "chronicle",
+        "chronometer"
+      ],
+      "id": "chron-root",
+      "planned_slug": "chron-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "cosm",
+      "type": "root",
+      "meaning_zh": "世界；秩序",
+      "origin": "希腊",
+      "candidate_words": [
+        "cosmos",
+        "cosmic",
+        "cosmopolitan",
+        "microcosm",
+        "cosmology"
+      ],
+      "id": "cosm-root",
+      "planned_slug": "cosm-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "crat/cracy",
+      "type": "root",
+      "meaning_zh": "统治",
+      "origin": "希腊",
+      "candidate_words": [
+        "democracy",
+        "aristocrat",
+        "bureaucracy",
+        "autocracy",
+        "technocracy"
+      ],
+      "id": "crat-cracy-root",
+      "planned_slug": "crat-cracy-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "cycl",
+      "type": "root",
+      "meaning_zh": "圆；循环",
+      "origin": "希腊",
+      "candidate_words": [
+        "cycle",
+        "bicycle",
+        "cyclone",
+        "cyclic",
+        "encyclopedia"
+      ],
+      "id": "cycl-root",
+      "planned_slug": "cycl-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "dem",
+      "type": "root",
+      "meaning_zh": "人民",
+      "origin": "希腊",
+      "candidate_words": [
+        "democracy",
+        "demographic",
+        "epidemic",
+        "pandemic",
+        "demagogue"
+      ],
+      "id": "dem-root",
+      "planned_slug": "dem-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "derm",
+      "type": "root",
+      "meaning_zh": "皮肤",
+      "origin": "希腊",
+      "candidate_words": [
+        "dermatology",
+        "epidermis",
+        "hypodermic",
+        "dermatitis"
+      ],
+      "id": "derm-root",
+      "planned_slug": "derm-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "dyn",
+      "type": "root",
+      "meaning_zh": "力量",
+      "origin": "希腊",
+      "candidate_words": [
+        "dynamic",
+        "dynamite",
+        "dynasty",
+        "dynamo"
+      ],
+      "id": "dyn-root",
+      "planned_slug": "dyn-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "eco",
+      "type": "root",
+      "meaning_zh": "家；环境",
+      "origin": "希腊",
+      "candidate_words": [
+        "ecology",
+        "economy",
+        "ecosystem",
+        "ecotourism"
+      ],
+      "id": "eco-root",
+      "planned_slug": "eco-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "geo",
+      "type": "root",
+      "meaning_zh": "土地",
+      "origin": "希腊",
+      "candidate_words": [
+        "geography",
+        "geology",
+        "geometry",
+        "geothermal",
+        "geocentric"
+      ],
+      "id": "geo-root",
+      "planned_slug": "geo-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "graph/gram",
+      "type": "root",
+      "meaning_zh": "写；记录",
+      "origin": "希腊",
+      "candidate_words": [
+        "photograph",
+        "biography",
+        "diagram",
+        "grammar",
+        "telegram"
+      ],
+      "id": "graph-gram-root",
+      "planned_slug": "graph-gram-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "heli",
+      "type": "root",
+      "meaning_zh": "太阳",
+      "origin": "希腊",
+      "candidate_words": [
+        "heliocentric",
+        "helicopter",
+        "heliotrope"
+      ],
+      "id": "heli-root",
+      "planned_slug": "heli-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "hydr",
+      "type": "root",
+      "meaning_zh": "水",
+      "origin": "希腊",
+      "candidate_words": [
+        "hydrogen",
+        "hydrate",
+        "dehydration",
+        "hydraulic",
+        "hydroelectric"
+      ],
+      "id": "hydr-root",
+      "planned_slug": "hydr-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "ideo",
+      "type": "root",
+      "meaning_zh": "观念",
+      "origin": "希腊",
+      "candidate_words": [
+        "ideology",
+        "ideologue",
+        "ideation"
+      ],
+      "id": "ideo-root",
+      "planned_slug": "ideo-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "log/logy",
+      "type": "root",
+      "meaning_zh": "词；学科",
+      "origin": "希腊",
+      "candidate_words": [
+        "biology",
+        "psychology",
+        "dialogue",
+        "logic",
+        "monologue"
+      ],
+      "id": "log-logy-root",
+      "planned_slug": "log-logy-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "meter/metr",
+      "type": "root",
+      "meaning_zh": "测量",
+      "origin": "希腊",
+      "candidate_words": [
+        "thermometer",
+        "diameter",
+        "symmetry",
+        "parameter",
+        "metric"
+      ],
+      "id": "meter-metr-root",
+      "planned_slug": "meter-metr-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "morph",
+      "type": "root",
+      "meaning_zh": "形状",
+      "origin": "希腊",
+      "candidate_words": [
+        "morphology",
+        "metamorphosis",
+        "amorphous",
+        "anthropomorphic"
+      ],
+      "id": "morph-root",
+      "planned_slug": "morph-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "naut",
+      "type": "root",
+      "meaning_zh": "航行",
+      "origin": "希腊",
+      "candidate_words": [
+        "astronaut",
+        "nautical",
+        "nautilus",
+        "Argonaut"
+      ],
+      "id": "naut-root",
+      "planned_slug": "naut-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "neuro",
+      "type": "root",
+      "meaning_zh": "神经",
+      "origin": "希腊",
+      "candidate_words": [
+        "neuron",
+        "neurology",
+        "neuroscience",
+        "neurotic"
+      ],
+      "id": "neuro-root",
+      "planned_slug": "neuro-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "onym",
+      "type": "root",
+      "meaning_zh": "名字",
+      "origin": "希腊",
+      "candidate_words": [
+        "synonym",
+        "antonym",
+        "anonymous",
+        "pseudonym",
+        "homonym"
+      ],
+      "id": "onym-root",
+      "planned_slug": "onym-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "opt",
+      "type": "root",
+      "meaning_zh": "看",
+      "origin": "希腊",
+      "candidate_words": [
+        "optics",
+        "optical",
+        "optician",
+        "optometry"
+      ],
+      "id": "opt-root",
+      "planned_slug": "opt-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "orth",
+      "type": "root",
+      "meaning_zh": "直；正确",
+      "origin": "希腊",
+      "candidate_words": [
+        "orthodox",
+        "orthodontist",
+        "orthopedic",
+        "orthography"
+      ],
+      "id": "orth-root",
+      "planned_slug": "orth-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "path",
+      "type": "root",
+      "meaning_zh": "感觉；痛苦",
+      "origin": "希腊",
+      "candidate_words": [
+        "sympathy",
+        "empathy",
+        "pathology",
+        "pathetic",
+        "apathy"
+      ],
+      "id": "path-root",
+      "planned_slug": "path-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "pod",
+      "type": "root",
+      "meaning_zh": "脚",
+      "origin": "希腊",
+      "candidate_words": [
+        "podiatry",
+        "tripod",
+        "podium",
+        "arthropod"
+      ],
+      "id": "pod-root",
+      "planned_slug": "pod-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "希腊 pod 脚；与拉丁 ped 脚分开。"
+    },
+    {
+      "form": "ped",
+      "type": "root",
+      "meaning_zh": "儿童",
+      "origin": "希腊",
+      "candidate_words": [
+        "pediatrician",
+        "pedagogy",
+        "pedophile"
+      ],
+      "id": "ped-root-2",
+      "planned_slug": "ped-family-2",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "phil",
+      "type": "root",
+      "meaning_zh": "爱",
+      "origin": "希腊",
+      "candidate_words": [
+        "philosophy",
+        "philanthropy",
+        "bibliophile",
+        "Philadelphia"
+      ],
+      "id": "phil-root",
+      "planned_slug": "phil-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "phob",
+      "type": "root",
+      "meaning_zh": "恐惧",
+      "origin": "希腊",
+      "candidate_words": [
+        "phobia",
+        "claustrophobia",
+        "xenophobia",
+        "hydrophobic"
+      ],
+      "id": "phob-root",
+      "planned_slug": "phob-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "phon",
+      "type": "root",
+      "meaning_zh": "声音",
+      "origin": "希腊",
+      "candidate_words": [
+        "telephone",
+        "microphone",
+        "phonetics",
+        "symphony",
+        "saxophone"
+      ],
+      "id": "phon-root",
+      "planned_slug": "phon-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "photo",
+      "type": "root",
+      "meaning_zh": "光",
+      "origin": "希腊",
+      "candidate_words": [
+        "photograph",
+        "photosynthesis",
+        "photon",
+        "photography"
+      ],
+      "id": "photo-root",
+      "planned_slug": "photo-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "phys",
+      "type": "root",
+      "meaning_zh": "自然",
+      "origin": "希腊",
+      "candidate_words": [
+        "physics",
+        "physical",
+        "physician",
+        "physiology",
+        "astrophysics"
+      ],
+      "id": "phys-root",
+      "planned_slug": "phys-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "polis/polit",
+      "type": "root",
+      "meaning_zh": "城邦；政治",
+      "origin": "希腊",
+      "candidate_words": [
+        "politics",
+        "metropolitan",
+        "cosmopolitan",
+        "policy"
+      ],
+      "id": "polis-polit-root",
+      "planned_slug": "polis-polit-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "psych",
+      "type": "root",
+      "meaning_zh": "心灵",
+      "origin": "希腊",
+      "candidate_words": [
+        "psychology",
+        "psychiatrist",
+        "psychic",
+        "psychosis"
+      ],
+      "id": "psych-root",
+      "planned_slug": "psych-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "scope",
+      "type": "root",
+      "meaning_zh": "看；仪器",
+      "origin": "希腊",
+      "candidate_words": [
+        "telescope",
+        "microscope",
+        "periscope",
+        "stethoscope"
+      ],
+      "id": "scope-root",
+      "planned_slug": "scope-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "soph",
+      "type": "root",
+      "meaning_zh": "智慧",
+      "origin": "希腊",
+      "candidate_words": [
+        "philosophy",
+        "sophisticated",
+        "sophomore",
+        "sophistry"
+      ],
+      "id": "soph-root",
+      "planned_slug": "soph-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "sphere",
+      "type": "root",
+      "meaning_zh": "球；范围",
+      "origin": "希腊",
+      "candidate_words": [
+        "atmosphere",
+        "biosphere",
+        "hemisphere",
+        "spherical"
+      ],
+      "id": "sphere-root",
+      "planned_slug": "sphere-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "techn",
+      "type": "root",
+      "meaning_zh": "技艺",
+      "origin": "希腊",
+      "candidate_words": [
+        "technology",
+        "technique",
+        "technical",
+        "technocracy"
+      ],
+      "id": "techn-root",
+      "planned_slug": "techn-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "tele",
+      "type": "root",
+      "meaning_zh": "远",
+      "origin": "希腊",
+      "candidate_words": [
+        "telephone",
+        "television",
+        "telescope",
+        "telepathy"
+      ],
+      "id": "tele-root",
+      "planned_slug": "tele-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "therm",
+      "type": "root",
+      "meaning_zh": "热",
+      "origin": "希腊",
+      "candidate_words": [
+        "thermometer",
+        "thermal",
+        "thermos",
+        "hypothermia",
+        "geothermal"
+      ],
+      "id": "therm-root",
+      "planned_slug": "therm-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "thesis",
+      "type": "root",
+      "meaning_zh": "放置；论点",
+      "origin": "希腊",
+      "candidate_words": [
+        "hypothesis",
+        "synthesis",
+        "thesis",
+        "parenthesis"
+      ],
+      "id": "thesis-root",
+      "planned_slug": "thesis-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "tom",
+      "type": "root",
+      "meaning_zh": "切",
+      "origin": "希腊",
+      "candidate_words": [
+        "anatomy",
+        "atom",
+        "dichotomy",
+        "lobotomy"
+      ],
+      "id": "tom-root",
+      "planned_slug": "tom-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "top",
+      "type": "root",
+      "meaning_zh": "地方",
+      "origin": "希腊",
+      "candidate_words": [
+        "topic",
+        "topography",
+        "utopia",
+        "toponym"
+      ],
+      "id": "top-root",
+      "planned_slug": "top-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "troph",
+      "type": "root",
+      "meaning_zh": "营养",
+      "origin": "希腊",
+      "candidate_words": [
+        "atrophy",
+        "hypertrophy",
+        "trophic"
+      ],
+      "id": "troph-root",
+      "planned_slug": "troph-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "zo",
+      "type": "root",
+      "meaning_zh": "动物",
+      "origin": "希腊",
+      "candidate_words": [
+        "zoology",
+        "zoo",
+        "protozoa"
+      ],
+      "id": "zo-root",
+      "planned_slug": "zo-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "archae",
+      "type": "root",
+      "meaning_zh": "古代",
+      "origin": "希腊",
+      "candidate_words": [
+        "archaeology",
+        "archaic",
+        "archaeologist"
+      ],
+      "id": "archae-root",
+      "planned_slug": "archae-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "biblio",
+      "type": "root",
+      "meaning_zh": "书",
+      "origin": "希腊",
+      "candidate_words": [
+        "bibliography",
+        "bibliophile",
+        "bibliotherapy"
+      ],
+      "id": "biblio-root",
+      "planned_slug": "biblio-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "crypt",
+      "type": "root",
+      "meaning_zh": "隐藏",
+      "origin": "希腊",
+      "candidate_words": [
+        "cryptography",
+        "cryptic",
+        "crypt",
+        "encrypt"
+      ],
+      "id": "crypt-root",
+      "planned_slug": "crypt-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "esthe",
+      "type": "root",
+      "meaning_zh": "感觉",
+      "origin": "希腊",
+      "candidate_words": [
+        "aesthetics",
+        "anesthesia",
+        "aesthetic"
+      ],
+      "id": "esthe-root",
+      "planned_slug": "esthe-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "lith",
+      "type": "root",
+      "meaning_zh": "石头",
+      "origin": "希腊",
+      "candidate_words": [
+        "lithography",
+        "monolith",
+        "megalith",
+        "lithosphere"
+      ],
+      "id": "lith-root",
+      "planned_slug": "lith-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "neo",
+      "type": "root",
+      "meaning_zh": "新",
+      "origin": "希腊",
+      "candidate_words": [
+        "neolithic",
+        "neologism",
+        "neoclassical"
+      ],
+      "id": "neo-root",
+      "planned_slug": "neo-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "olig",
+      "type": "root",
+      "meaning_zh": "少",
+      "origin": "希腊",
+      "candidate_words": [
+        "oligarchy",
+        "oligopoly"
+      ],
+      "id": "olig-root",
+      "planned_slug": "olig-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "proto",
+      "type": "root",
+      "meaning_zh": "第一",
+      "origin": "希腊",
+      "candidate_words": [
+        "prototype",
+        "protocol",
+        "protozoa"
+      ],
+      "id": "proto-root",
+      "planned_slug": "proto-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "pseudo",
+      "type": "root",
+      "meaning_zh": "假",
+      "origin": "希腊",
+      "candidate_words": [
+        "pseudonym",
+        "pseudoscience",
+        "pseudo-intellectual"
+      ],
+      "id": "pseudo-root",
+      "planned_slug": "pseudo-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    },
+    {
+      "form": "theo",
+      "type": "root",
+      "meaning_zh": "神",
+      "origin": "希腊",
+      "candidate_words": [
+        "theology",
+        "atheist",
+        "monotheism",
+        "pantheon"
+      ],
+      "id": "theo-root",
+      "planned_slug": "theo-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+    }
+  ]
+}

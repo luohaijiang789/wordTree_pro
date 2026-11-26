@@ -1,0 +1,37 @@
+{
+  "method": "project-source-check",
+  "reviewer_ref": "claude-project-source-check:2026-11-26:port-family-v1",
+  "bundle_sha256": "bc822fb47dcb4e78a6b02c9304019f088a2ae8923f3eb5fb009361853c549139",
+  "group_keys": [
+    "ielts/port-family/v1"
+  ],
+  "checks": {
+    "definitions": true,
+    "examples": true,
+    "morphology": true,
+    "origin_vs_mnemonic": true,
+    "visual_positions": true,
+    "provenance": true
+  },
+  "scope": "Project source check for the port pilot. Original Chinese/English definitions and examples. ECDICT pinned snapshot used for phonetics and baseline senses; Wiktionary English etymology sections checked for portable, portability, porter, transport, transportation, report, reporter, support, supportive, deport, deportation, export and portfolio. Etymonline returned HTTP 403 from this host, so it is not cited as verified; no dictionary paragraph copied. port (harbor, Latin portus), portal (Latin porta) and opportunity are deliberately excluded. portfolio is marked historical Italian borrowing, not a modern free port+folio composition.",
+  "phonetics": "ECDICT pinned snapshot notation retained; not a unified IPA claim. No word in this package lacks a phonetic field.",
+  "syllables": "Teaching syllables concatenate to each headword under the project normalization; they are not morphological boundaries.",
+  "source_urls": [
+    "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+    "https://en.wiktionary.org/wiki/portable",
+    "https://en.wiktionary.org/wiki/portability",
+    "https://en.wiktionary.org/wiki/porter",
+    "https://en.wiktionary.org/wiki/transport",
+    "https://en.wiktionary.org/wiki/transportation",
+    "https://en.wiktionary.org/wiki/import",
+    "https://en.wiktionary.org/wiki/export",
+    "https://en.wiktionary.org/wiki/deport",
+    "https://en.wiktionary.org/wiki/deportation",
+    "https://en.wiktionary.org/wiki/report",
+    "https://en.wiktionary.org/wiki/reporter",
+    "https://en.wiktionary.org/wiki/support",
+    "https://en.wiktionary.org/wiki/supportive",
+    "https://en.wiktionary.org/wiki/portfolio"
+  ],
+  "producer_note": "Claude Code data producer prepared this package and published it before the 2026-11-26 5.8a producer handoff was read. Published releases are immutable in PostgreSQL, so the release remains live. Treat this as a producer source-check record pending maintainer review, not as maintainer approval. If the content is rejected, publish a new version; do not bypass the immutability trigger."
+}

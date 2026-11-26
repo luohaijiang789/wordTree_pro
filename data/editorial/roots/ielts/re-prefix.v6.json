@@ -1,0 +1,1330 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "re-prefix",
+      "version": 6,
+      "title": "re-：再次、接续、重组与返回",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 re-：先分清“再次做”“重新开始/接续”“重新组织/利用”“返回/恢复”，再把 receive、recommend 这类历史借入词单独标出；不要把所有 re- 都解释成“再次”。",
+      "senses": [
+        {
+          "word": "rewrite",
+          "pos": "verb",
+          "definition_zh": "重写；改写（把已有文字重新写一遍，通常带有修改意图）",
+          "definition_en": "To write something again, often in order to improve it.",
+          "example_en": "She rewrote the introduction to make it clearer.",
+          "example_zh": "她把引言重写了一遍，使它更清楚。",
+          "prompt": "She will ___ the introduction to make it clearer.",
+          "answer": [
+            "rewrite"
+          ],
+          "sense_key": "rewrite-re-prefix-network",
+          "domain": "re-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/rewrite"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "reread",
+          "pos": "verb",
+          "definition_zh": "重读；再读一遍",
+          "definition_en": "To read something again.",
+          "example_en": "He reread the letter before answering.",
+          "example_zh": "他在回复前把信又读了一遍。",
+          "prompt": "He will ___ the letter before answering.",
+          "answer": [
+            "reread"
+          ],
+          "sense_key": "reread-re-prefix-network",
+          "domain": "re-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/reread"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "replay",
+          "pos": "verb",
+          "definition_zh": "重新播放；重新比赛",
+          "definition_en": "To play a recording or a game again.",
+          "example_en": "The channel will replay the match tonight.",
+          "example_zh": "频道今晚会重播这场比赛。",
+          "prompt": "The channel will ___ the match tonight.",
+          "answer": [
+            "replay"
+          ],
+          "sense_key": "replay-re-prefix-network",
+          "domain": "re-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/replay"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "redo",
+          "pos": "verb",
+          "definition_zh": "重做；再做一遍",
+          "definition_en": "To do something again, especially because the first attempt was not satisfactory.",
+          "example_en": "The painter had to redo the whole wall.",
+          "example_zh": "油漆工不得不把整面墙重做一遍。",
+          "prompt": "The painter had to ___ the whole wall.",
+          "answer": [
+            "redo"
+          ],
+          "sense_key": "redo-re-prefix-network",
+          "domain": "re-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/redo"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "recheck",
+          "pos": "verb",
+          "definition_zh": "复查；再次核对",
+          "definition_en": "To check something again.",
+          "example_en": "Please recheck the figures before sending the report.",
+          "example_zh": "发送报告前请再核对一遍数字。",
+          "prompt": "Please ___ the figures before sending the report.",
+          "answer": [
+            "recheck"
+          ],
+          "sense_key": "recheck-re-prefix-network",
+          "domain": "re-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/recheck"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "refill",
+          "pos": "verb / noun",
+          "definition_zh": "重新装满；再填充",
+          "definition_en": "To fill something again.",
+          "example_en": "Please refill the water bottle before the hike.",
+          "example_zh": "徒步前请把水壶重新装满。",
+          "prompt": "Please ___ the water bottle before the hike.",
+          "answer": [
+            "refill"
+          ],
+          "sense_key": "refill-re-prefix-network",
+          "domain": "re-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/refill"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "reconsider",
+          "pos": "verb",
+          "definition_zh": "重新考虑；再斟酌",
+          "definition_en": "To think about something again, especially in order to change a decision.",
+          "example_en": "The committee will reconsider its decision next month.",
+          "example_zh": "委员会下个月会重新考虑它的决定。",
+          "prompt": "The committee will ___ its decision next month.",
+          "answer": [
+            "reconsider"
+          ],
+          "sense_key": "reconsider-re-prefix-network",
+          "domain": "re-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/reconsider"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "rebuild",
+          "pos": "verb",
+          "definition_zh": "重建；重新建造",
+          "definition_en": "To build something again after it has been damaged or destroyed.",
+          "example_en": "The city plans to rebuild the bridge.",
+          "example_zh": "这座城市计划重建这座桥。",
+          "prompt": "The city plans to ___ the bridge.",
+          "answer": [
+            "rebuild"
+          ],
+          "sense_key": "rebuild-re-prefix-network",
+          "domain": "re-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/rebuild"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "restart",
+          "pos": "verb / noun",
+          "definition_zh": "重新开始；重新启动",
+          "definition_en": "To start something again, especially a machine or process.",
+          "example_en": "You may need to restart the computer.",
+          "example_zh": "你可能需要重启电脑。",
+          "prompt": "You may need to ___ the computer.",
+          "answer": [
+            "restart"
+          ],
+          "sense_key": "restart-re-prefix-network",
+          "domain": "re-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/restart"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "reopen",
+          "pos": "verb",
+          "definition_zh": "重新开放；重新开始",
+          "definition_en": "To open again after being closed.",
+          "example_en": "The museum will reopen on Monday.",
+          "example_zh": "博物馆将在周一重新开放。",
+          "prompt": "The museum will ___ on Monday.",
+          "answer": [
+            "reopen"
+          ],
+          "sense_key": "reopen-re-prefix-network",
+          "domain": "re-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/reopen"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "reconnect",
+          "pos": "verb",
+          "definition_zh": "重新连接",
+          "definition_en": "To connect something again.",
+          "example_en": "The app tries to reconnect when the signal returns.",
+          "example_zh": "信号恢复时，应用会尝试重新连接。",
+          "prompt": "The app tries to ___ when the signal returns.",
+          "answer": [
+            "reconnect"
+          ],
+          "sense_key": "reconnect-re-prefix-network",
+          "domain": "re-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/reconnect"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "recharge",
+          "pos": "verb",
+          "definition_zh": "重新充电；恢复精力",
+          "definition_en": "To charge a battery again; to regain energy.",
+          "example_en": "I need to recharge my phone before the trip.",
+          "example_zh": "旅行前我需要给手机充电。",
+          "prompt": "I need to ___ my phone before the trip.",
+          "answer": [
+            "recharge"
+          ],
+          "sense_key": "recharge-re-prefix-network",
+          "domain": "re-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/recharge"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "reorganize",
+          "pos": "verb",
+          "definition_zh": "重新组织；改组",
+          "definition_en": "To organize something again or in a different way.",
+          "example_en": "The manager reorganized the team to improve communication.",
+          "example_zh": "经理改组了团队以改善沟通。",
+          "prompt": "The manager will ___ the team to improve communication.",
+          "answer": [
+            "reorganize"
+          ],
+          "sense_key": "reorganize-re-prefix-network",
+          "domain": "re-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/reorganize"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "reuse",
+          "pos": "verb",
+          "definition_zh": "重新使用；再利用",
+          "definition_en": "To use something again.",
+          "example_en": "We should reuse the bottles instead of throwing them away.",
+          "example_zh": "我们应该重复使用这些瓶子，而不是把它们扔掉。",
+          "prompt": "We should ___ the bottles instead of throwing them away.",
+          "answer": [
+            "reuse"
+          ],
+          "sense_key": "reuse-re-prefix-network",
+          "domain": "re-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/reuse"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "recycle",
+          "pos": "verb",
+          "definition_zh": "回收利用；再循环",
+          "definition_en": "To process waste so that it can be used again.",
+          "example_en": "The city recycles glass and paper.",
+          "example_zh": "这座城市回收利用玻璃和纸张。",
+          "prompt": "The city will ___ glass and paper.",
+          "answer": [
+            "recycle"
+          ],
+          "sense_key": "recycle-re-prefix-network",
+          "domain": "re-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/recycle"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "retrace",
+          "pos": "verb",
+          "definition_zh": "回溯；沿原路返回",
+          "definition_en": "To go back over a route or set of events.",
+          "example_en": "She retraced her steps to find the lost key.",
+          "example_zh": "她沿原路返回寻找丢失的钥匙。",
+          "prompt": "She will ___ her steps to find the lost key.",
+          "answer": [
+            "retrace"
+          ],
+          "sense_key": "retrace-re-prefix-network",
+          "domain": "re-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/retrace"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "reset",
+          "pos": "verb / noun",
+          "definition_zh": "重置；重新设定",
+          "definition_en": "To set something again or return it to an initial state.",
+          "example_en": "Press this button to reset the device.",
+          "example_zh": "按这个按钮重置设备。",
+          "prompt": "Press this button to ___ the device.",
+          "answer": [
+            "reset"
+          ],
+          "sense_key": "reset-re-prefix-network",
+          "domain": "re-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/reset"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "restore",
+          "pos": "verb",
+          "definition_zh": "恢复；修复；归还",
+          "definition_en": "To bring something back to a previous condition or position.",
+          "example_en": "The team worked to restore the old painting.",
+          "example_zh": "团队努力修复这幅旧画。",
+          "prompt": "The team will ___ the old painting.",
+          "answer": [
+            "restore"
+          ],
+          "sense_key": "restore-re-prefix-network",
+          "domain": "re-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/restore"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "receive",
+          "pos": "verb",
+          "definition_zh": "收到；接到；接待",
+          "definition_en": "To get something that someone gives or sends you.",
+          "example_en": "She received a letter from the university.",
+          "example_zh": "她收到了大学的来信。",
+          "prompt": "She will ___ a letter from the university.",
+          "answer": [
+            "receive"
+          ],
+          "sense_key": "receive-re-prefix-network",
+          "domain": "re-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/receive"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "recommend",
+          "pos": "verb",
+          "definition_zh": "推荐；建议",
+          "definition_en": "To suggest that something is good or suitable.",
+          "example_en": "I recommend this book to anyone learning history.",
+          "example_zh": "我向任何学习历史的人推荐这本书。",
+          "prompt": "I ___ this book to anyone learning history.",
+          "answer": [
+            "recommend"
+          ],
+          "sense_key": "recommend-re-prefix-network",
+          "domain": "re-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/recommend"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "re-：再次、接续、重组与返回",
+        "focus": "re-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；historical 边表示历史借入或词源关系，不把 receive、recommend、restore 硬拆成“再次 + 词根”。",
+        "nodes": [
+          {
+            "word": "rewrite",
+            "label": "重写"
+          },
+          {
+            "word": "reread",
+            "label": "重读"
+          },
+          {
+            "word": "replay",
+            "label": "重新播放"
+          },
+          {
+            "word": "redo",
+            "label": "重做"
+          },
+          {
+            "word": "recheck",
+            "label": "复查"
+          },
+          {
+            "word": "refill",
+            "label": "重新装满"
+          },
+          {
+            "word": "reconsider",
+            "label": "重新考虑"
+          },
+          {
+            "word": "rebuild",
+            "label": "重建"
+          },
+          {
+            "word": "restart",
+            "label": "重新开始"
+          },
+          {
+            "word": "reopen",
+            "label": "重新开放"
+          },
+          {
+            "word": "reconnect",
+            "label": "重新连接"
+          },
+          {
+            "word": "recharge",
+            "label": "重新充电"
+          },
+          {
+            "word": "reorganize",
+            "label": "重新组织"
+          },
+          {
+            "word": "reuse",
+            "label": "重新使用"
+          },
+          {
+            "word": "recycle",
+            "label": "回收利用"
+          },
+          {
+            "word": "retrace",
+            "label": "回溯"
+          },
+          {
+            "word": "reset",
+            "label": "重置"
+          },
+          {
+            "word": "restore",
+            "label": "恢复"
+          },
+          {
+            "word": "receive",
+            "label": "收到"
+          },
+          {
+            "word": "recommend",
+            "label": "推荐"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "rewrite": {
+            "memory": "re-（再次）+ write（写）：再写一遍。",
+            "caution": "rewrite 表示重写，不保证一定改得更好；“改写”也可能只是换一种表达。",
+            "syllables": [
+              "re",
+              "write"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "现代英语 re- + write；re- 表示“再次”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/rewrite"
+            ],
+            "phonetic": "ri:'rait",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "再次"
+              },
+              {
+                "text": "write",
+                "kind": "base",
+                "meaning": "写"
+              }
+            ]
+          },
+          "reread": {
+            "memory": "re-（再次）+ read（读）：再读一遍。",
+            "caution": "reread 只是再读一次，不必然表示读得更仔细；语境可补充目的。",
+            "syllables": [
+              "re",
+              "read"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "现代英语 re- + read；re- 表示“再次”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/reread"
+            ],
+            "phonetic": ".ri:'ri:d",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "再次"
+              },
+              {
+                "text": "read",
+                "kind": "base",
+                "meaning": "读"
+              }
+            ]
+          },
+          "replay": {
+            "memory": "re-（再次）+ play（播放/比赛）：重新播放或重新进行。",
+            "caution": "replay 可指重播录像，也可指重新比赛；本课取重播/再次播放义。",
+            "syllables": [
+              "re",
+              "play"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "现代英语 re- + play；re- 表示“再次”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/replay"
+            ],
+            "phonetic": ".ri:'plei",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "再次"
+              },
+              {
+                "text": "play",
+                "kind": "base",
+                "meaning": "播放；比赛"
+              }
+            ]
+          },
+          "redo": {
+            "memory": "re-（再次）+ do（做）：再做一遍。",
+            "caution": "redo 常暗示第一次做得不满意；如果只是重复动作，也可用 do again。",
+            "syllables": [
+              "re",
+              "do"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "现代英语 re- + do；re- 表示“再次”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/redo"
+            ],
+            "phonetic": ".ri:'du:",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "再次"
+              },
+              {
+                "text": "do",
+                "kind": "base",
+                "meaning": "做"
+              }
+            ]
+          },
+          "recheck": {
+            "memory": "re-（再次）+ check（检查）：再检查一遍。",
+            "caution": "recheck 强调第二次核对；不保证一定发现问题。",
+            "syllables": [
+              "re",
+              "check"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "现代英语 re- + check；re- 表示“再次”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/recheck"
+            ],
+            "phonetic": "'ri:'tʃek",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "再次"
+              },
+              {
+                "text": "check",
+                "kind": "base",
+                "meaning": "检查"
+              }
+            ]
+          },
+          "refill": {
+            "memory": "re-（再次）+ fill（装满）：重新装满。",
+            "caution": "refill 可作动词，也可作名词“替换装/续杯”；本课取动词义。",
+            "syllables": [
+              "re",
+              "fill"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "现代英语 re- + fill；re- 表示“再次”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/refill"
+            ],
+            "phonetic": "ri:'fil",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "再次"
+              },
+              {
+                "text": "fill",
+                "kind": "base",
+                "meaning": "装满"
+              }
+            ]
+          },
+          "reconsider": {
+            "memory": "re-（再次）+ consider（考虑）：重新考虑。",
+            "caution": "reconsider 常暗示可能改变原来的决定；不是单纯“再想一下”的同义词。",
+            "syllables": [
+              "re",
+              "con",
+              "sid",
+              "er"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "现代英语 re- + consider；re- 表示“再次”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/reconsider"
+            ],
+            "phonetic": ".ri:kәn'sidә",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "再次"
+              },
+              {
+                "text": "consider",
+                "kind": "base",
+                "meaning": "考虑"
+              }
+            ]
+          },
+          "rebuild": {
+            "memory": "re-（再次）+ build（建造）：重新建造。",
+            "caution": "rebuild 常用于建筑、系统或信任等抽象事物；本课取建筑义。",
+            "syllables": [
+              "re",
+              "build"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "现代英语 re- + build；re- 表示“再次”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/rebuild"
+            ],
+            "phonetic": "ri'bild",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "再次"
+              },
+              {
+                "text": "build",
+                "kind": "base",
+                "meaning": "建造"
+              }
+            ]
+          },
+          "restart": {
+            "memory": "re-（再次）+ start（开始）：重新开始或启动。",
+            "caution": "restart 可指设备重启，也可指活动重新开始；注意与 resume（继续）不同。",
+            "syllables": [
+              "re",
+              "start"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "现代英语 re- + start；re- 表示“再次”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/restart"
+            ],
+            "phonetic": ".ri:'stɑ:t",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "再次"
+              },
+              {
+                "text": "start",
+                "kind": "base",
+                "meaning": "开始"
+              }
+            ]
+          },
+          "reopen": {
+            "memory": "re-（再次）+ open（打开）：重新开放。",
+            "caution": "reopen 可指场所重新开放，也可指讨论、案件等重新开启。",
+            "syllables": [
+              "re",
+              "open"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "现代英语 re- + open；re- 表示“再次”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/reopen"
+            ],
+            "phonetic": ".ri:'әupәn",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "再次"
+              },
+              {
+                "text": "open",
+                "kind": "base",
+                "meaning": "打开；开放"
+              }
+            ]
+          },
+          "reconnect": {
+            "memory": "re-（再次）+ connect（连接）：重新连接。",
+            "caution": "reconnect 可用于设备、网络，也可用于人际关系；本课取设备/网络义。",
+            "syllables": [
+              "re",
+              "con",
+              "nect"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "现代英语 re- + connect；re- 表示“再次”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/reconnect"
+            ],
+            "phonetic": ".ri:kә'nekt",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "再次"
+              },
+              {
+                "text": "connect",
+                "kind": "base",
+                "meaning": "连接"
+              }
+            ]
+          },
+          "recharge": {
+            "memory": "re-（再次）+ charge（充电）：重新充电。",
+            "caution": "recharge 可指给设备充电，也可指人“恢复精力”；本课取设备充电义。",
+            "syllables": [
+              "re",
+              "charge"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "现代英语 re- + charge；re- 表示“再次”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/recharge"
+            ],
+            "phonetic": "ri:'tʃɑ:dʒ",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "再次"
+              },
+              {
+                "text": "charge",
+                "kind": "base",
+                "meaning": "充电"
+              }
+            ]
+          },
+          "reorganize": {
+            "memory": "re-（再次）+ organize（组织）：重新组织。",
+            "caution": "reorganize 常暗示结构或安排发生变化，不只是把东西再排一遍。",
+            "syllables": [
+              "re",
+              "or",
+              "gan",
+              "ize"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "现代英语 re- + organize；re- 表示“再次”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/reorganize"
+            ],
+            "phonetic": ".ri:'ɒ:gәnaiz",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "再次"
+              },
+              {
+                "text": "organize",
+                "kind": "base",
+                "meaning": "组织"
+              }
+            ]
+          },
+          "reuse": {
+            "memory": "re-（再次）+ use（使用）：再次使用。",
+            "caution": "reuse 强调再次使用原物；recycle 强调加工处理后再利用，不要混用。",
+            "syllables": [
+              "re",
+              "use"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "现代英语 re- + use；re- 表示“再次”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/reuse"
+            ],
+            "phonetic": "ri:'ju:z",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "再次"
+              },
+              {
+                "text": "use",
+                "kind": "base",
+                "meaning": "使用"
+              }
+            ]
+          },
+          "recycle": {
+            "memory": "re-（再次）+ cycle（循环）：让材料进入再循环。",
+            "caution": "recycle 通常需要加工处理；reuse 是直接再次使用，注意区分。",
+            "syllables": [
+              "re",
+              "cy",
+              "cle"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "现代英语 re- + cycle；re- 表示“再次”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/recycle"
+            ],
+            "phonetic": ".ri:'saikl",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "再次"
+              },
+              {
+                "text": "cycle",
+                "kind": "base",
+                "meaning": "循环"
+              }
+            ]
+          },
+          "retrace": {
+            "memory": "re-（回/返回）+ trace（追踪）：沿原路回去。",
+            "caution": "retrace 里的 re- 更接近“返回”，不只是“再次”；不要一律解释成 again。",
+            "syllables": [
+              "re",
+              "trace"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "现代英语 re- + trace；re- 表示“回、返回”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/retrace"
+            ],
+            "phonetic": "ri'treis",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "回；返回"
+              },
+              {
+                "text": "trace",
+                "kind": "base",
+                "meaning": "追踪；路线"
+              }
+            ]
+          },
+          "reset": {
+            "memory": "re-（再次/回到）+ set（设定）：重新设定到初始状态。",
+            "caution": "reset 常指回到初始状态，不一定表示简单重复；名词形式同形。",
+            "syllables": [
+              "re",
+              "set"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "现代英语 re- + set；re- 表示“再次/回到”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/reset"
+            ],
+            "phonetic": ".ri:'set",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "再次/回到"
+              },
+              {
+                "text": "set",
+                "kind": "base",
+                "meaning": "设定"
+              }
+            ]
+          },
+          "restore": {
+            "memory": "把事物带回原来的状态：restore 就是“恢复、修复”。",
+            "caution": "restore 来自拉丁 restaurare，不宜按现代 re- + store 机械拆解；本课把它作为整体词记忆，并保留“回到原状”的感觉。",
+            "syllables": [
+              "re",
+              "store"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "来自拉丁 restaurare“修复、重建”；不要把它当作现代英语 re- + store 的自由组合。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/restore"
+            ],
+            "phonetic": "ri'tɒ:"
+          },
+          "receive": {
+            "memory": "receive 是“收到、接到”，不要把它拆成“再次拿”。",
+            "caution": "receive 来自拉丁 recipere，属于历史借入；本课不按现代 re- “再次”拆解，也不把它当作 re- 家族的生产性范例。",
+            "syllables": [
+              "re",
+              "ceive"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "来自拉丁 recipere“拿回、接受”；re- 在这里是历史成分，不是现代“再次”前缀。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/receive"
+            ],
+            "phonetic": "ri'si:v"
+          },
+          "recommend": {
+            "memory": "recommend 是“推荐、建议”，不要按“再次命令”理解。",
+            "caution": "recommend 来自拉丁 recommendare，属于历史借入；不要把它拆成现代 re- + commend 再解释成“再次称赞/委托”。",
+            "syllables": [
+              "rec",
+              "om",
+              "mend"
+            ],
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "origin_note": "来自拉丁 recommendare“委托、推荐”；re- 不是现代“再次”前缀。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/recommend"
+            ],
+            "phonetic": ".rekә'mend"
+          }
+        },
+        "tree": {
+          "root_id": "re-root",
+          "nodes": [
+            {
+              "id": "re-root",
+              "kind": "root",
+              "title": "re-",
+              "meaning": "再次 · 回到"
+            },
+            {
+              "id": "again-rule",
+              "kind": "rule",
+              "title": "再次做同一动作",
+              "meaning": "re- + 动词：再一次"
+            },
+            {
+              "id": "restart-rule",
+              "kind": "rule",
+              "title": "重新开始 · 接续",
+              "meaning": "重新启动、连接或接通"
+            },
+            {
+              "id": "reorganize-rule",
+              "kind": "rule",
+              "title": "重新组织 · 利用",
+              "meaning": "改变结构、安排或用途"
+            },
+            {
+              "id": "back-rule",
+              "kind": "rule",
+              "title": "返回 · 恢复",
+              "meaning": "回到原处或原状"
+            },
+            {
+              "id": "caution-rule",
+              "kind": "rule",
+              "title": "历史借入",
+              "meaning": "不按现代 re- “再次”拆"
+            },
+            {
+              "id": "rewrite",
+              "kind": "word",
+              "word": "rewrite"
+            },
+            {
+              "id": "reread",
+              "kind": "word",
+              "word": "reread"
+            },
+            {
+              "id": "replay",
+              "kind": "word",
+              "word": "replay"
+            },
+            {
+              "id": "redo",
+              "kind": "word",
+              "word": "redo"
+            },
+            {
+              "id": "recheck",
+              "kind": "word",
+              "word": "recheck"
+            },
+            {
+              "id": "refill",
+              "kind": "word",
+              "word": "refill"
+            },
+            {
+              "id": "reconsider",
+              "kind": "word",
+              "word": "reconsider"
+            },
+            {
+              "id": "rebuild",
+              "kind": "word",
+              "word": "rebuild"
+            },
+            {
+              "id": "restart",
+              "kind": "word",
+              "word": "restart"
+            },
+            {
+              "id": "reopen",
+              "kind": "word",
+              "word": "reopen"
+            },
+            {
+              "id": "reconnect",
+              "kind": "word",
+              "word": "reconnect"
+            },
+            {
+              "id": "recharge",
+              "kind": "word",
+              "word": "recharge"
+            },
+            {
+              "id": "reorganize",
+              "kind": "word",
+              "word": "reorganize"
+            },
+            {
+              "id": "reuse",
+              "kind": "word",
+              "word": "reuse"
+            },
+            {
+              "id": "recycle",
+              "kind": "word",
+              "word": "recycle"
+            },
+            {
+              "id": "retrace",
+              "kind": "word",
+              "word": "retrace"
+            },
+            {
+              "id": "reset",
+              "kind": "word",
+              "word": "reset"
+            },
+            {
+              "id": "restore",
+              "kind": "word",
+              "word": "restore"
+            },
+            {
+              "id": "receive",
+              "kind": "word",
+              "word": "receive"
+            },
+            {
+              "id": "recommend",
+              "kind": "word",
+              "word": "recommend"
+            }
+          ],
+          "edges": [
+            {
+              "source": "re-root",
+              "target": "again-rule",
+              "label": "再次做",
+              "explanation": "re- 加在动词前，表示把同一动作再做一遍。",
+              "basis": "grouping"
+            },
+            {
+              "source": "re-root",
+              "target": "restart-rule",
+              "label": "重新开始 · 接续",
+              "explanation": "让中断的设备、连接或活动重新继续。",
+              "basis": "grouping"
+            },
+            {
+              "source": "re-root",
+              "target": "reorganize-rule",
+              "label": "重新组织 · 利用",
+              "explanation": "改变结构、顺序、名称或用途，让事物以新的方式被安排。",
+              "basis": "grouping"
+            },
+            {
+              "source": "re-root",
+              "target": "back-rule",
+              "label": "返回 · 恢复",
+              "explanation": "这里的 re- 更接近“回、返回”，不是单纯的“再次”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "re-root",
+              "target": "caution-rule",
+              "label": "别硬拆",
+              "explanation": "receive、recommend 是历史借入词，不能按现代 re- “再次”解释。",
+              "basis": "grouping"
+            },
+            {
+              "source": "again-rule",
+              "target": "rewrite",
+              "label": "re- + write",
+              "explanation": "把文字再写一遍。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "again-rule",
+              "target": "reread",
+              "label": "re- + read",
+              "explanation": "把材料再读一遍。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "again-rule",
+              "target": "replay",
+              "label": "re- + play",
+              "explanation": "重新播放录像或重新进行比赛。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "again-rule",
+              "target": "redo",
+              "label": "re- + do",
+              "explanation": "把动作再做一遍，常暗示第一次不满意。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "again-rule",
+              "target": "recheck",
+              "label": "re- + check",
+              "explanation": "再次核对。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "again-rule",
+              "target": "refill",
+              "label": "re- + fill",
+              "explanation": "重新装满。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "again-rule",
+              "target": "reconsider",
+              "label": "re- + consider",
+              "explanation": "重新考虑，可能改变决定。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "restart-rule",
+              "target": "rebuild",
+              "label": "re- + build",
+              "explanation": "重新建造。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "restart-rule",
+              "target": "restart",
+              "label": "re- + start",
+              "explanation": "重新开始或启动。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "restart-rule",
+              "target": "reopen",
+              "label": "re- + open",
+              "explanation": "重新开放。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "restart-rule",
+              "target": "reconnect",
+              "label": "re- + connect",
+              "explanation": "重新连接。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "restart-rule",
+              "target": "recharge",
+              "label": "re- + charge",
+              "explanation": "重新充电。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "reorganize-rule",
+              "target": "reorganize",
+              "label": "re- + organize",
+              "explanation": "重新组织或改组。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "reorganize-rule",
+              "target": "reuse",
+              "label": "re- + use",
+              "explanation": "再次使用原物。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "reorganize-rule",
+              "target": "recycle",
+              "label": "re- + cycle",
+              "explanation": "让材料进入再循环，通常需要加工。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "back-rule",
+              "target": "retrace",
+              "label": "re- + trace（回）",
+              "explanation": "沿原路返回或回溯。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "back-rule",
+              "target": "reset",
+              "label": "re- + set（回到）",
+              "explanation": "重新设定到初始状态。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "back-rule",
+              "target": "restore",
+              "label": "拉丁 restaurare",
+              "explanation": "恢复、修复，回到原来的状态；整体借入，不按现代 re+store 拆。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/restore"
+              ]
+            },
+            {
+              "source": "caution-rule",
+              "target": "receive",
+              "label": "拉丁 recipere",
+              "explanation": "receive 是历史借入词，re- 不是现代“再次”前缀。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/receive"
+              ]
+            },
+            {
+              "source": "caution-rule",
+              "target": "recommend",
+              "label": "拉丁 recommendare",
+              "explanation": "recommend 是历史借入词，不能解释成“再次推荐/再次委托”。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/recommend"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "re- 在拉丁语中可表示“再次、回到”。现代英语 re- 仍是活跃前缀，rewrite、restart、reuse 等可按规则理解；receive、recommend、restore 是历史借入，不能一律按“再次”拆解。",
+          "stages": [
+            {
+              "label": "拉丁 re-",
+              "meaning": "再次；回到"
+            },
+            {
+              "label": "现代英语构词",
+              "meaning": "re- + 动词，形成 rewrite、restart、reuse 等"
+            },
+            {
+              "label": "历史借入",
+              "meaning": "receive、recommend、restore 等整体借入，单独说明"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/rewrite",
+            "https://en.wiktionary.org/wiki/restore",
+            "https://en.wiktionary.org/wiki/receive",
+            "https://en.wiktionary.org/wiki/recommend"
+          ]
+        }
+      }
+    }
+  ]
+}

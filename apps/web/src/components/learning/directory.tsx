@@ -1,4 +1,7 @@
 import Link from "next/link";
+import { redirect } from "next/navigation";
+import { Input } from "@/components/ui/input";
+import { Field, FieldGroup, FieldLabel } from "@/components/ui/field";
 import {
   ArrowRight,
   GitBranch,
@@ -7,7 +10,7 @@ import {
   PencilLine,
   type LucideIcon,
 } from "lucide-react";
-import { getLessons, type LessonSummary } from "@/lib/api";
+import { getLessons, getDirectory, type LessonSummary } from "@/lib/api";
 import { PageHeading } from "@/components/content";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -26,12 +29,13 @@ import {
   EmptyDescription,
 } from "@/components/ui/empty";
 import { SceneArt } from "./artwork";
+import { SceneIllustration } from "./scene-illustration";
 
 export const sections = {
   pictures: {
     title: "看图学英语",
     eyebrow: "PICTURE VOCABULARY",
-    description: "从身体部位到居家与出行场景，把单词放回看得见的位置。",
+    description: "从日常生活到学术场景，在完整图片中定位和理解词汇。",
     icon: Image,
   },
   roots: {
@@ -60,14 +64,25 @@ export function LessonCards({ lessons }: { lessons: LessonSummary[] }) {
               <div
                 className="picture-cover-art"
                 data-portrait={lesson.diagram_kind === "anatomy"}
+                style={
+                  lesson.image
+                    ? {
+                        aspectRatio: `${lesson.image.width} / ${lesson.image.height}`,
+                      }
+                    : undefined
+                }
               >
-                <SceneArt
-                  kind={
-                    lesson.diagram_kind === "anatomy"
-                      ? "body"
-                      : lesson.layout || "room"
-                  }
-                />
+                {lesson.image ? (
+                  <SceneIllustration image={lesson.image} />
+                ) : (
+                  <SceneArt
+                    kind={
+                      lesson.diagram_kind === "anatomy"
+                        ? "body"
+                        : lesson.layout || "room"
+                    }
+                  />
+                )}
               </div>
             ) : (
               <div className="map-cover">
@@ -81,6 +96,11 @@ export function LessonCards({ lessons }: { lessons: LessonSummary[] }) {
                   ))}
                 </div>
               </div>
+            )}
+            {lesson.image && (
+              <Badge variant="secondary" className="absolute right-3 top-3">
+                AI 插图
+              </Badge>
             )}
           </div>
           <CardHeader>
@@ -118,11 +138,33 @@ export function LessonCards({ lessons }: { lessons: LessonSummary[] }) {
 
 export async function LearningDirectory({
   category,
+  query,
 }: {
   category: keyof typeof sections;
+  query?: { q?: string; page?: string };
 }) {
-  const { items } = await getLessons();
+  const q = typeof query?.q === "string" ? query.q.trim().slice(0, 80) : "";
+  const requested = Number(query?.page || 1);
+  const page =
+    Number.isInteger(requested) && requested > 0 && requested <= 10000
+      ? requested
+      : 1;
+  const result =
+    category === "pictures"
+      ? await getDirectory({ category: "pictures", q, page })
+      : await getLessons();
+  const { items } = result;
+  const total =
+    "total" in result && typeof result.total === "number"
+      ? result.total
+      : items.length;
+  const pages = Math.max(1, Math.ceil(total / 12));
+  const pageHref = (n: number) =>
+    `/pictures?${new URLSearchParams({ ...(q ? { q } : {}), ...(n > 1 ? { page: String(n) } : {}) })}`;
+  if (category === "pictures" && page > pages) redirect(pageHref(pages));
   const lessons = items.filter((item) => item.category === category);
+  if (category === "pictures")
+    lessons.sort((a, b) => Number(Boolean(b.image)) - Number(Boolean(a.image)));
   const section = sections[category];
   return (
     <>
@@ -130,9 +172,40 @@ export async function LearningDirectory({
         {section.description}
       </PageHeading>
       <div className="directory-note">
-        <Badge variant="secondary">{lessons.length} 个主题</Badge>
+        <Badge variant="secondary">{total} 个主题</Badge>
         <span>无需登录，选择一种方式直接开始。</span>
       </div>
+      {category === "pictures" && (
+        <form
+          action="/pictures"
+          method="get"
+          className="picture-directory-tools"
+          role="search"
+          aria-label="搜索看图主题"
+        >
+          <FieldGroup>
+            <Field orientation="horizontal">
+              <FieldLabel className="sr-only" htmlFor="picture-query">
+                搜索场景、物体或中文
+              </FieldLabel>
+              <Input
+                id="picture-query"
+                name="q"
+                type="search"
+                maxLength={80}
+                defaultValue={q}
+                placeholder="搜索场景、物体或中文，例如咖啡、烧杯"
+              />
+              <Button type="submit">搜索</Button>
+              {q && (
+                <Button variant="ghost" asChild>
+                  <Link href="/pictures">清除</Link>
+                </Button>
+              )}
+            </Field>
+          </FieldGroup>
+        </form>
+      )}
       {category === "roots" && (
         <p className="root-directory-guide">
           每个核心一棵树：先看规则分支，再沿箭头理解词形和含义。独立词 able
@@ -144,12 +217,29 @@ export async function LearningDirectory({
       ) : (
         <Empty>
           <EmptyHeader>
-            <EmptyTitle>内容正在核对</EmptyTitle>
+            <EmptyTitle>{q ? "没有找到匹配场景" : "内容正在核对"}</EmptyTitle>
             <EmptyDescription>
               这里将展示已完成项目来源核对的主题。
             </EmptyDescription>
           </EmptyHeader>
         </Empty>
+      )}
+      {category === "pictures" && pages > 1 && (
+        <nav className="picture-directory-pagination" aria-label="看图目录分页">
+          {page > 1 && (
+            <Button variant="outline" asChild>
+              <Link href={pageHref(page - 1)}>上一页</Link>
+            </Button>
+          )}
+          <span>
+            第 {page} / {pages} 页
+          </span>
+          {page < pages && (
+            <Button variant="outline" asChild>
+              <Link href={pageHref(page + 1)}>下一页</Link>
+            </Button>
+          )}
+        </nav>
       )}
     </>
   );

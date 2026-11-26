@@ -1,0 +1,7 @@
+{
+  "method": "project-source-check",
+  "reviewer_ref": "codex-project-source-check:2026-11-27:context-v2-scenes",
+  "bundle_sha256": "6cbcab85c92b6b768a29818b87bde9fb1ec9b692d0066969f6a339405335c6ff",
+  "items": 40,
+  "scope": "Retains 28 original distinctions; adds 12 original questions for six reviewed scene lessons. Every item pins its source course version. A changed course version must be re-reviewed before receiving this fixed distinction set. Options/target meanings checked against the exact source bundles; expression remains self comparison, not automatic grading."
+}

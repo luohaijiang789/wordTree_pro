@@ -2505,3 +2505,48 @@
     padding: 18px;
   }
 }
+
+.raster-scene {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.lesson-cover[data-kind="pictures"]:has(.raster-scene) {
+  aspect-ratio: 3 / 2;
+  padding: 0;
+}
+.lesson-cover:has(.raster-scene) .picture-cover-art {
+  border-radius: 0;
+}
+.scene-image-fallback {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  min-height: 160px;
+  padding: 24px;
+  color: var(--muted-foreground);
+  background: var(--secondary);
+  text-align: center;
+}
+.method-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (max-width: 700px) {
+  .method-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.picture-directory-tools {
+  margin-bottom: 24px;
+  max-width: 720px;
+}
+.picture-directory-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  align-items: center;
+  margin-top: 24px;
+}

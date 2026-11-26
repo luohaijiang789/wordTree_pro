@@ -32,7 +32,7 @@ export default async function Practice({
       title={lesson.title}
       collection={lesson.collection_id}
       slug={lesson.slug}
-      sessionKey={`${lesson.id}:${mode}:v1`}
+      sessionKey={`${lesson.id}:${mode}:${mode === "contrast" ? "v2" : "v1"}`}
       mode={mode}
       questions={questionsFor(lesson, mode)}
     />

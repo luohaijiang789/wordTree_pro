@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-26T16:28:33.431Z",
+  "attribution": "AI-generated illustrations created for WordTree with user authorization; not photographs. Original PNGs retained in ignored local source storage; optimized WebP assets are versioned with the application.",
+  "encoding": "sharp: PNG to WebP quality 88; no crop, resize, or semantic editing",
+  "items": [
+    {
+      "id": "supermarket",
+      "kind": "ai-generated-illustration",
+      "generator": "built-in image_gen",
+      "source": "data/raw/generated-scenes/supermarket-v1.png",
+      "source_sha256": "7d97c9790b415f6cd416ca8d7b0e8ab4bacba050f2722800ac80b6c3f52be0e2",
+      "path": "/learning/scenes/supermarket-v1.webp",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "0e7096393365479abd2b4f0357f597af8d9ab6fbb63abd3a463bf87dd963ebed",
+      "prompt": "Use case: scientific-educational. Asset type: full-width background for an interactive English vocabulary learning scene, also used as a course cover. Primary request: A friendly modern supermarket interior. A shopping cart in the front left, a hand basket in front center, three-tier shelves with neat groceries across the rear left, fruit and vegetables display at center, a cashier checkout counter with a conveyor belt and barcode scanner on the right, a paper receipt clearly protruding from the small receipt printer on the counter, and a folded reusable shopping bag at front right. All eight objects visually separated and recognizable. Style: polished editorial 3D clay illustration, soft tactile materials, charming but sophisticated, realistic object proportions, consistent isometric three-quarter view, clean geometry, soft natural light, gentle ambient shadows, muted sage green, warm cream and restrained coral/blue accents. Landscape 3:2 composition, complete objects with generous spacing and clear silhouettes. Fill the scene naturally without huge blank margins. No captions, no English or Chinese words, no arrows, no labels, no watermark, no UI. This is a single cohesive scene, not a collage. Important objects must be fully visible inside the image; avoid clutter."
+    },
+    {
+      "id": "cafe",
+      "kind": "ai-generated-illustration",
+      "generator": "built-in image_gen",
+      "source": "data/raw/generated-scenes/cafe-v1.png",
+      "source_sha256": "ce8c00c40554863a081399c53ca5eeefc541e972aa5431fb88720c30dfdb4291",
+      "path": "/learning/scenes/cafe-v1.webp",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "a75274bfef4c693e27aa4a6cfdb1c3ef22eeab7166f66dba6f0926ee0ceeda72",
+      "prompt": "Use case: scientific-educational. Asset type: full-width background for an interactive English vocabulary learning scene, also used as a course cover. Primary request: A cozy modern cafe seen as one cohesive scene. Large service counter at rear with an espresso machine; clear menu board with NO LETTERS but simple colored blocks on wall behind; a barista behind counter, one round table left foreground, one chair beside it, a ceramic cup on table, a saucer beneath cup, a silver spoon beside cup, a croissant on a small plate front right, and a takeaway cup with plain lid at the counter. Objects visually separate and easy to point to. Style: polished editorial 3D clay illustration, soft tactile materials, charming but sophisticated, realistic object proportions, consistent isometric three-quarter view, clean geometry, soft natural light, gentle ambient shadows, muted sage green, warm cream and restrained coral/blue accents. Landscape 3:2 composition, complete objects with generous spacing and clear silhouettes. Fill the scene naturally without huge blank margins. No captions, no English or Chinese words, no arrows, no labels, no watermark, no UI. This is a single cohesive scene, not a collage. Important objects must be fully visible inside the image; avoid clutter."
+    },
+    {
+      "id": "station",
+      "kind": "ai-generated-illustration",
+      "generator": "built-in image_gen",
+      "source": "data/raw/generated-scenes/station-v1.png",
+      "source_sha256": "7b1bcd34cecab215ea768cdf4cadca921c4fdb415fed4e7604d50e247ad1c3ed",
+      "path": "/learning/scenes/station-v1.webp",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "17148b68f1bd67c8b2740f3c491ef2036ce4fa51eb51ba74e5022d03e39ef6a8",
+      "prompt": "Use case: scientific-educational. Asset type: full-width background for an interactive English vocabulary learning scene, also used as a course cover. Primary request: An attractive railway station platform scene with no text. A train along left side, long platform extending rear center, a bench front center, a large round analog clock high above platform on right, a blue ticket machine at far right, a passenger holding a small ticket near center right, a suitcase front left-center, and a large departure display with abstract colored lines NO letters on upper rear wall. Safe platform with visible yellow line. Style: polished editorial 3D clay illustration, soft tactile materials, charming but sophisticated, realistic object proportions, consistent isometric three-quarter view, clean geometry, soft natural light, gentle ambient shadows, muted sage green, warm cream and restrained coral/blue accents. Landscape 3:2 composition, complete objects with generous spacing and clear silhouettes. Fill the scene naturally without huge blank margins. No captions, no English or Chinese words, no arrows, no labels, no watermark, no UI. This is a single cohesive scene, not a collage. Important objects must be fully visible inside the image; avoid clutter."
+    },
+    {
+      "id": "park",
+      "kind": "ai-generated-illustration",
+      "generator": "built-in image_gen",
+      "source": "data/raw/generated-scenes/park-v1.png",
+      "source_sha256": "4569aea04d7c5ab9ba8e8ff1a7595786bc4d8f4a024a324a41eaca2994e20fe2",
+      "path": "/learning/scenes/park-v1.webp",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "59e8d400dd08ff2078cc8626d1b5164060146ceff2a6eee6b1cf9eac46c29da6",
+      "prompt": "Use case: scientific-educational. Asset type: full-width background for an interactive English vocabulary learning scene, also used as a course cover. Primary request: A beautiful public park on a sunny day. Clear curving footpath from front center toward rear; large leafy tree at left, a wooden bench front left, a small fountain in a round pool middle right, green lawn center, a flower bed at front right, a bicycle parked by the bench, and a distant pond upper center with ducks. Eight objects visually distinct, not cluttered. Style: polished editorial 3D clay illustration, soft tactile materials, charming but sophisticated, realistic object proportions, consistent isometric three-quarter view, clean geometry, soft natural light, gentle ambient shadows, muted sage green, warm cream and restrained coral/blue accents. Landscape 3:2 composition, complete objects with generous spacing and clear silhouettes. Fill the scene naturally without huge blank margins. No captions, no English or Chinese words, no arrows, no labels, no watermark, no UI. This is a single cohesive scene, not a collage. Important objects must be fully visible inside the image; avoid clutter."
+    },
+    {
+      "id": "library",
+      "kind": "ai-generated-illustration",
+      "generator": "built-in image_gen",
+      "source": "data/raw/generated-scenes/library-v1.png",
+      "source_sha256": "77a2920c0b16c650114d4833ef4a09ab2ce7bb1014591089b0cd72e501af96f7",
+      "path": "/learning/scenes/library-v1.webp",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "ab8c231a035ed46258b9b12f3ef35abb27c6be52e164ce0d1d570125f5c9b0c4",
+      "prompt": "Use case: scientific-educational. Asset type: full-width background for an interactive English vocabulary learning scene, also used as a course cover. Primary request: A welcoming public library interior with warm wood and sage accents. Tall bookcase filled with books left wall, a clear reading desk in center foreground, a desk lamp on its left end, an open book in center, a bookmark visibly sticking out of a closed book at front right, librarian at a circulation counter rear right, a rolling book trolley near rear center. Broad coherent interior, objects clearly separated and recognizable. No writing, no logos. Style: polished editorial 3D clay illustration, soft tactile materials, charming but sophisticated, realistic object proportions, consistent isometric three-quarter view, clean geometry, soft natural light, gentle ambient shadows, muted sage green, warm cream and restrained coral/blue accents. Landscape 3:2 composition, complete objects with generous spacing and clear silhouettes. Fill the scene naturally without huge blank margins. No captions, no English or Chinese words, no arrows, no labels, no watermark, no UI. This is a single cohesive scene, not a collage. Important objects must be fully visible inside the image; avoid clutter."
+    },
+    {
+      "id": "laboratory",
+      "kind": "ai-generated-illustration",
+      "generator": "built-in image_gen",
+      "source": "data/raw/generated-scenes/laboratory-v1.png",
+      "source_sha256": "2e92bfae8a8bc286a657ac778bc0a5f59588e344e62a31d88f5f0fa0b2020011",
+      "path": "/learning/scenes/laboratory-v1.webp",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "52bf91bb5c1d9889adbb99634064764883fee3007ec1f8793f318c4f294918a4",
+      "prompt": "Use case: scientific-educational. Asset type: full-width background for an interactive English vocabulary learning scene, also used as a course cover. Primary request: A clean educational science laboratory, accurate simple equipment. Wide lab bench with a conical flask of blue liquid on front left, a short wide cylindrical beaker with pouring lip front center, a test tube in a small rack front right, microscope at rear right, a thermometer in a separate stand at center back, safety goggles lying at far left, a pair of protective gloves at far right. A white lab coat hangs on the rear wall. No flames, no dangerous procedures. Equipment distinct, physically plausible, no labels. Style: polished editorial 3D clay illustration, soft tactile materials, charming but sophisticated, realistic object proportions, consistent isometric three-quarter view, clean geometry, soft natural light, gentle ambient shadows, muted sage green, warm cream and restrained coral/blue accents. Landscape 3:2 composition, complete objects with generous spacing and clear silhouettes. Fill the scene naturally without huge blank margins. No captions, no English or Chinese words, no arrows, no labels, no watermark, no UI. This is a single cohesive scene, not a collage. Important objects must be fully visible inside the image; avoid clutter."
+    }
+  ]
+}

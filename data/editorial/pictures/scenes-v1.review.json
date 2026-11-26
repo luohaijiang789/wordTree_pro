@@ -1,0 +1,33 @@
+{
+  "method": "project-source-check",
+  "reviewer_ref": "codex-project-source-check:2026-11-27:six-generated-picture-scenes",
+  "bundle_sha256": "5de4d42775c1750b10977760f5301c2b2d1a87b2b0b7fb098dd2137d81e7c4b3",
+  "group_keys": [
+    "ielts/supermarket-scene/v1",
+    "ielts/cafe-scene/v1",
+    "ielts/station-scene/v1",
+    "ielts/park-scene/v1",
+    "toefl/library-scene/v1",
+    "toefl/laboratory-scene/v1"
+  ],
+  "checks": {
+    "definitions": true,
+    "examples": true,
+    "morphology": true,
+    "origin_vs_mnemonic": true,
+    "visual_positions": true,
+    "provenance": true
+  },
+  "scope": "50 original scene entries and examples checked against the retained ECDICT snapshot, Cambridge public indexed definitions for barista/beaker/flower bed/lab coat/shopping bag/takeaway and UC Davis equipment illustrations for beaker/flask/test tube. Direct Cambridge fetches returned403; publicly indexed source excerpts were inspected, not falsely described as direct-page access. Actual final generated images inspected individually and label coordinates assigned to visible objects. No historical etymology invented. This is AI-assisted project source checking, not independent expert certification. Scene images are AI illustrations, not photographs, real timetables, measured scales or laboratory procedures. Private editorial preview identified three overlapping cafe label pairs; positions were adjusted before publication and rechecked. Final visual review moved the platform label onto the ground, the library desk label off the chair, librarian label off the face, and lawn label into clear grass before publication.",
+  "phonetics": "Retained upstream notation where present; 6 headwords/phrases have no phonetic field and say it has not been individually verified. Syllables not invented.",
+  "source_urls": [
+    "https://chemistry.ucdavis.edu/sites/g/files/dgvnsk196/files/inline-files/Chem%202C%20Lab%20Manual%202018%20Summer.pdf",
+    "https://dictionary.cambridge.org/dictionary/english/barista?q=barista",
+    "https://dictionary.cambridge.org/dictionary/english/beaker",
+    "https://dictionary.cambridge.org/dictionary/english/flower-bed",
+    "https://dictionary.cambridge.org/dictionary/english/shopping-bag?topic=containers-for-carrying-personal-possessions",
+    "https://dictionary.cambridge.org/dictionary/english/takeaway",
+    "https://dictionary.cambridge.org/us/dictionary/english/lab-coat",
+    "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+  ]
+}

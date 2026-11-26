@@ -1,7 +1,8 @@
 "use client";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Lesson } from "@/lib/api";
 import { SceneArt } from "./artwork";
+import { SceneIllustration } from "./scene-illustration";
 
 export function PictureMap({
   lesson,
@@ -15,6 +16,7 @@ export function PictureMap({
   hideChinese: boolean;
 }) {
   const anatomy = lesson.diagram.kind === "anatomy";
+  const [imageFailed, setImageFailed] = useState(false);
   const nodes = lesson.diagram.nodes;
   const viewport = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -62,7 +64,15 @@ export function PictureMap({
         className={anatomy ? "anatomy-canvas" : "scene-canvas"}
         data-layout={lesson.diagram.layout}
       >
-        <SceneArt kind={anatomy ? "body" : lesson.diagram.layout || "room"} />
+        {lesson.diagram.image ? (
+          <SceneIllustration
+            image={lesson.diagram.image}
+            eager
+            onFailure={() => setImageFailed(true)}
+          />
+        ) : (
+          <SceneArt kind={anatomy ? "body" : lesson.diagram.layout || "room"} />
+        )}
         {anatomy && (
           <svg
             viewBox="0 0 100 100"
@@ -80,32 +90,33 @@ export function PictureMap({
             ))}
           </svg>
         )}
-        {nodes.map((node, index) => (
-          <button
-            key={node.word}
-            type="button"
-            className={anatomy ? "body-label" : "scene-label"}
-            data-selected={selected === index}
-            aria-pressed={selected === index}
-            aria-label={`选择 ${node.word}`}
-            onClick={() => onSelect(index)}
-            style={
-              anatomy
-                ? {
-                    top: `${node.label_y}%`,
-                    [node.side === "left" ? "left" : "right"]: "1%",
-                  }
-                : { left: `${node.x}%`, top: `${node.y}%` }
-            }
-          >
-            <strong lang="en">{node.word}</strong>
-            {!hideChinese && (
-              <span>
-                {lesson.words[index].definition_zh.split(/[，；（]/)[0]}
-              </span>
-            )}
-          </button>
-        ))}
+        {!imageFailed &&
+          nodes.map((node, index) => (
+            <button
+              key={node.word}
+              type="button"
+              className={anatomy ? "body-label" : "scene-label"}
+              data-selected={selected === index}
+              aria-pressed={selected === index}
+              aria-label={`选择 ${node.word}`}
+              onClick={() => onSelect(index)}
+              style={
+                anatomy
+                  ? {
+                      top: `${node.label_y}%`,
+                      [node.side === "left" ? "left" : "right"]: "1%",
+                    }
+                  : { left: `${node.x}%`, top: `${node.y}%` }
+              }
+            >
+              <strong lang="en">{node.word}</strong>
+              {!hideChinese && (
+                <span>
+                  {lesson.words[index].definition_zh.split(/[，；（]/)[0]}
+                </span>
+              )}
+            </button>
+          ))}
       </div>
     </div>
   );

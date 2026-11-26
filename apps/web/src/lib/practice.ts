@@ -1,5 +1,5 @@
 import type { Lesson } from "./api";
-import pack from "../../../../data/editorial/practice/contrast-v1.json";
+import pack from "../../../../data/editorial/practice/contrast-v2.json";
 
 export type PracticeMode = "cloze" | "contrast" | "expression";
 export const practiceModes = {
@@ -26,19 +26,32 @@ export type Question = {
   exampleZh: string;
   evidence: string[];
 };
+export function hasContrast(lesson: {
+  collection_id: string;
+  slug: string;
+  version: number;
+}) {
+  return pack.items.some(
+    (item) =>
+      item.collection_id === lesson.collection_id &&
+      item.lesson_slug === lesson.slug &&
+      item.lesson_version === lesson.version,
+  );
+}
 export function questionsFor(lesson: Lesson, mode: PracticeMode): Question[] {
   if (mode === "contrast")
     return pack.items
       .filter(
         (item) =>
           item.collection_id === lesson.collection_id &&
+          item.lesson_version === lesson.version &&
           item.lesson_slug === lesson.slug &&
           lesson.words.some((word) => word.word === item.target),
       )
       .map((item) => {
         const word = lesson.words.find((word) => word.word === item.target)!;
         return {
-          id: `${lesson.id}:${item.id}`,
+          id: `${lesson.id}:contrast-v2:${item.id}`,
           type: mode,
           word: word.word,
           prompt: item.prompt,

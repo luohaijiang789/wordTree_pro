@@ -560,6 +560,16 @@
       },
       "DiagramDraft": {
         "properties": {
+          "image": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/SceneImage"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
           "tree": {
             "anyOf": [
               {
@@ -1248,6 +1258,16 @@
             "type": "string",
             "title": "Diagram Kind"
           },
+          "image": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/SceneImage"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
           "branch_labels": {
             "items": {
               "type": "string"
@@ -1444,6 +1464,54 @@
           "edges"
         ],
         "title": "RuleTree"
+      },
+      "SceneImage": {
+        "properties": {
+          "path": {
+            "type": "string",
+            "pattern": "^/learning/scenes/[a-z0-9-]+\\.webp$",
+            "title": "Path"
+          },
+          "width": {
+            "type": "integer",
+            "maximum": 3840.0,
+            "minimum": 320.0,
+            "title": "Width"
+          },
+          "height": {
+            "type": "integer",
+            "maximum": 3840.0,
+            "minimum": 320.0,
+            "title": "Height"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$",
+            "title": "Sha256"
+          },
+          "alt": {
+            "type": "string",
+            "maxLength": 600,
+            "minLength": 1,
+            "title": "Alt"
+          },
+          "kind": {
+            "type": "string",
+            "const": "ai-generated-illustration",
+            "title": "Kind"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "path",
+          "width",
+          "height",
+          "sha256",
+          "alt",
+          "kind"
+        ],
+        "title": "SceneImage"
       },
       "TeachingNote": {
         "properties": {

@@ -3,7 +3,7 @@ from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel
 
 from app.catalog.router import engine, CollectionId
-from app.content.editorial import DiagramDraft
+from app.content.editorial import DiagramDraft, SceneImage
 from app.content.learning import list_learning, get_learning, paged_learning
 
 router = APIRouter(prefix='/learning', tags=['learning-content'])
@@ -23,6 +23,7 @@ class LessonSummary(BaseModel):
     focus: str
     layout: str | None
     diagram_kind: str
+    image: SceneImage | None = None
     branch_labels: list[str] = []
 
 

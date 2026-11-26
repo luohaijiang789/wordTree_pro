@@ -1,0 +1,16 @@
+
+Running 9 tests using 1 worker
+
+(node:769283) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: supermarket-scene (5.9s)
+  ✓  2 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: cafe-scene (2.7s)
+  ✓  3 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: station-scene (2.3s)
+  ✓  4 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: park-scene (2.2s)
+  ✓  5 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: library-scene (2.6s)
+  ✓  6 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: laboratory-scene (2.6s)
+  ✓  7 tests/e2e/generated-scenes.spec.ts:104:1 › picture directory searches meanings and sends a selected scene into context practice (7.3s)
+  ✓  8 tests/e2e/generated-scenes.spec.ts:136:1 › failed scene image keeps a visible fallback and working word navigation (2.0s)
+  ✓  9 tests/e2e/generated-scenes.spec.ts:153:1 › a new distinction pack preserves the previous local round instead of overwriting it (1.8s)
+
+  9 passed (34.2s)

@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "supermarket-scene",
+    "collisions": []
+  },
+  {
+    "slug": "cafe-scene",
+    "collisions": []
+  },
+  {
+    "slug": "station-scene",
+    "collisions": []
+  },
+  {
+    "slug": "park-scene",
+    "collisions": []
+  },
+  {
+    "slug": "library-scene",
+    "collisions": []
+  },
+  {
+    "slug": "laboratory-scene",
+    "collisions": []
+  }
+]

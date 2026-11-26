@@ -41,7 +41,7 @@ def verify_preview_receipt(path):
         actual = digest(item) if item.is_file() else None
         # Historical CODE can move on. Historical screenshots, datasets and
         # design artifacts must still match their own recorded bytes on disk.
-        source_can_change = (not name.startswith(('output/', 'data/', 'design/'))
+        source_can_change = (not name.startswith(('output/', 'data/', 'design/', 'apps/web/public/learning/scenes/'))
                              or name == 'design/step-01/source-hashes.json')
         if actual != expected and receipt.get('historical') and source_can_change:
             revision = receipt.get('source_commit', '')
@@ -292,6 +292,13 @@ def main():
     practice = verify_preview_receipt(ROOT / 'output/phase-06-01/preview-manifest.json')
     require(practice['status'] == 'verified-context-practice', 'Context practice acceptance missing')
     print('PASS: historical picture covers and versioned context practice evidence')
+    scenes = verify_preview_receipt(ROOT / 'output/phase-05-09/preview-manifest.json')
+    require(scenes['status'] == 'verified-generated-picture-scenes', 'Generated scene acceptance missing')
+    asset_manifest = json.loads((ROOT / 'data/assets/generated-scenes-v1.json').read_text())
+    for asset in asset_manifest['items']:
+        require(asset['kind'] == 'ai-generated-illustration' and asset['prompt'], 'Missing generation provenance')
+        require(digest(ROOT / 'apps/web/public' / asset['path'].lstrip('/')) == asset['sha256'], 'Generated image hash mismatch')
+    print('PASS: generated image assets, versioned publication and browser evidence')
     kitchen = json.loads((ROOT / 'output/phase-05-02a/source-manifest.json').read_text())
     require(kitchen['status'] == 'draft' and kitchen['published'] is False and kitchen.get('browser_checked') is True,
             'Kitchen review manuscript must remain a checked, unpublished draft')

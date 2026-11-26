@@ -49,5 +49,8 @@
     "tests/unit/practice-session.test.cjs": "ec9dddcd5e394ef777b248150e843fe7bbe56136e65ebe257b43d9f1e83889f9",
     "output/phase-06-01/browser-wrapper-check.txt": "b58c0291e76b7bf96810c83c611bf6baea51b986fb154dcccbaff9ab6555946b"
   },
-  "browser_command_exit_code": 0
+  "browser_command_exit_code": 0,
+  "historical": true,
+  "source_commit": "2795351",
+  "historical_note": "第6.1语境应用首版验收归档；第5.9新增图片场景并扩充辨析题。原始截图及v1数据不覆盖。"
 }

@@ -1,22 +1,24 @@
 # WordTree Pro
 
-当前首版重点是无需账号的可视化学习：[看图学英语](http://lhj.bbroot.com/pictures)、[词根词缀](http://lhj.bbroot.com/roots)、[概念与流程](http://lhj.bbroot.com/concepts)。15 个主题、131 条跨主题学习词条（128 个不同拼写），包含人体/房间/商场/厨房/机场、act/re-/-able/bio-、水循环/HTTP 等。支持点击图中词条、详情、构词色块、音节/音标、设备朗读、词源与遮挡回想。act 已有分层构词路径，其他词缀图有记忆分区。词根图卡采用“单词 / 词性与中文”两行模板，音标与音节留在详情。-able 后缀（16 词）、able（7 词规则树）和 possible（5 词）分别成课；从词根目录打开主题默认进入全页导图，可总览、分区聚焦和展开词条说明。当前只完善 [able 桌面模板](http://lhj.bbroot.com/explore/ielts/able-family?view=map)：7 词、6 条规则，按路径学习；其他词根不扩充，手机专项暂缓。
+面向雅思、托福与计算机英语的四个学习模块：
 
-另有 3 组 / 24 条经初审的隔离草稿和 Mermaid 本地审阅板，尚未发布，不计入上述数量。
+- [看图学英语](http://lhj.bbroot.com/pictures)：按场景定位物体和词义，支持全页查看、缩放、查词与完整说明。
+- [词根词缀](http://lhj.bbroot.com/roots)：数据驱动的横向词族树，规则、例句和词源按需展开。
+- [概念与流程](http://lhj.bbroot.com/concepts)：流程、概念对照与场景联想。
+- [语境应用](http://lhj.bbroot.com/practice)：语境填空、40道原创辨析题及短句自主对照，首次作答/提示/重试分开记录。
 
-这是项目来源核对版，尚非独立专家审定；音标口音与格式未统一，朗读依赖设备，不保存学习成绩。原始导入词库与正式教学内容分开。当前方案见 [学习内容](docs/learning-content.md)，最新验收见 [交接](docs/checkpoint.md)。早期设计与阶段记录保留作为历史，不代表当前导航或完成范围。
+2026-11-27看图扩充加入超市、咖啡馆、火车站、公园、图书馆与实验室，新增6张AI生成插图和50条跨场景教学词条；看图目录共11个主题。插图逐张核对物体与标签，原始SVG课程保留。来源与提示词见data/assets/generated-scenes-v1.json，验收见docs/stage-05-09-audit.md；课程数量随独立审核发布变化，以现场为准。
 
+无需账号。练习记录只在当前浏览器，可恢复或清除；短句表达不自动评分，不宣称长期掌握或已验证学习效果。原始导入词表是检索底座，不是审核课程。6条新词/短语暂无单独核实的音标，明确留空，其他保留固定词典的记音约定。
 
-专注雅思、托福、计算机专业英语。**第 4 步内容学习系统已落地，并部署在本服务器**：Next.js + TypeScript + shadcn/ui，FastAPI + PostgreSQL，Alembic 迁移，systemd 常驻运行。测试入口为 **http://lhj.bbroot.com/**（80 端口），Apache 代理到 Next :3000。
-
-当前三个学习模块由 PostgreSQL 中发布的版本内容提供，原始词表可另行检索。历史三组、13 个义项的草稿版本保留。尚无账号、个人记录或 FSRS。
+Next.js + TypeScript + shadcn/ui，FastAPI + PostgreSQL，使用systemd常驻。本机主入口 **http://lhj.bbroot.com/**，Apache80代理Next :3000，API8100和数据库仅监听本机。账号、云端同步和复习排程尚未实现。当前状态以[交接](docs/checkpoint.md)为准，历史设计不代表当前界面。
 
 ## 开始与维护
 
 - [交接记录](docs/checkpoint.md)：当前可用内容、下一步唯一任务。
 - [分次计划](docs/execution-plan.md)：每次只做一个阶段，审计、验收并创建本地 Git 提交。
 - [服务器部署](docs/deployment.md)：初始化、构建、启停、日志、配置与恢复。
-- [当前 able 模板验收](docs/stage-05-06-audit.md)：版本、检查结果与限制。
+- [最新场景扩充验收](docs/stage-05-09-audit.md)：版本、检查结果与限制。
 
 ```sh
 npm ci

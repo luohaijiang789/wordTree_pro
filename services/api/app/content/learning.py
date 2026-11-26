@@ -62,7 +62,7 @@ def publish_starter(connection, bundle_path, review_path):
 def category(document):
     if document['kind'] == 'branches':
         return 'roots'
-    if document['kind'] == 'anatomy' or document.get('layout') in ('room', 'mall', 'kitchen', 'airport'):
+    if document.get('image') or document['kind'] == 'anatomy' or document.get('layout') in ('room', 'mall', 'kitchen', 'airport'):
         return 'pictures'
     return 'concepts'
 
@@ -82,7 +82,7 @@ def published_query():
 def directory_document():
     """Shared SQL projection: count/preview/labels, never the full teaching tree."""
     doc = t.diagrams.c.document
-    return sa.func.jsonb_build_object('kind', doc['kind'],
+    return sa.func.jsonb_build_object('kind', doc['kind'], 'image', doc['image'],
             'layout', doc['layout'], 'focus', doc['focus'],
             'aliases', sa.func.coalesce(doc['aliases'], sa.literal([], type_=JSONB)),
             'word_count', sa.func.jsonb_array_length(doc['nodes']),
@@ -124,7 +124,7 @@ def list_learning(connection):
             'preview_words': row['document']['preview_words'][:4],
             'focus': row['document'].get('focus') or row['title'],
             'branch_labels': row['document']['branch_labels'][:4],
-            'layout': row['document'].get('layout'), 'diagram_kind': row['document']['kind']})
+            'layout': row['document'].get('layout'), 'diagram_kind': row['document']['kind'], 'image': row['document'].get('image')})
     return items
 
 
@@ -135,7 +135,7 @@ def paged_learning(connection, category_filter='roots', collection_id=None, q=''
     latest = published_query().with_only_columns(t.groups.c.id, t.groups.c.collection_id,
         t.groups.c.slug, t.groups.c.title, t.groups.c.kind, t.groups.c.version,
         t.groups.c.learning_goal, t.groups.c.diagram_id,
-        doc['kind'].astext.label('diagram_kind'), doc['layout'].astext.label('layout'),
+        doc['image'].label('image'), doc['kind'].astext.label('diagram_kind'), doc['layout'].astext.label('layout'),
         doc['focus'].astext.label('focus'), sa.func.coalesce(doc['aliases'], sa.literal([],type_=JSONB)).label('aliases')
     ).ext(distinct_on(t.groups.c.collection_id,t.groups.c.slug)).order_by(
         t.groups.c.collection_id,t.groups.c.slug,t.groups.c.version.desc()).cte('latest_lessons')
@@ -145,7 +145,7 @@ def paged_learning(connection, category_filter='roots', collection_id=None, q=''
     hidden = sa.exists(sa.select(1).select_from(aliases).where(aliases.c.collection_id == latest.c.collection_id,
         aliases.c.slug == latest.c.slug))
     category_column = sa.case((latest.c.diagram_kind == 'branches', 'roots'),
-        (sa.or_(latest.c.diagram_kind == 'anatomy', latest.c.layout.in_(['room','mall','kitchen','airport'])), 'pictures'),
+        (sa.or_(latest.c.diagram_kind == 'anatomy', latest.c.image.is_not(None), latest.c.layout.in_(['room','mall','kitchen','airport'])), 'pictures'),
         else_='concepts')
     query = sa.select(latest, category_column.label('category')).where(~hidden)
     if category_filter:
@@ -172,7 +172,7 @@ def paged_learning(connection, category_filter='roots', collection_id=None, q=''
         items.append({key:row[key] for key in ('id','collection_id','slug','title','kind','version','learning_goal','category')} | {
             'word_count':data['word_count'], 'preview_words':data['preview_words'],
             'focus':data.get('focus') or row['title'], 'branch_labels':data['branch_labels'][:4],
-            'layout':data.get('layout'), 'diagram_kind':data['kind']})
+            'layout':data.get('layout'), 'diagram_kind':data['kind'], 'image':data.get('image')})
     return dict(items=items, total=total, page=page, page_size=page_size)
 
 

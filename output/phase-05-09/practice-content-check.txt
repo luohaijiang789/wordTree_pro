@@ -1,0 +1,4 @@
+PASS: 28 original contextual distinctions; source hash, review hash, exact course references and options checked.
+This is structural/provenance validation, not independent expert review or a learning-effect test.
+PASS: 40 original contextual distinctions; source hash, review hash, exact course references and options checked.
+This is structural/provenance validation, not independent expert review or a learning-effect test.

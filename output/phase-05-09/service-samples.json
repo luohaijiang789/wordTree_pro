@@ -1,0 +1,25 @@
+{
+  "note": "Read-only warm samples, not p95 or load testing; earlier SQL timeout remains in failure log. No timeout/planner/global settings changed.",
+  "sql_execution_ms": [
+    33.644,
+    3.166,
+    3.135
+  ],
+  "http": [
+    {
+      "path": "/api/v1/learning/lessons",
+      "status": 200,
+      "seconds": 0.288
+    },
+    {
+      "path": "/api/v1/learning/directory?category=pictures",
+      "status": 200,
+      "seconds": 0.192
+    },
+    {
+      "path": "/today",
+      "status": 200,
+      "seconds": 0.134
+    }
+  ]
+}

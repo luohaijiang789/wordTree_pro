@@ -1,6 +1,8 @@
 """Validate and import original, versioned editorial drafts, never publish them."""
 from typing import Literal
 import json
+import hashlib
+from pathlib import Path
 import re
 
 import sqlalchemy as sa
@@ -81,7 +83,17 @@ class DiagramEdge(StrictModel):
     kind: Literal['word_family', 'contrast', 'topic', 'process'] | None = None
 
 
+class SceneImage(StrictModel):
+    path: str = Field(pattern=r'^/learning/scenes/[a-z0-9-]+\.webp$')
+    width: int = Field(ge=320, le=3840)
+    height: int = Field(ge=320, le=3840)
+    sha256: str = Field(pattern=r'^[a-f0-9]{64}$')
+    alt: str = Field(min_length=1, max_length=600)
+    kind: Literal['ai-generated-illustration']
+
+
 class DiagramDraft(StrictModel):
+    image: SceneImage | None = None
     tree: 'RuleTree | None' = None
     aliases: list[str] | None = Field(default=None, max_length=10)
     root_word: str | None = Field(default=None, min_length=1, max_length=120)
@@ -192,6 +204,11 @@ class GroupDraft(StrictModel):
                 reached.update(normalize(e.target) for e in edges if normalize(e.source) in reached)
             if reached != words:
                 raise ValueError('Every rule-tree word must be reachable from the root')
+        if self.diagram.image:
+            if self.diagram.kind != 'scene' or self.diagram.layout is not None:
+                raise ValueError('Raster scenes use the shared scene renderer, without a legacy layout')
+            if any(n.x is None or n.y is None or not 4 <= n.x <= 96 or not 4 <= n.y <= 96 for n in self.diagram.nodes):
+                raise ValueError('Raster scene labels need bounded, visible positions')
         if self.diagram.kind == 'anatomy'  and any(n.x is None or n.y is None or n.label_y is None or n.side is None for n in self.diagram.nodes):
             raise ValueError('Anatomy labels require bounded positions and a side')
         if self.diagram.layout in ('room', 'mall', 'kitchen', 'airport', 'digital-neighborhood') and any(n.x is None or n.y is None for n in self.diagram.nodes):
@@ -237,8 +254,20 @@ class EditorialBundle(StrictModel):
         return self
 
 
+def verify_scene_assets(bundle):
+    public = Path(__file__).resolve().parents[4] / 'apps/web/public'
+    for group in bundle.groups:
+        image = group.diagram.image
+        if image:
+            asset = public / image.path.lstrip('/')
+            if not asset.is_file() or hashlib.sha256(asset.read_bytes()).hexdigest() != image.sha256:
+                raise ValueError('Scene image is missing or its exact hash changed')
+
+
 def load_bundle(path):
-    return EditorialBundle.model_validate_json(path.read_text())
+    bundle = EditorialBundle.model_validate_json(path.read_text())
+    verify_scene_assets(bundle)
+    return bundle
 
 
 def immutable_insert(connection, table, row):
@@ -262,6 +291,7 @@ def insert_members(connection, table, rows):
 
 
 def apply_editorial(connection, bundle):
+    verify_scene_assets(bundle)
     group_ids, revision_ids, exercise_ids, diagram_ids = [], [], [], []
     for group in bundle.groups:
         gid = stable_id('group', f'{group.collection_id}:{group.slug}:v{group.version}')

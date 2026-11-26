@@ -1,0 +1,12 @@
+{
+  "status": "validated-not-published",
+  "packages": [
+    {
+      "bundle": "data/editorial/pictures/scenes-v1.json",
+      "review": "data/editorial/pictures/scenes-v1.review.json",
+      "bundle_sha256": "5de4d42775c1750b10977760f5301c2b2d1a87b2b0b7fb098dd2137d81e7c4b3",
+      "groups": 6,
+      "entries": 50
+    }
+  ]
+}

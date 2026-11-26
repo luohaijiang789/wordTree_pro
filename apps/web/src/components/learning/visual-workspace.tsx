@@ -44,7 +44,13 @@ function SceneViewport({
   const [manualZoom, setManualZoom] = useState<number | null>(null);
   const anatomy = lesson.diagram.kind === "anatomy";
   const width = anatomy ? 700 : 900;
-  const height = anatomy ? 800 : 520;
+  const height = anatomy
+    ? 800
+    : lesson.diagram.image
+      ? Math.round(
+          (900 * lesson.diagram.image.height) / lesson.diagram.image.width,
+        )
+      : 520;
   const fit = Math.min(
     1.5,
     Math.max(0.01, (area.width - 32) / width),
@@ -85,7 +91,9 @@ function SceneViewport({
   return (
     <section className="visual-scene" aria-label="场景画布">
       <div className="map-tools">
-        <span>{Math.round(zoom * 100)}%</span>
+        <span>
+          {Math.round(zoom * 100)}%{lesson.diagram.image && " · AI 插图"}
+        </span>
         <div className="flex gap-1">
           <Button
             size="icon-sm"
@@ -459,6 +467,12 @@ export function VisualWorkspace({ lesson }: { lesson: Lesson }) {
                   <summary>主题说明</summary>
                   <p>{lesson.learning_goal}</p>
                   <p>{lesson.diagram.note}</p>
+                  {lesson.diagram.image && (
+                    <p>
+                      本场景为 AI
+                      生成插图，标签与词义由项目逐项核对；不是实景照片。
+                    </p>
+                  )}
                 </details>
                 <div className="flex justify-between gap-3">
                   <Button

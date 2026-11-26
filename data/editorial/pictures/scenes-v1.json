@@ -1,0 +1,1691 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "supermarket-scene",
+      "version": 1,
+      "title": "逛超市：从选购到结账",
+      "kind": "topic",
+      "learning_goal": "在逛超市的场景中定位8个词条，理解具体义项并在原创例句中使用；插图为示意，不代表真实场所布局。",
+      "senses": [
+        {
+          "word": "trolley",
+          "sense_key": "supermarket-scene",
+          "domain": "picture-supermarket",
+          "pos": "noun",
+          "definition_zh": "购物推车",
+          "definition_en": "A wheeled cart used to carry shopping around a shop.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "She pushes a trolley through the supermarket.",
+          "example_zh": "她推着购物车穿过超市。",
+          "prompt": "She pushes a ___ through the supermarket.",
+          "answer": [
+            "trolley"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "basket",
+          "sense_key": "supermarket-scene",
+          "domain": "picture-supermarket",
+          "pos": "noun",
+          "definition_zh": "购物篮",
+          "definition_en": "A container with a handle for carrying a small amount of shopping.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "He puts two apples in his basket.",
+          "example_zh": "他把两个苹果放进购物篮。",
+          "prompt": "He puts two apples in his ___.",
+          "answer": [
+            "basket"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "shelf",
+          "sense_key": "supermarket-scene",
+          "domain": "picture-supermarket",
+          "pos": "noun",
+          "definition_zh": "货架层板",
+          "definition_en": "A horizontal surface where goods are placed for shoppers to see.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The cereal is on the top shelf.",
+          "example_zh": "麦片放在最上层货架上。",
+          "prompt": "The cereal is on the top ___.",
+          "answer": [
+            "shelf"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "vegetables",
+          "sense_key": "supermarket-scene",
+          "domain": "picture-supermarket",
+          "pos": "plural noun",
+          "definition_zh": "蔬菜",
+          "definition_en": "Plants or plant parts eaten as food, such as carrots and lettuce.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The vegetables look fresh this morning.",
+          "example_zh": "今天早上的蔬菜看起来很新鲜。",
+          "prompt": "The ___ look fresh this morning.",
+          "answer": [
+            "vegetables"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "checkout",
+          "sense_key": "supermarket-scene",
+          "domain": "picture-supermarket",
+          "pos": "noun",
+          "definition_zh": "结账处",
+          "definition_en": "The place in a shop where a customer pays for goods.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "There is a short queue at the checkout.",
+          "example_zh": "结账处排着一小队人。",
+          "prompt": "There is a short queue at the ___.",
+          "answer": [
+            "checkout"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "scanner",
+          "sense_key": "supermarket-scene",
+          "domain": "picture-supermarket",
+          "pos": "noun",
+          "definition_zh": "条码扫描器",
+          "definition_en": "A device that reads the barcodes on products at a checkout.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The scanner reads the barcode on the box.",
+          "example_zh": "扫描器读取盒子上的条码。",
+          "prompt": "The ___ reads the barcode on the box.",
+          "answer": [
+            "scanner"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "receipt",
+          "sense_key": "supermarket-scene",
+          "domain": "picture-supermarket",
+          "pos": "noun",
+          "definition_zh": "收据",
+          "definition_en": "A record showing that goods or services have been paid for.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "Keep the receipt in case you need to return the item.",
+          "example_zh": "保留收据，以便需要时退货。",
+          "prompt": "Keep the ___ in case you need to return the item.",
+          "answer": [
+            "receipt"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "shopping bag",
+          "sense_key": "supermarket-scene",
+          "domain": "picture-supermarket",
+          "pos": "noun phrase",
+          "definition_zh": "购物袋",
+          "definition_en": "A bag used to carry items bought in a shop.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://dictionary.cambridge.org/dictionary/english/shopping-bag?topic=containers-for-carrying-personal-possessions"
+          ],
+          "example_en": "I brought a reusable shopping bag.",
+          "example_zh": "我带了一个可重复使用的购物袋。",
+          "prompt": "I brought a reusable ___.",
+          "answer": [
+            "shopping bag"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        }
+      ],
+      "diagram": {
+        "kind": "scene",
+        "title": "逛超市：从选购到结账",
+        "note": "AI生成场景插图，项目逐项核对可见物体与标签。文字解释和例句为项目原创，不是实景照片，也不作为操作流程。",
+        "nodes": [
+          {
+            "word": "trolley",
+            "label": "购物推车",
+            "x": 19,
+            "y": 69
+          },
+          {
+            "word": "basket",
+            "label": "购物篮",
+            "x": 52,
+            "y": 79
+          },
+          {
+            "word": "shelf",
+            "label": "货架层板",
+            "x": 22,
+            "y": 25
+          },
+          {
+            "word": "vegetables",
+            "label": "蔬菜",
+            "x": 43,
+            "y": 43
+          },
+          {
+            "word": "checkout",
+            "label": "结账处",
+            "x": 75,
+            "y": 58
+          },
+          {
+            "word": "scanner",
+            "label": "条码扫描器",
+            "x": 79,
+            "y": 32
+          },
+          {
+            "word": "receipt",
+            "label": "收据",
+            "x": 90,
+            "y": 43
+          },
+          {
+            "word": "shopping bag",
+            "label": "购物袋",
+            "x": 79,
+            "y": 85
+          }
+        ],
+        "edges": [],
+        "focus": "逛超市",
+        "teaching": {
+          "trolley": {
+            "memory": "先在图中找到“购物推车”，再把 trolley 放回本课例句中回想。",
+            "caution": "这里指购物推车；不是有轨电车。",
+            "phonetic": "'trɒli",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "basket": {
+            "memory": "先在图中找到“购物篮”，再把 basket 放回本课例句中回想。",
+            "caution": "本课只取图示场景中的义项；其他用法需另看具体语境。",
+            "phonetic": "'bɑ:skit",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "shelf": {
+            "memory": "先在图中找到“货架层板”，再把 shelf 放回本课例句中回想。",
+            "caution": "shelf 的复数是 shelves。",
+            "phonetic": "ʃelf",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "vegetables": {
+            "memory": "先在图中找到“蔬菜”，再把 vegetables 放回本课例句中回想。",
+            "caution": "这里是复数名词，泛指图中的胡萝卜、生菜等蔬菜。",
+            "phonetic": null,
+            "phonetic_note": "本词或短语音标尚未单独核对，暂不填写；可手动使用设备英语朗读。"
+          },
+          "checkout": {
+            "memory": "先在图中找到“结账处”，再把 checkout 放回本课例句中回想。",
+            "caution": "checkout 在这里是名词；check out 是分开写的动词短语。",
+            "phonetic": "'tʃekaut",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "scanner": {
+            "memory": "先在图中找到“条码扫描器”，再把 scanner 放回本课例句中回想。",
+            "caution": "这里只取商店条码设备的义项，不是机场安检设备。",
+            "phonetic": "'skænә",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "receipt": {
+            "memory": "先在图中找到“收据”，再把 receipt 放回本课例句中回想。",
+            "caution": "receipt 是付款后的凭证，不是购物清单。",
+            "phonetic": "ri'si:t",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "shopping bag": {
+            "memory": "先在图中找到“购物袋”，再把 shopping bag 放回本课例句中回想。",
+            "caution": "图中是折叠的布购物袋；不表示所有购物袋都是同一种材料。",
+            "phonetic": "ˈʃɔpɪŋ bæɡ",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          }
+        },
+        "image": {
+          "path": "/learning/scenes/supermarket-v1.webp",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "0e7096393365479abd2b4f0357f597af8d9ab6fbb63abd3a463bf87dd963ebed",
+          "kind": "ai-generated-illustration",
+          "alt": "逛超市：从选购到结账，可选择的物体：购物推车、购物篮、货架层板、蔬菜、结账处、条码扫描器、收据、购物袋"
+        }
+      }
+    },
+    {
+      "collection_id": "ielts",
+      "slug": "cafe-scene",
+      "version": 1,
+      "title": "坐进咖啡馆：点单与餐桌",
+      "kind": "topic",
+      "learning_goal": "在坐进咖啡馆的场景中定位10个词条，理解具体义项并在原创例句中使用；插图为示意，不代表真实场所布局。",
+      "senses": [
+        {
+          "word": "barista",
+          "sense_key": "cafe-scene",
+          "domain": "picture-cafe",
+          "pos": "noun",
+          "definition_zh": "咖啡师",
+          "definition_en": "A person who prepares and serves coffee in a cafe.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://dictionary.cambridge.org/dictionary/english/barista?q=barista"
+          ],
+          "example_en": "The barista makes a cup of coffee for the customer.",
+          "example_zh": "咖啡师为顾客做了一杯咖啡。",
+          "prompt": "The ___ makes a cup of coffee for the customer.",
+          "answer": [
+            "barista"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "menu",
+          "sense_key": "cafe-scene",
+          "domain": "picture-cafe",
+          "pos": "noun",
+          "definition_zh": "菜单",
+          "definition_en": "A list of the food and drinks that customers can order.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "She checks the menu before ordering.",
+          "example_zh": "她点单前看了菜单。",
+          "prompt": "She checks the ___ before ordering.",
+          "answer": [
+            "menu"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "counter",
+          "sense_key": "cafe-scene",
+          "domain": "picture-cafe",
+          "pos": "noun",
+          "definition_zh": "服务台",
+          "definition_en": "The long surface where customers order and receive food or drinks.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "Please collect your drink at the counter.",
+          "example_zh": "请到服务台取饮料。",
+          "prompt": "Please collect your drink at the ___.",
+          "answer": [
+            "counter"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "table",
+          "sense_key": "cafe-scene",
+          "domain": "picture-cafe",
+          "pos": "noun",
+          "definition_zh": "餐桌",
+          "definition_en": "A piece of furniture with a flat top used here for eating and drinking.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "They sit at a small round table.",
+          "example_zh": "他们坐在一张小圆桌旁。",
+          "prompt": "They sit at a small round ___.",
+          "answer": [
+            "table"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "chair",
+          "sense_key": "cafe-scene",
+          "domain": "picture-cafe",
+          "pos": "noun",
+          "definition_zh": "椅子",
+          "definition_en": "A seat for one person, usually with a back.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "She pulls a chair up to the table.",
+          "example_zh": "她把椅子拉到桌边。",
+          "prompt": "She pulls a ___ up to the table.",
+          "answer": [
+            "chair"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "cup",
+          "sense_key": "cafe-scene",
+          "domain": "picture-cafe",
+          "pos": "noun",
+          "definition_zh": "杯子",
+          "definition_en": "A small container, often with a handle, used for drinking.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "There is hot coffee in the cup.",
+          "example_zh": "杯子里有热咖啡。",
+          "prompt": "There is hot coffee in the ___.",
+          "answer": [
+            "cup"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "saucer",
+          "sense_key": "cafe-scene",
+          "domain": "picture-cafe",
+          "pos": "noun",
+          "definition_zh": "杯碟",
+          "definition_en": "A small shallow dish placed under a cup.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "He puts the cup back on its saucer.",
+          "example_zh": "他把杯子放回杯碟上。",
+          "prompt": "He puts the cup back on its ___.",
+          "answer": [
+            "saucer"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "spoon",
+          "sense_key": "cafe-scene",
+          "domain": "picture-cafe",
+          "pos": "noun",
+          "definition_zh": "勺子",
+          "definition_en": "A utensil with a small bowl and handle, used to stir or eat.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "She stirs her coffee with a spoon.",
+          "example_zh": "她用勺子搅拌咖啡。",
+          "prompt": "She stirs her coffee with a ___.",
+          "answer": [
+            "spoon"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "croissant",
+          "sense_key": "cafe-scene",
+          "domain": "picture-cafe",
+          "pos": "noun",
+          "definition_zh": "牛角面包",
+          "definition_en": "A light, flaky bread roll with a curved shape.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "He orders a croissant with his coffee.",
+          "example_zh": "他点了一份牛角面包配咖啡。",
+          "prompt": "He orders a ___ with his coffee.",
+          "answer": [
+            "croissant"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "takeaway cup",
+          "sense_key": "cafe-scene",
+          "domain": "picture-cafe",
+          "pos": "noun phrase",
+          "definition_zh": "外带杯",
+          "definition_en": "A lidded cup used to carry a drink away from a cafe.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://dictionary.cambridge.org/dictionary/english/takeaway"
+          ],
+          "example_en": "The barista pours the drink into a takeaway cup.",
+          "example_zh": "咖啡师把饮料倒进外带杯。",
+          "prompt": "The barista pours the drink into a ___.",
+          "answer": [
+            "takeaway cup"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        }
+      ],
+      "diagram": {
+        "kind": "scene",
+        "title": "坐进咖啡馆：点单与餐桌",
+        "note": "AI生成场景插图，项目逐项核对可见物体与标签。文字解释和例句为项目原创，不是实景照片，也不作为操作流程。",
+        "nodes": [
+          {
+            "word": "barista",
+            "label": "咖啡师",
+            "x": 67,
+            "y": 49
+          },
+          {
+            "word": "menu",
+            "label": "菜单",
+            "x": 67,
+            "y": 15
+          },
+          {
+            "word": "counter",
+            "label": "服务台",
+            "x": 55,
+            "y": 49
+          },
+          {
+            "word": "table",
+            "label": "餐桌",
+            "x": 59,
+            "y": 86
+          },
+          {
+            "word": "chair",
+            "label": "椅子",
+            "x": 23,
+            "y": 76
+          },
+          {
+            "word": "cup",
+            "label": "杯子",
+            "x": 51,
+            "y": 60
+          },
+          {
+            "word": "saucer",
+            "label": "杯碟",
+            "x": 54,
+            "y": 72
+          },
+          {
+            "word": "spoon",
+            "label": "勺子",
+            "x": 42,
+            "y": 79
+          },
+          {
+            "word": "croissant",
+            "label": "牛角面包",
+            "x": 72,
+            "y": 70
+          },
+          {
+            "word": "takeaway cup",
+            "label": "外带杯",
+            "x": 80,
+            "y": 55
+          }
+        ],
+        "edges": [],
+        "focus": "坐进咖啡馆",
+        "teaching": {
+          "barista": {
+            "memory": "先在图中找到“咖啡师”，再把 barista 放回本课例句中回想。",
+            "caution": "barista 指咖啡店的制作或服务人员，不专指男性或女性。",
+            "phonetic": "bə'rɪstə",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "menu": {
+            "memory": "先在图中找到“菜单”，再把 menu 放回本课例句中回想。",
+            "caution": "图中的色块代表示意菜单，不是真实可读的菜名或价格。",
+            "phonetic": "'menju:",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "counter": {
+            "memory": "先在图中找到“服务台”，再把 counter 放回本课例句中回想。",
+            "caution": "这里是咖啡馆的服务台，不取计算机计数器的义项。",
+            "phonetic": "'kauntә",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "table": {
+            "memory": "先在图中找到“餐桌”，再把 table 放回本课例句中回想。",
+            "caution": "本课只取图示场景中的义项；其他用法需另看具体语境。",
+            "phonetic": "'teibl",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "chair": {
+            "memory": "先在图中找到“椅子”，再把 chair 放回本课例句中回想。",
+            "caution": "本课只取图示场景中的义项；其他用法需另看具体语境。",
+            "phonetic": "tʃєә",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "cup": {
+            "memory": "先在图中找到“杯子”，再把 cup 放回本课例句中回想。",
+            "caution": "图中为带把的陶瓷杯，与后方带盖的外带杯对照。",
+            "phonetic": "kʌp",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "saucer": {
+            "memory": "先在图中找到“杯碟”，再把 saucer 放回本课例句中回想。",
+            "caution": "saucer 是杯下的小碟；不等于所有餐盘。",
+            "phonetic": "'sɒ:sә",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "spoon": {
+            "memory": "先在图中找到“勺子”，再把 spoon 放回本课例句中回想。",
+            "caution": "本课只取图示场景中的义项；其他用法需另看具体语境。",
+            "phonetic": "spu:n",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "croissant": {
+            "memory": "先在图中找到“牛角面包”，再把 croissant 放回本课例句中回想。",
+            "caution": "这里按图中的弯月形酥皮面包识别，不将所有面包都叫 croissant。",
+            "phonetic": "krwә:'sɑ:nt",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "takeaway cup": {
+            "memory": "先在图中找到“外带杯”，再把 takeaway cup 放回本课例句中回想。",
+            "caution": "takeaway 是英式常见用法；美式常说 takeout 或 to-go cup。",
+            "phonetic": null,
+            "phonetic_note": "本词或短语音标尚未单独核对，暂不填写；可手动使用设备英语朗读。"
+          }
+        },
+        "image": {
+          "path": "/learning/scenes/cafe-v1.webp",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "a75274bfef4c693e27aa4a6cfdb1c3ef22eeab7166f66dba6f0926ee0ceeda72",
+          "kind": "ai-generated-illustration",
+          "alt": "坐进咖啡馆：点单与餐桌，可选择的物体：咖啡师、菜单、服务台、餐桌、椅子、杯子、杯碟、勺子、牛角面包、外带杯"
+        }
+      }
+    },
+    {
+      "collection_id": "ielts",
+      "slug": "station-scene",
+      "version": 1,
+      "title": "来到火车站：站台与候车",
+      "kind": "topic",
+      "learning_goal": "在来到火车站的场景中定位8个词条，理解具体义项并在原创例句中使用；插图为示意，不代表真实场所布局。",
+      "senses": [
+        {
+          "word": "train",
+          "sense_key": "station-scene",
+          "domain": "picture-station",
+          "pos": "noun",
+          "definition_zh": "火车",
+          "definition_en": "A connected set of railway vehicles that carries people or goods.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The train is waiting beside the platform.",
+          "example_zh": "火车停在站台旁。",
+          "prompt": "The ___ is waiting beside the platform.",
+          "answer": [
+            "train"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "platform",
+          "sense_key": "station-scene",
+          "domain": "picture-station",
+          "pos": "noun",
+          "definition_zh": "站台",
+          "definition_en": "The raised area beside a railway track where passengers wait and board.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "We wait on the platform for the next train.",
+          "example_zh": "我们在站台上等下一班火车。",
+          "prompt": "We wait on the ___ for the next train.",
+          "answer": [
+            "platform"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "bench",
+          "sense_key": "station-scene",
+          "domain": "picture-station",
+          "pos": "noun",
+          "definition_zh": "长椅",
+          "definition_en": "A long seat that can hold more than one person.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "She leaves her bag beside the bench.",
+          "example_zh": "她把包放在长椅旁。",
+          "prompt": "She leaves her bag beside the ___.",
+          "answer": [
+            "bench"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "clock",
+          "sense_key": "station-scene",
+          "domain": "picture-station",
+          "pos": "noun",
+          "definition_zh": "时钟",
+          "definition_en": "An instrument that shows the time.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The large clock is above the platform.",
+          "example_zh": "大时钟悬在站台上方。",
+          "prompt": "The large ___ is above the platform.",
+          "answer": [
+            "clock"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "ticket machine",
+          "sense_key": "station-scene",
+          "domain": "picture-station",
+          "pos": "noun phrase",
+          "definition_zh": "售票机",
+          "definition_en": "A machine that allows passengers to buy or collect tickets.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "He buys a ticket from the ticket machine.",
+          "example_zh": "他从售票机买了一张票。",
+          "prompt": "He buys a ticket from the ___.",
+          "answer": [
+            "ticket machine"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "passenger",
+          "sense_key": "station-scene",
+          "domain": "picture-station",
+          "pos": "noun",
+          "definition_zh": "乘客",
+          "definition_en": "A person travelling in a vehicle without driving or operating it.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The passenger holds a ticket in his hand.",
+          "example_zh": "乘客手里拿着一张票。",
+          "prompt": "The ___ holds a ticket in his hand.",
+          "answer": [
+            "passenger"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "suitcase",
+          "sense_key": "station-scene",
+          "domain": "picture-station",
+          "pos": "noun",
+          "definition_zh": "行李箱",
+          "definition_en": "A case used to carry clothes and other belongings while travelling.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "Her suitcase stands beside the bench.",
+          "example_zh": "她的行李箱立在长椅旁。",
+          "prompt": "Her ___ stands beside the bench.",
+          "answer": [
+            "suitcase"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "display",
+          "sense_key": "station-scene",
+          "domain": "picture-station",
+          "pos": "noun",
+          "definition_zh": "信息显示屏",
+          "definition_en": "A screen used here to show travel information.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The display shows information about departing trains.",
+          "example_zh": "显示屏展示出发列车的信息。",
+          "prompt": "The ___ shows information about departing trains.",
+          "answer": [
+            "display"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        }
+      ],
+      "diagram": {
+        "kind": "scene",
+        "title": "来到火车站：站台与候车",
+        "note": "AI生成场景插图，项目逐项核对可见物体与标签。文字解释和例句为项目原创，不是实景照片，也不作为操作流程。",
+        "nodes": [
+          {
+            "word": "train",
+            "label": "火车",
+            "x": 15,
+            "y": 42
+          },
+          {
+            "word": "platform",
+            "label": "站台",
+            "x": 57,
+            "y": 94
+          },
+          {
+            "word": "bench",
+            "label": "长椅",
+            "x": 47,
+            "y": 77
+          },
+          {
+            "word": "clock",
+            "label": "时钟",
+            "x": 78,
+            "y": 16
+          },
+          {
+            "word": "ticket machine",
+            "label": "售票机",
+            "x": 91,
+            "y": 60
+          },
+          {
+            "word": "passenger",
+            "label": "乘客",
+            "x": 72,
+            "y": 59
+          },
+          {
+            "word": "suitcase",
+            "label": "行李箱",
+            "x": 26,
+            "y": 82
+          },
+          {
+            "word": "display",
+            "label": "信息显示屏",
+            "x": 45,
+            "y": 27
+          }
+        ],
+        "edges": [],
+        "focus": "来到火车站",
+        "teaching": {
+          "train": {
+            "memory": "先在图中找到“火车”，再把 train 放回本课例句中回想。",
+            "caution": "本课只取图示场景中的义项；其他用法需另看具体语境。",
+            "phonetic": "trein",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "platform": {
+            "memory": "先在图中找到“站台”，再把 platform 放回本课例句中回想。",
+            "caution": "这里只取铁路站台义，不是软件平台。",
+            "phonetic": "'plætfɒ:m",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "bench": {
+            "memory": "先在图中找到“长椅”，再把 bench 放回本课例句中回想。",
+            "caution": "本课只取图示场景中的义项；其他用法需另看具体语境。",
+            "phonetic": "bentʃ",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "clock": {
+            "memory": "先在图中找到“时钟”，再把 clock 放回本课例句中回想。",
+            "caution": "图中时间只是插图细节，不代表真实列车时刻。",
+            "phonetic": "klɒk",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "ticket machine": {
+            "memory": "先在图中找到“售票机”，再把 ticket machine 放回本课例句中回想。",
+            "caution": "本课只取图示场景中的义项；其他用法需另看具体语境。",
+            "phonetic": null,
+            "phonetic_note": "本词或短语音标尚未单独核对，暂不填写；可手动使用设备英语朗读。"
+          },
+          "passenger": {
+            "memory": "先在图中找到“乘客”，再把 passenger 放回本课例句中回想。",
+            "caution": "本课只取图示场景中的义项；其他用法需另看具体语境。",
+            "phonetic": "'pæsindʒә",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "suitcase": {
+            "memory": "先在图中找到“行李箱”，再把 suitcase 放回本课例句中回想。",
+            "caution": "本课只取图示场景中的义项；其他用法需另看具体语境。",
+            "phonetic": "'sju:tkeis",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "display": {
+            "memory": "先在图中找到“信息显示屏”，再把 display 放回本课例句中回想。",
+            "caution": "图中仅用色块示意信息，没有提供真实车次或时刻。",
+            "phonetic": "dis'plei",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          }
+        },
+        "image": {
+          "path": "/learning/scenes/station-v1.webp",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "17148b68f1bd67c8b2740f3c491ef2036ce4fa51eb51ba74e5022d03e39ef6a8",
+          "kind": "ai-generated-illustration",
+          "alt": "来到火车站：站台与候车，可选择的物体：火车、站台、长椅、时钟、售票机、乘客、行李箱、信息显示屏"
+        }
+      }
+    },
+    {
+      "collection_id": "ielts",
+      "slug": "park-scene",
+      "version": 1,
+      "title": "走进公园：自然与休闲",
+      "kind": "topic",
+      "learning_goal": "在走进公园的场景中定位8个词条，理解具体义项并在原创例句中使用；插图为示意，不代表真实场所布局。",
+      "senses": [
+        {
+          "word": "tree",
+          "sense_key": "park-scene",
+          "domain": "picture-park",
+          "pos": "noun",
+          "definition_zh": "树",
+          "definition_en": "A tall plant with a woody trunk and branches.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The old tree gives shade to the bench.",
+          "example_zh": "老树为长椅遮阴。",
+          "prompt": "The old ___ gives shade to the bench.",
+          "answer": [
+            "tree"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "bench",
+          "sense_key": "park-scene",
+          "domain": "picture-park",
+          "pos": "noun",
+          "definition_zh": "长椅",
+          "definition_en": "A long seat for people to sit on together.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "They rest on a bench under the tree.",
+          "example_zh": "他们坐在树下的长椅上休息。",
+          "prompt": "They rest on a ___ under the tree.",
+          "answer": [
+            "bench"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "path",
+          "sense_key": "park-scene",
+          "domain": "picture-park",
+          "pos": "noun",
+          "definition_zh": "小径",
+          "definition_en": "A route on the ground made for people to walk along.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The path curves towards the pond.",
+          "example_zh": "小径弯向池塘。",
+          "prompt": "The ___ curves towards the pond.",
+          "answer": [
+            "path"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "fountain",
+          "sense_key": "park-scene",
+          "domain": "picture-park",
+          "pos": "noun",
+          "definition_zh": "喷泉",
+          "definition_en": "A structure that sends water into the air for decoration.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "Water falls into the pool around the fountain.",
+          "example_zh": "水落入喷泉周围的池中。",
+          "prompt": "Water falls into the pool around the ___.",
+          "answer": [
+            "fountain"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "lawn",
+          "sense_key": "park-scene",
+          "domain": "picture-park",
+          "pos": "noun",
+          "definition_zh": "草坪",
+          "definition_en": "An area of short grass that is maintained as part of a garden or park.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The lawn is green after the rain.",
+          "example_zh": "雨后的草坪绿油油的。",
+          "prompt": "The ___ is green after the rain.",
+          "answer": [
+            "lawn"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "flower bed",
+          "sense_key": "park-scene",
+          "domain": "picture-park",
+          "pos": "noun phrase",
+          "definition_zh": "花坛",
+          "definition_en": "An area of soil set aside for growing flowers.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://dictionary.cambridge.org/dictionary/english/flower-bed"
+          ],
+          "example_en": "Bright flowers grow in the flower bed.",
+          "example_zh": "鲜艳的花开在花坛里。",
+          "prompt": "Bright flowers grow in the ___.",
+          "answer": [
+            "flower bed"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "bicycle",
+          "sense_key": "park-scene",
+          "domain": "picture-park",
+          "pos": "noun",
+          "definition_zh": "自行车",
+          "definition_en": "A two-wheeled vehicle moved by pushing pedals.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "A bicycle is parked beside the bench.",
+          "example_zh": "一辆自行车停在长椅旁。",
+          "prompt": "A ___ is parked beside the bench.",
+          "answer": [
+            "bicycle"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "pond",
+          "sense_key": "park-scene",
+          "domain": "picture-park",
+          "pos": "noun",
+          "definition_zh": "池塘",
+          "definition_en": "A small area of still water surrounded by land.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "Ducks swim across the pond.",
+          "example_zh": "鸭子游过池塘。",
+          "prompt": "Ducks swim across the ___.",
+          "answer": [
+            "pond"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        }
+      ],
+      "diagram": {
+        "kind": "scene",
+        "title": "走进公园：自然与休闲",
+        "note": "AI生成场景插图，项目逐项核对可见物体与标签。文字解释和例句为项目原创，不是实景照片，也不作为操作流程。",
+        "nodes": [
+          {
+            "word": "tree",
+            "label": "树",
+            "x": 15,
+            "y": 20
+          },
+          {
+            "word": "bench",
+            "label": "长椅",
+            "x": 14,
+            "y": 67
+          },
+          {
+            "word": "path",
+            "label": "小径",
+            "x": 48,
+            "y": 79
+          },
+          {
+            "word": "fountain",
+            "label": "喷泉",
+            "x": 84,
+            "y": 44
+          },
+          {
+            "word": "lawn",
+            "label": "草坪",
+            "x": 48,
+            "y": 43
+          },
+          {
+            "word": "flower bed",
+            "label": "花坛",
+            "x": 84,
+            "y": 82
+          },
+          {
+            "word": "bicycle",
+            "label": "自行车",
+            "x": 32,
+            "y": 62
+          },
+          {
+            "word": "pond",
+            "label": "池塘",
+            "x": 61,
+            "y": 31
+          }
+        ],
+        "edges": [],
+        "focus": "走进公园",
+        "teaching": {
+          "tree": {
+            "memory": "先在图中找到“树”，再把 tree 放回本课例句中回想。",
+            "caution": "本课只取图示场景中的义项；其他用法需另看具体语境。",
+            "phonetic": "tri:",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "bench": {
+            "memory": "先在图中找到“长椅”，再把 bench 放回本课例句中回想。",
+            "caution": "本课只取图示场景中的义项；其他用法需另看具体语境。",
+            "phonetic": "bentʃ",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "path": {
+            "memory": "先在图中找到“小径”，再把 path 放回本课例句中回想。",
+            "caution": "这里是公园步道，不取计算机路径的义项。",
+            "phonetic": "pɑ:θ",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "fountain": {
+            "memory": "先在图中找到“喷泉”，再把 fountain 放回本课例句中回想。",
+            "caution": "本课只取图示场景中的义项；其他用法需另看具体语境。",
+            "phonetic": "'fauntin",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "lawn": {
+            "memory": "先在图中找到“草坪”，再把 lawn 放回本课例句中回想。",
+            "caution": "lawn 指修剪维护的草地；不等于所有自然草原。",
+            "phonetic": "lɒ:n",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "flower bed": {
+            "memory": "先在图中找到“花坛”，再把 flower bed 放回本课例句中回想。",
+            "caution": "flower bed 是花坛，不是供人睡觉的 bed；flowerbed 也可连写。",
+            "phonetic": "ˈflauə bed",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "bicycle": {
+            "memory": "先在图中找到“自行车”，再把 bicycle 放回本课例句中回想。",
+            "caution": "本课只取图示场景中的义项；其他用法需另看具体语境。",
+            "phonetic": "'baisikl",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "pond": {
+            "memory": "先在图中找到“池塘”，再把 pond 放回本课例句中回想。",
+            "caution": "这里是公园小型静水水体，不是流动的河流。",
+            "phonetic": "pɒnd",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          }
+        },
+        "image": {
+          "path": "/learning/scenes/park-v1.webp",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "59e8d400dd08ff2078cc8626d1b5164060146ceff2a6eee6b1cf9eac46c29da6",
+          "kind": "ai-generated-illustration",
+          "alt": "走进公园：自然与休闲，可选择的物体：树、长椅、小径、喷泉、草坪、花坛、自行车、池塘"
+        }
+      }
+    },
+    {
+      "collection_id": "toefl",
+      "slug": "library-scene",
+      "version": 1,
+      "title": "逛图书馆：阅读与借阅",
+      "kind": "topic",
+      "learning_goal": "在逛图书馆的场景中定位8个词条，理解具体义项并在原创例句中使用；插图为示意，不代表真实场所布局。",
+      "senses": [
+        {
+          "word": "bookcase",
+          "sense_key": "library-scene",
+          "domain": "picture-library",
+          "pos": "noun",
+          "definition_zh": "书柜",
+          "definition_en": "A piece of furniture with shelves for keeping books.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The bookcase is full of reference books.",
+          "example_zh": "书柜里摆满了参考书。",
+          "prompt": "The ___ is full of reference books.",
+          "answer": [
+            "bookcase"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "desk",
+          "sense_key": "library-scene",
+          "domain": "picture-library",
+          "pos": "noun",
+          "definition_zh": "书桌",
+          "definition_en": "A table used for reading, writing, or other study work.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "She studies at a desk near the window.",
+          "example_zh": "她在窗边的书桌上学习。",
+          "prompt": "She studies at a ___ near the window.",
+          "answer": [
+            "desk"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "lamp",
+          "sense_key": "library-scene",
+          "domain": "picture-library",
+          "pos": "noun",
+          "definition_zh": "台灯",
+          "definition_en": "A device that provides light, used here on a desk.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The lamp lights the pages of the book.",
+          "example_zh": "台灯照亮了书页。",
+          "prompt": "The ___ lights the pages of the book.",
+          "answer": [
+            "lamp"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "book",
+          "sense_key": "library-scene",
+          "domain": "picture-library",
+          "pos": "noun",
+          "definition_zh": "书",
+          "definition_en": "A set of pages joined together and covered for reading.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "He opens a book on the desk.",
+          "example_zh": "他在书桌上打开一本书。",
+          "prompt": "He opens a ___ on the desk.",
+          "answer": [
+            "book"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "bookmark",
+          "sense_key": "library-scene",
+          "domain": "picture-library",
+          "pos": "noun",
+          "definition_zh": "书签",
+          "definition_en": "A small object placed between pages to mark a reading position.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The bookmark keeps her place in the book.",
+          "example_zh": "书签标记了她读到的位置。",
+          "prompt": "The ___ keeps her place in the book.",
+          "answer": [
+            "bookmark"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "librarian",
+          "sense_key": "library-scene",
+          "domain": "picture-library",
+          "pos": "noun",
+          "definition_zh": "图书管理员",
+          "definition_en": "A person whose work includes organising a library and helping its users.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The librarian helps a student find a book.",
+          "example_zh": "图书管理员帮学生找书。",
+          "prompt": "The ___ helps a student find a book.",
+          "answer": [
+            "librarian"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "counter",
+          "sense_key": "library-scene",
+          "domain": "picture-library",
+          "pos": "noun",
+          "definition_zh": "借阅服务台",
+          "definition_en": "The service surface where library users can ask for help or borrow items.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "She returns the book at the counter.",
+          "example_zh": "她在服务台归还图书。",
+          "prompt": "She returns the book at the ___.",
+          "answer": [
+            "counter"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "trolley",
+          "sense_key": "library-scene",
+          "domain": "picture-library",
+          "pos": "noun",
+          "definition_zh": "运书推车",
+          "definition_en": "A wheeled cart used here to move books around the library.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The trolley carries books back to the shelves.",
+          "example_zh": "推车把书运回书架。",
+          "prompt": "The ___ carries books back to the shelves.",
+          "answer": [
+            "trolley"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        }
+      ],
+      "diagram": {
+        "kind": "scene",
+        "title": "逛图书馆：阅读与借阅",
+        "note": "AI生成场景插图，项目逐项核对可见物体与标签。文字解释和例句为项目原创，不是实景照片，也不作为操作流程。",
+        "nodes": [
+          {
+            "word": "bookcase",
+            "label": "书柜",
+            "x": 16,
+            "y": 30
+          },
+          {
+            "word": "desk",
+            "label": "书桌",
+            "x": 10,
+            "y": 74
+          },
+          {
+            "word": "lamp",
+            "label": "台灯",
+            "x": 20,
+            "y": 50
+          },
+          {
+            "word": "book",
+            "label": "书",
+            "x": 42,
+            "y": 67
+          },
+          {
+            "word": "bookmark",
+            "label": "书签",
+            "x": 68,
+            "y": 80
+          },
+          {
+            "word": "librarian",
+            "label": "图书管理员",
+            "x": 84,
+            "y": 39
+          },
+          {
+            "word": "counter",
+            "label": "借阅服务台",
+            "x": 78,
+            "y": 52
+          },
+          {
+            "word": "trolley",
+            "label": "运书推车",
+            "x": 52,
+            "y": 48
+          }
+        ],
+        "edges": [],
+        "focus": "逛图书馆",
+        "teaching": {
+          "bookcase": {
+            "memory": "先在图中找到“书柜”，再把 bookcase 放回本课例句中回想。",
+            "caution": "bookcase 指整件书柜；shelf 指其中一块层板。",
+            "phonetic": "'bukkeis",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "desk": {
+            "memory": "先在图中找到“书桌”，再把 desk 放回本课例句中回想。",
+            "caution": "本课只取图示场景中的义项；其他用法需另看具体语境。",
+            "phonetic": "desk",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "lamp": {
+            "memory": "先在图中找到“台灯”，再把 lamp 放回本课例句中回想。",
+            "caution": "本课只取图示场景中的义项；其他用法需另看具体语境。",
+            "phonetic": "læmp",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "book": {
+            "memory": "先在图中找到“书”，再把 book 放回本课例句中回想。",
+            "caution": "本课只取图示场景中的义项；其他用法需另看具体语境。",
+            "phonetic": "buk",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "bookmark": {
+            "memory": "先在图中找到“书签”，再把 bookmark 放回本课例句中回想。",
+            "caution": "图中为夹在书页间的实体书签，与网页收藏义项分开。",
+            "phonetic": "'bukmɑ:k",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "librarian": {
+            "memory": "先在图中找到“图书管理员”，再把 librarian 放回本课例句中回想。",
+            "caution": "本课只取图示场景中的义项；其他用法需另看具体语境。",
+            "phonetic": "lai'brєәriәn",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "counter": {
+            "memory": "先在图中找到“借阅服务台”，再把 counter 放回本课例句中回想。",
+            "caution": "这里是图书馆服务台，不表示所有图书馆都有相同借阅流程。",
+            "phonetic": "'kauntә",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "trolley": {
+            "memory": "先在图中找到“运书推车”，再把 trolley 放回本课例句中回想。",
+            "caution": "这里是运书推车，与超市购物推车属于不同使用场景。",
+            "phonetic": "'trɒli",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          }
+        },
+        "image": {
+          "path": "/learning/scenes/library-v1.webp",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "ab8c231a035ed46258b9b12f3ef35abb27c6be52e164ce0d1d570125f5c9b0c4",
+          "kind": "ai-generated-illustration",
+          "alt": "逛图书馆：阅读与借阅，可选择的物体：书柜、书桌、台灯、书、书签、图书管理员、借阅服务台、运书推车"
+        }
+      }
+    },
+    {
+      "collection_id": "toefl",
+      "slug": "laboratory-scene",
+      "version": 1,
+      "title": "认识实验室：常见器具",
+      "kind": "topic",
+      "learning_goal": "在认识实验室的场景中定位8个词条，理解具体义项并在原创例句中使用；插图为示意，不代表真实场所布局。",
+      "senses": [
+        {
+          "word": "flask",
+          "sense_key": "laboratory-scene",
+          "domain": "picture-laboratory",
+          "pos": "noun",
+          "definition_zh": "烧瓶",
+          "definition_en": "A laboratory container with a narrow neck for holding liquids.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://chemistry.ucdavis.edu/sites/g/files/dgvnsk196/files/inline-files/Chem%202C%20Lab%20Manual%202018%20Summer.pdf"
+          ],
+          "example_en": "The flask contains a blue liquid.",
+          "example_zh": "烧瓶里装着蓝色液体。",
+          "prompt": "The ___ contains a blue liquid.",
+          "answer": [
+            "flask"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "beaker",
+          "sense_key": "laboratory-scene",
+          "domain": "picture-laboratory",
+          "pos": "noun",
+          "definition_zh": "烧杯",
+          "definition_en": "A wide laboratory container with a flat base and a lip for pouring.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://dictionary.cambridge.org/dictionary/english/beaker",
+            "https://chemistry.ucdavis.edu/sites/g/files/dgvnsk196/files/inline-files/Chem%202C%20Lab%20Manual%202018%20Summer.pdf"
+          ],
+          "example_en": "The beaker stands next to the flask.",
+          "example_zh": "烧杯放在烧瓶旁边。",
+          "prompt": "The ___ stands next to the flask.",
+          "answer": [
+            "beaker"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "test tube",
+          "sense_key": "laboratory-scene",
+          "domain": "picture-laboratory",
+          "pos": "noun phrase",
+          "definition_zh": "试管",
+          "definition_en": "A narrow open glass tube used to hold small amounts of material in a laboratory.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://chemistry.ucdavis.edu/sites/g/files/dgvnsk196/files/inline-files/Chem%202C%20Lab%20Manual%202018%20Summer.pdf"
+          ],
+          "example_en": "The test tube is held upright in a rack.",
+          "example_zh": "试管直立放在试管架里。",
+          "prompt": "The ___ is held upright in a rack.",
+          "answer": [
+            "test tube"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "microscope",
+          "sense_key": "laboratory-scene",
+          "domain": "picture-laboratory",
+          "pos": "noun",
+          "definition_zh": "显微镜",
+          "definition_en": "An instrument that makes very small objects appear larger.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The student looks through the microscope.",
+          "example_zh": "学生通过显微镜观察。",
+          "prompt": "The student looks through the ___.",
+          "answer": [
+            "microscope"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "thermometer",
+          "sense_key": "laboratory-scene",
+          "domain": "picture-laboratory",
+          "pos": "noun",
+          "definition_zh": "温度计",
+          "definition_en": "An instrument used to measure temperature.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The thermometer is standing on the bench.",
+          "example_zh": "温度计立在实验台上。",
+          "prompt": "The ___ is standing on the bench.",
+          "answer": [
+            "thermometer"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "goggles",
+          "sense_key": "laboratory-scene",
+          "domain": "picture-laboratory",
+          "pos": "plural noun",
+          "definition_zh": "护目镜",
+          "definition_en": "Protective eyewear that covers the eyes.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The goggles are lying on the bench.",
+          "example_zh": "护目镜放在实验台上。",
+          "prompt": "The ___ are lying on the bench.",
+          "answer": [
+            "goggles"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "gloves",
+          "sense_key": "laboratory-scene",
+          "domain": "picture-laboratory",
+          "pos": "plural noun",
+          "definition_zh": "手套",
+          "definition_en": "Hand coverings used here as protective equipment.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "A pair of gloves lies beside the microscope.",
+          "example_zh": "一副手套放在显微镜旁。",
+          "prompt": "A pair of ___ lies beside the microscope.",
+          "answer": [
+            "gloves"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "lab coat",
+          "sense_key": "laboratory-scene",
+          "domain": "picture-laboratory",
+          "pos": "noun phrase",
+          "definition_zh": "实验服",
+          "definition_en": "A protective coat worn over clothes while working in a laboratory.",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://dictionary.cambridge.org/us/dictionary/english/lab-coat"
+          ],
+          "example_en": "The lab coat hangs on the wall.",
+          "example_zh": "实验服挂在墙上。",
+          "prompt": "The ___ hangs on the wall.",
+          "answer": [
+            "lab coat"
+          ],
+          "rubric": "请填写本课指定词；其他合理英语表达不由精确匹配自动否定。"
+        }
+      ],
+      "diagram": {
+        "kind": "scene",
+        "title": "认识实验室：常见器具",
+        "note": "AI生成场景插图，项目逐项核对可见物体与标签。文字解释和例句为项目原创，不是实景照片，也不作为操作流程。",
+        "nodes": [
+          {
+            "word": "flask",
+            "label": "烧瓶",
+            "x": 27,
+            "y": 69
+          },
+          {
+            "word": "beaker",
+            "label": "烧杯",
+            "x": 45,
+            "y": 72
+          },
+          {
+            "word": "test tube",
+            "label": "试管",
+            "x": 64,
+            "y": 65
+          },
+          {
+            "word": "microscope",
+            "label": "显微镜",
+            "x": 79,
+            "y": 41
+          },
+          {
+            "word": "thermometer",
+            "label": "温度计",
+            "x": 50,
+            "y": 40
+          },
+          {
+            "word": "goggles",
+            "label": "护目镜",
+            "x": 12,
+            "y": 57
+          },
+          {
+            "word": "gloves",
+            "label": "手套",
+            "x": 88,
+            "y": 76
+          },
+          {
+            "word": "lab coat",
+            "label": "实验服",
+            "x": 28,
+            "y": 28
+          }
+        ],
+        "edges": [],
+        "focus": "认识实验室",
+        "teaching": {
+          "flask": {
+            "memory": "先在图中找到“烧瓶”，再把 flask 放回本课例句中回想。",
+            "caution": "图中为锥形烧瓶；flask 也可指其他类型的瓶，不能都理解为保温瓶。",
+            "phonetic": "flæsk",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "beaker": {
+            "memory": "先在图中找到“烧杯”，再把 beaker 放回本课例句中回想。",
+            "caution": "烧杯口较宽；不要与窄颈烧瓶混淆。这里只学习器具名称。",
+            "phonetic": "'bi:kә",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "test tube": {
+            "memory": "先在图中找到“试管”，再把 test tube 放回本课例句中回想。",
+            "caution": "图中器具为简化示意，不是实验操作步骤。",
+            "phonetic": null,
+            "phonetic_note": "本词或短语音标尚未单独核对，暂不填写；可手动使用设备英语朗读。"
+          },
+          "microscope": {
+            "memory": "先在图中找到“显微镜”，再把 microscope 放回本课例句中回想。",
+            "caution": "本课只取图示场景中的义项；其他用法需另看具体语境。",
+            "phonetic": "'maikrәuskәup",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "thermometer": {
+            "memory": "先在图中找到“温度计”，再把 thermometer 放回本课例句中回想。",
+            "caution": "图中刻度没有提供可用于测量的准确数值。",
+            "phonetic": "θә'mɒmitә",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          },
+          "goggles": {
+            "memory": "先在图中找到“护目镜”，再把 goggles 放回本课例句中回想。",
+            "caution": "goggles 常用复数形式；图中不是普通近视眼镜。",
+            "phonetic": null,
+            "phonetic_note": "本词或短语音标尚未单独核对，暂不填写；可手动使用设备英语朗读。"
+          },
+          "gloves": {
+            "memory": "先在图中找到“手套”，再把 gloves 放回本课例句中回想。",
+            "caution": "gloves 是复数；材料与用途需按实际场景选择，此处不提供防护等级说明。",
+            "phonetic": null,
+            "phonetic_note": "本词或短语音标尚未单独核对，暂不填写；可手动使用设备英语朗读。"
+          },
+          "lab coat": {
+            "memory": "先在图中找到“实验服”，再把 lab coat 放回本课例句中回想。",
+            "caution": "lab 是 laboratory 的常见简称；此处只学习服装名称。",
+            "phonetic": "læb kəut",
+            "phonetic_note": "固定版本ECDICT的上游记音，保留其口音/格式；本轮未声称统一音标。音节尚未单独细分。"
+          }
+        },
+        "image": {
+          "path": "/learning/scenes/laboratory-v1.webp",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "52bf91bb5c1d9889adbb99634064764883fee3007ec1f8793f318c4f294918a4",
+          "kind": "ai-generated-illustration",
+          "alt": "认识实验室：常见器具，可选择的物体：烧瓶、烧杯、试管、显微镜、温度计、护目镜、手套、实验服"
+        }
+      }
+    }
+  ]
+}

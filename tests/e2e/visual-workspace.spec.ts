@@ -9,7 +9,7 @@ async function capture(page: import("@playwright/test").Page, name: string) {
   });
 }
 
-test("all picture and concept lessons open as a single full-page workspace", async ({
+test("legacy picture and concept lessons open as a single full-page workspace", async ({
   page,
   request,
 }) => {
@@ -19,7 +19,8 @@ test("all picture and concept lessons open as a single full-page workspace", asy
     await request.get("/api/v1/learning/lessons")
   ).json();
   for (const lesson of items.filter(
-    (item: { category: string }) => item.category !== "roots",
+    (item: { category: string; image?: unknown }) =>
+      item.category !== "roots" && !item.image,
   )) {
     await page.goto(`/explore/${lesson.collection_id}/${lesson.slug}`);
     const workspace = page.getByRole("dialog");

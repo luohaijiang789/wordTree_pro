@@ -204,6 +204,7 @@ export interface components {
         };
         /** DiagramDraft */
         DiagramDraft: {
+            image?: components["schemas"]["SceneImage"] | null;
             tree?: components["schemas"]["RuleTree"] | null;
             /** Aliases */
             aliases?: string[] | null;
@@ -426,6 +427,7 @@ export interface components {
             layout: string | null;
             /** Diagram Kind */
             diagram_kind: string;
+            image?: components["schemas"]["SceneImage"] | null;
             /**
              * Branch Labels
              * @default []
@@ -502,6 +504,24 @@ export interface components {
             nodes: components["schemas"]["TreeNode"][];
             /** Edges */
             edges: components["schemas"]["TreeEdge"][];
+        };
+        /** SceneImage */
+        SceneImage: {
+            /** Path */
+            path: string;
+            /** Width */
+            width: number;
+            /** Height */
+            height: number;
+            /** Sha256 */
+            sha256: string;
+            /** Alt */
+            alt: string;
+            /**
+             * Kind
+             * @constant
+             */
+            kind: "ai-generated-illustration";
         };
         /** TeachingNote */
         TeachingNote: {

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getLessons } from "@/lib/api";
-import { practiceModes } from "@/lib/practice";
+import { practiceModes, hasContrast } from "@/lib/practice";
 import { Button } from "@/components/ui/button";
 import {
   Card,
@@ -53,21 +53,23 @@ export default async function PracticeDirectory() {
               <p>{lesson.preview_words.join(" · ")}</p>
             </CardContent>
             <CardFooter className="flex-wrap gap-2">
-              {Object.entries(practiceModes).map(([id, mode]) => (
-                <Button
-                  key={id}
-                  variant={id === "cloze" ? "default" : "outline"}
-                  size="sm"
-                  asChild
-                >
-                  <Link
-                    prefetch={false}
-                    href={`/practice/${lesson.collection_id}/${lesson.slug}?mode=${id}`}
+              {Object.entries(practiceModes)
+                .filter(([id]) => id !== "contrast" || hasContrast(lesson))
+                .map(([id, mode]) => (
+                  <Button
+                    key={id}
+                    variant={id === "cloze" ? "default" : "outline"}
+                    size="sm"
+                    asChild
                   >
-                    {mode.title}
-                  </Link>
-                </Button>
-              ))}
+                    <Link
+                      prefetch={false}
+                      href={`/practice/${lesson.collection_id}/${lesson.slug}?mode=${id}`}
+                    >
+                      {mode.title}
+                    </Link>
+                  </Button>
+                ))}
             </CardFooter>
           </Card>
         ))}

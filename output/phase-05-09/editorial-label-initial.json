@@ -1,0 +1,39 @@
+[
+  {
+    "slug": "supermarket-scene",
+    "collisions": []
+  },
+  {
+    "slug": "cafe-scene",
+    "collisions": [
+      [
+        "barista咖啡师",
+        "takeaway cup外带杯"
+      ],
+      [
+        "cup杯子",
+        "saucer杯碟"
+      ],
+      [
+        "saucer杯碟",
+        "spoon勺子"
+      ]
+    ]
+  },
+  {
+    "slug": "station-scene",
+    "collisions": []
+  },
+  {
+    "slug": "park-scene",
+    "collisions": []
+  },
+  {
+    "slug": "library-scene",
+    "collisions": []
+  },
+  {
+    "slug": "laboratory-scene",
+    "collisions": []
+  }
+]

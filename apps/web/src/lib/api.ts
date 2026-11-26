@@ -21,10 +21,15 @@ export const getCollections = () =>
 export const getLessons = () =>
   read<components["schemas"]["LessonList"]>("/learning/lessons");
 export const getDirectory = (
-  options: { q?: string; collection?: string; page?: number } = {},
+  options: {
+    q?: string;
+    collection?: string;
+    page?: number;
+    category?: "roots" | "pictures" | "concepts";
+  } = {},
 ) => {
   const query = new URLSearchParams({
-    category: "roots",
+    category: options.category || "roots",
     page: String(options.page || 1),
     page_size: "12",
   });

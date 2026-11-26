@@ -1,4 +1,5 @@
 "use client";
+import { useEffect, useRef } from "react";
 import type { Lesson } from "@/lib/api";
 import { SceneArt } from "./artwork";
 
@@ -15,9 +16,45 @@ export function PictureMap({
 }) {
   const anatomy = lesson.diagram.kind === "anatomy";
   const nodes = lesson.diagram.nodes;
+  const viewport = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const panel = viewport.current;
+    if (!panel || anatomy) return;
+    let frame = 0;
+    const reveal = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        const button = panel.querySelector<HTMLButtonElement>(
+          'button[aria-pressed="true"]',
+        );
+        if (!button) return;
+        const box = button.getBoundingClientRect();
+        const area = panel.getBoundingClientRect();
+        if (box.left < area.left + 8 || box.right > area.right - 8) {
+          panel.scrollTo({
+            left: Math.max(
+              0,
+              panel.scrollLeft +
+                box.left -
+                area.left +
+                (box.width - panel.clientWidth) / 2,
+            ),
+          });
+        }
+      });
+    };
+    const observer = new ResizeObserver(reveal);
+    observer.observe(panel);
+    reveal();
+    return () => {
+      observer.disconnect();
+      cancelAnimationFrame(frame);
+    };
+  }, [selected, anatomy, hideChinese, lesson.id]);
   return (
     <div
       className="picture-scroll"
+      ref={viewport}
       tabIndex={0}
       aria-label={anatomy ? "人体部位标注图" : "可横向滚动的场景图"}
     >
@@ -60,7 +97,9 @@ export function PictureMap({
           >
             <strong lang="en">{node.word}</strong>
             {!hideChinese && (
-              <span>{lesson.words[index].definition_zh.split("，")[0]}</span>
+              <span>
+                {lesson.words[index].definition_zh.split(/[，；（]/)[0]}
+              </span>
             )}
           </button>
         ))}

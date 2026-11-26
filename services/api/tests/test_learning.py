@@ -149,3 +149,29 @@ def test_memory_clusters_must_partition_the_selected_words():
     group['diagram']['clusters'][0]['words'].append('restart')
     with pytest.raises(ValidationError, match='partition'):
         EditorialBundle.model_validate(source)
+
+
+def test_kitchen_release_extends_content_and_counts_topics_not_old_versions(learning_db):
+    from app.content.learning import get_learning
+    from app.catalog.repository import published_groups
+    with learning_db.engine.connect() as connection:
+        transaction = connection.begin()
+        try:
+            report = publish_starter(connection, ROOT / 'data/editorial/learning-v3.json', ROOT / 'data/editorial/learning-v3.review.json')
+            assert report['groups'] == 12 and report['entries'] == 99
+            lesson = get_learning(connection, 'ielts', 'kitchen-map')
+            assert lesson['category'] == 'pictures' and lesson['diagram']['layout'] == 'kitchen'
+            assert len(lesson['words']) == 10
+            notes = lesson['diagram']['teaching']
+            assert notes['cupboard']['phonetic'] == 'ˈkʌb.əd'
+            assert notes['drawer']['syllables'] == ['drawer']
+            assert all('Cambridge' in n['phonetic_note'] for n in notes.values())
+            assert all(w['word'] in w['answer'] and '___' in w['prompt'] for w in lesson['words'])
+            counts = {c:len(published_groups(connection,c)) for c in ('ielts','toefl','cs')}
+            assert counts == {'ielts':8,'toefl':2,'cs':2}
+            assert len(list_learning(connection)) == 12
+            before = connection.scalar(sa.select(sa.func.count()).select_from(t.revisions))
+            publish_starter(connection, ROOT / 'data/editorial/learning-v3.json', ROOT / 'data/editorial/learning-v3.review.json')
+            assert connection.scalar(sa.select(sa.func.count()).select_from(t.revisions)) == before
+        finally:
+            transaction.rollback()

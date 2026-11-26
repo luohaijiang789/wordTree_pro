@@ -203,7 +203,7 @@ export interface components {
             /** Clusters */
             clusters?: components["schemas"]["DiagramCluster"][] | null;
             /** Layout */
-            layout?: ("act" | "re" | "able" | "bio" | "water-cycle" | "http" | "digital-neighborhood" | "resources" | "room" | "mall") | null;
+            layout?: ("act" | "re" | "able" | "bio" | "water-cycle" | "http" | "digital-neighborhood" | "resources" | "room" | "mall" | "kitchen") | null;
             /** Focus */
             focus?: string | null;
             /** Teaching */
@@ -464,6 +464,8 @@ export interface components {
             caution?: string | null;
             /** Phonetic */
             phonetic?: string | null;
+            /** Phonetic Note */
+            phonetic_note?: string | null;
             /** Syllables */
             syllables?: string[] | null;
             /** Origin Note */

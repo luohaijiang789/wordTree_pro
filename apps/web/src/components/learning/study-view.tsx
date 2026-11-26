@@ -211,7 +211,11 @@ export function StudyView({ lesson }: { lesson: Lesson }) {
                       ? "关联发散"
                       : "关系图解"}
                 </Badge>
-                <span>点击图中词条，查看完整解释</span>
+                <span>
+                  {picture && lesson.diagram.kind !== "anatomy"
+                    ? "点击标签看解释 · 场景可左右滑动"
+                    : "点击图中词条，查看完整解释"}
+                </span>
               </div>
               {picture || lesson.diagram.layout === "digital-neighborhood" ? (
                 <PictureMap
@@ -396,8 +400,9 @@ export function StudyView({ lesson }: { lesson: Lesson }) {
                   <details className="source-details">
                     <summary>来源与发音说明</summary>
                     <p>
-                      音标主要取自已固定版本的
-                      ECDICT，口音和记音格式尚未统一。音节点号是教学标注，不是词缀切分；实际读法会受口音与连读影响。朗读由设备提供。
+                      {note?.phonetic_note ||
+                        "音标主要取自已固定版本的 ECDICT，口音和记音格式尚未统一。"}
+                      音节点号是教学标注，不是词缀切分；实际读法会受口音与连读影响。朗读由设备提供。
                     </p>
                     <p>
                       文本与图示为项目来源核对版，尚非独立专家审定。没有复制来源站点的图片或例句。

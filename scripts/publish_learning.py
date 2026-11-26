@@ -13,9 +13,9 @@ from app.content.learning import publish_starter
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--bundle', type=Path, default=ROOT / 'data/editorial/learning-v2.json')
-    parser.add_argument('--review', type=Path, default=ROOT / 'data/editorial/learning-v2.review.json')
-    parser.add_argument('--output', type=Path, default=ROOT / 'output/phase-05-01')
+    parser.add_argument('--bundle', type=Path, default=ROOT / 'data/editorial/learning-v3.json')
+    parser.add_argument('--review', type=Path, default=ROOT / 'data/editorial/learning-v3.review.json')
+    parser.add_argument('--output', type=Path, default=ROOT / 'output/phase-05-02b')
     args = parser.parse_args()
     database = PostgresDatabase(Settings())
     try:

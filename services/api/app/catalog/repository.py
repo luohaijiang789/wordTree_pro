@@ -15,11 +15,17 @@ def active_records():
 def published_groups(connection, collection_id):
     unapproved = sa.exists(sa.select(1).select_from(t.group_members.join(t.revisions, t.group_members.c.revision_id == t.revisions.c.id)).where(
         t.group_members.c.group_id == t.groups.c.id, t.revisions.c.review_status != 'approved'))
-    query = sa.select(t.groups.c.id, t.groups.c.title, t.groups.c.version).select_from(t.groups.join(
+    query = sa.select(t.groups.c.id, t.groups.c.title, t.groups.c.version, t.groups.c.slug).select_from(t.groups.join(
         t.release_groups, t.groups.c.id == t.release_groups.c.group_id).join(t.releases, t.release_groups.c.release_id == t.releases.c.id)).where(
         t.groups.c.collection_id == collection_id, t.groups.c.review_status == 'approved',
-        t.releases.c.status == 'published', ~unapproved).distinct().order_by(t.groups.c.id)
-    return [dict(row) for row in connection.execute(query).mappings()]
+        t.releases.c.status == 'published', ~unapproved).distinct().order_by(t.groups.c.slug, t.groups.c.version.desc())
+    # A new revision of the same topic is not an additional learning topic.
+    seen, items = set(), []
+    for row in connection.execute(query).mappings():
+        if row['slug'] not in seen:
+            seen.add(row['slug'])
+            items.append({key: row[key] for key in ('id', 'title', 'version')})
+    return items
 
 
 def list_collections(connection):

@@ -4,7 +4,7 @@
   "web_build_id": "ZG50lhGuer69SkTd7p8xh",
   "browser_tests": 8,
   "api_tests": 20,
-  "note": "Current phase-05.1 production screenshots; editorial-review/diagram-* are explicitly historical draft regression views, not newly published topics.",
+  "note": "Current phase-05.1 production screenshots; editorial-review/diagram-* are explicitly historical draft regression views, not newly published topics. Archived when kitchen production integration began; original source files are verified against source_commit.",
   "files": {
     "apps/web/package.json": "569b34d8f7b7cd1d385f387d548f85cb449ccd37de91fbe47c17eff7b1855a51",
     "apps/web/src/app/concepts/page.tsx": "f65ed485fca608d36ee207dd1efe8e01bb34d7181b63d488df0306bd54a916ed",
@@ -78,5 +78,7 @@
     "tests/e2e/catalog.spec.ts": "1cd0a5f67c30dad8c40fb4c9a6c865c67e7bbcd12d98795edf2e0a4a32d83a2e",
     "tests/e2e/foundation.spec.ts": "34aa5cc30fa843defd5c1cce3ff2d5d794666376de73c424b51b1dac4a4f3939",
     "tests/e2e/learning.spec.ts": "4d54959a03d40c3281b64c1c28d3db140bd163386f2a5cd27da35710a7c4cec1"
-  }
+  },
+  "historical": true,
+  "source_commit": "7c82a60"
 }

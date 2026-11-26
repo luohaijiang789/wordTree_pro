@@ -1,6 +1,6 @@
 # WordTree Pro
 
-当前首版重点是无需账号的可视化学习：[看图学英语](http://lhj.bbroot.com/pictures)、[词根词缀](http://lhj.bbroot.com/roots)、[概念与流程](http://lhj.bbroot.com/concepts)。11 个主题、89 条跨主题学习词条（88 个不同拼写），包含人体/房间/商场、act/re-/-able/bio-、水循环/HTTP 等。支持点击图中词条、详情、构词色块、音节/音标、设备朗读、词源与遮挡回想。act 已有分层构词路径，其他词缀图有记忆分区。账号最后且可不实现，下一阶段继续扩充内容。
+当前首版重点是无需账号的可视化学习：[看图学英语](http://lhj.bbroot.com/pictures)、[词根词缀](http://lhj.bbroot.com/roots)、[概念与流程](http://lhj.bbroot.com/concepts)。12 个主题、99 条跨主题学习词条（98 个不同拼写），包含人体/房间/商场/厨房、act/re-/-able/bio-、水循环/HTTP 等。支持点击图中词条、详情、构词色块、音节/音标、设备朗读、词源与遮挡回想。act 已有分层构词路径，其他词缀图有记忆分区。账号最后且可不实现，下一阶段继续扩充内容。
 
 这是项目来源核对版，尚非独立专家审定；音标口音与格式未统一，朗读依赖设备，不保存学习成绩。原始导入词库与正式教学内容分开。当前方案见 [学习内容](docs/learning-content.md)，最新验收见 [交接](docs/checkpoint.md)。早期设计与阶段记录保留作为历史，不代表当前导航或完成范围。
 
@@ -14,7 +14,7 @@
 - [交接记录](docs/checkpoint.md)：当前可用内容、下一步唯一任务。
 - [分次计划](docs/execution-plan.md)：每次只做一个阶段，审计、验收并创建本地 Git 提交。
 - [服务器部署](docs/deployment.md)：初始化、构建、启停、日志、配置与恢复。
-- [本阶段验收](docs/stage-05-01-audit.md)：版本、检查结果与限制。
+- [本阶段验收](docs/stage-05-02b-audit.md)：版本、检查结果与限制。
 
 ```sh
 npm ci

@@ -4,6 +4,10 @@ import { mkdir } from "node:fs/promises";
 async function proof(page: import("@playwright/test").Page, name: string) {
   if (!process.env.E2E_PROOF_DIRECTORY) return;
   await mkdir(process.env.E2E_PROOF_DIRECTORY, { recursive: true });
+  await page.evaluate(() => {
+    (document.activeElement as HTMLElement | null)?.blur?.();
+    scrollTo(0, 0);
+  });
   await page.screenshot({
     path: `${process.env.E2E_PROOF_DIRECTORY}/${name}.png`,
     fullPage: true,
@@ -16,7 +20,7 @@ test("three learning modules and multiple picture scenes are available without l
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
   for (const [route, count] of [
-    ["pictures", 3],
+    ["pictures", 4],
     ["roots", 4],
     ["concepts", 4],
   ] as const) {
@@ -120,12 +124,21 @@ test("flow diagrams and responsive study pages, including genuine 404", async ({
         await expect(page.locator(".mermaid-map g.node").first()).toBeVisible({
           timeout: 15000,
         });
-        await page.getByRole("button", {name:"适应全图", exact:true}).click();
-        await expect.poll(async () => page.locator(".map-viewport").evaluate((element) => {
-          const drawing = element.firstElementChild!.getBoundingClientRect();
-          return drawing.width <= element.clientWidth + 1 && drawing.height <= element.clientHeight + 1;
-        })).toBe(true);
-
+        await page
+          .getByRole("button", { name: "适应全图", exact: true })
+          .click();
+        await expect
+          .poll(async () =>
+            page.locator(".map-viewport").evaluate((element) => {
+              const drawing =
+                element.firstElementChild!.getBoundingClientRect();
+              return (
+                drawing.width <= element.clientWidth + 1 &&
+                drawing.height <= element.clientHeight + 1
+              );
+            }),
+          )
+          .toBe(true);
       }
       expect(
         await page.evaluate(
@@ -154,4 +167,77 @@ test("affix map groups show distinct memory branches and remain selectable", asy
   await expect(page.locator(".word-detail h2")).toHaveText("reconnect");
   await page.getByRole("button", { name: "适应全图", exact: true }).click();
   await proof(page, "re-prefix-clusters");
+});
+
+test("kitchen picture, checked pronunciation and cloze recall form a usable lesson", async ({
+  page,
+  request,
+}) => {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await page.goto("/explore/ielts/kitchen-map");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+    "走进厨房：烹饪与收纳",
+  );
+  const labels = page.locator(".picture-scroll .scene-label");
+  await expect(labels).toHaveCount(10);
+  await labels.getByText("cupboard", { exact: true }).click();
+  await expect(page.locator(".word-detail h2")).toHaveText("cupboard");
+  await expect(page.locator(".word-detail")).toContainText("ˈkʌb.əd");
+  await page.getByText("来源与发音说明", { exact: true }).click();
+  await expect(page.locator(".source-details")).toContainText("Cambridge");
+  for (const width of [390, 768, 1440]) {
+    await page.setViewportSize({ width, height: 1000 });
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+    await expect
+      .poll(() =>
+        page.locator(".picture-scroll").evaluate((panel) => {
+          const active = panel
+            .querySelector('button[aria-pressed="true"]')!
+            .getBoundingClientRect();
+          const area = panel.getBoundingClientRect();
+          return active.left >= area.left && active.right <= area.right;
+        }),
+      )
+      .toBe(true);
+  }
+  const overlap = await labels.evaluateAll((nodes) =>
+    nodes.some((node, i) =>
+      nodes.slice(i + 1).some((other) => {
+        const a = node.getBoundingClientRect(),
+          b = other.getBoundingClientRect();
+        return (
+          a.left < b.right &&
+          a.right > b.left &&
+          a.top < b.bottom &&
+          a.bottom > b.top
+        );
+      }),
+    ),
+  );
+  expect(overlap).toBe(false);
+  await proof(page, "kitchen-desktop");
+  await page.setViewportSize({ width: 390, height: 1000 });
+  await proof(page, "kitchen-mobile");
+  await page.getByRole("button", { name: "遮挡回想", exact: true }).click();
+  await expect(page.locator(".picture-scroll")).toHaveCount(0);
+  await expect(page.locator(".recall-prompt")).not.toContainText("cupboard");
+  await page.getByRole("button", { name: "揭晓参考词", exact: true }).click();
+  await expect(page.locator(".recall-answer h3")).toHaveText("cupboard");
+  const collections = (
+    await (await request.get("/api/v1/catalog/collections")).json()
+  ).items;
+  expect(
+    Object.fromEntries(
+      collections.map((c: { id: string; published_groups: number }) => [
+        c.id,
+        c.published_groups,
+      ]),
+    ),
+  ).toEqual({ ielts: 8, toefl: 2, cs: 2 });
+  expect(errors).toEqual([]);
 });

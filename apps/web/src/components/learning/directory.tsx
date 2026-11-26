@@ -31,7 +31,7 @@ export const sections = {
     title: "看图学英语",
     eyebrow: "PICTURE VOCABULARY",
     description:
-      "人体只是一个起点。从房间到商场，把单词放回看得见的位置与场景。",
+      "人体只是一个起点。从房间、厨房到商场，把单词放回看得见的位置与场景。",
     icon: Image,
   },
   roots: {

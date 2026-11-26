@@ -213,7 +213,11 @@ def main():
         require(actual == expected, f'Historical learning preview receipt mismatch: {name}')
     current = json.loads((ROOT / 'output/phase-05-01/preview-manifest.json').read_text())
     for name, expected in current['files'].items():
-        require(digest(ROOT / name) == expected, f'Current learning preview receipt mismatch: {name}')
+        actual = digest(ROOT / name)
+        if actual != expected and current.get('historical'):
+            blob = subprocess.run(['git', 'show', f"{current['source_commit']}:{name}"], cwd=ROOT, capture_output=True, check=True).stdout
+            actual = hashlib.sha256(blob).hexdigest()
+        require(actual == expected, f'Layered learning preview receipt mismatch: {name}')
     updated = json.loads((ROOT / 'data/editorial/learning-v2.review.json').read_text())
     release = json.loads((ROOT / 'output/phase-05-01/publication.json').read_text())
     require(digest(ROOT / 'data/editorial/learning-v2.json') == updated['bundle_sha256'] == release['bundle_sha256'], 'Layered learning source/review/release mismatch')
@@ -224,6 +228,16 @@ def main():
     for name, expected in kitchen['files'].items():
         require(digest(ROOT / name) == expected, f'Kitchen draft preview receipt mismatch: {name}')
     print('PASS: unpublished kitchen manuscript, original SVG, local preview and current browser receipt')
+    latest = json.loads((ROOT / 'output/phase-05-02b/preview-manifest.json').read_text())
+    for name, expected in latest['files'].items():
+        require(digest(ROOT / name) == expected, f'Current kitchen learning receipt mismatch: {name}')
+    approved = json.loads((ROOT / 'data/editorial/learning-v3.review.json').read_text())
+    live = json.loads((ROOT / 'output/phase-05-02b/publication.json').read_text())
+    source = json.loads((ROOT / 'data/editorial/learning-v3.json').read_text())
+    require(digest(ROOT / 'data/editorial/learning-v3.json') == approved['bundle_sha256'] == live['bundle_sha256'], 'Kitchen source/review/publication mismatch')
+    require(live['groups'] == len(source['groups']) == 12 and live['entries'] == sum(len(g['senses']) for g in source['groups']) == 99, 'Kitchen release counts mismatch')
+    require(sorted(approved['group_keys']) == sorted(f"{g['collection_id']}/{g['slug']}/v{g['version']}" for g in source['groups']), 'Kitchen review scope mismatch')
+    print('PASS: 12 published topics / 99 entries, kitchen versioned source and current production preview receipt')
     print('Audit complete. Secret-pattern checks are limited; browser results above are recorded evidence, not a new browser run.')
 
 

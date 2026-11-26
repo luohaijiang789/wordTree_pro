@@ -1,3 +1,4 @@
+import { KitchenArt } from "./kitchen-art";
 
 export function BodyArt() {
   return (
@@ -436,7 +437,9 @@ export function DigitalArt() {
 }
 
 export function SceneArt({ kind }: { kind: string }) {
-  return kind === "digital-neighborhood" ? (
+  return kind === "kitchen" ? (
+    <KitchenArt />
+  ) : kind === "digital-neighborhood" ? (
     <DigitalArt />
   ) : kind === "body" ? (
     <BodyArt />

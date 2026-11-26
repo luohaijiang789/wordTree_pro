@@ -514,7 +514,8 @@
                   "digital-neighborhood",
                   "resources",
                   "room",
-                  "mall"
+                  "mall",
+                  "kitchen"
                 ]
               },
               {
@@ -1253,6 +1254,18 @@
               }
             ],
             "title": "Phonetic"
+          },
+          "phonetic_note": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 500
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Phonetic Note"
           },
           "syllables": {
             "anyOf": [

@@ -1,0 +1,19 @@
+{
+  "checked_at_utc": "2026-11-26T11:00:28.162550+00:00",
+  "unchanged_files_verified_against_head": [
+    "data/editorial/learning-v9.json",
+    "data/editorial/learning-v9.review.json",
+    "data/sources.lock.json",
+    "docs/root-expansion-plan.md"
+  ],
+  "new_content": false,
+  "codex_subagents_started": 0,
+  "claude_jobs_started": 0,
+  "exact_credential_scan": "passed",
+  "env_mode": "600",
+  "web_database_credentials": "absent",
+  "deployed_env_files": "absent",
+  "baseline_audit": "passed",
+  "dedicated_mobile_redesign": false,
+  "dependency_warning": "Existing Starlette/httpx test-client deprecation retained; no dependency upgrade."
+}

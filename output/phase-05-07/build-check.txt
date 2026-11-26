@@ -1,4 +1,3 @@
-INCOMPLETE snapshot: prefetch-disabled candidate build still needs completion/activation checks. Private continuing log: .runtime/root-module-v1/build-prefetch-pending.txt
 npm notice run wordtree-pro@0.2.0 build
 npm notice run npm run build --workspace @wordtree/web && node scripts/prepare-standalone.mjs
 npm notice run @wordtree/web@0.2.0 build

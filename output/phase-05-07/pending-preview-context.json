@@ -1,0 +1,6 @@
+{
+  "status": "superseded-pending-record",
+  "source_commit": "db549a6",
+  "files_verified_against_git": 130,
+  "note": "The pending receipt refers to db549a6 Git blobs. Current screenshots/logs were recaptured after deployment; do not verify this old pending receipt against those replaced files."
+}

@@ -1,0 +1,95 @@
+{
+  "checked_at_utc": "2026-11-26T10:56:37.995618+00:00",
+  "base_url": "http://lhj.bbroot.com",
+  "list_seconds": 0.047,
+  "alias_seconds": 0.023,
+  "groups": 14,
+  "entries": 131,
+  "checks": [
+    {
+      "slug": "body-map",
+      "words": 12,
+      "preview_words_match": true,
+      "branch_labels_match": true
+    },
+    {
+      "slug": "room-map",
+      "words": 10,
+      "preview_words_match": true,
+      "branch_labels_match": true
+    },
+    {
+      "slug": "mall-map",
+      "words": 10,
+      "preview_words_match": true,
+      "branch_labels_match": true
+    },
+    {
+      "slug": "act-family",
+      "words": 12,
+      "preview_words_match": true,
+      "branch_labels_match": true
+    },
+    {
+      "slug": "re-prefix",
+      "words": 12,
+      "preview_words_match": true,
+      "branch_labels_match": true
+    },
+    {
+      "slug": "bio-family",
+      "words": 8,
+      "preview_words_match": true,
+      "branch_labels_match": true
+    },
+    {
+      "slug": "resource-actions",
+      "words": 4,
+      "preview_words_match": true,
+      "branch_labels_match": true
+    },
+    {
+      "slug": "water-cycle",
+      "words": 4,
+      "preview_words_match": true,
+      "branch_labels_match": true
+    },
+    {
+      "slug": "http-messages",
+      "words": 5,
+      "preview_words_match": true,
+      "branch_labels_match": true
+    },
+    {
+      "slug": "digital-neighborhood",
+      "words": 4,
+      "preview_words_match": true,
+      "branch_labels_match": true
+    },
+    {
+      "slug": "kitchen-map",
+      "words": 10,
+      "preview_words_match": true,
+      "branch_labels_match": true
+    },
+    {
+      "slug": "airport-map",
+      "words": 12,
+      "preview_words_match": true,
+      "branch_labels_match": true
+    },
+    {
+      "slug": "able-family",
+      "words": 23,
+      "preview_words_match": true,
+      "branch_labels_match": true
+    },
+    {
+      "slug": "possible-family",
+      "words": 5,
+      "preview_words_match": true,
+      "branch_labels_match": true
+    }
+  ],
+  "alias_resolves_to": "able-family"
+}

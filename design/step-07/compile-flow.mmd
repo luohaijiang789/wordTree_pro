@@ -1,0 +1,26 @@
+flowchart LR
+  %% 典型原生 C/C++ 教学示意，不宣称所有语言都如此。
+  %% 预处理与汇编步骤被简化略去，并非不存在；compile → object file 为合并表达。
+  %% 虚线表示工具关系或可选/运行时关系，不表示词源上的直接派生。
+  subgraph artifacts["产物与输入"]
+    S["source code<br/>n. 源代码"]
+    O["object file<br/>n. 目标文件"]
+    E["executable<br/>n. 可执行文件"]
+    R["library<br/>n. 库"]
+  end
+  subgraph actions["动词与过程"]
+    C["compile<br/>v. 编译"]
+    L["link<br/>v. 链接"]
+  end
+  subgraph tools["工具"]
+    T["compiler<br/>n. 编译器"]
+    K["linker<br/>n. 链接器"]
+  end
+  S -->|"作为编译输入"| C
+  C -->|"产出（简化流程）"| O
+  O -->|"作为链接输入"| L
+  L -->|"产出"| E
+  T -.->|"执行编译"| C
+  K -.->|"执行链接"| L
+  R -.->|"可选链接输入"| L
+  E -.->|"运行时可能加载动态库"| R

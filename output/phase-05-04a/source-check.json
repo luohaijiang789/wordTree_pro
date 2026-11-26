@@ -1,0 +1,67 @@
+{
+  "checked_on": "2026-11-26",
+  "method": "maintainer-partial-source-check",
+  "independent_expert_review": false,
+  "scope": "Only short origin notes for the named ten words and simplified native build stages. Other modern senses/examples/pronunciation remain pending. No raw dictionary text copied.",
+  "sources": [
+    {
+      "url": "https://www.etymonline.com/word/inspect",
+      "checked_for": "short origin note only",
+      "word": "inspect"
+    },
+    {
+      "url": "https://www.etymonline.com/word/inspection",
+      "checked_for": "short origin note only",
+      "word": "inspection"
+    },
+    {
+      "url": "https://www.etymonline.com/word/spectacle",
+      "checked_for": "short origin note only",
+      "word": "spectacle"
+    },
+    {
+      "url": "https://www.etymonline.com/word/perspective",
+      "checked_for": "short origin note only",
+      "word": "perspective"
+    },
+    {
+      "url": "https://www.etymonline.com/word/porter",
+      "checked_for": "short origin note only",
+      "word": "porter"
+    },
+    {
+      "url": "https://www.etymonline.com/word/transport",
+      "checked_for": "short origin note only",
+      "word": "transport"
+    },
+    {
+      "url": "https://www.etymonline.com/word/import",
+      "checked_for": "short origin note only",
+      "word": "import"
+    },
+    {
+      "url": "https://www.etymonline.com/word/export",
+      "checked_for": "short origin note only",
+      "word": "export"
+    },
+    {
+      "url": "https://www.etymonline.com/word/report",
+      "checked_for": "short origin note only",
+      "word": "report"
+    },
+    {
+      "url": "https://www.etymonline.com/word/support",
+      "checked_for": "short origin note only",
+      "word": "support"
+    },
+    {
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html",
+      "checked_for": "preprocessing/compilation/assembly/linking sequence, driver and object/executable boundary"
+    },
+    {
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Link-Options.html",
+      "checked_for": "library inputs, static/shared link boundaries"
+    }
+  ],
+  "production_release_created": false
+}

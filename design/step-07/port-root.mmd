@@ -1,0 +1,31 @@
+%% 未审核草稿：虚线只表示待核对词源线索或现代形式联系，不表示已证实历史派生。
+%% port（港口；网络端口）不纳入本图，也不接入 portare 词根。
+%% n1 -> n2 仅表示现代派生关系，不表示 portability 直接来自 portare。
+flowchart TD
+  r["portare（carry）<br/>待核对词源"]
+
+  subgraph z1["现代形式联系：-able / -ity"]
+    n1["portable<br/>adj. 便携的"]
+    n2["portability<br/>n. 便携性"]
+  end
+
+  subgraph z2["教学分区：方向感"]
+    n4["transport<br/>v. 运输"]
+    n5["import<br/>v. 进口"]
+    n6["export<br/>v. 出口"]
+  end
+
+  subgraph z3["需单独核对语义发展"]
+    n3["porter<br/>n. 行李搬运员"]
+    n7["report<br/>v. 报告"]
+    n8["support<br/>v. 支撑"]
+  end
+
+  r -.->|词源线索（未核验）| n1
+  r -.->|词源线索（未核验）| n3
+  r -.->|词源线索（未核验）| n4
+  r -.->|词源线索（未核验）| n5
+  r -.->|词源线索（未核验）| n6
+  r -.->|语义路径待核对| n7
+  r -.->|整体词源待核对| n8
+  n1 -.->|现代词形对应 -ity| n2

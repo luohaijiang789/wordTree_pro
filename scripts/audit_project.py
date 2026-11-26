@@ -253,6 +253,20 @@ def main():
     for name, expected in kitchen['files'].items():
         require(digest(ROOT / name) == expected, f'Kitchen draft preview receipt mismatch: {name}')
     print('PASS: unpublished kitchen manuscript, original SVG, local preview and current browser receipt')
+    manuscript = json.loads((ROOT / 'data/editorial/content-batch-draft-v1.json').read_text())
+    require(manuscript['status'] == 'draft' and manuscript['published'] is False and manuscript['manuscript_only'] is True, 'Background content must remain an unpublished manuscript')
+    require(len(manuscript['groups']) == 3 and sum(len(g['entries']) for g in manuscript['groups']) == 24, 'Unexpected content manuscript scope')
+    for group in manuscript['groups']:
+        require(group['status'] == 'draft' and group['published'] is False, 'Draft group unexpectedly approved')
+        require(len(group['entries']) == len({w['word'] for w in group['entries']}) == 8, 'Duplicate or missing manuscript words')
+        diagram = (ROOT / group['diagram_path']).resolve()
+        require(diagram.is_relative_to(ROOT / 'design/step-07') and digest(diagram) == group['diagram_sha256'], 'Draft diagram/source mismatch')
+        for word in group['entries']:
+            require(word['pos'] in ('noun', 'verb', 'adjective') and word['needs_review'], 'Manuscript sense/review boundary missing')
+            require(not word['origin_note'] or word['origin_evidence'], 'Retained origin note lacks source')
+            require(all(source['verified'] is False for source in word['source_candidates']), 'Raw source candidates must not be silently approved')
+    verify_preview_receipt(ROOT / 'output/phase-05-04a/source-manifest.json')
+    print('PASS: 3 isolated content manuscripts, 24 single-POS entries, unpublished boundary and reviewed preview receipts')
     print('Audit complete. Secret-pattern checks are limited; browser results above are recorded evidence, not a new browser run.')
 
 

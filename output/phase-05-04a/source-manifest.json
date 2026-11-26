@@ -1,0 +1,26 @@
+{
+  "recorded_at_utc": "2026-11-26T01:45:16.971180+00:00",
+  "status": "draft",
+  "published": false,
+  "browser_checked": true,
+  "note": "Local manuscript preview, no production release. Long graphs and tables scroll within panels; full generated SVGs are also included. Later origin_review_status metadata does not alter the rendered HTML, whose bytes were checked unchanged.",
+  "files": {
+    "data/editorial/content-batch-draft-v1.json": "845a12337bfc29aab5031f8cede03973513b89e04d68d0a4bcfb08c1972abf1e",
+    "scripts/render_content_batch.py": "b716a22d23f99b318ec4b78898d1669ad0d2f64a0cbc806d683107dfecd35159",
+    "package-lock.json": "fccb8fa7a26e2342df227d347b82b8574980c3cd29dd91de2fa3d61829682a80",
+    "design/step-07/compile-flow.mmd": "3fd1e425859fa0e729dbbdda52b99e18c38d4f92572c82b0b81f9731118e1df5",
+    "design/step-07/port-root.mmd": "f094186ee838a2f03aa68defc2ae187a3eecff82485e64f415c6db931188960e",
+    "design/step-07/spect-root.mmd": "c771d01a602a88dcd5171287072141c022887babbeb43026c244b50342f5b37e",
+    "output/phase-05-04a/browser-check.json": "f2af0001eb466dd572496a3c7c8b54e050d7e6119c3feb3094cd9fb769752c90",
+    "output/phase-05-04a/collaboration-audit.json": "91655532b2d902e44b9ee96fe19264360dc9d3b2291ec239d3e191525f2e573e",
+    "output/phase-05-04a/diagram-0.svg": "b408338f663cd66b7c701040688d8fd42d7d0ec90283d2652128f7e419fa1bd0",
+    "output/phase-05-04a/diagram-1.svg": "163563d5b367d45daf5ca7218d8c48992d025ce077a6f58fbb0efa7290a0fbaf",
+    "output/phase-05-04a/diagram-2.svg": "791b7e307e30f6bcf77cf5cac8581c76ee067c581bcc1b98e528c961d9002517",
+    "output/phase-05-04a/review-mobile.png": "9b021507ace6c7975bb9ba05a3447d81f37e8a696553b550efb367834406d16f",
+    "output/phase-05-04a/review.html": "19e94a117f0d2b1ee9816df64971b9d926ae860ed2c4b0db6cad8bcf75989740",
+    "output/phase-05-04a/source-check.json": "15b1005b0002796867234f8bc880a17893974102265e948928f60283318d21b3",
+    "output/phase-05-04a/topic-0.png": "3a35986235429373ed1fd78172348fbd3d715095a9bed2a7a9c078995b053ec2",
+    "output/phase-05-04a/topic-1.png": "a3f0a75d0efc9a89f36204d0796386a36b1ed85c7ce781e46df603c9204a5bd2",
+    "output/phase-05-04a/topic-2.png": "698ee090d6be3cdc983335bc4fa0ed3d1e16056ad1b50ac73e9eebb4afa10e1b"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "recorded_at": "2026-11-26T01:42:26.653Z",
+  "production_changed": false,
+  "diagrams": 3,
+  "rows": 24,
+  "results": [
+    {
+      "diagram": 0,
+      "nodes": 9,
+      "two_lines": true
+    },
+    {
+      "diagram": 1,
+      "nodes": 9,
+      "two_lines": true
+    },
+    {
+      "diagram": 2,
+      "nodes": 8,
+      "two_lines": true
+    }
+  ],
+  "mobile_width": 390,
+  "page_overflow": false,
+  "errors": []
+}

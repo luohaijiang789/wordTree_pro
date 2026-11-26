@@ -1,0 +1,55 @@
+{
+  "jobs": [
+    {
+      "job": "port-root",
+      "model": "deepseek-v4.1-flash-1017",
+      "result": "success",
+      "exit_code": 0,
+      "tool_counts": {
+        "Read": 2,
+        "Write": 3,
+        "Edit": 0
+      },
+      "actual_paths_checked": true,
+      "outside_task_reads_or_writes": 0,
+      "raw_completed_at_utc": "2026-11-26T01:39:50.837776+00:00",
+      "raw_review_status": "unreviewed",
+      "curated_manuscript_status": "maintainer-triaged-not-publishable"
+    },
+    {
+      "job": "spect-root",
+      "model": "deepseek-v4.1-flash-1017",
+      "result": "success",
+      "exit_code": 0,
+      "tool_counts": {
+        "Read": 2,
+        "Write": 3,
+        "Edit": 0
+      },
+      "actual_paths_checked": true,
+      "outside_task_reads_or_writes": 0,
+      "raw_completed_at_utc": "2026-11-26T01:38:22.440678+00:00",
+      "raw_review_status": "unreviewed",
+      "curated_manuscript_status": "maintainer-triaged-not-publishable"
+    },
+    {
+      "job": "compile-flow",
+      "model": "deepseek-v4.1-flash-1017",
+      "result": "success",
+      "exit_code": 0,
+      "tool_counts": {
+        "Read": 2,
+        "Write": 3,
+        "Edit": 0
+      },
+      "actual_paths_checked": true,
+      "outside_task_reads_or_writes": 0,
+      "raw_completed_at_utc": "2026-11-26T01:38:51.548147+00:00",
+      "raw_review_status": "unreviewed",
+      "curated_manuscript_status": "maintainer-triaged-not-publishable"
+    }
+  ],
+  "codex_subagents_created": 0,
+  "global_model_or_auth_config_changed": false,
+  "published": false
+}

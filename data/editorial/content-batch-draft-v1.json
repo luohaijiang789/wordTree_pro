@@ -1,0 +1,835 @@
+{
+  "version": 1,
+  "status": "draft",
+  "manuscript_only": true,
+  "published": false,
+  "review_method": "maintainer-triage-with-partial-source-check",
+  "production_unchanged": {
+    "groups": 13,
+    "entries": 111,
+    "distinct_spellings": 108
+  },
+  "note": "24条草稿，不是24个已发布新词。词源已核对的简短说明与未核验候选分开；发音、练习、完整现代义项交叉核对仍待补齐。",
+  "groups": [
+    {
+      "id": "port-root",
+      "title": "port- carry 词族草稿",
+      "collection_id": "ielts",
+      "status": "draft",
+      "published": false,
+      "entries": [
+        {
+          "word": "portable",
+          "definition_zh": "便携的",
+          "definition_en": "Easy to take with you from one place to another.",
+          "example_en": "We bought a portable fan for the camping trip.",
+          "example_zh": "我们为露营旅行买了一台便携风扇。",
+          "memory": "出门时把折好的小椅子塞进背包——“能随身带走”就是 portable。",
+          "cautions": "port（港口；网络端口）只是拼写相似，不能据此并入 portare 词族；本卡只收“便携”义。",
+          "pos": "adjective",
+          "origin_note": "",
+          "origin_evidence": [],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用",
+            "词源沿用既有 -able 主题核对结果，正式新课程须复核语境，不重复下载词表"
+          ],
+          "source_candidates": [
+            {
+              "url": "https://dictionary.cambridge.org/dictionary/english/portable",
+              "verified": false,
+              "status": "candidate_unverified",
+              "note": "候选词典页；本任务未访问。"
+            },
+            {
+              "url": "https://www.etymonline.com/word/portable",
+              "verified": false,
+              "status": "candidate_unverified",
+              "note": "候选词源页；本任务未访问。"
+            }
+          ],
+          "origin_review_status": "pending"
+        },
+        {
+          "word": "portability",
+          "definition_zh": "便携性",
+          "definition_en": "The quality that makes an item easy to take along.",
+          "example_en": "Reviewers praised the tablet's portability but criticized its battery.",
+          "example_zh": "评测者称赞这款平板电脑便于携带，但批评了它的电池续航。",
+          "memory": "出差时把平板电脑轻松放进小包，这种“带得动”的便利就是 portability。",
+          "cautions": "抽象名词，避免误写成“港口属性”；与 portable 的关系是形式联系，历史构词待核对。",
+          "pos": "noun",
+          "origin_note": "",
+          "origin_evidence": [],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产"
+          ],
+          "source_candidates": [
+            {
+              "url": "https://dictionary.cambridge.org/dictionary/english/portability",
+              "verified": false,
+              "status": "candidate_unverified",
+              "note": "候选词典页；本任务未访问。"
+            },
+            {
+              "url": "https://www.etymonline.com/word/portability",
+              "verified": false,
+              "status": "candidate_unverified",
+              "note": "候选词源页；本任务未访问。"
+            }
+          ],
+          "origin_review_status": "pending"
+        },
+        {
+          "word": "porter",
+          "definition_zh": "行李搬运员",
+          "definition_en": "Someone whose work includes carrying luggage for travellers.",
+          "example_en": "The porter carried our bags up the narrow stairs.",
+          "example_zh": "行李员把我们的包搬上了狭窄的楼梯。",
+          "memory": "想象酒店门口帮你把箱子提上楼的工作人员；记住是搬行李的人，不是杯里的深色啤酒。",
+          "cautions": "本课为搬运行李的人；同形词还可指门房或啤酒，不能把门房的词源套给本义。",
+          "pos": "noun",
+          "origin_note": "这里的搬运者义与拉丁语 portare 有关；门房义另有 porta 路径。",
+          "origin_evidence": [
+            "https://www.etymonline.com/word/porter"
+          ],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "url": "https://dictionary.cambridge.org/dictionary/english/porter",
+              "verified": false,
+              "status": "candidate_unverified",
+              "note": "候选词典页；本任务未访问。"
+            },
+            {
+              "url": "https://www.etymonline.com/word/porter",
+              "verified": false,
+              "status": "candidate_unverified",
+              "note": "候选词源页；本任务未访问。"
+            }
+          ],
+          "origin_review_status": "project-source-check-short-note"
+        },
+        {
+          "word": "transport",
+          "definition_zh": "运输",
+          "definition_en": "Move people or goods between places.",
+          "example_en": "The city plans to transport workers by electric bus.",
+          "example_zh": "这座城市计划用电动公交车运送工人。",
+          "memory": "把一箱水果从河这边送到对岸，抓住“跨越距离、运过去”的画面。",
+          "cautions": "不要与 port（港口）混同；trans- 的教学提示不等于已证实历史派生。",
+          "pos": "verb",
+          "origin_note": "可追溯至拉丁语 transportare，包含跨越与携带的含义。",
+          "origin_evidence": [
+            "https://www.etymonline.com/word/transport"
+          ],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "url": "https://dictionary.cambridge.org/dictionary/english/transport",
+              "verified": false,
+              "status": "candidate_unverified",
+              "note": "候选词典页；本任务未访问。"
+            },
+            {
+              "url": "https://www.etymonline.com/word/transport",
+              "verified": false,
+              "status": "candidate_unverified",
+              "note": "候选词源页；本任务未访问。"
+            }
+          ],
+          "origin_review_status": "project-source-check-short-note"
+        },
+        {
+          "word": "import",
+          "definition_zh": "进口",
+          "definition_en": "Bring goods into a country from another country.",
+          "example_en": "The shop imports its tea from small farms in the mountains.",
+          "example_zh": "这家店从山区的小农场进口茶叶。",
+          "memory": "货物进关、数据进系统，方向都是“向内”。",
+          "cautions": "本课为动词“进口商品”；名词、数据导入与“重要性”义另立义项，不混进这张卡。",
+          "pos": "verb",
+          "origin_note": "与拉丁语 importare 的带入含义有关，不把现代数据义混入本课商品义。",
+          "origin_evidence": [
+            "https://www.etymonline.com/word/import"
+          ],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "url": "https://dictionary.cambridge.org/dictionary/english/import",
+              "verified": false,
+              "status": "candidate_unverified",
+              "note": "候选词典页；本任务未访问。"
+            },
+            {
+              "url": "https://www.etymonline.com/word/import",
+              "verified": false,
+              "status": "candidate_unverified",
+              "note": "候选词源页；本任务未访问。"
+            }
+          ],
+          "origin_review_status": "project-source-check-short-note"
+        },
+        {
+          "word": "export",
+          "definition_zh": "出口",
+          "definition_en": "Send goods to another country for sale.",
+          "example_en": "The factory exports bicycles to more than twenty countries.",
+          "example_zh": "这家工厂向二十多个国家出口自行车。",
+          "memory": "货物出关、数据出系统，方向都是“向外”。",
+          "cautions": "本课为动词“出口商品”；名词和数据导出义不混入。",
+          "pos": "verb",
+          "origin_note": "与拉丁语 exportare 的带出含义有关。",
+          "origin_evidence": [
+            "https://www.etymonline.com/word/export"
+          ],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "url": "https://dictionary.cambridge.org/dictionary/english/export",
+              "verified": false,
+              "status": "candidate_unverified",
+              "note": "候选词典页；本任务未访问。"
+            },
+            {
+              "url": "https://www.etymonline.com/word/export",
+              "verified": false,
+              "status": "candidate_unverified",
+              "note": "候选词源页；本任务未访问。"
+            }
+          ],
+          "origin_review_status": "project-source-check-short-note"
+        },
+        {
+          "word": "report",
+          "definition_zh": "报告",
+          "definition_en": "Tell someone about an event or situation.",
+          "example_en": "The student reported a broken window to the caretaker.",
+          "example_zh": "学生向管理员报告了一扇破损的窗户。",
+          "memory": "记者把现场消息带回编辑部，再讲给读者听——这是帮助记忆的画面，不是已证词源。",
+          "cautions": "不要机械拆成 re + port 并据此断言“带回所以报告”；语义演变路径待核对。",
+          "pos": "verb",
+          "origin_note": "经法语与拉丁语 reportare 的带回、转告含义有关。",
+          "origin_evidence": [
+            "https://www.etymonline.com/word/report"
+          ],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "url": "https://dictionary.cambridge.org/dictionary/english/report",
+              "verified": false,
+              "status": "candidate_unverified",
+              "note": "候选词典页；本任务未访问。"
+            },
+            {
+              "url": "https://www.etymonline.com/word/report",
+              "verified": false,
+              "status": "candidate_unverified",
+              "note": "候选词源页；本任务未访问。"
+            }
+          ],
+          "origin_review_status": "project-source-check-short-note"
+        },
+        {
+          "word": "support",
+          "definition_zh": "支撑",
+          "definition_en": "Carry the weight of something and keep it in position.",
+          "example_en": "The central column supports the small balcony.",
+          "example_zh": "中间的柱子支撑着小阳台。",
+          "memory": "想象把阳台从下面托住的柱子；本课先记物理支撑义。",
+          "cautions": "本课为动词“支撑”，不是名词“支持”，也不展开“资助/赞同”等其他义项。",
+          "pos": "verb",
+          "origin_note": "与拉丁语 supportare 有关；不能据此把现代英语机械拆成两个独立单词。",
+          "origin_evidence": [
+            "https://www.etymonline.com/word/support"
+          ],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "url": "https://dictionary.cambridge.org/dictionary/english/support",
+              "verified": false,
+              "status": "candidate_unverified",
+              "note": "候选词典页；本任务未访问。"
+            },
+            {
+              "url": "https://www.etymonline.com/word/support",
+              "verified": false,
+              "status": "candidate_unverified",
+              "note": "候选词源页；本任务未访问。"
+            }
+          ],
+          "origin_review_status": "project-source-check-short-note"
+        }
+      ],
+      "diagram_path": "design/step-07/port-root.mmd",
+      "raw_draft_sha256": "e932ccc66874a09f738564031b54f5f88fabfe7688590364d121ec6b810c8a09",
+      "collaboration": {
+        "model": "deepseek-v4.1-flash-1017",
+        "tools": [
+          "Read",
+          "Read",
+          "Write",
+          "Write",
+          "Write"
+        ],
+        "scope_checked": true
+      },
+      "diagram_sha256": "f094186ee838a2f03aa68defc2ae187a3eecff82485e64f415c6db931188960e",
+      "review_status": "maintainer-triaged-not-publishable"
+    },
+    {
+      "id": "spect-root",
+      "title": "spect-/spec- look 相关词草稿",
+      "collection_id": "toefl",
+      "status": "draft",
+      "published": false,
+      "entries": [
+        {
+          "word": "inspect",
+          "definition_zh": "仔细检查",
+          "definition_en": "Look closely at something to check its condition.",
+          "example_en": "The mechanic inspected the brakes before returning the car to its owner.",
+          "example_zh": "机械师在把车交还车主前检查了刹车。",
+          "memory": "拆分联想：in-（向内）+ spect（看）→ 往里看 → 检查。这是记忆法，不是现代英语构词规则。",
+          "cautions": "本词强调仔细查看，不必然含有“已经发现问题”的结果；不要与 suspicion 等词混为一谈。",
+          "pos": "verb",
+          "origin_note": "与拉丁语 inspicere / inspectus 的“查看”含义有关。",
+          "origin_evidence": [
+            "https://www.etymonline.com/word/inspect"
+          ],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "label": "Etymonline（候选，未核验）",
+              "url": "https://www.etymonline.com/word/inspect",
+              "verified": false
+            },
+            {
+              "label": "Wiktionary（候选，未核验）",
+              "url": "https://en.wiktionary.org/wiki/inspect",
+              "verified": false
+            }
+          ],
+          "origin_review_status": "project-source-check-short-note"
+        },
+        {
+          "word": "inspection",
+          "definition_zh": "检查",
+          "definition_en": "A close check of the condition of something.",
+          "example_en": "The factory passed its annual safety inspection without any problems.",
+          "example_zh": "工厂顺利通过了年度安全检查，没有发现问题。",
+          "memory": "与 inspect 成对记忆：动词 inspect → 名词 inspection（-ion 表示动作或结果）。",
+          "cautions": "不要把 inspection 直接说成 inspect 的“后代”而不提拉丁语/古法语借入路径；现代派生关系与历史借入路径要分开表述。",
+          "pos": "noun",
+          "origin_note": "经法语、拉丁语的名词形式传入；不能把现代词形对应画成英语内部的历史先后。",
+          "origin_evidence": [
+            "https://www.etymonline.com/word/inspection"
+          ],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "label": "Etymonline（候选，未核验）",
+              "url": "https://www.etymonline.com/word/inspection",
+              "verified": false
+            },
+            {
+              "label": "Wiktionary（候选，未核验）",
+              "url": "https://en.wiktionary.org/wiki/inspection",
+              "verified": false
+            }
+          ],
+          "origin_review_status": "project-source-check-short-note"
+        },
+        {
+          "word": "spectator",
+          "definition_zh": "观众",
+          "definition_en": "A person watching an event without taking part in it.",
+          "example_en": "A spectator in the front row caught the ball that flew into the stands.",
+          "example_zh": "前排的一名观众接住了飞进看台的球。",
+          "memory": "spect（看）+ -ator（做事的人）→ 观看的人 → 观众。",
+          "cautions": "不要写成“in- + spectator”或把 spectator 当作 inspect 的派生词；与 spectacle 同源但词义已分化。",
+          "pos": "noun",
+          "origin_note": "",
+          "origin_evidence": [],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "label": "Etymonline（候选，未核验）",
+              "url": "https://www.etymonline.com/word/spectator",
+              "verified": false
+            },
+            {
+              "label": "Wiktionary（候选，未核验）",
+              "url": "https://en.wiktionary.org/wiki/spectator",
+              "verified": false
+            }
+          ],
+          "origin_review_status": "pending"
+        },
+        {
+          "word": "spectacle",
+          "definition_zh": "壮观景象",
+          "definition_en": "A striking sight that attracts people’s attention.",
+          "example_en": "From the hill, the illuminated city was a breathtaking spectacle.",
+          "example_zh": "从山上望去，灯火通明的城市是一幅令人惊叹的景象。",
+          "memory": "先看眼前壮观的灯光场面，再想到观看场面的 spectator；不把 -acle 当通用“事物”后缀。",
+          "cautions": "不要与 spectator（观众）混用；两词同源，但 spectacle 指景象或场面，不指人。",
+          "pos": "noun",
+          "origin_note": "经法语回溯至拉丁语 spectaculum，与观看相关。",
+          "origin_evidence": [
+            "https://www.etymonline.com/word/spectacle"
+          ],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "label": "Etymonline（候选，未核验）",
+              "url": "https://www.etymonline.com/word/spectacle",
+              "verified": false
+            },
+            {
+              "label": "Wiktionary（候选，未核验）",
+              "url": "https://en.wiktionary.org/wiki/spectacle",
+              "verified": false
+            }
+          ],
+          "origin_review_status": "project-source-check-short-note"
+        },
+        {
+          "word": "perspective",
+          "definition_zh": "视角；观点",
+          "definition_en": "A way of understanding an issue or situation.",
+          "example_en": "Living in another country gave him a different perspective on his own habits.",
+          "example_zh": "在另一个国家生活让他对自己的习惯有了不同的看法。",
+          "memory": "per-（穿过）+ spect（看）→ 看透 → 视角。注意其拉丁来源是 perspicere，不是英语 inspect。",
+          "cautions": "本课选看问题的角度义；艺术中的透视法另立义项。本词不是 inspect 的英语派生词，但不因此把它误称为词根例外。",
+          "pos": "noun",
+          "origin_note": "与拉丁语 perspicere 的“看透”有关；现代观点义和艺术透视义分别处理。",
+          "origin_evidence": [
+            "https://www.etymonline.com/word/perspective"
+          ],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "label": "Etymonline（候选，未核验）",
+              "url": "https://www.etymonline.com/word/perspective",
+              "verified": false
+            },
+            {
+              "label": "Wiktionary（候选，未核验）",
+              "url": "https://en.wiktionary.org/wiki/perspective",
+              "verified": false
+            }
+          ],
+          "origin_review_status": "project-source-check-short-note"
+        },
+        {
+          "word": "prospect",
+          "definition_zh": "前景；可能性",
+          "definition_en": "A future possibility that someone is considering.",
+          "example_en": "The prospect of working abroad excited her, though she knew it would be hard.",
+          "example_zh": "到国外工作的前景让她兴奋，尽管她知道那会很艰难。",
+          "memory": "pro-（向前）+ spect（看）→ 向前看到的景象 → 前景。",
+          "cautions": "本课词性限定为名词；动词 prospect（勘探、寻找）不列入本课。不要把 prospect 当作 inspect 的派生词。",
+          "pos": "noun",
+          "origin_note": "",
+          "origin_evidence": [],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "label": "Etymonline（候选，未核验）",
+              "url": "https://www.etymonline.com/word/prospect",
+              "verified": false
+            },
+            {
+              "label": "Wiktionary（候选，未核验）",
+              "url": "https://en.wiktionary.org/wiki/prospect",
+              "verified": false
+            }
+          ],
+          "origin_review_status": "pending"
+        },
+        {
+          "word": "respect",
+          "definition_zh": "尊重",
+          "definition_en": "Treat someone as a person whose views and needs matter.",
+          "example_en": "He respects his colleagues enough to listen before he disagrees.",
+          "example_zh": "他尊重同事，因此在提出异议前会先倾听。",
+          "memory": "re-（回）+ spect（看）→ 回头看 → 重视；现代义已固定为“尊重”，字面只作记忆线索。",
+          "cautions": "本课取动词“尊重”；名词 respect（尊重；方面）另计。不要把拉丁字面义“回头看”当作现代释义。",
+          "pos": "verb",
+          "origin_note": "",
+          "origin_evidence": [],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "label": "Etymonline（候选，未核验）",
+              "url": "https://www.etymonline.com/word/respect",
+              "verified": false
+            },
+            {
+              "label": "Wiktionary（候选，未核验）",
+              "url": "https://en.wiktionary.org/wiki/respect",
+              "verified": false
+            }
+          ],
+          "origin_review_status": "pending"
+        },
+        {
+          "word": "suspect",
+          "definition_zh": "怀疑",
+          "definition_en": "Think that something may be true without being certain.",
+          "example_en": "We suspected the missing key was in the drawer.",
+          "example_zh": "我们怀疑丢失的钥匙就在抽屉里。",
+          "memory": "sub-（在下）+ spect（看）→ 从下打量 → 起疑；现代义为“怀疑”，字面只作记忆线索。",
+          "cautions": "本课只取动词“怀疑”；名词 suspect（嫌疑人）和形容词 suspect（可疑的）不列入本课。不要把拉丁字面义当作现代释义。",
+          "pos": "verb",
+          "origin_note": "",
+          "origin_evidence": [],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "label": "Etymonline（候选，未核验）",
+              "url": "https://www.etymonline.com/word/suspect",
+              "verified": false
+            },
+            {
+              "label": "Wiktionary（候选，未核验）",
+              "url": "https://en.wiktionary.org/wiki/suspect",
+              "verified": false
+            }
+          ],
+          "origin_review_status": "pending"
+        }
+      ],
+      "diagram_path": "design/step-07/spect-root.mmd",
+      "raw_draft_sha256": "0f22230a13db1e0876b929eaefa366a117c3704050f2e2e576c2f8d6559062e8",
+      "collaboration": {
+        "model": "deepseek-v4.1-flash-1017",
+        "tools": [
+          "Read",
+          "Read",
+          "Write",
+          "Write",
+          "Write"
+        ],
+        "scope_checked": true
+      },
+      "diagram_sha256": "c771d01a602a88dcd5171287072141c022887babbeb43026c244b50342f5b37e",
+      "review_status": "maintainer-triaged-not-publishable"
+    },
+    {
+      "id": "compile-flow",
+      "title": "C/C++ 简化构建概念流程",
+      "collection_id": "cs",
+      "status": "draft",
+      "published": false,
+      "entries": [
+        {
+          "word": "source code",
+          "definition_zh": "用编程语言写成、供人阅读和修改的程序文本。",
+          "definition_en": "Program text written in a programming language and intended to be read and edited by people.",
+          "example_en": "The review focused on the source code rather than the generated files.",
+          "example_zh": "这次审查关注源代码，而不是生成的文件。",
+          "memory": "记忆联想：程序的“源头文本”——source（源头）+ code（代码）。",
+          "cautions": "源代码是文本产物，不是编译工具；不同语言未必都采用传统编译流程。",
+          "pos": "noun",
+          "origin_note": "",
+          "origin_evidence": [],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "url": "https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html",
+              "verified": false,
+              "status": "candidate",
+              "note": "候选技术资料，本任务未访问核验"
+            }
+          ],
+          "origin_review_status": "pending"
+        },
+        {
+          "word": "compiler",
+          "definition_zh": "把一种编程语言写成的源代码翻译成目标文件或其他较低层形式的程序。",
+          "definition_en": "A program that translates source code written in one programming language into object files or another lower-level form.",
+          "example_en": "The compiler stopped at the first error and produced no object file.",
+          "example_zh": "编译器在第一个错误处停止，没有生成目标文件。",
+          "memory": "记忆联想：compile 是“汇集、编译”，加 -er 就是执行这一动作的工具。",
+          "cautions": "本图指编译阶段的工具；GCC 等驱动程序还可调度预处理、汇编和链接，不能把驱动程序与单独阶段等同。",
+          "pos": "noun",
+          "origin_note": "",
+          "origin_evidence": [],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "url": "https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html",
+              "verified": false,
+              "status": "candidate",
+              "note": "候选技术资料，本任务未访问核验"
+            }
+          ],
+          "origin_review_status": "pending"
+        },
+        {
+          "word": "object file",
+          "definition_zh": "编译产生的中间文件，通常含机器码、数据以及供链接器使用的符号信息。",
+          "definition_en": "An intermediate file produced by compilation, usually containing machine code, data, and symbol information for a linker.",
+          "example_en": "Each source file produced its own object file before linking.",
+          "example_zh": "链接之前，每个源文件都生成了各自的目标文件。",
+          "memory": "记忆联想：这里的 object 是“目标、对象”，object file 是编译阶段的“目标产物”。",
+          "cautions": "目标文件一般不能直接运行；其格式因平台和工具链而异。预处理、汇编等步骤在此被简化略去，并非不存在。",
+          "pos": "noun",
+          "origin_note": "",
+          "origin_evidence": [],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "url": "https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html",
+              "verified": false,
+              "status": "candidate",
+              "note": "候选技术资料，本任务未访问核验"
+            }
+          ],
+          "origin_review_status": "pending"
+        },
+        {
+          "word": "linker",
+          "definition_zh": "把一个或多个目标文件与所需库组合、解析符号引用，并生成可执行文件或库的工具。",
+          "definition_en": "A tool that combines one or more object files with needed libraries, resolves symbol references, and produces an executable or a library.",
+          "example_en": "The linker reported an undefined symbol and stopped the build.",
+          "example_zh": "链接器报告了一个未定义符号，并中止了构建。",
+          "memory": "记忆联想：link 是“连接”，加 -er 就是“把目标文件和库接起来”的工具。",
+          "cautions": "链接器通常不把源代码翻译成机器码；静态链接与动态链接的行为不同。库是链接的可选输入之一。",
+          "pos": "noun",
+          "origin_note": "",
+          "origin_evidence": [],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "url": "https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html",
+              "verified": false,
+              "status": "candidate",
+              "note": "候选技术资料，本任务未访问核验"
+            }
+          ],
+          "origin_review_status": "pending"
+        },
+        {
+          "word": "executable",
+          "definition_zh": "可由操作系统加载并直接运行的文件，通常由链接器生成。",
+          "definition_en": "A file that an operating system can load and run directly, typically produced by a linker.",
+          "example_en": "The executable ran on the build machine but failed on another system.",
+          "example_zh": "这个可执行文件在构建机器上能运行，但在另一套系统上失败了。",
+          "memory": "记忆联想：execute 是“执行”，-able 表示“能够”，合起来就是“能够被执行的文件”。",
+          "cautions": "可执行文件不一定静态包含全部依赖；动态库可能在运行时才加载。文件权限、格式和平台都会影响能否运行。",
+          "pos": "noun",
+          "origin_note": "",
+          "origin_evidence": [],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "url": "https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html",
+              "verified": false,
+              "status": "candidate",
+              "note": "候选技术资料，本任务未访问核验"
+            }
+          ],
+          "origin_review_status": "pending"
+        },
+        {
+          "word": "library",
+          "definition_zh": "一组可供其他程序复用的已编译代码及相关数据，链接时可作为输入被选用。",
+          "definition_en": "A collection of compiled code and related data that other programs can reuse and that can be chosen as input during linking.",
+          "example_en": "The program used a library for parsing instead of writing its own parser.",
+          "example_zh": "这个程序使用库来做解析，而不是自己编写解析器。",
+          "memory": "记忆联想：library 本指“藏书的地方”，程序库也是“存放可复用代码的集合”。",
+          "cautions": "库是链接的可选输入，并非每个程序都必须使用；库有静态和动态等形式，可执行文件不一定静态包含全部库。本词条按链接输入语境指已编译库，也存在头文件库等不同形态。",
+          "pos": "noun",
+          "origin_note": "",
+          "origin_evidence": [],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "url": "https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html",
+              "verified": false,
+              "status": "candidate",
+              "note": "候选技术资料，本任务未访问核验"
+            }
+          ],
+          "origin_review_status": "pending"
+        },
+        {
+          "word": "compile",
+          "definition_zh": "把源代码翻译成目标文件等较低层形式；广义上也指把材料汇集起来。",
+          "definition_en": "To translate source code into a lower-level form such as an object file; broadly, to gather material together.",
+          "example_en": "They compile the project daily to catch breakage early.",
+          "example_zh": "他们每天编译项目，以便尽早发现构建中断。",
+          "memory": "把一份源文件加工成目标文件，先记“翻译”这个动作；不要求合并多个源文件。",
+          "cautions": "编译不等于链接；不同语言和工具链的构建步骤可能差别很大。日常英语中 compile 还有“汇编资料”义。",
+          "pos": "verb",
+          "origin_note": "",
+          "origin_evidence": [],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "url": "https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html",
+              "verified": false,
+              "status": "candidate",
+              "note": "候选技术资料，本任务未访问核验"
+            }
+          ],
+          "origin_review_status": "pending"
+        },
+        {
+          "word": "link",
+          "definition_zh": "在构建过程中把目标文件与所需库组合起来，并解析符号引用。",
+          "definition_en": "In a build process, to combine object files with needed libraries and resolve symbol references.",
+          "example_en": "The script compiles all sources, then links the object files into one executable.",
+          "example_zh": "脚本先编译所有源文件，再把目标文件链接成一个可执行文件。",
+          "memory": "记忆联想：像把链环扣在一起，把目标文件和库“连接”成完整程序。",
+          "cautions": "链接是构建步骤，不是运行；链接失败常见于符号缺失或重复。日常英语中 link 还指“链接、联系”。",
+          "pos": "verb",
+          "origin_note": "",
+          "origin_evidence": [],
+          "needs_review": [
+            "逐词现代义项/例句交叉核对",
+            "教学音标与音节尚未整理",
+            "未完成独立专业审校，不准入生产",
+            "协作稿词源说法需单独来源核对，未直接沿用"
+          ],
+          "source_candidates": [
+            {
+              "url": "https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html",
+              "verified": false,
+              "status": "candidate",
+              "note": "候选技术资料，本任务未访问核验"
+            }
+          ],
+          "origin_review_status": "pending"
+        }
+      ],
+      "diagram_path": "design/step-07/compile-flow.mmd",
+      "raw_draft_sha256": "cc57d5a1ee3a941120ee5579f15d282d70099cf12e9022ff0874f397b66d449a",
+      "collaboration": {
+        "model": "deepseek-v4.1-flash-1017",
+        "tools": [
+          "Read",
+          "Read",
+          "Write",
+          "Write",
+          "Write"
+        ],
+        "scope_checked": true
+      },
+      "diagram_sha256": "3fd1e425859fa0e729dbbdda52b99e18c38d4f92572c82b0b81f9731118e1df5",
+      "review_status": "maintainer-triaged-not-publishable"
+    }
+  ]
+}

@@ -561,7 +561,10 @@
       "candidate_words": [
         "macroeconomics",
         "macrocosm",
-        "macro-level"
+        "macro-level",
+        "macroscopic",
+        "macroeconomic",
+        "macroinstruction"
       ],
       "id": "macro-prefix",
       "planned_slug": "macro-prefix",
@@ -1262,7 +1265,9 @@
       "candidate_words": [
         "vice-president",
         "viceroy",
-        "vice-chancellor"
+        "vice-chancellor",
+        "vice-admiral",
+        "vice-consul"
       ],
       "id": "vice-prefix",
       "planned_slug": "vice-prefix",
@@ -2132,7 +2137,10 @@
       "candidate_words": [
         "appendectomy",
         "tonsillectomy",
-        "hysterectomy"
+        "hysterectomy",
+        "mastectomy",
+        "gastrectomy",
+        "lumpectomy"
       ],
       "id": "ectomy-suffix",
       "planned_slug": "ectomy-suffix",
@@ -2287,7 +2295,10 @@
       "candidate_words": [
         "anatomy",
         "dichotomy",
-        "lobotomy"
+        "lobotomy",
+        "craniotomy",
+        "tracheotomy",
+        "gastrotomy"
       ],
       "id": "tomy-suffix",
       "planned_slug": "tomy-suffix",
@@ -5527,7 +5538,10 @@
       "candidate_words": [
         "heliocentric",
         "helicopter",
-        "heliotrope"
+        "heliotrope",
+        "heliograph",
+        "heliosphere",
+        "helium"
       ],
       "id": "heli-root",
       "planned_slug": "heli-family",
@@ -5571,7 +5585,9 @@
       "candidate_words": [
         "ideology",
         "ideologue",
-        "ideation"
+        "ideation",
+        "ideological",
+        "ideologically"
       ],
       "id": "ideo-root",
       "planned_slug": "ideo-family",
@@ -6194,7 +6210,9 @@
       "candidate_words": [
         "atrophy",
         "hypertrophy",
-        "trophic"
+        "trophic",
+        "dystrophy",
+        "trophoblast"
       ],
       "id": "troph-root",
       "planned_slug": "troph-family",
@@ -6215,7 +6233,10 @@
       "candidate_words": [
         "zoology",
         "zoo",
-        "protozoa"
+        "protozoa",
+        "zoological",
+        "protozoan",
+        "zookeeper"
       ],
       "id": "zo-root",
       "planned_slug": "zo-family",
@@ -6236,7 +6257,9 @@
       "candidate_words": [
         "archaeology",
         "archaic",
-        "archaeologist"
+        "archaeologist",
+        "archaeological",
+        "archaeologically"
       ],
       "id": "archae-root",
       "planned_slug": "archae-family",
@@ -6257,7 +6280,9 @@
       "candidate_words": [
         "bibliography",
         "bibliophile",
-        "bibliotherapy"
+        "bibliotherapy",
+        "bibliographic",
+        "bibliographical"
       ],
       "id": "biblio-root",
       "planned_slug": "biblio-family",
@@ -6300,7 +6325,9 @@
       "candidate_words": [
         "aesthetics",
         "anesthesia",
-        "aesthetic"
+        "aesthetic",
+        "anesthetic",
+        "esthesiology"
       ],
       "id": "esthe-root",
       "planned_slug": "esthe-family",
@@ -6343,7 +6370,9 @@
       "candidate_words": [
         "neolithic",
         "neologism",
-        "neoclassical"
+        "neoclassical",
+        "neonatal",
+        "neoconservative"
       ],
       "id": "neo-root",
       "planned_slug": "neo-family",
@@ -6363,7 +6392,9 @@
       "origin": "希腊",
       "candidate_words": [
         "oligarchy",
-        "oligopoly"
+        "oligopoly",
+        "oligarch",
+        "oligarchic"
       ],
       "id": "olig-root",
       "planned_slug": "olig-family",
@@ -6384,7 +6415,9 @@
       "candidate_words": [
         "prototype",
         "protocol",
-        "protozoa"
+        "protozoa",
+        "prototypical",
+        "protoplasm"
       ],
       "id": "proto-root",
       "planned_slug": "proto-family",
@@ -6405,7 +6438,9 @@
       "candidate_words": [
         "pseudonym",
         "pseudoscience",
-        "pseudo-intellectual"
+        "pseudo-intellectual",
+        "pseudonymous",
+        "pseudopod"
       ],
       "id": "pseudo-root",
       "planned_slug": "pseudo-family",

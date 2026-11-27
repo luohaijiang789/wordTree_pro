@@ -29,7 +29,7 @@
 | fore- | 在前；预先 | 古英语 | forecast、forehead、foreground、foresee、foreword | draft |
 | hyper- | 过度；超过 | 希腊 | hyperactive、hypertension、hyperlink、hypersensitive | inventory |
 | hypo- | 在下；不足 | 希腊 | hypothesis、hypocrisy、hypodermic、hypothermia | inventory |
-| macro- | 大；宏观 | 希腊 | macroeconomics、macrocosm、macro-level | inventory |
+| macro- | 大；宏观 | 希腊 | macroeconomics、macrocosm、macro-level、macroscopic、macroeconomic、macroinstruction | inventory |
 | micro- | 小；微观 | 希腊 | microscope、microphone、microchip、microwave、microbiology | draft |
 | mega- | 大；百万 | 希腊 | megaphone、megabyte、megacity、mega-project | inventory |
 | mini- | 小；迷你 | 拉丁 | miniskirt、minibus、minimum、miniature | inventory |
@@ -60,7 +60,7 @@
 | syn-/sym- | 共同；一起 | 希腊 | sympathy、symphony、synonym、synthesis、symmetry、synchronize | draft |
 | tele- | 远 | 希腊 | telephone、television、telescope、telecommunication、telepathy | draft |
 | ultra- | 超过；极端 | 拉丁 | ultraviolet、ultrasonic、ultramodern、ultraconservative | inventory |
-| vice- | 副；代理 | 拉丁 | vice-president、viceroy、vice-chancellor | inventory |
+| vice- | 副；代理 | 拉丁 | vice-president、viceroy、vice-chancellor、vice-admiral、vice-consul | inventory |
 | be- | 使；围绕 | 古英语 | belittle、becalm、besiege、bewitch | inventory |
 
 ## 后缀（45）
@@ -103,14 +103,14 @@
 | -ancy/-ency | 状态；性质 | 拉丁 | frequency、efficiency、vacancy、agency、emergency | draft |
 | -arian | 人；信奉……的人 | 拉丁 | librarian、vegetarian、humanitarian、disciplinarian | inventory |
 | -cide | 杀…… | 拉丁 | suicide、homicide、pesticide、genocide、fratricide | draft |
-| -ectomy | 切除手术 | 希腊 | appendectomy、tonsillectomy、hysterectomy | inventory |
+| -ectomy | 切除手术 | 希腊 | appendectomy、tonsillectomy、hysterectomy、mastectomy、gastrectomy、lumpectomy | inventory |
 | -graphy | 书写；记录 | 希腊 | biography、geography、photography、bibliography | inventory |
 | -logy | 学科；研究 | 希腊 | biology、psychology、sociology、technology、ecology | draft |
 | -meter | 测量仪器 | 希腊 | thermometer、barometer、speedometer、kilometer、parameter | draft |
 | -phobia | 恐惧 | 希腊 | claustrophobia、xenophobia、arachnophobia、agoraphobia | inventory |
 | -scope | 观看仪器 | 希腊 | telescope、microscope、periscope、stethoscope | inventory |
 | -thesis | 放置；论点 | 希腊 | hypothesis、synthesis、thesis、parenthesis | inventory |
-| -tomy | 切割 | 希腊 | anatomy、dichotomy、lobotomy | inventory |
+| -tomy | 切割 | 希腊 | anatomy、dichotomy、lobotomy、craniotomy、tracheotomy、gastrotomy | inventory |
 | -vore | 吃……的动物 | 拉丁 | carnivore、herbivore、omnivore、insectivore | inventory |
 
 ## 词根（拉丁/希腊）（180）
@@ -255,9 +255,9 @@
 | eco | 家；环境 | 希腊 | ecology、economy、ecosystem、ecotourism | inventory |
 | geo | 土地 | 希腊 | geography、geology、geometry、geothermal、geocentric | inventory |
 | graph/gram | 写；记录 | 希腊 | photograph、biography、diagram、grammar、telegram | inventory |
-| heli | 太阳 | 希腊 | heliocentric、helicopter、heliotrope | inventory |
+| heli | 太阳 | 希腊 | heliocentric、helicopter、heliotrope、heliograph、heliosphere、helium | inventory |
 | hydr | 水 | 希腊 | hydrogen、hydrate、dehydration、hydraulic、hydroelectric | inventory |
-| ideo | 观念 | 希腊 | ideology、ideologue、ideation | inventory |
+| ideo | 观念 | 希腊 | ideology、ideologue、ideation、ideological、ideologically | inventory |
 | log/logy | 词；学科 | 希腊 | biology、psychology、dialogue、logic、monologue | inventory |
 | meter/metr | 测量 | 希腊 | thermometer、diameter、symmetry、parameter、metric | inventory |
 | morph | 形状 | 希腊 | morphology、metamorphosis、amorphous、anthropomorphic | inventory |
@@ -285,15 +285,15 @@
 | thesis | 放置；论点 | 希腊 | hypothesis、synthesis、thesis、parenthesis | inventory |
 | tom | 切 | 希腊 | anatomy、atom、dichotomy、lobotomy | inventory |
 | top | 地方 | 希腊 | topic、topography、utopia、toponym | inventory |
-| troph | 营养 | 希腊 | atrophy、hypertrophy、trophic | inventory |
-| zo | 动物 | 希腊 | zoology、zoo、protozoa | inventory |
-| archae | 古代 | 希腊 | archaeology、archaic、archaeologist | inventory |
-| biblio | 书 | 希腊 | bibliography、bibliophile、bibliotherapy | inventory |
+| troph | 营养 | 希腊 | atrophy、hypertrophy、trophic、dystrophy、trophoblast | inventory |
+| zo | 动物 | 希腊 | zoology、zoo、protozoa、zoological、protozoan、zookeeper | inventory |
+| archae | 古代 | 希腊 | archaeology、archaic、archaeologist、archaeological、archaeologically | inventory |
+| biblio | 书 | 希腊 | bibliography、bibliophile、bibliotherapy、bibliographic、bibliographical | inventory |
 | crypt | 隐藏 | 希腊 | cryptography、cryptic、crypt、encrypt | inventory |
-| esthe | 感觉 | 希腊 | aesthetics、anesthesia、aesthetic | inventory |
+| esthe | 感觉 | 希腊 | aesthetics、anesthesia、aesthetic、anesthetic、esthesiology | inventory |
 | lith | 石头 | 希腊 | lithography、monolith、megalith、lithosphere | inventory |
-| neo | 新 | 希腊 | neolithic、neologism、neoclassical | inventory |
-| olig | 少 | 希腊 | oligarchy、oligopoly | inventory |
-| proto | 第一 | 希腊 | prototype、protocol、protozoa | inventory |
-| pseudo | 假 | 希腊 | pseudonym、pseudoscience、pseudo-intellectual | inventory |
+| neo | 新 | 希腊 | neolithic、neologism、neoclassical、neonatal、neoconservative | inventory |
+| olig | 少 | 希腊 | oligarchy、oligopoly、oligarch、oligarchic | inventory |
+| proto | 第一 | 希腊 | prototype、protocol、protozoa、prototypical、protoplasm | inventory |
+| pseudo | 假 | 希腊 | pseudonym、pseudoscience、pseudo-intellectual、pseudonymous、pseudopod | inventory |
 | theo | 神 | 希腊 | theology、atheist、monotheism、pantheon | inventory |

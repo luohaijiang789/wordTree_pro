@@ -1,0 +1,527 @@
+{
+  "base_url": "http://lhj.bbroot.com",
+  "timeout_ms": 30000,
+  "workers": 1,
+  "retries": 0,
+  "runs": [
+    {
+      "report": "browser.json",
+      "stats": {
+        "startTime": "2026-11-27T09:18:02.166Z",
+        "duration": 401826.268,
+        "expected": 37,
+        "skipped": 0,
+        "unexpected": 4,
+        "flaky": 0
+      },
+      "cases": [
+        {
+          "title": "two local SVG characters speak in bubbles over the reused cafe scene",
+          "status": "passed",
+          "duration_ms": 22732,
+          "error": null
+        },
+        {
+          "title": "role swap keeps character identities and moves the learner composer",
+          "status": "passed",
+          "duration_ms": 3880,
+          "error": null
+        },
+        {
+          "title": "changing the dialogue path resets the visible pair to its opening",
+          "status": "passed",
+          "duration_ms": 2098,
+          "error": null
+        },
+        {
+          "title": "missing decorative images fall back without blocking practice",
+          "status": "failed",
+          "duration_ms": 7307,
+          "error": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.dialogue-stage .scene-character-fallback')\nExpected: 2\nReceived: 0\nTimeout:  5000ms"
+        },
+        {
+          "title": "synthesised playback highlights the current speaker and stop clears it",
+          "status": "passed",
+          "duration_ms": 4297,
+          "error": null
+        },
+        {
+          "title": "the shared picture companion uses the same cafe illustration",
+          "status": "failed",
+          "duration_ms": 7225,
+          "error": "Error: expect(page).toHaveURL(expected) failed\n\nExpected pattern: /\\/explore\\/ielts\\/cafe-scene$/\nReceived string:  \"http://lhj.bbroot.com/concepts/cafe-order\"\nTimeout: 5000ms"
+        },
+        {
+          "title": "daily reading: meet-neighbour",
+          "status": "passed",
+          "duration_ms": 4335,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: meet-neighbour",
+          "status": "passed",
+          "duration_ms": 9926,
+          "error": null
+        },
+        {
+          "title": "daily reading: cafe-order",
+          "status": "passed",
+          "duration_ms": 11920,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: cafe-order",
+          "status": "passed",
+          "duration_ms": 11884,
+          "error": null
+        },
+        {
+          "title": "daily reading: restaurant-meal",
+          "status": "passed",
+          "duration_ms": 3266,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: restaurant-meal",
+          "status": "passed",
+          "duration_ms": 6999,
+          "error": null
+        },
+        {
+          "title": "daily reading: clothes-shopping",
+          "status": "passed",
+          "duration_ms": 3555,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: clothes-shopping",
+          "status": "passed",
+          "duration_ms": 21240,
+          "error": null
+        },
+        {
+          "title": "daily reading: ask-directions",
+          "status": "passed",
+          "duration_ms": 7923,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: ask-directions",
+          "status": "timedOut",
+          "duration_ms": 36179,
+          "error": "Test timeout of 30000ms exceeded."
+        },
+        {
+          "title": "daily reading: train-ticket",
+          "status": "passed",
+          "duration_ms": 5522,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: train-ticket",
+          "status": "passed",
+          "duration_ms": 10543,
+          "error": null
+        },
+        {
+          "title": "daily reading: hotel-checkin",
+          "status": "passed",
+          "duration_ms": 3459,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: hotel-checkin",
+          "status": "passed",
+          "duration_ms": 7718,
+          "error": null
+        },
+        {
+          "title": "daily reading: make-appointment",
+          "status": "passed",
+          "duration_ms": 2825,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: make-appointment",
+          "status": "passed",
+          "duration_ms": 7223,
+          "error": null
+        },
+        {
+          "title": "daily reading: phone-message",
+          "status": "passed",
+          "duration_ms": 2736,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: phone-message",
+          "status": "passed",
+          "duration_ms": 7392,
+          "error": null
+        },
+        {
+          "title": "daily reading: make-plans",
+          "status": "passed",
+          "duration_ms": 4633,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: make-plans",
+          "status": "timedOut",
+          "duration_ms": 37620,
+          "error": "Test timeout of 30000ms exceeded."
+        },
+        {
+          "title": "daily reading: work-clarification",
+          "status": "passed",
+          "duration_ms": 7184,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: work-clarification",
+          "status": "passed",
+          "duration_ms": 8407,
+          "error": null
+        },
+        {
+          "title": "daily reading: ask-for-help",
+          "status": "passed",
+          "duration_ms": 2967,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: ask-for-help",
+          "status": "passed",
+          "duration_ms": 9491,
+          "error": null
+        },
+        {
+          "title": "directory search, honest coverage, mobile layout and keyboard",
+          "status": "passed",
+          "duration_ms": 19812,
+          "error": null
+        },
+        {
+          "title": "alternate role, oral attempt, slots and resetting only current conditions",
+          "status": "passed",
+          "duration_ms": 5143,
+          "error": null
+        },
+        {
+          "title": "corrupt storage stays intact and cross-tab changes freeze writing",
+          "status": "passed",
+          "duration_ms": 6162,
+          "error": null
+        },
+        {
+          "title": "blocked storage falls back to memory and device speech handles start and stop",
+          "status": "passed",
+          "duration_ms": 2846,
+          "error": null
+        },
+        {
+          "title": "daily courses are independent of academic API and unknown routes are 404",
+          "status": "passed",
+          "duration_ms": 3009,
+          "error": null
+        },
+        {
+          "title": "focused lesson shows learning content in first viewport: 1440",
+          "status": "passed",
+          "duration_ms": 4100,
+          "error": null
+        },
+        {
+          "title": "focused lesson shows learning content in first viewport: 390",
+          "status": "passed",
+          "duration_ms": 2280,
+          "error": null
+        },
+        {
+          "title": "focused lesson shows learning content in first viewport: 320",
+          "status": "passed",
+          "duration_ms": 2013,
+          "error": null
+        },
+        {
+          "title": "guided reading advances through original exchanges into learner output",
+          "status": "passed",
+          "duration_ms": 5033,
+          "error": null
+        },
+        {
+          "title": "settings and references can be opened with the keyboard without covering the lesson",
+          "status": "passed",
+          "duration_ms": 5880,
+          "error": null
+        },
+        {
+          "title": "scene directory has a clear start action and retains all courses",
+          "status": "passed",
+          "duration_ms": 7712,
+          "error": null
+        }
+      ]
+    },
+    {
+      "report": "browser-final.json",
+      "stats": {
+        "startTime": "2026-11-27T09:28:31.211Z",
+        "duration": 247883.927,
+        "expected": 41,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "cases": [
+        {
+          "title": "two local SVG characters speak in bubbles over the reused cafe scene",
+          "status": "passed",
+          "duration_ms": 5132,
+          "error": null
+        },
+        {
+          "title": "role swap keeps character identities and moves the learner composer",
+          "status": "passed",
+          "duration_ms": 3445,
+          "error": null
+        },
+        {
+          "title": "changing the dialogue path resets the visible pair to its opening",
+          "status": "passed",
+          "duration_ms": 10205,
+          "error": null
+        },
+        {
+          "title": "missing decorative images fall back without blocking practice",
+          "status": "passed",
+          "duration_ms": 2155,
+          "error": null
+        },
+        {
+          "title": "synthesised playback highlights the current speaker and stop clears it",
+          "status": "passed",
+          "duration_ms": 1702,
+          "error": null
+        },
+        {
+          "title": "the shared picture companion uses the same cafe illustration",
+          "status": "passed",
+          "duration_ms": 3239,
+          "error": null
+        },
+        {
+          "title": "daily reading: meet-neighbour",
+          "status": "passed",
+          "duration_ms": 4598,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: meet-neighbour",
+          "status": "passed",
+          "duration_ms": 8970,
+          "error": null
+        },
+        {
+          "title": "daily reading: cafe-order",
+          "status": "passed",
+          "duration_ms": 7109,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: cafe-order",
+          "status": "passed",
+          "duration_ms": 9201,
+          "error": null
+        },
+        {
+          "title": "daily reading: restaurant-meal",
+          "status": "passed",
+          "duration_ms": 3315,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: restaurant-meal",
+          "status": "passed",
+          "duration_ms": 7601,
+          "error": null
+        },
+        {
+          "title": "daily reading: clothes-shopping",
+          "status": "passed",
+          "duration_ms": 2881,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: clothes-shopping",
+          "status": "passed",
+          "duration_ms": 7860,
+          "error": null
+        },
+        {
+          "title": "daily reading: ask-directions",
+          "status": "passed",
+          "duration_ms": 3111,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: ask-directions",
+          "status": "passed",
+          "duration_ms": 8744,
+          "error": null
+        },
+        {
+          "title": "daily reading: train-ticket",
+          "status": "passed",
+          "duration_ms": 3651,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: train-ticket",
+          "status": "passed",
+          "duration_ms": 7285,
+          "error": null
+        },
+        {
+          "title": "daily reading: hotel-checkin",
+          "status": "passed",
+          "duration_ms": 2503,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: hotel-checkin",
+          "status": "passed",
+          "duration_ms": 8293,
+          "error": null
+        },
+        {
+          "title": "daily reading: make-appointment",
+          "status": "passed",
+          "duration_ms": 3188,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: make-appointment",
+          "status": "passed",
+          "duration_ms": 20110,
+          "error": null
+        },
+        {
+          "title": "daily reading: phone-message",
+          "status": "passed",
+          "duration_ms": 4201,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: phone-message",
+          "status": "passed",
+          "duration_ms": 9206,
+          "error": null
+        },
+        {
+          "title": "daily reading: make-plans",
+          "status": "passed",
+          "duration_ms": 3568,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: make-plans",
+          "status": "passed",
+          "duration_ms": 8810,
+          "error": null
+        },
+        {
+          "title": "daily reading: work-clarification",
+          "status": "passed",
+          "duration_ms": 6262,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: work-clarification",
+          "status": "passed",
+          "duration_ms": 9108,
+          "error": null
+        },
+        {
+          "title": "daily reading: ask-for-help",
+          "status": "passed",
+          "duration_ms": 5129,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: ask-for-help",
+          "status": "passed",
+          "duration_ms": 10133,
+          "error": null
+        },
+        {
+          "title": "directory search, honest coverage, mobile layout and keyboard",
+          "status": "passed",
+          "duration_ms": 9336,
+          "error": null
+        },
+        {
+          "title": "alternate role, oral attempt, slots and resetting only current conditions",
+          "status": "passed",
+          "duration_ms": 4116,
+          "error": null
+        },
+        {
+          "title": "corrupt storage stays intact and cross-tab changes freeze writing",
+          "status": "passed",
+          "duration_ms": 4736,
+          "error": null
+        },
+        {
+          "title": "blocked storage falls back to memory and device speech handles start and stop",
+          "status": "passed",
+          "duration_ms": 2545,
+          "error": null
+        },
+        {
+          "title": "daily courses are independent of academic API and unknown routes are 404",
+          "status": "passed",
+          "duration_ms": 2460,
+          "error": null
+        },
+        {
+          "title": "focused lesson shows learning content in first viewport: 1440",
+          "status": "passed",
+          "duration_ms": 6895,
+          "error": null
+        },
+        {
+          "title": "focused lesson shows learning content in first viewport: 390",
+          "status": "passed",
+          "duration_ms": 1919,
+          "error": null
+        },
+        {
+          "title": "focused lesson shows learning content in first viewport: 320",
+          "status": "passed",
+          "duration_ms": 1537,
+          "error": null
+        },
+        {
+          "title": "guided reading advances through original exchanges into learner output",
+          "status": "passed",
+          "duration_ms": 4950,
+          "error": null
+        },
+        {
+          "title": "settings and references can be opened with the keyboard without covering the lesson",
+          "status": "passed",
+          "duration_ms": 2371,
+          "error": null
+        },
+        {
+          "title": "scene directory has a clear start action and retains all courses",
+          "status": "passed",
+          "duration_ms": 2523,
+          "error": null
+        }
+      ]
+    }
+  ],
+  "notes": "Original failures retained. Final/recheck reports use the final build; screenshots there replace initial captures. Synthesised voice control is stubbed, actual audio and learning gains are not measured."
+}

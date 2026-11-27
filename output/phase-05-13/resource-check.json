@@ -1,0 +1,9 @@
+{
+  "bounded_project_worker_io_only": true,
+  "restored": true,
+  "other_services_changed": false,
+  "sql_timeout_ms": 3000,
+  "http_timeout_ms": 5000,
+  "browser_timeout_ms": 30000,
+  "notes": "Final build/acceptance used temporary idle I/O for two verified project root production trees. This does not establish full-load stability."
+}

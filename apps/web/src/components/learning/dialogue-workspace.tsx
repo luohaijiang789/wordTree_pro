@@ -1,5 +1,7 @@
 "use client";
 import Link from "next/link";
+import { DialogueMessage, SceneBackdrop } from "./dialogue-scene";
+import { sceneFor } from "@/lib/dialogue-scenes";
 import { useEffect, useRef, useState } from "react";
 import {
   ArrowLeft,
@@ -46,6 +48,8 @@ export function DialogueWorkspace({
     [rate, setRate] = useState(0.85);
   const [step, setStep] = useState("read");
   const [pair, setPair] = useState(0);
+  const [speaker, setSpeaker] = useState<string | null>(null);
+  const scene = sceneFor(course.id);
   const path = course.paths.find((p) => p.id === pathId)!;
   const [hydrated, setHydrated] = useState(false);
   useEffect(() => setHydrated(true), []);
@@ -53,6 +57,7 @@ export function DialogueWorkspace({
   const speechRun = useRef(0);
   function stop() {
     speaking.current = false;
+    setSpeaker(null);
     setAudioMessage("");
     speechRun.current += 1;
     if (typeof window !== "undefined" && "speechSynthesis" in window)
@@ -60,12 +65,12 @@ export function DialogueWorkspace({
   }
   useEffect(() => {
     stop();
-    return stop;
     setPair(0);
+    return stop;
   }, [pathId, roleId, values]);
   const text = (s: string, lang: "en" | "zh" = "en") =>
     fill(s, course, values, lang);
-  function speak(lines: string[]) {
+  function speak(lines: string[], roles?: string[]) {
     stop();
     if (
       !("speechSynthesis" in window) ||
@@ -82,9 +87,15 @@ export function DialogueWorkspace({
       if (!speaking.current || run !== speechRun.current) return;
       if (n >= lines.length) {
         speaking.current = false;
+        setSpeaker(null);
         setAudioMessage("朗读结束。");
         return;
       }
+      setSpeaker(
+        roles?.[n] ||
+          path.turns.find((t) => text(t.line.en) === lines[n])?.role ||
+          null,
+      );
       const u = new SpeechSynthesisUtterance(lines[n++]);
       u.lang = "en-GB";
       u.rate = rate;
@@ -92,6 +103,7 @@ export function DialogueWorkspace({
       u.onerror = () => {
         if (run !== speechRun.current) return;
         speaking.current = false;
+        setSpeaker(null);
         setAudioMessage("设备朗读不可用，请阅读文本。");
       };
       window.speechSynthesis.speak(u);
@@ -111,14 +123,18 @@ export function DialogueWorkspace({
   const pairTurns = path.turns.slice(pair * 2, pair * 2 + 2);
   const pairs = Math.ceil(path.turns.length / 2);
   return (
-    <article className="dialogue-workspace">
+    <article className="dialogue-workspace dialogue-in-scene">
+      <SceneBackdrop scene={scene} />
       <header className="dialogue-topline">
         <Link href="/concepts" aria-label="返回全部日常场景">
           <ArrowLeft aria-hidden />
           场景
         </Link>
         <h1>{course.title}</h1>
-        <span className="dialogue-course-tag">日常英语</span>
+        <a className="dialogue-picture-link" href={scene.pictureHref}>
+          看图认词 · {scene.label}
+          <ArrowRight aria-hidden />
+        </a>
       </header>
       <div className="dialogue-task">
         <span>本次任务</span>
@@ -259,44 +275,35 @@ export function DialogueWorkspace({
             {audioMessage}
           </p>
           <TabsContent value="read">
-            <section className="dialogue-reader" aria-label="分段听读">
+            <section
+              className="dialogue-reader dialogue-stage"
+              aria-label="分段听读"
+            >
               <div className="dialogue-reader-heading">
                 <div>
-                  <p className="dialogue-kicker">LISTEN & NOTICE</p>
-                  <h2>先听懂，再跟着说</h2>
+                  <p className="dialogue-kicker">A LITTLE CONVERSATION</p>
+                  <h2>听听他们怎么说</h2>
                 </div>
                 <span aria-live="polite">
                   第 {pair + 1} / {pairs} 段
                 </span>
               </div>
-              <div className="dialogue-pair">
+              <div className="dialogue-pair" aria-live="polite">
                 {pairTurns.map((t) => (
-                  <div
+                  <DialogueMessage
                     key={t.id}
-                    className={cn(
-                      "dialogue-line",
-                      t.role === roleId && "dialogue-line-own",
-                    )}
+                    className="dialogue-line"
+                    course={course}
+                    roleId={t.role}
+                    learnerRole={roleId}
+                    speaking={speaker === t.role}
+                    onSpeak={() => speak([text(t.line.en)], [t.role])}
                   >
                     {t.stage && (
                       <p className="dialogue-stage">{text(t.stage.zh, "zh")}</p>
                     )}
-                    <div className="dialogue-speaker">
-                      <span>
-                        {course.roles.find((r) => r.id === t.role)?.label.zh}
-                        {t.role === roleId ? " · 你的角色" : ""}
-                      </span>
-                      <Button
-                        size="sm"
-                        variant="ghost"
-                        aria-label={`朗读 ${t.id}`}
-                        onClick={() => speak([text(t.line.en)])}
-                      >
-                        <Volume2 aria-hidden />
-                      </Button>
-                    </div>
                     {bi(t.line)}
-                  </div>
+                  </DialogueMessage>
                 ))}
               </div>
               <div className="dialogue-reader-actions">
@@ -304,7 +311,12 @@ export function DialogueWorkspace({
                   size="sm"
                   variant="outline"
                   disabled={!hydrated}
-                  onClick={() => speak(pairTurns.map((t) => text(t.line.en)))}
+                  onClick={() =>
+                    speak(
+                      pairTurns.map((t) => text(t.line.en)),
+                      pairTurns.map((t) => t.role),
+                    )
+                  }
                 >
                   <Headphones data-icon="inline-start" />
                   听这一段
@@ -393,6 +405,13 @@ export function DialogueWorkspace({
         <p>{disclosure}</p>
         <p>
           对话与译文为原创虚构范例。设备合成朗读；口头尝试为自报，输入与口语不自动评分。项目来源核对不等于专家认证。
+        </p>
+        <p>
+          人物：
+          <a href="https://www.openpeeps.com/" target="_blank" rel="noreferrer">
+            Open Peeps · Pablo Stanley · CC0
+          </a>
+          。背景复用本项目看图场景；插画只用于语境氛围，不表示真人或真实发音。
         </p>
         <ul>
           {course.evidence.map((url) => (
@@ -554,158 +573,175 @@ function Round({
           </p>
           {turn && (
             <>
-              <div className="dialogue-cue">
-                <strong>对方刚才说</strong>
-                {(() => {
-                  const index = path.turns.indexOf(turn);
-                  const previous = path.turns[index - 1];
-                  return previous ? (
-                    <>
-                      {bi(previous.line)}
-                      <Button
-                        size="sm"
-                        variant="ghost"
-                        onClick={() => speak([text(previous.line.en)])}
-                      >
-                        <Volume2 aria-hidden />
-                        听对方
-                      </Button>
-                    </>
-                  ) : (
-                    <p>由你先开口。{text(path.situation.zh, "zh")}</p>
-                  );
-                })()}
-                {turn.stage && (
-                  <p className="dialogue-stage">{text(turn.stage.zh, "zh")}</p>
-                )}
+              <div className="dialogue-cue scene-cue">
+                <DialogueMessage
+                  course={course}
+                  roleId={course.roles.find((r) => r.id !== roleId)!.id}
+                  learnerRole={roleId}
+                  onSpeak={
+                    path.turns.indexOf(turn) > 0
+                      ? () => {
+                          const prior =
+                            path.turns[path.turns.indexOf(turn) - 1];
+                          speak([text(prior.line.en)]);
+                        }
+                      : undefined
+                  }
+                >
+                  <small>
+                    {path.turns.indexOf(turn) > 0
+                      ? "对方刚才说"
+                      : "场景开始 · 由你先开口"}
+                  </small>
+                  {(() => {
+                    const prior = path.turns[path.turns.indexOf(turn) - 1];
+                    return prior ? (
+                      bi(prior.line)
+                    ) : (
+                      <p>{text(path.situation.zh, "zh")}</p>
+                    );
+                  })()}
+                  {turn.stage && (
+                    <p className="dialogue-stage">
+                      {text(turn.stage.zh, "zh")}
+                    </p>
+                  )}
+                </DialogueMessage>
               </div>
-              {!attempt ? (
-                <>
-                  <label htmlFor="role-draft">你的英语回应</label>
-                  <Textarea
-                    id="role-draft"
-                    value={draft}
-                    onChange={(e) => setDraft(e.target.value)}
-                    maxLength={3000}
-                    disabled={disabled}
-                    placeholder="先自己表达，再看参考。可以有不同的正确说法。"
-                  />
-                  <label className="dialogue-check">
-                    <input
-                      type="checkbox"
-                      checked={oral}
-                      onChange={(e) => setOral(e.target.checked)}
+              <DialogueMessage
+                className="scene-compose"
+                course={course}
+                roleId={roleId}
+                learnerRole={roleId}
+              >
+                {!attempt ? (
+                  <>
+                    <label htmlFor="role-draft">你的英语回应</label>
+                    <Textarea
+                      id="role-draft"
+                      value={draft}
+                      onChange={(e) => setDraft(e.target.value)}
+                      maxLength={3000}
                       disabled={disabled}
+                      placeholder="先自己表达，再看参考。可以有不同的正确说法。"
                     />
-                    我已口头作答（自报，无录音）
-                  </label>
-                  <div className="daily-actions">
-                    <Button
-                      disabled={disabled || (!draft.trim() && !oral)}
-                      onClick={() =>
-                        save({
-                          ...round,
-                          attempts: {
-                            ...round.attempts,
-                            [turn.id]: {
-                              first: draft.trim(),
-                              spoken: oral,
-                              hint,
-                              revealed: true,
-                              checks: [],
-                            },
-                          },
-                        })
-                      }
-                    >
-                      保留首次作答，查看参考
-                    </Button>
-                    <Button
-                      variant="outline"
-                      disabled={disabled}
-                      onClick={() => setHint(true)}
-                    >
-                      需要提示
-                    </Button>
-                  </div>
-                  {hint && <p role="status">{text(turn.hint, "zh")}</p>}
-                </>
-              ) : (
-                <div className="dialogue-feedback">
-                  <p>
-                    <strong>你的首次作答：</strong>
-                    {attempt.first || "已自报口头作答"}
-                    {attempt.spoken && attempt.first
-                      ? "（也进行了口头练习）"
-                      : ""}
-                  </p>
-                  <p>
-                    {attempt.hint
-                      ? "本次使用过提示。"
-                      : "本次查看参考前未使用提示。"}
-                    自由表达未自动判分。
-                  </p>
-                  <h3>一种自然的说法</h3>
-                  {bi(turn.line)}
-                  <Button
-                    size="sm"
-                    variant="outline"
-                    onClick={() => speak([text(turn.line.en)])}
-                  >
-                    <Volume2 aria-hidden />
-                    听参考
-                  </Button>
-                  {turn.alternatives.map((a) => (
-                    <div key={a.en}>
-                      <small>也可以说</small>
-                      {bi(a)}
-                    </div>
-                  ))}
-                  <h3>对照你的表达，自查沟通任务</h3>
-                  {turn.checks.map((c) => (
-                    <label className="dialogue-check" key={c}>
+                    <label className="dialogue-check">
                       <input
                         type="checkbox"
-                        checked={attempt.checks.includes(c)}
+                        checked={oral}
+                        onChange={(e) => setOral(e.target.checked)}
                         disabled={disabled}
-                        onChange={(e) => checkTurn(c, e.target.checked)}
                       />
-                      {text(c, "zh")}
+                      我已口头作答（自报，无录音）
                     </label>
-                  ))}
-                  <p role="status">
-                    {attempt.checks.length === turn.checks.length
-                      ? "你已自查本轮任务；这是一条练习记录，不代表自动评分或掌握。"
-                      : "还需自查：" +
-                        turn.checks
-                          .filter((c) => !attempt.checks.includes(c))
-                          .map((c) => text(c, "zh"))
-                          .join("；")}
-                  </p>
-                  <Button
-                    disabled={disabled || round.position === turns.length - 1}
-                    onClick={() => {
-                      save({ ...round, position: round.position + 1 });
-                      setDraft("");
-                      setOral(false);
-                      setHint(false);
-                    }}
-                  >
-                    下一次回应
-                  </Button>
-                  {round.position === turns.length - 1 && (
-                    <>
-                      <p>
-                        已到本角色最后一轮。完成自查后，可以换条件自己表达。
-                      </p>
-                      <Button onClick={onTransfer} disabled={disabled}>
-                        换个条件，自己表达
-                        <ArrowRight data-icon="inline-end" />
+                    <div className="daily-actions">
+                      <Button
+                        disabled={disabled || (!draft.trim() && !oral)}
+                        onClick={() =>
+                          save({
+                            ...round,
+                            attempts: {
+                              ...round.attempts,
+                              [turn.id]: {
+                                first: draft.trim(),
+                                spoken: oral,
+                                hint,
+                                revealed: true,
+                                checks: [],
+                              },
+                            },
+                          })
+                        }
+                      >
+                        保留首次作答，查看参考
                       </Button>
-                    </>
-                  )}
-                </div>
-              )}
+                      <Button
+                        variant="outline"
+                        disabled={disabled}
+                        onClick={() => setHint(true)}
+                      >
+                        需要提示
+                      </Button>
+                    </div>
+                    {hint && <p role="status">{text(turn.hint, "zh")}</p>}
+                  </>
+                ) : (
+                  <div className="dialogue-feedback">
+                    <p>
+                      <strong>你的首次作答：</strong>
+                      {attempt.first || "已自报口头作答"}
+                      {attempt.spoken && attempt.first
+                        ? "（也进行了口头练习）"
+                        : ""}
+                    </p>
+                    <p>
+                      {attempt.hint
+                        ? "本次使用过提示。"
+                        : "本次查看参考前未使用提示。"}
+                      自由表达未自动判分。
+                    </p>
+                    <h3>一种自然的说法</h3>
+                    {bi(turn.line)}
+                    <Button
+                      size="sm"
+                      variant="outline"
+                      onClick={() => speak([text(turn.line.en)])}
+                    >
+                      <Volume2 aria-hidden />
+                      听参考
+                    </Button>
+                    {turn.alternatives.map((a) => (
+                      <div key={a.en}>
+                        <small>也可以说</small>
+                        {bi(a)}
+                      </div>
+                    ))}
+                    <h3>对照你的表达，自查沟通任务</h3>
+                    {turn.checks.map((c) => (
+                      <label className="dialogue-check" key={c}>
+                        <input
+                          type="checkbox"
+                          checked={attempt.checks.includes(c)}
+                          disabled={disabled}
+                          onChange={(e) => checkTurn(c, e.target.checked)}
+                        />
+                        {text(c, "zh")}
+                      </label>
+                    ))}
+                    <p role="status">
+                      {attempt.checks.length === turn.checks.length
+                        ? "你已自查本轮任务；这是一条练习记录，不代表自动评分或掌握。"
+                        : "还需自查：" +
+                          turn.checks
+                            .filter((c) => !attempt.checks.includes(c))
+                            .map((c) => text(c, "zh"))
+                            .join("；")}
+                    </p>
+                    <Button
+                      disabled={disabled || round.position === turns.length - 1}
+                      onClick={() => {
+                        save({ ...round, position: round.position + 1 });
+                        setDraft("");
+                        setOral(false);
+                        setHint(false);
+                      }}
+                    >
+                      下一次回应
+                    </Button>
+                    {round.position === turns.length - 1 && (
+                      <>
+                        <p>
+                          已到本角色最后一轮。完成自查后，可以换条件自己表达。
+                        </p>
+                        <Button onClick={onTransfer} disabled={disabled}>
+                          换个条件，自己表达
+                          <ArrowRight data-icon="inline-end" />
+                        </Button>
+                      </>
+                    )}
+                  </div>
+                )}
+              </DialogueMessage>
             </>
           )}
           <details className="dialogue-response-check">

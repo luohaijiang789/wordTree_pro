@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { SceneBackdrop } from "./dialogue-scene";
+import { sceneFor } from "@/lib/dialogue-scenes";
 import {
   ArrowUpRight,
   Coffee,
@@ -79,6 +81,10 @@ export function DailyDirectory({
         </Link>
       </header>
       <div className="daily-start">
+        <SceneBackdrop
+          scene={sceneFor("cafe-order")}
+          className="daily-start-backdrop"
+        />
         <Coffee aria-hidden />
         <div>
           <strong>从一杯咖啡开始</strong>
@@ -147,6 +153,18 @@ export function DailyDirectory({
               href={`/concepts/${c.id}`}
               key={c.id}
             >
+              <div className="daily-scene-cover">
+                <SceneBackdrop
+                  scene={sceneFor(c.id)}
+                  className="scene-cover-backdrop"
+                />
+                <span>{sceneFor(c.id).label}里的英语</span>
+                <div className="daily-scene-people">
+                  {sceneFor(c.id).actors.map((src) => (
+                    <img src={src} key={src} alt="" />
+                  ))}
+                </div>
+              </div>
               <div className="daily-card-top">
                 <span className="daily-scene-icon">
                   <Icon aria-hidden />

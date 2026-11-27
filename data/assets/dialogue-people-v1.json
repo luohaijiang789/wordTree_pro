@@ -1,0 +1,51 @@
+{
+  "source": "https://www.openpeeps.com/",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "license_text_source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/CC0-1.0.txt",
+  "license_path": "data/licenses/open-peeps-CC0-1.0.txt",
+  "license_sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+  "downloaded_at": "2026-11-27",
+  "items": [
+    {
+      "id": "visitor",
+      "path": "/learning/people/visitor-v1.svg",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53633a7371bbe22da4c986_peep-standing-25.svg",
+      "sha256": "0c33051d7b39f72328403bd39159a82e44aaef45520f28178914caf0fd3d176d",
+      "bytes": 42154,
+      "author": "Pablo Stanley",
+      "license": "CC0-1.0",
+      "modified": false
+    },
+    {
+      "id": "host",
+      "path": "/learning/people/host-v1.svg",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e536097c6b24990d02eef77_peep-standing-3.svg",
+      "sha256": "eeecd4f64dc85e88072f9533073da90df4b17683875e7a26a988fd23264d050f",
+      "bytes": 38146,
+      "author": "Pablo Stanley",
+      "license": "CC0-1.0",
+      "modified": false
+    },
+    {
+      "id": "colleague",
+      "path": "/learning/people/colleague-v1.svg",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5360ee67293aa268617c67_peep-standing-6.svg",
+      "sha256": "8f779463fb2f05b1cc1f54859d53d3fe2d81c636f55092fc34d540e415124ad1",
+      "bytes": 43018,
+      "author": "Pablo Stanley",
+      "license": "CC0-1.0",
+      "modified": false
+    },
+    {
+      "id": "friend",
+      "path": "/learning/people/friend-v1.svg",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53613f9b55b0a5a457c452_peep-standing-10.svg",
+      "sha256": "dbb5094014315744cca7e73d3387722df73bdb1a5be8007a9c208b9710042b28",
+      "bytes": 47567,
+      "author": "Pablo Stanley",
+      "license": "CC0-1.0",
+      "modified": false
+    }
+  ],
+  "notes": "Unmodified ready-to-download standing SVGs. Local serving, illustrative characters, no real people or recordings. CC legalcode endpoint returned403; standard CC0 text retained from SPDX."
+}

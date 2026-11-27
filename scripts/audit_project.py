@@ -365,6 +365,28 @@ def main():
         layout = json.loads((ROOT / f'output/phase-05-12/layout-{width}.json').read_text())
         require(layout['width'] == width and layout['firstHalf'] and layout['fullyVisible'], 'Learning content is not visible in the initial viewport')
     print('PASS: focused dialogue design, preserved content and actual desktop/phone viewport evidence')
+    scene_ui = verify_preview_receipt(ROOT / 'output/phase-05-13/preview-manifest.json')
+    require(scene_ui['status'] == 'verified-scene-dialogues' and scene_ui['bundle_sha256'] == digest(daily_path), 'Scene dialogue acceptance/content mismatch')
+    people = json.loads((ROOT / 'data/assets/dialogue-people-v1.json').read_text())
+    require(digest(ROOT / people['license_path']) == people['license_sha256'], 'Character license text mismatch')
+    require(len(people['items']) == scene_ui['people_downloaded'] == 4, 'Character download scope mismatch')
+    for person in people['items']:
+        asset = ROOT / 'apps/web/public' / person['path'].lstrip('/')
+        require(digest(asset) == person['sha256'] and person['license'] == 'CC0-1.0' and person['source_url'].startswith('https://cdn.prod.website-files.com/'), 'Character source/license/hash missing')
+        for node in ET.fromstring(asset.read_bytes()).iter():
+            require(node.tag.split('}')[-1] not in ('script','foreignObject','image'), 'Unsafe SVG element')
+            for key, value in node.attrib.items():
+                require(not key.lower().startswith('on'), 'Unsafe SVG handler')
+                if key.split('}')[-1] == 'href': require(value.startswith('#'), 'External SVG reference')
+    scenes = json.loads((ROOT / 'data/assets/dialogue-scenes-v1.json').read_text())
+    require(set(scenes['mappings']) == {c['id'] for c in daily_pack['courses']}, 'Dialogue scene coverage missing')
+    portrait_paths = {x['path'] for x in people['items']}
+    raster_paths = {x['path'] for x in asset_manifest['items']}
+    for item in scenes['mappings'].values():
+        require(len(item['actors']) == 2 and len(set(item['actors'])) == 2 and set(item['actors']) <= portrait_paths, 'Character identities missing')
+        require(item.get('image') in raster_paths or item.get('art') in ('room','mall'), 'Untracked scene background')
+        require(item['pictureHref'].startswith('/explore/'), 'Picture-learning companion missing')
+    print('PASS: downloaded CC0 characters, SVG safety and shared picture-learning backgrounds')
     kitchen = json.loads((ROOT / 'output/phase-05-02a/source-manifest.json').read_text())
     require(kitchen['status'] == 'draft' and kitchen['published'] is False and kitchen.get('browser_checked') is True,
             'Kitchen review manuscript must remain a checked, unpublished draft')

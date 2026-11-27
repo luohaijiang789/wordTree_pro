@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "kind": "presentation-only-reuse",
+  "mappings": {
+    "meet-neighbour": {
+      "art": "room",
+      "label": "房间",
+      "pictureHref": "/explore/ielts/room-map",
+      "actors": [
+        "/learning/people/visitor-v1.svg",
+        "/learning/people/friend-v1.svg"
+      ]
+    },
+    "cafe-order": {
+      "image": "/learning/scenes/cafe-v1.webp",
+      "label": "咖啡馆",
+      "pictureHref": "/explore/ielts/cafe-scene",
+      "actors": [
+        "/learning/people/visitor-v1.svg",
+        "/learning/people/host-v1.svg"
+      ]
+    },
+    "restaurant-meal": {
+      "image": "/learning/scenes/cafe-v1.webp",
+      "label": "咖啡馆",
+      "pictureHref": "/explore/ielts/cafe-scene",
+      "actors": [
+        "/learning/people/friend-v1.svg",
+        "/learning/people/host-v1.svg"
+      ]
+    },
+    "clothes-shopping": {
+      "art": "mall",
+      "label": "商场",
+      "pictureHref": "/explore/ielts/mall-map",
+      "actors": [
+        "/learning/people/visitor-v1.svg",
+        "/learning/people/colleague-v1.svg"
+      ]
+    },
+    "ask-directions": {
+      "image": "/learning/scenes/park-v1.webp",
+      "label": "公园",
+      "pictureHref": "/explore/ielts/park-scene",
+      "actors": [
+        "/learning/people/colleague-v1.svg",
+        "/learning/people/friend-v1.svg"
+      ]
+    },
+    "train-ticket": {
+      "image": "/learning/scenes/station-v1.webp",
+      "label": "车站",
+      "pictureHref": "/explore/ielts/station-scene",
+      "actors": [
+        "/learning/people/visitor-v1.svg",
+        "/learning/people/host-v1.svg"
+      ]
+    },
+    "hotel-checkin": {
+      "art": "room",
+      "label": "房间",
+      "pictureHref": "/explore/ielts/room-map",
+      "actors": [
+        "/learning/people/friend-v1.svg",
+        "/learning/people/host-v1.svg"
+      ]
+    },
+    "make-appointment": {
+      "art": "mall",
+      "label": "商场",
+      "pictureHref": "/explore/ielts/mall-map",
+      "actors": [
+        "/learning/people/visitor-v1.svg",
+        "/learning/people/colleague-v1.svg"
+      ]
+    },
+    "phone-message": {
+      "image": "/learning/scenes/library-v1.webp",
+      "label": "图书馆",
+      "pictureHref": "/explore/toefl/library-scene",
+      "actors": [
+        "/learning/people/friend-v1.svg",
+        "/learning/people/host-v1.svg"
+      ]
+    },
+    "make-plans": {
+      "image": "/learning/scenes/park-v1.webp",
+      "label": "公园",
+      "pictureHref": "/explore/ielts/park-scene",
+      "actors": [
+        "/learning/people/visitor-v1.svg",
+        "/learning/people/friend-v1.svg"
+      ]
+    },
+    "work-clarification": {
+      "image": "/learning/scenes/library-v1.webp",
+      "label": "图书馆",
+      "pictureHref": "/explore/toefl/library-scene",
+      "actors": [
+        "/learning/people/colleague-v1.svg",
+        "/learning/people/host-v1.svg"
+      ]
+    },
+    "ask-for-help": {
+      "image": "/learning/scenes/station-v1.webp",
+      "label": "车站",
+      "pictureHref": "/explore/ielts/station-scene",
+      "actors": [
+        "/learning/people/friend-v1.svg",
+        "/learning/people/host-v1.svg"
+      ]
+    }
+  },
+  "raster_source_manifest": "data/assets/generated-scenes-v1.json",
+  "native_renderer": "apps/web/src/components/learning/artwork.tsx",
+  "notes": "Original picture-learning assets reused without changes. Backdrops give scene context, not route instructions, actual shops or exact salons/hotels. Room/mall use the existing native illustration; cafe/station/park/library use the existing generated images. No new curriculum data or publications."
+}

@@ -1,6 +1,6 @@
 {
   "status": "verified-focused-dialogue-design",
-  "historical": false,
+  "historical": true,
   "web_build_id": "FFFHvKhAq1R3GQ9qvc-Uz",
   "base_url": "http://lhj.bbroot.com",
   "courses_unchanged": 12,
@@ -75,5 +75,6 @@
     "output/phase-05-12/unit.log": "9eabed38c592a067c69f947c86907fbc4559aa310e4904d8d9a4db79f819ca15",
     "output/phase-05-12/wrong-placement.png": "ea8dce49ae3aa1fc2abfb6263a41647f55a5cf01cc619ba6274639d7c950aa25",
     "output/phase-05-12/audit.log": "c6a79f484545312967e6f4bd2523f77c8033a1bd2c9dea9aeef58ba856572428"
-  }
+  },
+  "source_commit": "315bc4c"
 }

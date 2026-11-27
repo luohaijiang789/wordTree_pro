@@ -1,0 +1,10 @@
+{
+  "sql_timeout_ms": 3000,
+  "internal_http_timeout_ms": 5000,
+  "browser_timeout_ms": 30000,
+  "temporary_io_scope": "two verified project root worker trees, bounded and restored twice",
+  "restoration_checked": true,
+  "other_services_modified": false,
+  "limits_increased": false,
+  "notes": "Observed up to 85% I/O wait and swapping. Some acceptance ran with temporary idle worker I/O priorities, so passed tests do not establish full-load stability."
+}

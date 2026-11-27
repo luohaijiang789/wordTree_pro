@@ -1,8 +1,50 @@
 import Link from "next/link";
-import { ArrowUpRight, MessageCircle, Headphones, Repeat2 } from "lucide-react";
+import {
+  ArrowUpRight,
+  Coffee,
+  Utensils,
+  ShoppingBag,
+  MapPin,
+  TrainFront,
+  Hotel,
+  CalendarDays,
+  Phone,
+  Users,
+  BriefcaseBusiness,
+  LifeBuoy,
+  MessagesSquare,
+} from "lucide-react";
 import { dailyPack } from "@/lib/daily-content";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+const sceneIcons: Record<string, typeof Coffee> = {
+  users: Users,
+  coffee: Coffee,
+  utensils: Utensils,
+  shopping: ShoppingBag,
+  map: MapPin,
+  train: TrainFront,
+  hotel: Hotel,
+  calendar: CalendarDays,
+  phone: Phone,
+  message: MessagesSquare,
+  briefcase: BriefcaseBusiness,
+  help: LifeBuoy,
+};
+const sceneNames: Record<string, string> = {
+  "meet-neighbour": "认识新邻居",
+  "cafe-order": "咖啡点单",
+  "restaurant-meal": "餐厅用餐",
+  "clothes-shopping": "衣物购物",
+  "ask-directions": "问路与确认",
+  "train-ticket": "买票与延误",
+  "hotel-checkin": "酒店入住",
+  "make-appointment": "预约与改期",
+  "phone-message": "电话留言",
+  "make-plans": "约朋友见面",
+  "work-clarification": "工作沟通",
+  "ask-for-help": "遗失物品求助",
+};
 export function DailyDirectory({
   q = "",
   category = "",
@@ -28,33 +70,29 @@ export function DailyDirectory({
     <section className="daily-directory">
       <header className="daily-hero">
         <div>
-          <p className="daily-eyebrow">EVERYDAY ENGLISH · SAY IT, USE IT</p>
-          <h1>把英语，用进日常。</h1>
-          <p>从打招呼到改约时间，练习把一件事说清楚、办成。</p>
-          <p className="daily-muted">
-            12 个完整场景 · 24 条对话路径 · 双角色练习
-          </p>
+          <p className="daily-eyebrow">REAL LIFE, REAL CONVERSATIONS</p>
+          <h1>日常英语，开口就能用。</h1>
+          <p>选一件生活小事，听懂对方，再练习自己的回应。</p>
         </div>
-        <div className="daily-hero-route">
-          <span>
-            <Headphones aria-hidden />
-            听懂对方
-          </span>
-          <span>
-            <MessageCircle aria-hidden />
-            自己开口
-          </span>
-          <span>
-            <Repeat2 aria-hidden />
-            换个条件再说
-          </span>
-        </div>
-      </header>
-      <div className="daily-section-heading">
-        <h2>今天，你想办成什么事？</h2>
         <Link href="/concepts?track=academic" prefetch={false}>
-          学术与技术课程 <ArrowUpRight aria-hidden size={16} />
+          学术与技术课程 <ArrowUpRight aria-hidden />
         </Link>
+      </header>
+      <div className="daily-start">
+        <Coffee aria-hidden />
+        <div>
+          <strong>从一杯咖啡开始</strong>
+          <span>第一次来？先练清楚地说出饮品、杯型和外带。</span>
+        </div>
+        <Button asChild>
+          <Link href="/concepts/cafe-order" prefetch={false}>
+            开始这一课 <ArrowUpRight data-icon="inline-end" />
+          </Link>
+        </Button>
+      </div>
+      <div className="daily-section-heading">
+        <h2>选择一个日常场景</h2>
+        <span>12 个场景 · 每课 2 条对话路径</span>
       </div>
       <form
         action="/concepts"
@@ -97,38 +135,41 @@ export function DailyDirectory({
         ))}
       </nav>
       <p className="daily-muted">
-        {courses.length} 个可练习场景。记录仅存本机；完成自查不代表已掌握。
+        {courses.length} 个可练习场景 · 听一段 → 接一句 → 换条件说
       </p>
       <div className="daily-grid">
-        {courses.map((c, i) => (
-          <Link
-            prefetch={false}
-            className="daily-card"
-            href={`/concepts/${c.id}`}
-            key={c.id}
-          >
-            <div className="daily-card-top">
-              <span className="daily-number">
-                {String(dailyPack.courses.indexOf(c) + 1).padStart(2, "0")}
-              </span>
-              <span>
-                {dailyPack.categories.find((k) => k.id === c.category)?.title}
-              </span>
-              <ArrowUpRight aria-hidden />
-            </div>
-            <h3>{c.title}</h3>
-            <p>{c.goal}</p>
-            <div className="daily-card-paths">
-              {c.paths.map((p) => (
-                <span key={p.id}>{p.title}</span>
-              ))}
-            </div>
-            <div className="daily-card-footer">
-              <span>听读 → 扮演 → 换条件表达</span>
-              <strong>进入场景</strong>
-            </div>
-          </Link>
-        ))}
+        {courses.map((c) => {
+          const Icon = sceneIcons[c.icon] || MessagesSquare;
+          return (
+            <Link
+              prefetch={false}
+              className="daily-card"
+              href={`/concepts/${c.id}`}
+              key={c.id}
+            >
+              <div className="daily-card-top">
+                <span className="daily-scene-icon">
+                  <Icon aria-hidden />
+                </span>
+                <span>
+                  {dailyPack.categories.find((k) => k.id === c.category)?.title}
+                </span>
+                <ArrowUpRight aria-hidden />
+              </div>
+              <h3>{sceneNames[c.id] || c.title}</h3>
+              <p>{c.goal}</p>
+              <div className="daily-card-paths">
+                {c.paths.map((p) => (
+                  <span key={p.id}>{p.title}</span>
+                ))}
+              </div>
+              <div className="daily-card-footer">
+                <span>听读 → 扮演 → 换条件表达</span>
+                <strong>进入场景</strong>
+              </div>
+            </Link>
+          );
+        })}
       </div>
       {!courses.length && <p>没有匹配的场景。试试“电话”或清除筛选。</p>}
       <details className="daily-details">
@@ -159,7 +200,10 @@ export function DailyDirectory({
           ))}
         </div>
       </details>
-      <p className="daily-disclosure">{dailyPack.disclosure}</p>
+      <details className="daily-details">
+        <summary>内容来源与练习记录</summary>
+        <p>{dailyPack.disclosure}</p>
+      </details>
     </section>
   );
 }

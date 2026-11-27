@@ -357,6 +357,14 @@ def main():
     require(academic_catalog['bundle_sha256'] == digest(bundle_path) and academic_catalog['source_release_id'] == publication['release_id'], 'Academic catalog does not bind the existing published pack')
     require(academic_catalog['canonical_sha256'] == hashlib.sha256(json.dumps(bundle, ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode()).hexdigest(), 'Academic catalog semantic hash mismatch')
     print('PASS: static academic directory binds the existing seven published versions without replacing content')
+    redesign = verify_preview_receipt(ROOT / 'output/phase-05-12/preview-manifest.json')
+    require(redesign['status'] == 'verified-focused-dialogue-design', 'Dialogue redesign acceptance missing')
+    require(redesign['bundle_sha256'] == digest(daily_path), 'Visual redesign changed the approved dialogue artifact')
+    require(redesign['browser_passed'] == 35 and redesign['browser_failed'] == 0, 'Final redesigned learning flow did not pass')
+    for width in (320, 390, 1440):
+        layout = json.loads((ROOT / f'output/phase-05-12/layout-{width}.json').read_text())
+        require(layout['width'] == width and layout['firstHalf'] and layout['fullyVisible'], 'Learning content is not visible in the initial viewport')
+    print('PASS: focused dialogue design, preserved content and actual desktop/phone viewport evidence')
     kitchen = json.loads((ROOT / 'output/phase-05-02a/source-manifest.json').read_text())
     require(kitchen['status'] == 'draft' and kitchen['published'] is False and kitchen.get('browser_checked') is True,
             'Kitchen review manuscript must remain a checked, unpublished draft')

@@ -1,5 +1,7 @@
 # WordTree Pro
 
+日常对话第5.12版采用暖白书页主题、专注单课和两句分段听读，设置与参考按需展开；角色练习衔接换条件表达。内容和本机首次作答沿用。调研与设计见[对话界面方案](docs/dialogue-design-2026-11-27.md)。
+
 2026-11-27 日常英语优先：[/concepts](http://lhj.bbroot.com/concepts) 已改为日常场景对话，首批 12 场景、24 条路径、192 轮双语对话。共享模板支持听读、换角色回应、替换细节、变化分支与迁移表达；首次作答和手工自查单独记录，不自动评分口语。原七课保留在[学术与技术](http://lhj.bbroot.com/concepts?track=academic)。范围与生产约定见[日常对话说明](docs/daily-dialogue-handoff.md)。
 
 面向雅思、托福与计算机英语的四个学习模块：

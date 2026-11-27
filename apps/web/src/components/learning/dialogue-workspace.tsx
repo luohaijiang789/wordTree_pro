@@ -1,8 +1,20 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { ArrowLeft, Volume2, Square, Check, MessageCircle } from "lucide-react";
+import {
+  ArrowLeft,
+  ArrowRight,
+  Volume2,
+  Square,
+  Check,
+  MessageCircle,
+  Settings2,
+  BookOpen,
+  Headphones,
+} from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Field, FieldGroup, FieldLabel } from "@/components/ui/field";
+import { cn } from "@/lib/utils";
 import { Textarea } from "@/components/ui/textarea";
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
 import {
@@ -32,6 +44,8 @@ export function DialogueWorkspace({
   const [chinese, setChinese] = useState(true),
     [audioMessage, setAudioMessage] = useState(""),
     [rate, setRate] = useState(0.85);
+  const [step, setStep] = useState("read");
+  const [pair, setPair] = useState(0);
   const path = course.paths.find((p) => p.id === pathId)!;
   const [hydrated, setHydrated] = useState(false);
   useEffect(() => setHydrated(true), []);
@@ -39,6 +53,7 @@ export function DialogueWorkspace({
   const speechRun = useRef(0);
   function stop() {
     speaking.current = false;
+    setAudioMessage("");
     speechRun.current += 1;
     if (typeof window !== "undefined" && "speechSynthesis" in window)
       window.speechSynthesis.cancel();
@@ -46,6 +61,7 @@ export function DialogueWorkspace({
   useEffect(() => {
     stop();
     return stop;
+    setPair(0);
   }, [pathId, roleId, values]);
   const text = (s: string, lang: "en" | "zh" = "en") =>
     fill(s, course, values, lang);
@@ -92,193 +108,291 @@ export function DialogueWorkspace({
     path,
     course.roles.find((r) => r.id === roleId),
   ]);
+  const pairTurns = path.turns.slice(pair * 2, pair * 2 + 2);
+  const pairs = Math.ceil(path.turns.length / 2);
   return (
     <article className="dialogue-workspace">
-      <header className="dialogue-header">
-        <Link href="/concepts">
-          <ArrowLeft size={17} aria-hidden />
-          全部日常场景
+      <header className="dialogue-topline">
+        <Link href="/concepts" aria-label="返回全部日常场景">
+          <ArrowLeft aria-hidden />
+          场景
         </Link>
-        <p className="daily-eyebrow">DAILY CONVERSATION · LEARN BY DOING</p>
         <h1>{course.title}</h1>
-        <p>{course.goal}</p>
+        <span className="dialogue-course-tag">日常英语</span>
       </header>
-      <fieldset
-        disabled={!hydrated}
-        className="dialogue-controls"
-        aria-label="设置场景"
+      <div className="dialogue-task">
+        <span>本次任务</span>
+        <p>{path.outcome}</p>
+      </div>
+      <Tabs
+        value={step}
+        onValueChange={(v) => {
+          stop();
+          setStep(v);
+        }}
+        className="dialogue-tabs"
       >
-        <div>
-          <label htmlFor="dialogue-path">对话路径</label>
-          <select
-            id="dialogue-path"
-            value={pathId}
-            onChange={(e) => setPath(e.target.value)}
-          >
-            {course.paths.map((p) => (
-              <option key={p.id} value={p.id}>
-                {p.title}
-              </option>
-            ))}
-          </select>
-        </div>
-        <div>
-          <label htmlFor="dialogue-role">我来扮演</label>
-          <select
-            id="dialogue-role"
-            value={roleId}
-            onChange={(e) => setRole(e.target.value)}
-          >
-            {course.roles.map((r) => (
-              <option key={r.id} value={r.id}>
-                {r.label.zh} · {r.label.en}
-              </option>
-            ))}
-          </select>
-        </div>
-        {course.slots
-          .filter((s) => relevant.includes(`{${s.id}}`))
-          .map((s) => (
-            <div key={s.id}>
-              <label htmlFor={`slot-${s.id}`}>{s.label}</label>
-              <select
-                id={`slot-${s.id}`}
-                value={values[s.id]}
-                onChange={(e) =>
-                  setValues((v) => ({ ...v, [s.id]: e.target.value }))
-                }
-              >
-                {s.options.map((o) => (
-                  <option key={o.id} value={o.id}>
-                    {o.zh} · {o.en}
-                  </option>
-                ))}
-              </select>
-            </div>
-          ))}
-      </fieldset>
-      <div className="dialogue-setting">
-        {bi(path.situation)}
-        <p>
-          <strong>这次要办成：</strong>
-          {path.outcome}
-        </p>
-      </div>
-      <div className="dialogue-toolbar">
-        <label>
-          <input
-            type="checkbox"
-            checked={chinese}
-            onChange={(e) => setChinese(e.target.checked)}
-          />
-          显示中文
-        </label>
-        <label>
-          朗读速度{" "}
-          <select
-            aria-label="朗读速度"
-            value={rate}
-            onChange={(e) => {
-              stop();
-              setRate(Number(e.target.value));
-            }}
-          >
-            <option value={0.7}>慢速</option>
-            <option value={0.85}>舒缓</option>
-            <option value={1}>正常</option>
-          </select>
-        </label>
-        <Button
-          variant="outline"
-          size="sm"
-          onClick={() => speak(path.turns.map((t) => text(t.line.en)))}
-        >
-          <Volume2 aria-hidden />
-          朗读整段
-        </Button>
-        <Button
-          variant="ghost"
-          size="sm"
-          onClick={() => {
-            stop();
-            setAudioMessage("朗读已停止。");
-          }}
-        >
-          <Square aria-hidden />
-          停止
-        </Button>
-        <span role="status">{audioMessage}</span>
-      </div>
-      <Tabs defaultValue="read" className="dialogue-tabs">
-        <TabsList aria-label="场景学习步骤">
-          <TabsTrigger disabled={!hydrated} value="read">
-            1 听读对话
-          </TabsTrigger>
-          <TabsTrigger disabled={!hydrated} value="role">
-            2 角色练习
-          </TabsTrigger>
-          <TabsTrigger disabled={!hydrated} value="transfer">
-            3 换条件表达
-          </TabsTrigger>
-        </TabsList>
-        <TabsContent value="read">
-          <div className="dialogue-columns">
-            <section aria-label="双语对话" className="dialogue-transcript">
-              <h2>先听一遍，再跟读</h2>
-              {path.turns.map((t) => (
-                <div className={`dialogue-turn role-${t.role}`} key={t.id}>
-                  {t.stage && (
-                    <p className="dialogue-stage">
-                      {text(t.stage.zh, "zh")} · {text(t.stage.en)}
-                    </p>
-                  )}
-                  <div className="dialogue-speaker">
-                    {course.roles.find((r) => r.id === t.role)?.label.zh}
-                    <Button
-                      variant="ghost"
-                      size="sm"
-                      aria-label={`朗读 ${t.id}`}
-                      onClick={() => speak([text(t.line.en)])}
+        <div className="dialogue-stepbar">
+          <TabsList aria-label="场景学习步骤">
+            <TabsTrigger disabled={!hydrated} value="read">
+              1 听读对话
+            </TabsTrigger>
+            <TabsTrigger disabled={!hydrated} value="role">
+              2 角色练习
+            </TabsTrigger>
+            <TabsTrigger disabled={!hydrated} value="transfer">
+              3 换条件表达
+            </TabsTrigger>
+          </TabsList>
+          <details className="dialogue-settings">
+            <summary>
+              <Settings2 aria-hidden />
+              调整场景
+            </summary>
+            <FieldGroup className="dialogue-controls">
+              <Field>
+                <FieldLabel htmlFor="dialogue-path">对话路径</FieldLabel>
+                <select
+                  disabled={!hydrated}
+                  id="dialogue-path"
+                  value={pathId}
+                  onChange={(e) => setPath(e.target.value)}
+                >
+                  {course.paths.map((p) => (
+                    <option key={p.id} value={p.id}>
+                      {p.title}
+                    </option>
+                  ))}
+                </select>
+              </Field>
+              <Field>
+                <FieldLabel htmlFor="dialogue-role">我来扮演</FieldLabel>
+                <select
+                  disabled={!hydrated}
+                  id="dialogue-role"
+                  value={roleId}
+                  onChange={(e) => setRole(e.target.value)}
+                >
+                  {course.roles.map((r) => (
+                    <option key={r.id} value={r.id}>
+                      {r.label.zh} · {r.label.en}
+                    </option>
+                  ))}
+                </select>
+              </Field>
+              {course.slots
+                .filter((s) => relevant.includes(`{${s.id}}`))
+                .map((s) => (
+                  <Field key={s.id}>
+                    <FieldLabel htmlFor={`slot-${s.id}`}>{s.label}</FieldLabel>
+                    <select
+                      disabled={!hydrated}
+                      id={`slot-${s.id}`}
+                      value={values[s.id]}
+                      onChange={(e) =>
+                        setValues((v) => ({ ...v, [s.id]: e.target.value }))
+                      }
                     >
-                      <Volume2 size={16} />
-                    </Button>
-                  </div>
-                  {bi(t.line)}
-                </div>
-              ))}
-            </section>
-            <aside className="dialogue-phrasebank">
-              <h2>能直接拿来用的表达</h2>
-              {course.phrases.map((p) => (
-                <div key={p.expression.en}>
-                  {bi(p.expression)}
-                  <small>{p.use}</small>
-                </div>
-              ))}
-              <h3>沟通提醒</h3>
-              {course.notes.map((n) => (
-                <p key={n}>{n}</p>
-              ))}
-              <p>读完后切到“角色练习”。那里会隐藏你的台词，先自己组织语言。</p>
-            </aside>
+                      {s.options.map((o) => (
+                        <option key={o.id} value={o.id}>
+                          {o.zh} · {o.en}
+                        </option>
+                      ))}
+                    </select>
+                  </Field>
+                ))}
+            </FieldGroup>
+            <p>切换条件会打开另一组练习记录，已提交的首次作答保留。</p>
+          </details>
+        </div>
+        <div className="dialogue-content">
+          <div className="dialogue-utility">
+            <span>
+              {path.title} · 我是
+              {course.roles.find((r) => r.id === roleId)?.label.zh}
+            </span>
+            <label>
+              <input
+                type="checkbox"
+                checked={chinese}
+                onChange={(e) => setChinese(e.target.checked)}
+              />
+              显示中文
+            </label>
+            <details className="dialogue-audio-options">
+              <summary>朗读设置</summary>
+              <label>
+                朗读速度
+                <select
+                  aria-label="朗读速度"
+                  value={rate}
+                  onChange={(e) => {
+                    stop();
+                    setRate(Number(e.target.value));
+                  }}
+                >
+                  <option value={0.7}>慢速</option>
+                  <option value={0.85}>舒缓</option>
+                  <option value={1}>正常</option>
+                </select>
+              </label>
+              <Button
+                size="sm"
+                variant="outline"
+                onClick={() => speak(path.turns.map((t) => text(t.line.en)))}
+              >
+                朗读整段
+              </Button>
+              <Button
+                size="sm"
+                variant="ghost"
+                onClick={() => {
+                  stop();
+                  setAudioMessage("朗读已停止。");
+                }}
+              >
+                停止
+              </Button>
+            </details>
           </div>
-        </TabsContent>
-        <Round
-          key={roundKey(course, path, roleId, values)}
-          course={course}
-          path={path}
-          roleId={roleId}
-          sessionKey={roundKey(course, path, roleId, values)}
-          text={text}
-          bi={bi}
-          speak={speak}
-        />
+          <p className="dialogue-audio-status" role="status">
+            {audioMessage}
+          </p>
+          <TabsContent value="read">
+            <section className="dialogue-reader" aria-label="分段听读">
+              <div className="dialogue-reader-heading">
+                <div>
+                  <p className="dialogue-kicker">LISTEN & NOTICE</p>
+                  <h2>先听懂，再跟着说</h2>
+                </div>
+                <span aria-live="polite">
+                  第 {pair + 1} / {pairs} 段
+                </span>
+              </div>
+              <div className="dialogue-pair">
+                {pairTurns.map((t) => (
+                  <div
+                    key={t.id}
+                    className={cn(
+                      "dialogue-line",
+                      t.role === roleId && "dialogue-line-own",
+                    )}
+                  >
+                    {t.stage && (
+                      <p className="dialogue-stage">{text(t.stage.zh, "zh")}</p>
+                    )}
+                    <div className="dialogue-speaker">
+                      <span>
+                        {course.roles.find((r) => r.id === t.role)?.label.zh}
+                        {t.role === roleId ? " · 你的角色" : ""}
+                      </span>
+                      <Button
+                        size="sm"
+                        variant="ghost"
+                        aria-label={`朗读 ${t.id}`}
+                        onClick={() => speak([text(t.line.en)])}
+                      >
+                        <Volume2 aria-hidden />
+                      </Button>
+                    </div>
+                    {bi(t.line)}
+                  </div>
+                ))}
+              </div>
+              <div className="dialogue-reader-actions">
+                <Button
+                  size="sm"
+                  variant="outline"
+                  disabled={!hydrated}
+                  onClick={() => speak(pairTurns.map((t) => text(t.line.en)))}
+                >
+                  <Headphones data-icon="inline-start" />
+                  听这一段
+                </Button>
+                <div className="dialogue-pager">
+                  <Button
+                    size="sm"
+                    variant="ghost"
+                    aria-label="上一段"
+                    disabled={pair === 0}
+                    onClick={() => {
+                      stop();
+                      setPair((p) => p - 1);
+                    }}
+                  >
+                    <ArrowLeft aria-hidden />
+                  </Button>
+                  <span>
+                    {pair + 1} / {pairs}
+                  </span>
+                  <Button
+                    size="sm"
+                    variant="outline"
+                    disabled={!hydrated}
+                    onClick={() => {
+                      stop();
+                      if (pair < pairs - 1) setPair((p) => p + 1);
+                      else setStep("role");
+                    }}
+                  >
+                    {pair < pairs - 1 ? "下一段" : "我来接话"}
+                    <ArrowRight data-icon="inline-end" />
+                  </Button>
+                </div>
+              </div>
+            </section>
+            <div className="dialogue-reference-grid">
+              <details className="dialogue-reference">
+                <summary>
+                  <BookOpen aria-hidden />
+                  完整对话 · {path.turns.length} 轮
+                </summary>
+                <section className="dialogue-transcript" aria-label="双语对话">
+                  {path.turns.map((t) => (
+                    <div className="dialogue-turn" key={t.id}>
+                      <small>
+                        {course.roles.find((r) => r.id === t.role)?.label.zh}
+                      </small>
+                      {bi(t.line)}
+                    </div>
+                  ))}
+                </section>
+              </details>
+              <details className="dialogue-reference">
+                <summary>表达锦囊 · {course.phrases.length} 句</summary>
+                <aside className="dialogue-phrasebank">
+                  {course.phrases.map((p) => (
+                    <div key={p.expression.en}>
+                      {bi(p.expression)}
+                      <small>{p.use}</small>
+                    </div>
+                  ))}
+                  <h3>沟通提醒</h3>
+                  {course.notes.map((n) => (
+                    <p key={n}>{n}</p>
+                  ))}
+                </aside>
+              </details>
+            </div>
+          </TabsContent>
+          <Round
+            key={roundKey(course, path, roleId, values)}
+            course={course}
+            path={path}
+            roleId={roleId}
+            sessionKey={roundKey(course, path, roleId, values)}
+            text={text}
+            bi={bi}
+            speak={speak}
+            onTransfer={() => setStep("transfer")}
+          />
+        </div>
       </Tabs>
-      <details className="daily-details">
-        <summary>来源、练习方式与限制</summary>
+      <details className="daily-details dialogue-source">
+        <summary>课程来源与本机记录说明</summary>
         <p>{disclosure}</p>
         <p>
-          本课对话、译文与练习为项目原创虚构范例。以下来源用于沟通功能与学习结构参考，未转载其对话、音频或图片。项目核对不等于专家认证。
+          对话与译文为原创虚构范例。设备合成朗读；口头尝试为自报，输入与口语不自动评分。项目来源核对不等于专家认证。
         </p>
         <ul>
           {course.evidence.map((url) => (
@@ -293,6 +407,7 @@ export function DialogueWorkspace({
     </article>
   );
 }
+
 function Round({
   course,
   path,
@@ -301,6 +416,7 @@ function Round({
   text,
   bi,
   speak,
+  onTransfer,
 }: {
   course: DailyCourse;
   path: DailyPath;
@@ -309,6 +425,7 @@ function Round({
   text: (s: string, lang?: "en" | "zh") => string;
   bi: (s: Bi) => React.ReactNode;
   speak: (s: string[]) => void;
+  onTransfer: () => void;
 }) {
   const empty = (): DialogueRound => ({
     course: course.id,
@@ -433,7 +550,7 @@ function Round({
             <strong>你的角色：{role.label.zh}</strong> · {role.goal}
           </p>
           <p className="daily-muted">
-            先打字，或自己开口后勾选“我已口头作答”。这里不录音、不自动判断口语或自由文本。
+            先自己说或写，再看参考。这里不录音，自由表达不自动评分。
           </p>
           {turn && (
             <>
@@ -577,15 +694,22 @@ function Round({
                     下一次回应
                   </Button>
                   {round.position === turns.length - 1 && (
-                    <p>
-                      已到本角色最后一轮。继续下方情境判断，再到“换条件表达”，或切换角色练习。
-                    </p>
+                    <>
+                      <p>
+                        已到本角色最后一轮。完成自查后，可以换条件自己表达。
+                      </p>
+                      <Button onClick={onTransfer} disabled={disabled}>
+                        换个条件，自己表达
+                        <ArrowRight data-icon="inline-end" />
+                      </Button>
+                    </>
                   )}
                 </div>
               )}
             </>
           )}
-          <div className="dialogue-response-check">
+          <details className="dialogue-response-check">
+            <summary>练一练：遇到变化怎么回应？</summary>
             <h3>遇到变化，怎么接得更合适？</h3>
             {bi(path.check.prompt)}
             {path.check.options.map((o) => (
@@ -615,7 +739,7 @@ function Round({
                 <p>此反馈仅针对这道情境判断，不评价你的自由表达。</p>
               </div>
             )}
-          </div>
+          </details>
           <div className="daily-actions">
             {resetConfirm ? (
               <>

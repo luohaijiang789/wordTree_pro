@@ -19,12 +19,22 @@ function text(s: string, c: any, zh = false) {
       c.slots.find((x: any) => x.id === id).options[0][zh ? "zh" : "en"],
   );
 }
+async function openSettings(page: Page) {
+  const panel = page.locator(".dialogue-settings");
+  if (!(await panel.evaluate((el) => (el as HTMLDetailsElement).open)))
+    await panel.locator("summary").click();
+}
+async function openFullText(page: Page) {
+  await page.getByText("完整对话 · 8 轮", { exact: true }).click();
+}
 for (const c of pack.courses) {
   test(`daily reading: ${c.id}`, async ({ page }) => {
     const errors: string[] = [];
     page.on("pageerror", (e) => errors.push(e.message));
     await page.goto(`/concepts/${c.id}`);
+    await openSettings(page);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(c.title);
+    await openFullText(page);
     for (const p of c.paths) {
       await page.getByLabel("对话路径", { exact: true }).selectOption(p.id);
       await expect(page.locator(".dialogue-turn")).toHaveCount(8);
@@ -92,6 +102,7 @@ for (const c of pack.courses) {
           .getByRole("button", { name: "下一次回应", exact: true })
           .click();
     }
+    await page.locator(".dialogue-response-check > summary").click();
     const wrong = p.check.options.find((o: any) => o.id !== p.check.answer);
     await page
       .getByRole("button", { name: text(wrong.text.en, c), exact: true })
@@ -197,6 +208,7 @@ test("alternate role, oral attempt, slots and resetting only current conditions"
   page,
 }) => {
   await page.goto("/concepts/cafe-order");
+  await openSettings(page);
   await page.getByLabel("我来扮演", { exact: true }).selectOption("b");
   await page.getByRole("tab", { name: "2 角色练习" }).click();
   await page.getByLabel("我已口头作答（自报，无录音）").check();
@@ -280,6 +292,7 @@ test("blocked storage falls back to memory and device speech handles start and s
     });
   });
   await page.goto("/concepts/cafe-order");
+  await page.locator(".dialogue-audio-options > summary").click();
   await page.getByRole("button", { name: "朗读整段", exact: true }).click();
   await expect(
     page.getByRole("status").filter({ hasText: "朗读结束" }),

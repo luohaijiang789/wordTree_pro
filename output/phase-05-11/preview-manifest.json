@@ -1,6 +1,6 @@
 {
   "status": "verified-daily-dialogues",
-  "historical": false,
+  "historical": true,
   "web_build_id": "UNXvlsSn-myhIRgROkoCl",
   "base_url": "http://lhj.bbroot.com",
   "courses": 12,
@@ -89,5 +89,6 @@
     "output/phase-05-11/unit-final.log": "12c2a16f3022308258e123526418b9977aa5fa4b7688227389c9ce630be749ff",
     "output/phase-05-11/wrong-placement.png": "eef267c37d4908351dbbe4493f4ad7485cf695156acf4b19f4f5841c97d65038",
     "output/phase-05-11/audit.log": "fc7bfca9e4c88953428643ddc9a0939238eff1a95941364f782daa47a97cabbc"
-  }
+  },
+  "source_commit": "0d4a002"
 }

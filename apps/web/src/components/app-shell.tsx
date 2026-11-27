@@ -15,7 +15,12 @@ const navigation = [
   { href: "/today", label: "学习首页", short: "首页", icon: Home },
   { href: "/pictures", label: "看图学英语", short: "看图", icon: Image },
   { href: "/roots", label: "词根词缀", short: "词根", icon: GitBranch },
-  { href: "/concepts", label: "日常场景对话", short: "对话", icon: MessageCircle },
+  {
+    href: "/concepts",
+    label: "日常场景对话",
+    short: "对话",
+    icon: MessageCircle,
+  },
   { href: "/practice", label: "语境应用", short: "应用", icon: PencilLine },
 ];
 export function AppShell({ children }: { children: React.ReactNode }) {
@@ -38,6 +43,15 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </Link>
     ));
   }
+  if (/^\/concepts\/[^/]+$/.test(pathname))
+    return (
+      <div className="conversation-shell">
+        <a className="skip-link" href="#main-content">
+          跳到主要内容
+        </a>
+        <main id="main-content">{children}</main>
+      </div>
+    );
   return (
     <div className="app-layout">
       <a className="skip-link" href="#main-content">

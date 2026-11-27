@@ -1,0 +1,63 @@
+RUN ['/home/admin/code/wordTree_pro/.venv/bin/python', 'scripts/check_daily_dialogues.py']
+Reviewed 12 courses, 24 paths, 192 bilingual turns; canonical SHA256 c2ef6a033f3542d2cdba87fd92036c9e975dd8d8568c788658991fc715a237fe
+Verified existing published seven-course academic catalog; original data and database publication unchanged.
+RUN ['npm', 'run', 'typecheck']
+npm notice run wordtree-pro@0.2.0 typecheck
+npm notice run npm run typecheck --workspace @wordtree/web
+npm notice run @wordtree/web@0.2.0 typecheck
+npm notice run tsc --noEmit
+RUN ['/home/admin/code/wordTree_pro/.venv/bin/python', 'scripts/backup_database.py']
+Private backup created: .runtime/backups/20261127T080600402002Z.dump
+RUN ['node', '/home/admin/code/wordTree_pro/node_modules/next/dist/bin/next', 'build', '--webpack']
+▲ Next.js 16.4.6 (webpack)
+✓ Running next.config.ts took 227ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 98s
+  Running TypeScript ...
+  Finished TypeScript in 6.2s ...
+  Collecting page data using 1 worker ...
+  Generating static pages using 1 worker (0/19) ...
+  Generating static pages using 1 worker (4/19)
+  Generating static pages using 1 worker (9/19)
+  Generating static pages using 1 worker (14/19)
+✓ Generating static pages using 1 worker (19/19) in 6.7s
+  Finalizing page optimization ...
+  Collecting build traces ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /concepts
+├   /concepts/[slug]
+│ ├ ● /concepts/meet-neighbour
+│ ├ ● /concepts/cafe-order
+│ ├ ● /concepts/restaurant-meal
+│ └ ● [+9 more paths]
+├ ƒ /explore/[collectionId]/[slug]
+├ ○ /icon.svg
+├ ƒ /library
+├ ƒ /library/[collectionId]
+├ ○ /notebook
+├ ƒ /pictures
+├ ƒ /practice
+├ ƒ /practice/[collectionId]/[slug]
+├ ○ /review
+├ ƒ /roots
+├ ƒ /status
+├ ƒ /today
+└ ○ /workbench
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+
+RUN ['node', 'scripts/prepare-standalone.mjs']
+Standalone release prepared: FFFHvKhAq1R3GQ9qvc-Uz. Activate with scripts/deploy.py.
+RUN ['/usr/bin/python3', '/home/admin/code/wordTree_pro/.runtime/concepts-upgrade/deploy-web.py']
+WordTree web ready; existing API process and published concept versions retained.
+BUILD_ID FFFHvKhAq1R3GQ9qvc-Uz
+RELEASE COMPLETE

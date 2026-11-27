@@ -1,0 +1,433 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "fort-family",
+      "version": 1,
+      "title": "fort：强与坚固词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 fort：核心是拉丁 fortis“强”，再分清坚固的防御之所、使坚固、使出力量、加强安慰；fortune 只是拼写形似，来自拉丁 fortuna“运气、命运”，不并入 fortis 词源。",
+      "senses": [
+        {
+          "word": "fortress",
+          "pos": "noun",
+          "definition_zh": "设防坚固的城堡或军事据点，用于长期防御",
+          "definition_en": "A heavily fortified place, such as a castle or military stronghold, built for defense.",
+          "example_en": "The old fortress stands on the hill above the harbour.",
+          "example_zh": "那座古老的堡垒矗立在海港上方的山丘上。",
+          "prompt": "The old ___ stands on the hill above the harbour.",
+          "answer": [
+            "fortress"
+          ],
+          "sense_key": "fortress-fort-network",
+          "domain": "fort-strong-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/fortress"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "fortify",
+          "pos": "verb",
+          "definition_zh": "加固防御工事，或使身体、意志等变得更强",
+          "definition_en": "To make a place stronger against attack, or to make someone or something stronger.",
+          "example_en": "Workers fortified the sea wall before the storm season.",
+          "example_zh": "工人们在暴风雨季到来前加固了海堤。",
+          "prompt": "Workers ___ the sea wall before the storm season.",
+          "answer": [
+            "fortify"
+          ],
+          "sense_key": "fortify-fort-network",
+          "domain": "fort-strong-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/fortify"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "effort",
+          "pos": "noun",
+          "definition_zh": "为完成某事而付出的体力或脑力；努力",
+          "definition_en": "The physical or mental energy needed to do something.",
+          "example_en": "Finishing the marathon took a great deal of effort.",
+          "example_zh": "跑完马拉松需要付出很大的努力。",
+          "prompt": "Finishing the marathon took a great deal of ___.",
+          "answer": [
+            "effort"
+          ],
+          "sense_key": "effort-fort-network",
+          "domain": "fort-strong-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/effort"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "comfort",
+          "pos": "noun / verb",
+          "definition_zh": "身体或情绪上的舒适；安慰（也可作动词，表示安慰）",
+          "definition_en": "A state of physical ease or emotional relief; also to ease someone's distress.",
+          "example_en": "A warm cup of tea gave her comfort after the long journey.",
+          "example_zh": "长途旅行后，一杯热茶让她感到舒适。",
+          "prompt": "A warm cup of tea gave her ___ after the long journey.",
+          "answer": [
+            "comfort"
+          ],
+          "sense_key": "comfort-fort-network",
+          "domain": "fort-strong-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/comfort"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "fortune",
+          "pos": "noun",
+          "definition_zh": "运气与命运，尤指影响人生的机会；也可指大笔财富",
+          "definition_en": "Chance or luck, especially as it affects a person's life; also a large amount of money.",
+          "example_en": "She made a fortune by designing software for small farms.",
+          "example_zh": "她为小农场设计软件，赚了一大笔钱。",
+          "prompt": "She made a ___ by designing software for small farms.",
+          "answer": [
+            "fortune"
+          ],
+          "sense_key": "fortune-lookalike-network",
+          "domain": "fort-lookalike-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/fortune"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "fort：强与坚固词族",
+        "focus": "fort",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；fortress、effort、comfort 是历史借入，fortune 只是拼写形似、词源不同，均在边上说明。",
+        "nodes": [
+          {
+            "word": "fortress",
+            "label": "堡垒；要塞"
+          },
+          {
+            "word": "fortify",
+            "label": "加固；增强"
+          },
+          {
+            "word": "effort",
+            "label": "努力"
+          },
+          {
+            "word": "comfort",
+            "label": "舒适；安慰"
+          },
+          {
+            "word": "fortune",
+            "label": "运气；财富"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "fortress": {
+            "memory": "fort（强）+ -ress（古法语名词词尾）：加固起来的地方 → 堡垒。",
+            "caution": "-ress 在这里不是英语中表示女性的 -ress（如 actress），而是古法语 -esse 的遗留；fortress 是整体借入，不能按现代英语自由拆分。",
+            "syllables": [
+              "for",
+              "tress"
+            ],
+            "phonetic": "'fɒ:tris",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "fort",
+                "kind": "root",
+                "meaning": "强"
+              },
+              {
+                "text": "ress",
+                "kind": "base",
+                "meaning": "古法语名词词尾，来自拉丁 -itia，不独立成义"
+              }
+            ],
+            "origin_note": "fortress 经古法语 forteresse 进入英语，可追溯到中世纪拉丁 fortalitia；核心是拉丁 fortis“强”，词尾 -itia 构成表示性质或状态的名词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/fortress"
+            ]
+          },
+          "fortify": {
+            "memory": "fort（强）+ -ify（使……化）：使变强 → 加固、增强。",
+            "caution": "-ify 在现代英语里能产，但 fortify 本身经法语借入；食物强化（fortified milk）是同一“使之更强”意义的扩展。",
+            "syllables": [
+              "for",
+              "ti",
+              "fy"
+            ],
+            "phonetic": "'fɒ:tifai",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "fort",
+                "kind": "root",
+                "meaning": "强"
+              },
+              {
+                "text": "ify",
+                "kind": "suffix",
+                "meaning": "使……化"
+              }
+            ],
+            "origin_note": "来自古法语 fortifier，进一步追溯到晚期拉丁 fortificare，由 fortis“强”加 -ficare（与 facere“做”相关）构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/fortify"
+            ]
+          },
+          "effort": {
+            "memory": "ef-（ex- 在 f 前的变体，向外）+ fort（强）：把力量使出来 → 努力。",
+            "caution": "ef- 不是现代英语可自由加缀的前缀；effort 经法语整体借入。不要把它解释成“外面的堡垒”。",
+            "syllables": [
+              "ef",
+              "fort"
+            ],
+            "phonetic": "'efәt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ef",
+                "kind": "prefix",
+                "meaning": "ex- 的拼写变体，表示向外使出"
+              },
+              {
+                "text": "fort",
+                "kind": "root",
+                "meaning": "强"
+              }
+            ],
+            "origin_note": "经中古法语 effort 进入英语，源自通俗拉丁 *exfortiare，由 ex-“向外”加 fortis“强”构成，原意是把力量使出来。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/effort"
+            ]
+          },
+          "comfort": {
+            "memory": "com-（con- 的变体，此处起加强作用）+ fort（强）：使人更强 → 安慰、舒适。",
+            "caution": "comfort 的现代核心义是安慰与舒适，不是字面上的“一起强壮”；com- 是历史构词成分，不要按现代前缀随意替换。",
+            "syllables": [
+              "com",
+              "fort"
+            ],
+            "phonetic": "'kʌmfәt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "com",
+                "kind": "prefix",
+                "meaning": "con- 的拼写变体，此处表示加强"
+              },
+              {
+                "text": "fort",
+                "kind": "root",
+                "meaning": "强"
+              }
+            ],
+            "origin_note": "经古法语 confort 进入英语，来自晚期拉丁 confortare“大大加强”，由 con- 加 fortis“强”构成；由“使坚强”发展出“安慰、舒适”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/comfort"
+            ]
+          },
+          "fortune": {
+            "memory": "fortune 与 fort 拼写相近，但来自拉丁 fortuna“运气、命运”，不是 fortis“强”。",
+            "caution": "不要因为形似就把 fortune 拆成 fort + une，或说成“强的结果”。拉丁 fortuna 的词源本身不确定，常与 fors“偶然、运气”或 ferre“带来”联系，但与 fortis 无关。",
+            "syllables": [
+              "for",
+              "tune"
+            ],
+            "phonetic": "'fɒ:tʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "fortune",
+                "kind": "base",
+                "meaning": "整体借自拉丁 fortuna，运气、命运"
+              }
+            ],
+            "origin_note": "来自古法语 fortune，追溯到拉丁 fortuna“命运、运气”；其更早词源不确定，通常与 fors“偶然”或 ferre“带来”相联系，并非来自 fortis“强”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/fortune",
+              "https://en.wiktionary.org/wiki/fortuna"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "fort-root",
+          "nodes": [
+            {
+              "id": "fort-root",
+              "kind": "root",
+              "title": "fort",
+              "meaning": "强 · fortis"
+            },
+            {
+              "id": "make-strong",
+              "kind": "rule",
+              "title": "坚固 · 设防",
+              "meaning": "fort + -ress / -ify：坚固之处或使坚固"
+            },
+            {
+              "id": "exert-rule",
+              "kind": "rule",
+              "title": "使出力量",
+              "meaning": "ef-（ex-）+ fort：把力量使出来"
+            },
+            {
+              "id": "strengthen-rule",
+              "kind": "rule",
+              "title": "加强 · 安慰",
+              "meaning": "com-（加强）+ fort：使更强 → 安慰"
+            },
+            {
+              "id": "lookalike-rule",
+              "kind": "rule",
+              "title": "形似 · 不同源",
+              "meaning": "fortune 来自 fortuna，与 fortis 无关"
+            },
+            {
+              "id": "fortress",
+              "kind": "word",
+              "word": "fortress"
+            },
+            {
+              "id": "fortify",
+              "kind": "word",
+              "word": "fortify"
+            },
+            {
+              "id": "effort",
+              "kind": "word",
+              "word": "effort"
+            },
+            {
+              "id": "comfort",
+              "kind": "word",
+              "word": "comfort"
+            },
+            {
+              "id": "fortune",
+              "kind": "word",
+              "word": "fortune"
+            }
+          ],
+          "edges": [
+            {
+              "source": "fort-root",
+              "target": "make-strong",
+              "label": "坚固 · 设防",
+              "explanation": "fort 的核心义是“强”。先看坚固的防御之所，以及使某物变强的动作。",
+              "basis": "grouping"
+            },
+            {
+              "source": "fort-root",
+              "target": "exert-rule",
+              "label": "使出力量",
+              "explanation": "effort 把“强”理解为向外使出的力量，发展为“努力”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "fort-root",
+              "target": "strengthen-rule",
+              "label": "加强 · 安慰",
+              "explanation": "comfort 原意是“大大加强”，现代义转向情绪上的安慰与舒适。",
+              "basis": "grouping"
+            },
+            {
+              "source": "fort-root",
+              "target": "lookalike-rule",
+              "label": "形似 · 不同源",
+              "explanation": "fortune 与 fort 拼写相近，但来自另一个拉丁词 fortuna，不能并入 fortis 词族。",
+              "basis": "grouping"
+            },
+            {
+              "source": "make-strong",
+              "target": "fortress",
+              "label": "fort + -ress（古法语借入）",
+              "explanation": "fortress 经古法语 forteresse 整体借入，核心可回到拉丁 fortis“强”；-ress 是古法语词尾，不是现代英语能产后缀。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/fortress"
+              ]
+            },
+            {
+              "source": "make-strong",
+              "target": "fortify",
+              "label": "fort + -ify",
+              "explanation": "fort“强”加 -ify“使……化”，得到“加固、使更强”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "exert-rule",
+              "target": "effort",
+              "label": "ef-（ex-）+ fort",
+              "explanation": "effort 经法语整体借入，源自 ex- 加 fortis；ef- 不是现代英语可自由搭配的前缀。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/effort"
+              ]
+            },
+            {
+              "source": "strengthen-rule",
+              "target": "comfort",
+              "label": "com-（加强）+ fort",
+              "explanation": "comfort 经古法语借入，来自晚期拉丁 confortare“大大加强”，现代义为安慰与舒适。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/comfort"
+              ]
+            },
+            {
+              "source": "lookalike-rule",
+              "target": "fortune",
+              "label": "fortune ≠ fortis",
+              "explanation": "fortune 来自拉丁 fortuna“运气、命运”，其词源与 fortis“强”无关，只是拼写形似。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/fortune",
+                "https://en.wiktionary.org/wiki/fortuna"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "fort 词族的核心是拉丁 fortis“强”。fortress、fortify、effort、comfort 都可回到 fortis；fortune 只是拼写形似，来自拉丁 fortuna“运气、命运”，不并入本族。",
+          "stages": [
+            {
+              "label": "拉丁 fortis",
+              "meaning": "强；坚固"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "fortress、fortify、effort、comfort 进入英语"
+            },
+            {
+              "label": "词义分化",
+              "meaning": "由“强”发展出设防、加固、努力与安慰"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/fortress",
+            "https://en.wiktionary.org/wiki/fortify",
+            "https://en.wiktionary.org/wiki/effort",
+            "https://en.wiktionary.org/wiki/comfort",
+            "https://en.wiktionary.org/wiki/fortune"
+          ]
+        }
+      }
+    }
+  ]
+}

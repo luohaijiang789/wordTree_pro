@@ -1,0 +1,396 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "fore-prefix",
+      "version": 1,
+      "title": "fore-：在前与预先前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 fore-：核心是古英语“在前、预先”。空间上前部形成 forehead、foreground；时间上事先判断或写在正文之前形成 forecast、foresee、foreword。按“空间在前”和“时间在先”两条规则记忆，不把 fore- 与 for- 或 forward 混为一谈。",
+      "senses": [
+        {
+          "word": "forecast",
+          "pos": "verb / noun",
+          "definition_zh": "预测未来会发生什么（尤指天气）；预报",
+          "definition_en": "To say what is expected to happen in the future, especially about the weather; a prediction of this kind.",
+          "example_en": "The agency forecasts heavy rain for the weekend.",
+          "example_zh": "该机构预报周末有大雨。",
+          "prompt": "The agency ___ heavy rain for the weekend.",
+          "answer": [
+            "forecast"
+          ],
+          "sense_key": "forecast-fore-prefix-network",
+          "domain": "fore-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/forecast"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "forehead",
+          "pos": "noun",
+          "definition_zh": "额头；眉毛以上、发际线以下的面部部位",
+          "definition_en": "The part of the face above the eyebrows and below the hairline.",
+          "example_en": "She wiped the sweat from her forehead after the run.",
+          "example_zh": "跑步结束后，她擦去额头上的汗。",
+          "prompt": "She wiped the sweat from her ___ after the run.",
+          "answer": [
+            "forehead"
+          ],
+          "sense_key": "forehead-fore-prefix-network",
+          "domain": "fore-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/forehead"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "foreground",
+          "pos": "noun",
+          "definition_zh": "前景；画面中离观看者最近的景物，也指最受关注的位置",
+          "definition_en": "The part of an image or scene nearest the viewer; the position of greatest attention.",
+          "example_en": "A small boat appears in the foreground of the photograph.",
+          "example_zh": "照片的前景中有一艘小船。",
+          "prompt": "A small boat appears in the ___ of the photograph.",
+          "answer": [
+            "foreground"
+          ],
+          "sense_key": "foreground-fore-prefix-network",
+          "domain": "fore-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/foreground"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "foresee",
+          "pos": "verb",
+          "definition_zh": "预见；在事情发生之前知道或预料到",
+          "definition_en": "To know or expect that something will happen before it happens.",
+          "example_en": "Few analysts could foresee how quickly the market would change.",
+          "example_zh": "很少有分析师能预见市场变化会如此之快。",
+          "prompt": "Few analysts could ___ how quickly the market would change.",
+          "answer": [
+            "foresee"
+          ],
+          "sense_key": "foresee-fore-prefix-network",
+          "domain": "fore-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/foresee"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "foreword",
+          "pos": "noun",
+          "definition_zh": "前言；正文之前、常由他人撰写的介绍性文字",
+          "definition_en": "A short introduction at the beginning of a book, often written by someone other than the author.",
+          "example_en": "The author thanks her research team in the foreword.",
+          "example_zh": "作者在前言中感谢了她的研究团队。",
+          "prompt": "The author thanks her research team in the ___.",
+          "answer": [
+            "foreword"
+          ],
+          "sense_key": "foreword-fore-prefix-network",
+          "domain": "fore-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/foreword"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "fore-：在前与预先前缀",
+        "focus": "fore-",
+        "note": "从左向右沿规则学习。箭头表示现代词形中 fore- 的构词分支：forehead、foreground 指空间上的前部，forecast、foresee、foreword 指时间或顺序上的在先；foreword 是德语 Vorwort 的仿译，forehead、foresee 可上溯古英语，不把每条箭头当成现代新造词。",
+        "nodes": [
+          {
+            "word": "forecast",
+            "label": "预测；预报"
+          },
+          {
+            "word": "forehead",
+            "label": "额头"
+          },
+          {
+            "word": "foreground",
+            "label": "前景"
+          },
+          {
+            "word": "foresee",
+            "label": "预见"
+          },
+          {
+            "word": "foreword",
+            "label": "前言"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "forecast": {
+            "memory": "fore-（预先）+ cast（投；盘算）：事先盘算 → 预测未来的情况。",
+            "caution": "forecast 的过去式和过去分词通常仍是 forecast；forecasted 虽可见，但常被视为不规范。作名词时指预报本身。",
+            "syllables": [
+              "fore",
+              "cast"
+            ],
+            "phonetic": "'fɒ:kɑ:st",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "fore",
+                "kind": "prefix",
+                "meaning": "在前；预先"
+              },
+              {
+                "text": "cast",
+                "kind": "base",
+                "meaning": "投；盘算"
+              }
+            ],
+            "origin_note": "来自中古英语 forecasten / forcasten，由 fore-“预先”与 cast 构成；早期有“事先盘算”义，后指预测未来情况。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/forecast"
+            ]
+          },
+          "forehead": {
+            "memory": "fore-（在前）+ head（头）：头的前部 → 额头。",
+            "caution": "拼写清楚显示 fore + head，但实际发音常弱化，不能按两个重读词来读；本课音节只按拼写辅助记忆。",
+            "syllables": [
+              "fore",
+              "head"
+            ],
+            "phonetic": "'fɒ:rid",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "fore",
+                "kind": "prefix",
+                "meaning": "在前"
+              },
+              {
+                "text": "head",
+                "kind": "base",
+                "meaning": "头"
+              }
+            ],
+            "origin_note": "来自古英语 forehēafod，由 fore-“在前”与 hēafod“头”构成；现代拼写保留 fore + head 的可分析形式。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/forehead"
+            ]
+          },
+          "foreground": {
+            "memory": "fore-（在前）+ ground（地面）：画面中位于最前面的部分 → 前景。",
+            "caution": "foreground 作名词指前景；计算机语境还指当前活动窗口。作动词时表示“突出、置于前景”，本课不取。",
+            "syllables": [
+              "fore",
+              "ground"
+            ],
+            "phonetic": "'fɒ:graund",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "fore",
+                "kind": "prefix",
+                "meaning": "在前"
+              },
+              {
+                "text": "ground",
+                "kind": "base",
+                "meaning": "地面；画面底层"
+              }
+            ],
+            "origin_note": "由 fore-“在前”与 ground“地面”构成，指画面中离观看者最近的部分；荷兰语 voorgrond、德语 Vordergrund 有并行构词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/foreground"
+            ]
+          },
+          "foresee": {
+            "memory": "fore-（预先）+ see（看）：事先看到 → 预见。",
+            "caution": "foresee 强调事先知道或预料；不要与 foretell 完全等同，后者更偏“预告、预言”。",
+            "syllables": [
+              "fore",
+              "see"
+            ],
+            "phonetic": "fɒ:'si:",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "fore",
+                "kind": "prefix",
+                "meaning": "预先"
+              },
+              {
+                "text": "see",
+                "kind": "base",
+                "meaning": "看"
+              }
+            ],
+            "origin_note": "来自古英语 foresēon，由 fore-“预先”与 sēon“看”构成；中古英语作 foreseen。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/foresee"
+            ]
+          },
+          "foreword": {
+            "memory": "fore-（在前）+ word（言辞）：写在正文前面的文字 → 前言。",
+            "caution": "foreword 是“前言”，不是 forward（向前）；两者在北美英语中同音，拼写和意思都不同。前言常由他人撰写，作者自写的引言多称 preface 或 introduction。",
+            "syllables": [
+              "fore",
+              "word"
+            ],
+            "phonetic": "'fɒ:wә:d",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "fore",
+                "kind": "prefix",
+                "meaning": "在前"
+              },
+              {
+                "text": "word",
+                "kind": "base",
+                "meaning": "言辞；文字"
+              }
+            ],
+            "origin_note": "由 fore-“在前”与 word“言辞”构成，是德语 Vorwort 的仿译（calque）；Vorwort 本身又是拉丁 praefatio 的仿译。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/foreword"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "fore-root",
+          "nodes": [
+            {
+              "id": "fore-root",
+              "kind": "root",
+              "title": "fore-",
+              "meaning": "在前；预先 · 古英语 fore-"
+            },
+            {
+              "id": "space-rule",
+              "kind": "rule",
+              "title": "空间在前",
+              "meaning": "fore- + head / ground：身体或画面的前部"
+            },
+            {
+              "id": "time-rule",
+              "kind": "rule",
+              "title": "时间在先 · 预先",
+              "meaning": "fore- + cast / see / word：事先判断或写在前面"
+            },
+            {
+              "id": "forehead",
+              "kind": "word",
+              "word": "forehead"
+            },
+            {
+              "id": "foreground",
+              "kind": "word",
+              "word": "foreground"
+            },
+            {
+              "id": "forecast",
+              "kind": "word",
+              "word": "forecast"
+            },
+            {
+              "id": "foresee",
+              "kind": "word",
+              "word": "foresee"
+            },
+            {
+              "id": "foreword",
+              "kind": "word",
+              "word": "foreword"
+            }
+          ],
+          "edges": [
+            {
+              "source": "fore-root",
+              "target": "space-rule",
+              "label": "空间在前 · 前部",
+              "explanation": "fore- 表示“在前”。身体的前部是额头，画面中离观看者最近的部分是前景。",
+              "basis": "grouping"
+            },
+            {
+              "source": "fore-root",
+              "target": "time-rule",
+              "label": "时间在先 · 预先",
+              "explanation": "fore- 还表示时间上更早、事先。事先判断是预测，事先看到是预见，写在正文之前的是前言。",
+              "basis": "grouping"
+            },
+            {
+              "source": "space-rule",
+              "target": "forehead",
+              "label": "fore- + head",
+              "explanation": "fore-“在前”加 head“头”，指头的前部，即额头；该词可上溯古英语 forehēafod。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "space-rule",
+              "target": "foreground",
+              "label": "fore- + ground",
+              "explanation": "fore-“在前”加 ground“地面”，指画面中位于最前面的部分；也可引申为最受关注的位置。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "time-rule",
+              "target": "forecast",
+              "label": "fore- + cast",
+              "explanation": "fore-“预先”加 cast“投；盘算”，原指事先盘算，现代主要表示预测未来情况。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "time-rule",
+              "target": "foresee",
+              "label": "fore- + see",
+              "explanation": "fore-“预先”加 see“看”，事先看到，即预见、预料。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "time-rule",
+              "target": "foreword",
+              "label": "fore- + word",
+              "explanation": "fore-“在前”加 word“言辞”，指写在正文之前的介绍文字；该词是德语 Vorwort 的仿译。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "fore- 是英语本土的古英语前缀，核心义为“在前、在……之前”。空间上指前部（forehead、foreground），时间上指事先（forecast、foresee），也可指写在正文之前（foreword）。foreword 是德语 Vorwort 的仿译；各词的现代形式虽都可分析为 fore- + 自由词，但形成时间不同。",
+          "stages": [
+            {
+              "label": "古英语 fore-",
+              "meaning": "在前；在……之前"
+            },
+            {
+              "label": "空间与时间两条分支",
+              "meaning": "forehead、foreground 指前部；forecast、foresee 指事先"
+            },
+            {
+              "label": "书面仿译",
+              "meaning": "foreword 仿译德语 Vorwort，用于书前引言"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/fore-",
+            "https://en.wiktionary.org/wiki/forecast",
+            "https://en.wiktionary.org/wiki/foresee",
+            "https://en.wiktionary.org/wiki/foreword"
+          ]
+        }
+      }
+    }
+  ]
+}

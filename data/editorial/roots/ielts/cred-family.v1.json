@@ -1,0 +1,441 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "cred-family",
+      "version": 1,
+      "title": "cred：相信与信任词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 cred：核心是拉丁 crēdere“相信、信任”，再分清“信用/信贷”、“可信/不可信”、“资格凭据”和“信条”；credit、credible、incredible 可按现代构词理解，credential 与 creed 是历史借入，拼写与词义已固化。",
+      "senses": [
+        {
+          "word": "credit",
+          "pos": "noun",
+          "definition_zh": "信用；信贷（基于按时还款记录的信任）",
+          "definition_en": "Trust based on a person's record of paying debts, especially trust that allows borrowing money or buying now and paying later.",
+          "example_en": "The bank checked his credit history before approving the loan.",
+          "example_zh": "银行在批准贷款前查了他的信用记录。",
+          "prompt": "The bank checked his ___ history before approving the loan.",
+          "answer": [
+            "credit"
+          ],
+          "sense_key": "credit-cred-network",
+          "domain": "cred-believe-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/credit"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "credible",
+          "pos": "adjective",
+          "definition_zh": "可信的；有说服力的",
+          "definition_en": "Able to be believed or trusted.",
+          "example_en": "The witness gave a credible account of what happened.",
+          "example_zh": "那名目击者对事情经过作了可信的陈述。",
+          "prompt": "The witness gave a ___ account of what happened.",
+          "answer": [
+            "credible"
+          ],
+          "sense_key": "credible-cred-network",
+          "domain": "cred-believe-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/credible"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "incredible",
+          "pos": "adjective",
+          "definition_zh": "难以相信的；惊人的",
+          "definition_en": "Too strange or unlikely to be believed; astonishing.",
+          "example_en": "The speed of the recovery seemed incredible to the doctors.",
+          "example_zh": "康复的速度在医生看来简直难以置信。",
+          "prompt": "The speed of the recovery seemed ___ to the doctors.",
+          "answer": [
+            "incredible"
+          ],
+          "sense_key": "incredible-cred-network",
+          "domain": "cred-believe-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/incredible"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "credential",
+          "pos": "noun",
+          "definition_zh": "资格证明；凭据（证明资历或可信度的证书、记录）",
+          "definition_en": "A document, qualification, or record that shows a person is qualified or can be trusted.",
+          "example_en": "A degree from a reputable university is a valuable credential in this field.",
+          "example_zh": "名校学位在这个领域是一份有价值的资历证明。",
+          "prompt": "A degree from a reputable university is a valuable ___ in this field.",
+          "answer": [
+            "credential"
+          ],
+          "sense_key": "credential-cred-network",
+          "domain": "cred-believe-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/credential"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "creed",
+          "pos": "noun",
+          "definition_zh": "信条；教义（尤指宗教或群体共同信奉的原则）",
+          "definition_en": "A set of beliefs or principles that a person or group follows, especially a religious statement of faith.",
+          "example_en": "The community shares a simple creed: help your neighbour.",
+          "example_zh": "这个社区信奉一条简单的信条：帮助你的邻居。",
+          "prompt": "The community shares a simple ___: help your neighbour.",
+          "answer": [
+            "creed"
+          ],
+          "sense_key": "creed-cred-network",
+          "domain": "cred-believe-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/creed"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "cred：相信与信任词族",
+        "focus": "cred",
+        "note": "从左向右沿规则学习。箭头表示现代可分析的构词或学习分支；credential 与 creed 是历史借入，拼写与词义已固化，不能当作现代英语中 cred 的自由拼接。",
+        "nodes": [
+          {
+            "word": "credit",
+            "label": "信用；信贷"
+          },
+          {
+            "word": "credible",
+            "label": "可信的"
+          },
+          {
+            "word": "incredible",
+            "label": "难以置信的"
+          },
+          {
+            "word": "credential",
+            "label": "资格证明"
+          },
+          {
+            "word": "creed",
+            "label": "信条"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "credit": {
+            "memory": "cred（相信、信任）+ 拉丁分词词尾 -it-：被信任的受托之物 → 信用、信贷。",
+            "caution": "credit 还可指“赞扬、功劳”和“学分”；本课只取与还款信任有关的“信用、信贷”义。作动词时 credit somebody with something 表示“把……归功于”，不要与本课名词义混在一起。",
+            "syllables": [
+              "cred",
+              "it"
+            ],
+            "phonetic": "'kredit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "cred",
+                "kind": "root",
+                "meaning": "相信；信任"
+              },
+              {
+                "text": "it",
+                "kind": "base",
+                "meaning": "拉丁分词词尾 -it-（crēditum）"
+              }
+            ],
+            "origin_note": "credit 经中古法语 crédit 来自拉丁 crēditum“借款、受托之物”，源于 crēdere“相信、信任”；“信用、信贷”义由这种信任关系发展而来。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/credit"
+            ]
+          },
+          "credible": {
+            "memory": "cred（相信）+ -ible（能……的）：能够被相信的。",
+            "caution": "credible 是“可信的”；credulous 是“轻信的”，credentials 是“资格证明”，三者不要混。拼写是 -ible，不是 -able。",
+            "syllables": [
+              "cred",
+              "i",
+              "ble"
+            ],
+            "phonetic": "'kredәbl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "cred",
+                "kind": "root",
+                "meaning": "相信"
+              },
+              {
+                "text": "ible",
+                "kind": "suffix",
+                "meaning": "能……的"
+              }
+            ],
+            "origin_note": "来自拉丁 crēdibilis“可信的”，由 crēdere“相信”加 -ibilis 构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/credible"
+            ]
+          },
+          "incredible": {
+            "memory": "in-（不）+ credible（可信的）：不能被相信的 → 难以置信的。",
+            "caution": "本课取“难以相信的、惊人的”；口语里 incredible 还可表示“极好的”，那是褒义扩展，不改变否定前缀 in- 的本义。不要把 in- 讲成“向内”。",
+            "syllables": [
+              "in",
+              "cred",
+              "i",
+              "ble"
+            ],
+            "phonetic": "in'kredәbl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "否定"
+              },
+              {
+                "text": "cred",
+                "kind": "root",
+                "meaning": "相信"
+              },
+              {
+                "text": "ible",
+                "kind": "suffix",
+                "meaning": "能……的"
+              }
+            ],
+            "origin_note": "来自拉丁 incredibilis，in-“不”+ crēdibilis“可信的”；现代口语的“极好的”义是后起的褒义用法。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/incredible"
+            ]
+          },
+          "credential": {
+            "memory": "cred（相信）+ -ent-（拉丁现在分词词干）+ -ial：让人相信的凭据 → 资格证明。",
+            "caution": "日常更常用复数 credentials 指一组资格证明；本课取单数可数的“凭据、资历证明”义。credential 是证明，credible 是可信的，注意词性区别。",
+            "syllables": [
+              "cre",
+              "den",
+              "tial"
+            ],
+            "phonetic": "kri'denʃәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "cred",
+                "kind": "root",
+                "meaning": "相信"
+              },
+              {
+                "text": "ent",
+                "kind": "base",
+                "meaning": "拉丁现在分词词干 -ent-"
+              },
+              {
+                "text": "ial",
+                "kind": "suffix",
+                "meaning": "形容词/名词后缀"
+              }
+            ],
+            "origin_note": "借自中世纪拉丁 credentialis，与 crēdentia“相信、信任”相关，源于 crēdere“相信”；“资格证明”是“使人相信的凭据”这一用法的延伸。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/credential"
+            ]
+          },
+          "creed": {
+            "memory": "creed 是拉丁 credo“我相信”的整体借入：一个人所信奉的那句话 → 信条。",
+            "caution": "creed 指成套的信条或原则，尤指宗教信条；不要与 credit（信用/学分）或 credible（可信的）混用。拼写中的 ee 是历史拼写，不能拆成现代 cred + eed。",
+            "syllables": [
+              "creed"
+            ],
+            "phonetic": "kri:d",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "creed",
+                "kind": "base",
+                "meaning": "拉丁 crēdō“我相信”的整体借入形式"
+              }
+            ],
+            "origin_note": "经古英语 crēda 借自拉丁 crēdō“我相信”，是 crēdere 的第一人称单数形式；后来指宗教信条或一套共同原则。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/creed"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "cred-root",
+          "nodes": [
+            {
+              "id": "cred-root",
+              "kind": "root",
+              "title": "cred",
+              "meaning": "相信；信任 · credere"
+            },
+            {
+              "id": "trust-rule",
+              "kind": "rule",
+              "title": "信任 · 信用",
+              "meaning": "cred + -it：从“相信”到“信用”"
+            },
+            {
+              "id": "believe-rule",
+              "kind": "rule",
+              "title": "可信 · 不可信",
+              "meaning": "cred + -ible；in- 否定"
+            },
+            {
+              "id": "proof-rule",
+              "kind": "rule",
+              "title": "凭据",
+              "meaning": "拉丁 crēdentia 的借入形式"
+            },
+            {
+              "id": "creed-rule",
+              "kind": "rule",
+              "title": "信条",
+              "meaning": "拉丁 crēdō“我相信”的整体借入"
+            },
+            {
+              "id": "credit",
+              "kind": "word",
+              "word": "credit"
+            },
+            {
+              "id": "credible",
+              "kind": "word",
+              "word": "credible"
+            },
+            {
+              "id": "incredible",
+              "kind": "word",
+              "word": "incredible"
+            },
+            {
+              "id": "credential",
+              "kind": "word",
+              "word": "credential"
+            },
+            {
+              "id": "creed",
+              "kind": "word",
+              "word": "creed"
+            }
+          ],
+          "edges": [
+            {
+              "source": "cred-root",
+              "target": "trust-rule",
+              "label": "信任 · 信用",
+              "explanation": "cred 的核心是“相信、信任”。把这种信任用在借贷关系里，就是“信用、信贷”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cred-root",
+              "target": "believe-rule",
+              "label": "可以被相信",
+              "explanation": "同一词根加 -ible 表示“能被相信的”；再加否定前缀 in-，就是“难以相信的”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cred-root",
+              "target": "proof-rule",
+              "label": "凭据 · 借入",
+              "explanation": "credential 是从中世纪拉丁整体借入的词，不是现代英语用 cred 新造；它的“凭据”义仍围绕“使人相信”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cred-root",
+              "target": "creed-rule",
+              "label": "信条 · 借入",
+              "explanation": "creed 是拉丁 credo“我相信”的整套借入形式，后来指被信奉的信条。",
+              "basis": "grouping"
+            },
+            {
+              "source": "trust-rule",
+              "target": "credit",
+              "label": "cred + -it（crēditum）",
+              "explanation": "credit 来自拉丁 crēditum，是 crēdere 的分词形式；现代义“信用、信贷”由“信任”引申。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "believe-rule",
+              "target": "credible",
+              "label": "cred + -ible",
+              "explanation": "cred“相信”加 -ible“能……的”，表示“能被相信的、可信的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "credible",
+              "target": "incredible",
+              "label": "in- + credible",
+              "explanation": "in- 表示否定，加在 credible 前，表示“不能被相信的、难以置信的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "proof-rule",
+              "target": "credential",
+              "label": "拉丁 credentialis 借入",
+              "explanation": "credential 借自中世纪拉丁 credentialis，来自 crēdentia“相信、信任”；英语里不能按现代 cred + 后缀自由造词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/credential"
+              ]
+            },
+            {
+              "source": "creed-rule",
+              "target": "creed",
+              "label": "拉丁 credo 借入",
+              "explanation": "creed 经古英语 crēda 借自拉丁 crēdō“我相信”，拼写已固定，不能拆成现代 cred + 后缀。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/creed"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "cred 词族的核心是拉丁 crēdere“相信、信任”。credit、credible、incredible 可按现代构词理解；credential 借自中世纪拉丁 crēdentia 一系，creed 经古英语借自拉丁 crēdō“我相信”，两者是历史借入，拼写不可按现代规则硬拆。",
+          "stages": [
+            {
+              "label": "拉丁 crēdere",
+              "meaning": "相信、信任"
+            },
+            {
+              "label": "拉丁分词与派生",
+              "meaning": "crēditum 形成 credit；crēdibilis 形成 credible"
+            },
+            {
+              "label": "中世纪拉丁与古英语借入",
+              "meaning": "credential 来自 crēdentia 一系；creed 经古英语 crēda 来自 crēdō"
+            },
+            {
+              "label": "现代英语词族",
+              "meaning": "credit 指信用/信贷，credible 与 incredible 表可信程度，credential 指资格凭据，creed 指信条"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/credit",
+            "https://en.wiktionary.org/wiki/credible",
+            "https://en.wiktionary.org/wiki/incredible",
+            "https://en.wiktionary.org/wiki/credential",
+            "https://en.wiktionary.org/wiki/creed"
+          ]
+        }
+      }
+    }
+  ]
+}

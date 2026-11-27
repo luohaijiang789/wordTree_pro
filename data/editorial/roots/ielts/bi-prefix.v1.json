@@ -1,0 +1,459 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "bi-prefix",
+      "version": 1,
+      "title": "bi-：二与双前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 bi-：核心是拉丁 bi-/bis“二、两次”。bicycle 把“二”用在轮子上，指两个轮子的车；bilingual 用在语言上，指会说或使用两种语言；bilateral 用在边和方上，指涉及两侧或两方；binary 的 bin- 来自拉丁 bini“两个一组”，指二元、二进制；biennial 用在年份上，指每两年一次或生长期跨两年。五词共享“二”的核心，但借入路径不同；不要把 bi- 一律理解成“两次”，也要分清 biennial（两年一次）与 biannual（一年两次）。",
+      "senses": [
+        {
+          "word": "bicycle",
+          "pos": "noun",
+          "definition_zh": "有两个轮子、靠脚踏驱动的交通工具；自行车",
+          "definition_en": "A vehicle with two wheels that a person rides by pushing pedals.",
+          "example_en": "She rides a bicycle to the station every morning.",
+          "example_zh": "她每天早上骑自行车去车站。",
+          "prompt": "She rides a ___ to the station every morning.",
+          "answer": [
+            "bicycle"
+          ],
+          "sense_key": "bicycle-bi-prefix-network",
+          "domain": "bi-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/bicycle"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "bilingual",
+          "pos": "adjective",
+          "definition_zh": "能够说两种语言的；用两种语言写成的",
+          "definition_en": "Able to speak two languages, or written or spoken in two languages.",
+          "example_en": "The school offers bilingual lessons in English and Chinese.",
+          "example_zh": "这所学校提供英语和汉语的双语课程。",
+          "prompt": "The school offers ___ lessons in English and Chinese.",
+          "answer": [
+            "bilingual"
+          ],
+          "sense_key": "bilingual-bi-prefix-network",
+          "domain": "bi-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/bilingual"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "bilateral",
+          "pos": "adjective",
+          "definition_zh": "涉及两个国家、团体或两方的；位于两侧的",
+          "definition_en": "Involving two countries, groups, or parties; affecting or located on both sides.",
+          "example_en": "The two countries signed a bilateral trade agreement last year.",
+          "example_zh": "两国去年签署了一项双边贸易协定。",
+          "prompt": "The two countries signed a ___ trade agreement last year.",
+          "answer": [
+            "bilateral"
+          ],
+          "sense_key": "bilateral-bi-prefix-network",
+          "domain": "bi-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/bilateral"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "binary",
+          "pos": "adjective / noun",
+          "definition_zh": "由两个部分组成或只有两种状态的；计算机中用 0 和 1 两个数码表示数据的（二进制）",
+          "definition_en": "Consisting of two parts or two states; using only the digits 0 and 1 to represent data in computing.",
+          "example_en": "Computers store all kinds of information in binary form.",
+          "example_zh": "计算机以二进制形式存储各种信息。",
+          "prompt": "Computers store all kinds of information in ___ form.",
+          "answer": [
+            "binary"
+          ],
+          "sense_key": "binary-bi-prefix-network",
+          "domain": "bi-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/binary"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "biennial",
+          "pos": "adjective / noun",
+          "definition_zh": "每两年发生一次的；生长期跨越两年、第二年开花结果的；两年生植物",
+          "definition_en": "Happening every two years; completing its life cycle over two years, as some plants; a plant that does this.",
+          "example_en": "The city holds a biennial arts festival in even-numbered years.",
+          "example_zh": "这座城市在偶数年举办两年一次的艺术节。",
+          "prompt": "The city holds a ___ arts festival in even-numbered years.",
+          "answer": [
+            "biennial"
+          ],
+          "sense_key": "biennial-bi-prefix-network",
+          "domain": "bi-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/biennial"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "bi-：二与双前缀",
+        "focus": "bi-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：bi- 的核心是拉丁 bi-/bis“二”；bicycle 把“二”用在轮子上，bilingual 用在语言上，bilateral 用在边和方上，binary 的 bin- 来自拉丁 bini“两个一组”，biennial 的 enn- 是 annus“年”的拼写变化。各词借入路径不同，不把它们当成同一条派生链。",
+        "nodes": [
+          {
+            "word": "bicycle",
+            "label": "自行车"
+          },
+          {
+            "word": "bilingual",
+            "label": "双语的"
+          },
+          {
+            "word": "bilateral",
+            "label": "双边的"
+          },
+          {
+            "word": "binary",
+            "label": "二元的；二进制"
+          },
+          {
+            "word": "biennial",
+            "label": "两年一次的；两年生"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "bicycle": {
+            "memory": "bi-（二）+ cycle（轮）：两个轮子的车 → 自行车。",
+            "caution": "bicycle 的 bi- 指“两个轮子”，不是“骑两次”；口语 bike 是截短形式，正式拼写仍是 bicycle。",
+            "syllables": [
+              "bi",
+              "cy",
+              "cle"
+            ],
+            "phonetic": "'baisikl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "bi",
+                "kind": "prefix",
+                "meaning": "二"
+              },
+              {
+                "text": "cycle",
+                "kind": "base",
+                "meaning": "轮；循环 · 希腊 kyklos"
+              }
+            ],
+            "origin_note": "bicycle 是 19 世纪的法语新造词（法语 1847 年有记录），1868 年进入英语；由 bi-“二”加 cycle“轮”构成，cycle 源自希腊 kyklos“轮、圈”，不是拉丁语继承词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/bicycle"
+            ]
+          },
+          "bilingual": {
+            "memory": "bi-（二）+ lingu（舌；语言）+ -al（……的）：会说两种语言的。",
+            "caution": "bilingual 可形容人“会说两种语言”，也可形容材料“使用两种语言”；不要按字面理解成“两条舌头”。",
+            "syllables": [
+              "bi",
+              "lin",
+              "gual"
+            ],
+            "phonetic": "bai'liŋgwәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "bi",
+                "kind": "prefix",
+                "meaning": "二"
+              },
+              {
+                "text": "lingu",
+                "kind": "root",
+                "meaning": "舌；语言 · 拉丁 lingua"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ],
+            "origin_note": "bilingual 来自拉丁 bilinguis（bi-“二”+ lingua“舌、语言”），英语再加 -al；也可按现代英语 bi- + lingual 理解。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/bilingual"
+            ]
+          },
+          "bilateral": {
+            "memory": "bi-（二）+ later（边；侧）+ -al（……的）：涉及两边的 → 双边的。",
+            "caution": "bilateral 常指两国或两方的协议、关系，医学里也可指身体两侧的；不要与 bilingual“双语的”混淆。",
+            "syllables": [
+              "bi",
+              "lat",
+              "er",
+              "al"
+            ],
+            "phonetic": "bai'lætәrәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "bi",
+                "kind": "prefix",
+                "meaning": "二"
+              },
+              {
+                "text": "later",
+                "kind": "root",
+                "meaning": "边；侧 · 拉丁 latus"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ],
+            "origin_note": "bilateral 由 bi- 加 lateral 构成；lateral 来自拉丁 latus（later-）“边、侧”。英语多用于双边关系，也用于医学的两侧。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/bilateral"
+            ]
+          },
+          "binary": {
+            "memory": "bin-（两个一组，拉丁 bini）+ -ary（……的）：只有两种状态 → 二元的；二进制。",
+            "caution": "binary 的 bin- 来自拉丁 bini“两个一组、成双”，不要硬拆成现代 bi- + -nary；日常也可用 binary 形容“非此即彼”的两分法。",
+            "syllables": [
+              "bi",
+              "na",
+              "ry"
+            ],
+            "phonetic": "'bainәri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "bin",
+                "kind": "root",
+                "meaning": "两个一组；成双 · 拉丁 bini"
+              },
+              {
+                "text": "ary",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ],
+            "origin_note": "binary 来自中古英语 binarie，借自晚期拉丁 binarius；binarius 由 bini“两个一组、成双”加 -arius 构成，与 bis“两次”同源。计算机的“二进制”义是后来的技术扩展。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/binary"
+            ]
+          },
+          "biennial": {
+            "memory": "bi-（二）+ enn（年，拉丁 annus 的拼写变化）+ -ial（……的）：两年一次的；两年生的。",
+            "caution": "biennial 是“每两年一次”；“一年两次”是 biannual，拼写和词根都不同，不要混用。",
+            "syllables": [
+              "bi",
+              "en",
+              "ni",
+              "al"
+            ],
+            "phonetic": "bai'eniәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "bi",
+                "kind": "prefix",
+                "meaning": "二"
+              },
+              {
+                "text": "enn",
+                "kind": "root",
+                "meaning": "年 · 拉丁 annus（合成中拼作 enn-）"
+              },
+              {
+                "text": "ial",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ],
+            "origin_note": "biennial 借自拉丁 biennium“两年期”并加 -al；biennium 由 bis/bi-“两次”加 annus“年”构成，annus 在合成中拼作 -enn-。植物学里指第二年开花结籽的两年生植物。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/biennial"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "bi-root",
+          "nodes": [
+            {
+              "id": "bi-root",
+              "kind": "root",
+              "title": "bi-",
+              "meaning": "二；双 · 拉丁 bi- / bis"
+            },
+            {
+              "id": "wheel-rule",
+              "kind": "rule",
+              "title": "两个轮子",
+              "meaning": "bi- + cycle：两轮 → 自行车"
+            },
+            {
+              "id": "language-rule",
+              "kind": "rule",
+              "title": "两种语言",
+              "meaning": "bi- + lingu- + -al：双语"
+            },
+            {
+              "id": "side-rule",
+              "kind": "rule",
+              "title": "两侧 · 两方",
+              "meaning": "bi- + later- + -al：双边"
+            },
+            {
+              "id": "two-part-rule",
+              "kind": "rule",
+              "title": "两个一组 · 二态",
+              "meaning": "bin- 来自拉丁 bini；二元与二进制"
+            },
+            {
+              "id": "year-rule",
+              "kind": "rule",
+              "title": "两年",
+              "meaning": "bi- + enn-（annus）+ -ial：两年一次"
+            },
+            {
+              "id": "bicycle",
+              "kind": "word",
+              "word": "bicycle"
+            },
+            {
+              "id": "bilingual",
+              "kind": "word",
+              "word": "bilingual"
+            },
+            {
+              "id": "bilateral",
+              "kind": "word",
+              "word": "bilateral"
+            },
+            {
+              "id": "binary",
+              "kind": "word",
+              "word": "binary"
+            },
+            {
+              "id": "biennial",
+              "kind": "word",
+              "word": "biennial"
+            }
+          ],
+          "edges": [
+            {
+              "source": "bi-root",
+              "target": "wheel-rule",
+              "label": "两轮",
+              "explanation": "bi- 表示“二”。把“二”用在轮子上，就是两个轮子的车。",
+              "basis": "grouping"
+            },
+            {
+              "source": "bi-root",
+              "target": "language-rule",
+              "label": "双语",
+              "explanation": "把“二”用在语言上：会说或使用两种语言。",
+              "basis": "grouping"
+            },
+            {
+              "source": "bi-root",
+              "target": "side-rule",
+              "label": "两侧 · 两方",
+              "explanation": "把“二”用在边或方上：涉及两侧、两方。",
+              "basis": "grouping"
+            },
+            {
+              "source": "bi-root",
+              "target": "two-part-rule",
+              "label": "两个一组",
+              "explanation": "拉丁 bini 表示“两个一组、成双”，bin- 由此而来；这一支讲“二元、二态”，不能简单当作现代 bi- + -nary。",
+              "basis": "grouping"
+            },
+            {
+              "source": "bi-root",
+              "target": "year-rule",
+              "label": "两年",
+              "explanation": "把“二”用在年份上：每两年一次，或生长期跨两年。",
+              "basis": "grouping"
+            },
+            {
+              "source": "wheel-rule",
+              "target": "bicycle",
+              "label": "bi- + cycle",
+              "explanation": "bi-“二”加 cycle“轮”，指两个轮子的自行车；这是 19 世纪的现代构词，不是拉丁语继承词。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "language-rule",
+              "target": "bilingual",
+              "label": "bi- + lingu- + -al",
+              "explanation": "bi-“二”加拉丁 lingua“舌、语言”再加 -al，指会说或使用两种语言的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "side-rule",
+              "target": "bilateral",
+              "label": "bi- + later- + -al",
+              "explanation": "bi-“二”加拉丁 latus（later-）“边、侧”再加 -al，指涉及两侧或两方的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "two-part-rule",
+              "target": "binary",
+              "label": "bin- + -ary",
+              "explanation": "bin- 来自拉丁 bini“两个一组”，加 -ary 构成形容词；计算机里的“二进制”只使用 0 和 1 两个数码。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "year-rule",
+              "target": "biennial",
+              "label": "bi- + enn- + -ial",
+              "explanation": "bi-“二”加拉丁 annus“年”（合成中拼作 enn-）再加 -ial，指每两年一次或生长期跨两年的。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "bi- 的核心是拉丁 bi- / bis“二、两次”。本课五词分别把“二”用在轮子、语言、边、数码和年份上：bicycle 是 19 世纪法语新造词；bilingual、binary、biennial 经拉丁语进入英语；bilateral 由 bi- 加 lateral 构成。它们共享前缀，但借入路径不同。",
+          "stages": [
+            {
+              "label": "拉丁 bi- / bis",
+              "meaning": "二；两次 · bi- 的词源起点"
+            },
+            {
+              "label": "拉丁语借入",
+              "meaning": "bilingual、binary、biennial 经拉丁语进入英语；bilateral 由 bi- 加 lateral 构成"
+            },
+            {
+              "label": "现代新造词",
+              "meaning": "bicycle 于 19 世纪由法语 bi- 加 cycle 构成后进入英语"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/bi-",
+            "https://en.wiktionary.org/wiki/bicycle",
+            "https://en.wiktionary.org/wiki/bilingual",
+            "https://en.wiktionary.org/wiki/bilateral",
+            "https://en.wiktionary.org/wiki/binary",
+            "https://en.wiktionary.org/wiki/biennial"
+          ]
+        }
+      }
+    }
+  ]
+}

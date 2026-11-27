@@ -1,0 +1,434 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "flu-family",
+      "version": 1,
+      "title": "flu：流动词族与流入、溢出",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 flu：核心是拉丁 fluere“流”，再分清流动的状态（fluent、fluid）、流入带来的影响（influence）和溢出后的多余（superfluous）；flush 只作近义联想，词源不确定，不拆成 flu + sh。",
+      "senses": [
+        {
+          "word": "fluent",
+          "pos": "adjective",
+          "definition_zh": "能够轻松、连贯地说话或写作的；流利的",
+          "definition_en": "Able to speak or write a language easily, smoothly, and accurately.",
+          "example_en": "After a year in Canada, he became fluent in English and began giving presentations.",
+          "example_zh": "在加拿大待了一年后，他的英语变得流利，并开始做演讲。",
+          "prompt": "After a year in Canada, he became ___ in English and began giving presentations.",
+          "answer": [
+            "fluent"
+          ],
+          "sense_key": "fluent-flu-network",
+          "domain": "flu-flow-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/fluent"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "influence",
+          "pos": "noun",
+          "definition_zh": "对人或事物的发展、行为产生的作用；影响力",
+          "definition_en": "The power to affect how someone or something develops or behaves.",
+          "example_en": "Her mentor's advice had a strong influence on her decision to study medicine.",
+          "example_zh": "导师的建议对她决定学医有很大影响。",
+          "prompt": "Her mentor's advice had a strong ___ on her decision to study medicine.",
+          "answer": [
+            "influence"
+          ],
+          "sense_key": "influence-flu-network",
+          "domain": "flu-flow-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/influence"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "fluid",
+          "pos": "noun",
+          "definition_zh": "液体或气体；能流动的物质",
+          "definition_en": "A liquid or gas; a substance that flows and is not solid.",
+          "example_en": "Water is a fluid that takes the shape of its container.",
+          "example_zh": "水是一种流体，会呈现容器的形状。",
+          "prompt": "Water is a ___ that takes the shape of its container.",
+          "answer": [
+            "fluid"
+          ],
+          "sense_key": "fluid-flu-network",
+          "domain": "flu-flow-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/fluid"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "flush",
+          "pos": "verb",
+          "definition_zh": "用大量水冲洗（马桶、管道等）",
+          "definition_en": "To clean or clear something by sending a strong flow of water through it.",
+          "example_en": "Please flush the toilet after use to keep the bathroom clean.",
+          "example_zh": "用完后请冲马桶，保持卫生间清洁。",
+          "prompt": "Please ___ the toilet after use to keep the bathroom clean.",
+          "answer": [
+            "flush"
+          ],
+          "sense_key": "flush-flu-network",
+          "domain": "flu-flow-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/flush"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "superfluous",
+          "pos": "adjective",
+          "definition_zh": "超出需要、显得多余的",
+          "definition_en": "More than is needed or wanted; unnecessary.",
+          "example_en": "The report was clear, but some of the charts felt superfluous.",
+          "example_zh": "报告很清楚，但有些图表显得多余。",
+          "prompt": "The report was clear, but some of the charts felt ___.",
+          "answer": [
+            "superfluous"
+          ],
+          "sense_key": "superfluous-flu-network",
+          "domain": "flu-flow-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/superfluous"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "flu：流动词族与流入、溢出",
+        "focus": "flu",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；fluent、fluid、influence、superfluous 围绕拉丁 fluere“流”，flush 词源不确定，只作近义联想，不把近义词当成同一历史派生链。",
+        "nodes": [
+          {
+            "word": "fluent",
+            "label": "流利的"
+          },
+          {
+            "word": "influence",
+            "label": "影响；影响力"
+          },
+          {
+            "word": "fluid",
+            "label": "流体"
+          },
+          {
+            "word": "flush",
+            "label": "冲洗；奔涌"
+          },
+          {
+            "word": "superfluous",
+            "label": "多余的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "fluent": {
+            "memory": "flu（流）+ -ent（形容词/现在分词后缀）：像水一样顺畅地流出来 → 说话流利的。",
+            "caution": "fluent 描述语言表达顺畅，不等于“精通所有细节”；不要与 fluid（流体/可变的）混淆。",
+            "syllables": [
+              "flu",
+              "ent"
+            ],
+            "phonetic": "'flu:әnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "flu",
+                "kind": "root",
+                "meaning": "流"
+              },
+              {
+                "text": "ent",
+                "kind": "suffix",
+                "meaning": "形容词/现在分词后缀"
+              }
+            ],
+            "origin_note": "来自拉丁 fluēns / fluent-“流动的”，是 fluere“流”的现在分词；英语 fluent 取这一形式。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/fluent"
+            ]
+          },
+          "influence": {
+            "memory": "in-（向内）+ flu（流）+ -ence（名词）：流进来、渗入并改变 → 影响力。",
+            "caution": "in- 在这里表示“向内”，不是否定前缀；influence 指影响，不是“不流动”。",
+            "syllables": [
+              "in",
+              "flu",
+              "ence"
+            ],
+            "phonetic": "'influәns",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "向内"
+              },
+              {
+                "text": "flu",
+                "kind": "root",
+                "meaning": "流"
+              },
+              {
+                "text": "ence",
+                "kind": "suffix",
+                "meaning": "名词后缀"
+              }
+            ],
+            "origin_note": "经中古英语和古法语 influence 进入英语，上溯中世纪拉丁 influentia，来自 influēns“流入的”，源于 in-“向内”+ fluere“流”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/influence"
+            ]
+          },
+          "fluid": {
+            "memory": "flu（流）+ -id（形容词后缀）：会流动的 → 流体。",
+            "caution": "fluid 可作名词“流体/液体”，也可作形容词“流动的、可变的”；本课取名词义。它来自拉丁 fluere，不是英语本族词 flow 的派生。",
+            "syllables": [
+              "flu",
+              "id"
+            ],
+            "phonetic": "'flu:id",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "flu",
+                "kind": "root",
+                "meaning": "流"
+              },
+              {
+                "text": "id",
+                "kind": "suffix",
+                "meaning": "形容词后缀（拉丁 -idus）"
+              }
+            ],
+            "origin_note": "借自拉丁 fluidus“流动的”，源于 fluere“流”；英语中既可作形容词，也可作名词“流体”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/fluid"
+            ]
+          },
+          "flush": {
+            "memory": "一股水猛地冲过管道：flush 是“冲洗、奔涌”；把它和 flu 的流动意象一起记，但不要硬拆拼写。",
+            "caution": "flush 词源不确定，不能拆成 flu + sh，也不能说它直接来自拉丁 fluere；本课只按现代“水流冲洗/奔涌”义作语义联想。",
+            "syllables": [
+              "flush"
+            ],
+            "phonetic": "flʌʃ",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "flush",
+                "kind": "base",
+                "meaning": "整体词；词源不确定，不作词根拆分"
+              }
+            ],
+            "origin_note": "flush 的来源没有定论；有假说认为与中古英语 flowen“流”和 guschen“涌”的混合有关，也可能有其他来源。本课不断言它来自拉丁 fluere。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/flush"
+            ]
+          },
+          "superfluous": {
+            "memory": "super-（超过）+ flu（流）+ -ous（形容词）：水满到溢出来 → 多余的。",
+            "caution": "superfluous 是“超出需要的、多余的”，语气偏正式；不要按现代英语把 super- 理解成“超级”而丢掉“超过、溢出”的意象。",
+            "syllables": [
+              "su",
+              "per",
+              "flu",
+              "ous"
+            ],
+            "phonetic": "sju'pә:fluәs",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "super",
+                "kind": "prefix",
+                "meaning": "超过；在上"
+              },
+              {
+                "text": "flu",
+                "kind": "root",
+                "meaning": "流"
+              },
+              {
+                "text": "ous",
+                "kind": "suffix",
+                "meaning": "形容词后缀"
+              }
+            ],
+            "origin_note": "来自中古英语 superfluous，源自拉丁 superfluus，进一步来自 superfluere“溢出”，即 super-“超过”+ fluere“流”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/superfluous"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "flu-root",
+          "nodes": [
+            {
+              "id": "flu-root",
+              "kind": "root",
+              "title": "flu",
+              "meaning": "流 · fluere"
+            },
+            {
+              "id": "flow-state",
+              "kind": "rule",
+              "title": "流动的状态",
+              "meaning": "flu + -ent / -id"
+            },
+            {
+              "id": "flow-in",
+              "kind": "rule",
+              "title": "流入 · 影响",
+              "meaning": "in- + flu + -ence"
+            },
+            {
+              "id": "overflow-rule",
+              "kind": "rule",
+              "title": "溢出 · 多余",
+              "meaning": "super- + flu + -ous"
+            },
+            {
+              "id": "semantic-link",
+              "kind": "rule",
+              "title": "近义联想 · 词源存疑",
+              "meaning": "flush 的冲洗/奔涌义，不作词源断言"
+            },
+            {
+              "id": "fluent",
+              "kind": "word",
+              "word": "fluent"
+            },
+            {
+              "id": "influence",
+              "kind": "word",
+              "word": "influence"
+            },
+            {
+              "id": "fluid",
+              "kind": "word",
+              "word": "fluid"
+            },
+            {
+              "id": "flush",
+              "kind": "word",
+              "word": "flush"
+            },
+            {
+              "id": "superfluous",
+              "kind": "word",
+              "word": "superfluous"
+            }
+          ],
+          "edges": [
+            {
+              "source": "flu-root",
+              "target": "flow-state",
+              "label": "流动的状态",
+              "explanation": "flu 的核心是“流”。先把“正在流动、顺畅”的状态单独成组，学习形容词 fluent 和名词 fluid。",
+              "basis": "grouping"
+            },
+            {
+              "source": "flow-state",
+              "target": "fluent",
+              "label": "flu + -ent",
+              "explanation": "flu“流”加 -ent 形容词/分词后缀，表示像流动一样顺畅的，引申为语言流利。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "flow-state",
+              "target": "fluid",
+              "label": "flu + -id",
+              "explanation": "flu“流”加 -id 形容词后缀，形成 fluid；现代英语中可指流体，也可指流动的、可变的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "flu-root",
+              "target": "flow-in",
+              "label": "流入 · 影响",
+              "explanation": "in-“向内”加 flu“流”，表示流入、渗入；由此引申为对人产生的影响力。",
+              "basis": "grouping"
+            },
+            {
+              "source": "flow-in",
+              "target": "influence",
+              "label": "in- + flu + -ence",
+              "explanation": "in-“向内”+ flu“流”+ -ence 名词后缀，表示流入并产生作用，即影响、影响力。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "flu-root",
+              "target": "overflow-rule",
+              "label": "溢出 · 多余",
+              "explanation": "super-“超过”加 flu“流”，表示流出边界、溢出；超出需要的就是多余。",
+              "basis": "grouping"
+            },
+            {
+              "source": "overflow-rule",
+              "target": "superfluous",
+              "label": "super- + flu + -ous",
+              "explanation": "super-“超过”+ flu“流”+ -ous 形容词后缀，字面是“溢出的”，现代义为多余的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "flu-root",
+              "target": "semantic-link",
+              "label": "近义联想 · 词源存疑",
+              "explanation": "flush 的“冲洗、奔涌”义与流动意象相近，但来源不确定；单独放一支，避免把它误讲成 flu 的历史派生。",
+              "basis": "grouping"
+            },
+            {
+              "source": "semantic-link",
+              "target": "flush",
+              "label": "flush：冲洗 · 奔涌",
+              "explanation": "flush 只按现代“水流冲洗/奔涌”义与 flu 作语义联想，不拆成 flu + sh，也不主张拉丁词源。",
+              "basis": "grouping"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "flu 词族的核心是拉丁 fluere“流”。fluent 来自 fluēns“流动的”，fluid 来自 fluidus，influence 经古法语上溯 influentia“流入”，superfluous 来自 superfluus“溢出”；flush 的来源没有定论，本课只作语义联想。",
+          "stages": [
+            {
+              "label": "拉丁 fluere",
+              "meaning": "流、流动"
+            },
+            {
+              "label": "拉丁派生形式",
+              "meaning": "fluēns、fluidus、influere、superfluere"
+            },
+            {
+              "label": "英语借入",
+              "meaning": "fluent、fluid、influence、superfluous 经法语或拉丁进入英语"
+            },
+            {
+              "label": "近义联想",
+              "meaning": "flush 词源不确定，只按现代“冲洗/奔涌”义联想"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/fluent",
+            "https://en.wiktionary.org/wiki/influence",
+            "https://en.wiktionary.org/wiki/fluid",
+            "https://en.wiktionary.org/wiki/flush",
+            "https://en.wiktionary.org/wiki/superfluous"
+          ]
+        }
+      }
+    }
+  ]
+}

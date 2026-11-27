@@ -6,7 +6,8 @@
 
 - `inventory.json`：280 项，56 前缀、45 后缀、179 词根（拉丁/希腊），含核心义、来源、候选词、优先级与状态。
 - `inventory.md`：同一清单的可读版。
-- 状态：5 个已发布课程（able、act、re-、bio-、possible），7 个候选包（port、spect、re- v6、bio- v6、struct、tract、duc、mit、scrib），268 项仍在清单阶段。候选包结构通过不等于审核通过。
+- 状态：5 个已发布课程（able、act、re-、bio-、possible），137 个候选包（含 port、spect、re- v6、bio- v6 和后台 worker 生成的前缀/后缀/词根），138 项仍在清单阶段。候选包结构通过不等于审核通过。
+- `wordtree-root-worker` 会按字母顺序继续处理剩余清单；生成包只进入候选区，review 与发布仍由维护者完成。
 - 清单是教学规划，不是官方考纲；词根归属、义项和历史来源必须逐族核对后才会变成课程。
 
 ## 候选包

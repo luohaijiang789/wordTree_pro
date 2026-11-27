@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "cap-cept-cip-family",
+      "version": 1,
+      "title": "cap/cept/cip：拿取词族与词干变化",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 cap/cept/cip：核心是拉丁 capere“拿、抓、取”。先看抓住与能拿住，再看 ac-/con-/inter- 改变“拿”的方向，最后看 participare 中“取一份”的 cip 弱化形式；capt、cept、cip 是同一词根的不同历史形式，不能当成三条互不相干的规则。",
+      "senses": [
+        {
+          "word": "capture",
+          "pos": "verb / noun",
+          "definition_zh": "抓住并控制人或动物；捕获",
+          "definition_en": "To catch a person or animal and take control of them.",
+          "example_en": "The rescue team captured the injured bird and carried it to a shelter.",
+          "example_zh": "救援队抓住了受伤的鸟，把它送到收容站。",
+          "prompt": "The rescue team managed to ___ the injured bird before sunset.",
+          "answer": [
+            "capture"
+          ],
+          "sense_key": "capture-cap-take-network",
+          "domain": "cap-take-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/capture"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "accept",
+          "pos": "verb",
+          "definition_zh": "接受别人给予的东西、邀请或说法；认可",
+          "definition_en": "To take something that is offered, or to agree that something is true.",
+          "example_en": "She accepted the invitation to speak at the conference.",
+          "example_zh": "她接受了在会议上发言的邀请。",
+          "prompt": "She decided to ___ the invitation to speak at the conference.",
+          "answer": [
+            "accept"
+          ],
+          "sense_key": "accept-cap-take-network",
+          "domain": "cap-take-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/accept"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "concept",
+          "pos": "noun",
+          "definition_zh": "从经验或思考中概括出来的想法；概念",
+          "definition_en": "An idea or general notion formed in the mind.",
+          "example_en": "The teacher explained the concept of supply and demand with a simple diagram.",
+          "example_zh": "老师用一张简单的图解释了供需概念。",
+          "prompt": "The teacher explained the ___ of supply and demand with a simple diagram.",
+          "answer": [
+            "concept"
+          ],
+          "sense_key": "concept-cap-take-network",
+          "domain": "cap-take-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/concept"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "intercept",
+          "pos": "verb",
+          "definition_zh": "在到达目的地前拦住人或物；截取",
+          "definition_en": "To stop or catch someone or something before they reach their destination.",
+          "example_en": "The coast guard intercepted the boat before it reached the harbour.",
+          "example_zh": "海岸警卫队在船抵达港口前将其拦截。",
+          "prompt": "The coast guard will ___ the boat before it reaches the harbour.",
+          "answer": [
+            "intercept"
+          ],
+          "sense_key": "intercept-cap-take-network",
+          "domain": "cap-take-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/intercept"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "participate",
+          "pos": "verb",
+          "definition_zh": "参与某项活动，在其中承担一部分",
+          "definition_en": "To take part in an activity with other people.",
+          "example_en": "More than two hundred students participated in the online survey.",
+          "example_zh": "两百多名学生参与了这项在线调查。",
+          "prompt": "More than two hundred students will ___ in the online survey.",
+          "answer": [
+            "participate"
+          ],
+          "sense_key": "participate-cap-take-network",
+          "domain": "cap-take-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/participate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "capable",
+          "pos": "adjective",
+          "definition_zh": "具备完成某事所需的能力的",
+          "definition_en": "Having the ability or skill needed to do something.",
+          "example_en": "She is capable of leading a large research team.",
+          "example_zh": "她有能力领导一个大型研究团队。",
+          "prompt": "She is ___ of leading a large research team.",
+          "answer": [
+            "capable"
+          ],
+          "sense_key": "capable-cap-take-network",
+          "domain": "cap-take-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/capable"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "cap/cept/cip：拿取词族与词干变化",
+        "focus": "cap",
+        "note": "从左向右沿规则学习。箭头表示现代构词分析或学习分支；capt/cept 是 capere 的分词形式，cip 是复合词中的弱化形式，二者都不是英语内部新造的任意变体。",
+        "nodes": [
+          {
+            "word": "capture",
+            "label": "抓住；捕获"
+          },
+          {
+            "word": "accept",
+            "label": "接受"
+          },
+          {
+            "word": "concept",
+            "label": "概念"
+          },
+          {
+            "word": "intercept",
+            "label": "拦截"
+          },
+          {
+            "word": "participate",
+            "label": "参与"
+          },
+          {
+            "word": "capable",
+            "label": "有能力的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "capture": {
+            "memory": "capt（拿；抓，capere 的分词词干）+ -ure（名词后缀）：抓住的行为或结果。",
+            "caution": "capture 还可表示“准确记录、表现”（如 capture the mood）或“吸引（注意）”；本课取抓住、捕获义。拼写用分词词干 capt-，不是 cap- 直接加 -ure。",
+            "syllables": [
+              "cap",
+              "ture"
+            ],
+            "phonetic": "'kæptʃә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "capt",
+                "kind": "root",
+                "meaning": "拿；抓（capere 的分词词干）"
+              },
+              {
+                "text": "ure",
+                "kind": "suffix",
+                "meaning": "名词后缀"
+              }
+            ],
+            "origin_note": "capture 经古法语 capture 进入英语，可回溯到拉丁 captura“捕获”，来自 capere“拿、抓”的分词词干 captus。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/capture"
+            ]
+          },
+          "accept": {
+            "memory": "ac-（ad- 在 c 前的变体，朝向）+ cept（拿）：把东西朝自己拿过来 → 接受。",
+            "caution": "accept 强调愿意接受；receive 只表示收到，不一定接受。拼写中 ad- 同化为 ac-，cept 是 capere 的分词形式。",
+            "syllables": [
+              "ac",
+              "cept"
+            ],
+            "phonetic": "әk'sept",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ac",
+                "kind": "prefix",
+                "meaning": "ad- 的拼写变体，朝向"
+              },
+              {
+                "text": "cept",
+                "kind": "root",
+                "meaning": "拿；取"
+              }
+            ],
+            "origin_note": "accept 经古法语 accepter 来自拉丁 acceptare，与 accipere 相关；由 ad-“朝向”+ capere“拿”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/accept"
+            ]
+          },
+          "concept": {
+            "memory": "con-（一起）+ cept（拿）：把纷杂的印象拿到心里合在一起 → 概念。",
+            "caution": "concept 是名词“概念”；conceive 是动词“构想”，注意词性。把 con- 讲成“共同拿取”只是记忆线索，拉丁 concipere 的核心是“接收、构想”。",
+            "syllables": [
+              "con",
+              "cept"
+            ],
+            "phonetic": "'kɒnsept",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "con",
+                "kind": "prefix",
+                "meaning": "一起；共同"
+              },
+              {
+                "text": "cept",
+                "kind": "root",
+                "meaning": "拿；取"
+              }
+            ],
+            "origin_note": "concept 来自拉丁 conceptus，源于 concipere“接收、构想”，由 con- 与 capere“拿”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/concept"
+            ]
+          },
+          "intercept": {
+            "memory": "inter-（在……之间）+ cept（拿）：在途中把东西拿住 → 拦截。",
+            "caution": "intercept 指在到达前拦住；interrupt 指打断正在进行的动作，两者不同。数学语境里的 intercept 是“截距”，本课不取。",
+            "syllables": [
+              "in",
+              "ter",
+              "cept"
+            ],
+            "phonetic": ".intә'sept",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "inter",
+                "kind": "prefix",
+                "meaning": "在……之间"
+              },
+              {
+                "text": "cept",
+                "kind": "root",
+                "meaning": "拿；取"
+              }
+            ],
+            "origin_note": "intercept 来自拉丁 interceptus，是 intercipere 的分词形式；inter-“在……之间”+ capere“拿”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/intercept"
+            ]
+          },
+          "participate": {
+            "memory": "parti-（部分）+ cip（拿；取）+ -ate（动词）：取其中一份 → 参与。",
+            "caution": "participate 是不及物动词，通常说 participate in something，不说 participate something。cip 是 capere 在复合词中的元音弱化形式，不是另一个词根。",
+            "syllables": [
+              "par",
+              "ti",
+              "ci",
+              "pate"
+            ],
+            "phonetic": "pɑ:'tisipeit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "parti",
+                "kind": "base",
+                "meaning": "部分（与拉丁 pars 相关）"
+              },
+              {
+                "text": "cip",
+                "kind": "root",
+                "meaning": "拿；取（capere 的弱化形式）"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词形式"
+              }
+            ],
+            "origin_note": "participate 来自拉丁 participare，源于 particeps“分享的、参与的”，由 pars“部分”+ -ceps（capere“拿”的复合形式）构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/participate"
+            ]
+          },
+          "capable": {
+            "memory": "cap（拿；容纳）+ -able（能……的）：能拿得住、能容纳的 → 有能力的。",
+            "caution": "capable 常接 of + 动名词：be capable of doing；不要说 capable to do。表示“能够做”也可用 be able to do。",
+            "syllables": [
+              "ca",
+              "pa",
+              "ble"
+            ],
+            "phonetic": "'keipәbl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "cap",
+                "kind": "root",
+                "meaning": "拿；容纳"
+              },
+              {
+                "text": "able",
+                "kind": "suffix",
+                "meaning": "能……的"
+              }
+            ],
+            "origin_note": "capable 经法语 capable 来自晚期拉丁 capabilis，源于 capere“拿、容纳”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/capable"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "cap-root",
+          "nodes": [
+            {
+              "id": "cap-root",
+              "kind": "root",
+              "title": "cap / cept / cip",
+              "meaning": "拿；抓；取 · capere"
+            },
+            {
+              "id": "grasp-rule",
+              "kind": "rule",
+              "title": "抓住 · 拿得住",
+              "meaning": "cap / capt：直接抓取或能拿住"
+            },
+            {
+              "id": "receive-rule",
+              "kind": "rule",
+              "title": "朝自己拿 · 接受",
+              "meaning": "ac-（ad- 的变体）+ cept"
+            },
+            {
+              "id": "conceive-rule",
+              "kind": "rule",
+              "title": "拿到心里 · 概念",
+              "meaning": "con- + cept：在心中把握"
+            },
+            {
+              "id": "intercept-rule",
+              "kind": "rule",
+              "title": "中途拿住 · 拦截",
+              "meaning": "inter- + cept"
+            },
+            {
+              "id": "share-rule",
+              "kind": "rule",
+              "title": "取一份 · 参与",
+              "meaning": "parti- + cip + -ate"
+            },
+            {
+              "id": "capture",
+              "kind": "word",
+              "word": "capture"
+            },
+            {
+              "id": "accept",
+              "kind": "word",
+              "word": "accept"
+            },
+            {
+              "id": "concept",
+              "kind": "word",
+              "word": "concept"
+            },
+            {
+              "id": "intercept",
+              "kind": "word",
+              "word": "intercept"
+            },
+            {
+              "id": "participate",
+              "kind": "word",
+              "word": "participate"
+            },
+            {
+              "id": "capable",
+              "kind": "word",
+              "word": "capable"
+            }
+          ],
+          "edges": [
+            {
+              "source": "cap-root",
+              "target": "grasp-rule",
+              "label": "抓住 · 拿得住",
+              "explanation": "cap 及其分词词干 capt 保持“拿、抓、握住”的核心义；这一支看直接抓住和能拿得住两种用法。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cap-root",
+              "target": "receive-rule",
+              "label": "朝自己拿 · 接受",
+              "explanation": "ad- 在 c 前同化为 ac-，表示“朝向”；把东西朝自己拿过来，就是接受。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cap-root",
+              "target": "conceive-rule",
+              "label": "拿到一起 · 概念",
+              "explanation": "con- 表示“一起、共同”；拉丁 concipere 有“把东西拿到心里、构想”的意思，现代 concept 指形成于心中的概念。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cap-root",
+              "target": "intercept-rule",
+              "label": "中途拿住 · 拦截",
+              "explanation": "inter- 表示“在……之间”；在到达目的地之前把移动中的人或物拿住，就是拦截。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cap-root",
+              "target": "share-rule",
+              "label": "取一份 · 参与",
+              "explanation": "parti- 与“部分”相关，cip 是 capere 在复合词中的弱化形式；取其中一份，就是参与、分享。",
+              "basis": "grouping"
+            },
+            {
+              "source": "grasp-rule",
+              "target": "capture",
+              "label": "capt + -ure",
+              "explanation": "capt- 是拉丁 capere 的分词词干 captus；加 -ure 构成名词，表示抓住的行为或结果。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "grasp-rule",
+              "target": "capable",
+              "label": "cap + -able",
+              "explanation": "cap“拿、容纳”+ -able“能……的”：能拿得住、能容纳的，引申为有能力的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "receive-rule",
+              "target": "accept",
+              "label": "ac- + cept",
+              "explanation": "ac- 是 ad- 在 c 前的拼写变体，表示“朝向”；cept 是 capere 的分词形式，accept 原意是“拿过来、接收”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "conceive-rule",
+              "target": "concept",
+              "label": "con- + cept",
+              "explanation": "con- 表示“一起”，cept 来自 capere；拉丁 conceptus 指“被拿到心里而形成的东西”，即概念。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "intercept-rule",
+              "target": "intercept",
+              "label": "inter- + cept",
+              "explanation": "inter- 表示“在……之间”，cept 来自 capere；在中间把东西拿住，就是拦截、截取。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "share-rule",
+              "target": "participate",
+              "label": "parti- + cip + -ate",
+              "explanation": "parti- 与 pars“部分”相关，cip 是 capere 的弱化形式，-ate 构成动词；participate 原意是“取一份、共享”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "cap/cept/cip 词族的核心是拉丁 capere“拿、抓、取”。capere 的过去分词词干 capt-/cept- 见于 capture、accept、concept、intercept；在复合词中元音弱化又出现 cip，如 participate，而 capable 保留了 cap-。英语中的这些词多经法语或直接借自拉丁语，现代学习时可借词干与方向前缀理解，但不应说它们都是英语内部按同一条规则新造的。",
+          "stages": [
+            {
+              "label": "拉丁 capere",
+              "meaning": "拿；抓；取"
+            },
+            {
+              "label": "分词词干 capt- / cept-",
+              "meaning": "capture、accept、concept、intercept 等承接的形式"
+            },
+            {
+              "label": "复合词中的 cip",
+              "meaning": "participate 等词中的元音弱化形式"
+            },
+            {
+              "label": "英语借入",
+              "meaning": "多经法语或直接借自拉丁语，形成现代词形"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/capture",
+            "https://en.wiktionary.org/wiki/accept",
+            "https://en.wiktionary.org/wiki/concept",
+            "https://en.wiktionary.org/wiki/participate"
+          ]
+        }
+      }
+    }
+  ]
+}

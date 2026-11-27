@@ -1,0 +1,495 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "lect-leg-family",
+      "version": 1,
+      "title": "lect / leg：选择、收集与读词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 lect/leg：核心是拉丁 legere“选择；收集；读”。先分清“分开挑出”（se-/e- + lect）、“收到一起”（col- + lect）、“读与传读”（lect + -ure、leg + -end）和“在两者间择别 → 理解”（intel- + lig- + -ent）；legend 属整体借入并发生拼写缩减，不按现代词缀硬拆。",
+      "senses": [
+        {
+          "word": "select",
+          "pos": "verb",
+          "definition_zh": "按一定标准从一组人或事物中挑出；挑选",
+          "definition_en": "To choose someone or something carefully from a group, usually according to a standard.",
+          "example_en": "The coach will select four players for the final match.",
+          "example_zh": "教练将选出四名球员参加决赛。",
+          "prompt": "The coach will ___ four players for the final match.",
+          "answer": [
+            "select"
+          ],
+          "sense_key": "select-lect-network",
+          "domain": "lect-choose-read-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/select"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "collect",
+          "pos": "verb",
+          "definition_zh": "把分散的物品、资料等收拢到一起；收集",
+          "definition_en": "To bring things or information together from different places.",
+          "example_en": "Researchers collect water samples from twelve rivers every spring.",
+          "example_zh": "研究人员每年春天从十二条河流采集水样。",
+          "prompt": "Researchers ___ water samples from twelve rivers every spring.",
+          "answer": [
+            "collect"
+          ],
+          "sense_key": "collect-lect-network",
+          "domain": "lect-choose-read-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/collect"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "elect",
+          "pos": "verb",
+          "definition_zh": "通过投票或正式程序选出某人担任职位；选举",
+          "definition_en": "To choose someone for an official position by voting.",
+          "example_en": "Members elect a new treasurer at the annual meeting.",
+          "example_zh": "成员们在年会上选举一位新财务主管。",
+          "prompt": "Members ___ a new treasurer at the annual meeting.",
+          "answer": [
+            "elect"
+          ],
+          "sense_key": "elect-lect-network",
+          "domain": "lect-choose-read-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/elect"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "lecture",
+          "pos": "noun",
+          "definition_zh": "大学或公开场合中就某一主题所作的讲座；讲课",
+          "definition_en": "A formal talk given to a group of people, especially at a university, to teach about a subject.",
+          "example_en": "The professor opened the course with a lecture on research methods.",
+          "example_zh": "教授以一场关于研究方法的讲座开始了这门课程。",
+          "prompt": "The professor opened the course with a ___ on research methods.",
+          "answer": [
+            "lecture"
+          ],
+          "sense_key": "lecture-lect-network",
+          "domain": "lect-choose-read-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/lecture"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "legend",
+          "pos": "noun",
+          "definition_zh": "从过去流传下来、真假难以确证的故事；传说",
+          "definition_en": "An old story about famous people or events that may not be completely true.",
+          "example_en": "According to local legend, the lake was formed by a giant's tears.",
+          "example_zh": "根据当地传说，这个湖是由巨人的眼泪形成的。",
+          "prompt": "According to local ___, the lake was formed by a giant's tears.",
+          "answer": [
+            "legend"
+          ],
+          "sense_key": "legend-lect-network",
+          "domain": "lect-choose-read-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/legend"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "intelligent",
+          "pos": "adjective",
+          "definition_zh": "能够理解、学习并作出合理判断的；聪明的",
+          "definition_en": "Able to understand, learn, and make good judgments.",
+          "example_en": "The device uses intelligent software to reduce its energy use.",
+          "example_zh": "该设备使用智能软件来降低能耗。",
+          "prompt": "The device uses ___ software to reduce its energy use.",
+          "answer": [
+            "intelligent"
+          ],
+          "sense_key": "intelligent-lect-network",
+          "domain": "lect-choose-read-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/intelligent"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "lect / leg：选择、收集与读词族",
+        "focus": "lect / leg",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；lect 与 leg 是同一拉丁词根在不同词中的拼写形式，legend 为整体借入并缩减拼写，按历史关系单独标注。",
+        "nodes": [
+          {
+            "word": "select",
+            "label": "挑选"
+          },
+          {
+            "word": "collect",
+            "label": "收集"
+          },
+          {
+            "word": "elect",
+            "label": "选举"
+          },
+          {
+            "word": "lecture",
+            "label": "讲座"
+          },
+          {
+            "word": "legend",
+            "label": "传说"
+          },
+          {
+            "word": "intelligent",
+            "label": "聪明的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "select": {
+            "memory": "se-（分开）+ lect（选）：把要的挑出来，使其与其余分开。",
+            "caution": "select 也可作形容词“精选的”；本课取动词义。与 elect 相比，select 强调按标准挑选，elect 强调投票或正式推选。",
+            "syllables": [
+              "se",
+              "lect"
+            ],
+            "phonetic": "si'lekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "se",
+                "kind": "prefix",
+                "meaning": "分开；分离"
+              },
+              {
+                "text": "lect",
+                "kind": "root",
+                "meaning": "选择"
+              }
+            ],
+            "origin_note": "来自拉丁 seligere 的过去分词 selectus，se-“分开”+ legere“选择”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/select"
+            ]
+          },
+          "collect": {
+            "memory": "col-（一起）+ lect（收拢）：把分散的东西收到一起。",
+            "caution": "collect 还可指“领取、接走”（collect a parcel）或“聚集”（a crowd collected）；本课取收集义。",
+            "syllables": [
+              "col",
+              "lect"
+            ],
+            "phonetic": "kә'lekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "col",
+                "kind": "prefix",
+                "meaning": "com- 在 l 前的拼写变体，表示一起"
+              },
+              {
+                "text": "lect",
+                "kind": "root",
+                "meaning": "收拢；收集"
+              }
+            ],
+            "origin_note": "来自拉丁 colligere 的过去分词 collectus，com-“一起”+ legere“收集”；col- 是 com- 在 l 前的拼写变体。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/collect"
+            ]
+          },
+          "elect": {
+            "memory": "e-（出来）+ lect（选）：把某人选出来担任职位。",
+            "caution": "elect 也可作形容词，指“当选而尚未就职的”（the president-elect）；本课取动词义。",
+            "syllables": [
+              "e",
+              "lect"
+            ],
+            "phonetic": "i'lekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "e",
+                "kind": "prefix",
+                "meaning": "ex- 在辅音前的拼写变体，表示出来"
+              },
+              {
+                "text": "lect",
+                "kind": "root",
+                "meaning": "选择"
+              }
+            ],
+            "origin_note": "来自拉丁 eligere 的过去分词 electus，ex-“出来”+ legere“选择”；e- 是 ex- 在辅音前的拼写变体。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/elect"
+            ]
+          },
+          "lecture": {
+            "memory": "lect（读）+ -ure（名词）：读出来的内容 → 讲座。",
+            "caution": "lecture 也可作动词，并有“训斥”的引申义；本课只取名词“讲座”义。",
+            "syllables": [
+              "lec",
+              "ture"
+            ],
+            "phonetic": "'lektʃә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "lect",
+                "kind": "root",
+                "meaning": "读"
+              },
+              {
+                "text": "ure",
+                "kind": "suffix",
+                "meaning": "名词词尾，表示行为或结果"
+              }
+            ],
+            "origin_note": "来自拉丁 lectura“阅读”，源于 legere“读”；经法语进入英语后，词义从“阅读”扩展为课堂或公开讲授。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/lecture"
+            ]
+          },
+          "legend": {
+            "memory": "leg（读）+ -end：原指“应被阅读的东西”，流传下来成为传说。",
+            "caution": "legend 还可指地图或图表的“图例”；本课取传说义。现代拼写不能按 leg + end 自由拆分，-end 只是历史词尾在英语中的缩减形式。",
+            "syllables": [
+              "leg",
+              "end"
+            ],
+            "phonetic": "'ledʒәnd",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "leg",
+                "kind": "root",
+                "meaning": "读"
+              },
+              {
+                "text": "end",
+                "kind": "base",
+                "meaning": "拉丁 legenda 词尾在英语中的缩减形式"
+              }
+            ],
+            "origin_note": "来自中世纪拉丁 legenda“应被阅读的东西”，源于 legere“读”；经古法语 legende 进入英语，现代拼写为 legend。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/legend"
+            ]
+          },
+          "intelligent": {
+            "memory": "intel-（在……之间）+ lig（选择）+ -ent（……的）：能在信息之间辨别的 → 聪明的。",
+            "caution": "intelligent 描述人或系统有理解力；不要与 intelligible“可理解的”混淆，两词同源但词尾不同。拼写中的 intel- 和 lig- 是拉丁语中的形式，不按现代英语前缀规则硬拆。",
+            "syllables": [
+              "in",
+              "tel",
+              "li",
+              "gent"
+            ],
+            "phonetic": "in'telidʒәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "intel",
+                "kind": "prefix",
+                "meaning": "inter- 的拼写变体，表示在……之间"
+              },
+              {
+                "text": "lig",
+                "kind": "root",
+                "meaning": "选择（leg 的变体）"
+              },
+              {
+                "text": "ent",
+                "kind": "suffix",
+                "meaning": "形容词词尾，表示……的"
+              }
+            ],
+            "origin_note": "来自拉丁 intelligens，是 intelligere“理解”的现在分词；inter-“在……之间”+ legere“选择”，字面义为“在两者之间作出辨别”。拼写中 inter- 变为 intel-，leg- 变为 lig-。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/intelligent"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "lect-root",
+          "nodes": [
+            {
+              "id": "lect-root",
+              "kind": "root",
+              "title": "lect / leg",
+              "meaning": "选择；收集；读 · 拉丁 legere"
+            },
+            {
+              "id": "choose-out",
+              "kind": "rule",
+              "title": "挑出来",
+              "meaning": "se- / e- + lect：选择"
+            },
+            {
+              "id": "gather-rule",
+              "kind": "rule",
+              "title": "收拢到一起",
+              "meaning": "col-（com-）+ lect：收集"
+            },
+            {
+              "id": "read-rule",
+              "kind": "rule",
+              "title": "读 · 诵读",
+              "meaning": "lect / leg + 名词词尾：阅读与传读"
+            },
+            {
+              "id": "understand-rule",
+              "kind": "rule",
+              "title": "择别 → 理解",
+              "meaning": "intel-（inter-）+ lig（leg）+ -ent"
+            },
+            {
+              "id": "select",
+              "kind": "word",
+              "word": "select"
+            },
+            {
+              "id": "collect",
+              "kind": "word",
+              "word": "collect"
+            },
+            {
+              "id": "elect",
+              "kind": "word",
+              "word": "elect"
+            },
+            {
+              "id": "lecture",
+              "kind": "word",
+              "word": "lecture"
+            },
+            {
+              "id": "legend",
+              "kind": "word",
+              "word": "legend"
+            },
+            {
+              "id": "intelligent",
+              "kind": "word",
+              "word": "intelligent"
+            }
+          ],
+          "edges": [
+            {
+              "source": "lect-root",
+              "target": "choose-out",
+              "label": "挑出来 · 选择",
+              "explanation": "legere 的核心动作是“挑选”。se- 表示分开，ex-/e- 表示出来，都是把选中的对象从其余部分中分出。",
+              "basis": "grouping"
+            },
+            {
+              "source": "lect-root",
+              "target": "gather-rule",
+              "label": "收拢到一起",
+              "explanation": "legere 也有“收集、聚拢”的一面；com-/col- 表示一起，collect 把分散的东西收到一处。",
+              "basis": "grouping"
+            },
+            {
+              "source": "lect-root",
+              "target": "read-rule",
+              "label": "读 · 诵读",
+              "explanation": "legere 在拉丁语中还有“读”义；lecture 是读出来的讲授，legend 原指“应被阅读的东西”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "lect-root",
+              "target": "understand-rule",
+              "label": "在两者间择别 → 理解",
+              "explanation": "inter- 表示在……之间，legere 表示选择；intelligere 字面是“在两者之间作出辨别”，引申为理解。",
+              "basis": "grouping"
+            },
+            {
+              "source": "choose-out",
+              "target": "select",
+              "label": "se- + lect",
+              "explanation": "se- 表示“分开”，lect 表示“选择”；select 是按标准把对象挑出来。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "choose-out",
+              "target": "elect",
+              "label": "e- + lect",
+              "explanation": "e- 是 ex- 在辅音前的拼写变体，表示“出来”；elect 是把人选出来担任职位。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "gather-rule",
+              "target": "collect",
+              "label": "col- + lect",
+              "explanation": "col- 是 com- 在 l 前的拼写变体，表示“一起”；collect 把分散之物收拢到一起。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "read-rule",
+              "target": "lecture",
+              "label": "lect + -ure",
+              "explanation": "lect“读”加名词词尾 -ure，原指阅读，现代常指课堂或公开讲座。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "read-rule",
+              "target": "legend",
+              "label": "legenda → legend",
+              "explanation": "legend 借自中世纪拉丁 legenda“应被阅读的东西”，经古法语进入英语，拼写缩减为 legend，不能按现代 leg+end 自由拆分。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/legend"
+              ]
+            },
+            {
+              "source": "understand-rule",
+              "target": "intelligent",
+              "label": "intel- + lig + -ent",
+              "explanation": "intel- 是 inter- 的拼写变体，lig- 是 leg- 的变体，-ent 是形容词词尾；intelligent 表示有理解力的。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "lect/leg 词族的核心是拉丁 legere“选择；收集；读”。select、collect、elect 分别走“分开挑出、收到一起、选出来”的方向；lecture 与 legend 来自“读”；intelligent 来自“在两者之间择别 → 理解”。现代英语中的树形箭头是学习分析，不表示这些词都是英语内部按同一规则新造的。",
+          "stages": [
+            {
+              "label": "拉丁 legere",
+              "meaning": "选择；收集；读"
+            },
+            {
+              "label": "前缀与词尾组合",
+              "meaning": "se-、ex-、com-、inter- 在拉丁语中与 legere 组合出不同方向"
+            },
+            {
+              "label": "英语借入与拼写分化",
+              "meaning": "词根在英语中写作 lect 或 leg，形成 select、collect、elect、lecture、legend、intelligent"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/select",
+            "https://en.wiktionary.org/wiki/collect",
+            "https://en.wiktionary.org/wiki/elect",
+            "https://en.wiktionary.org/wiki/lecture",
+            "https://en.wiktionary.org/wiki/legend",
+            "https://en.wiktionary.org/wiki/intelligent"
+          ]
+        }
+      }
+    }
+  ]
+}

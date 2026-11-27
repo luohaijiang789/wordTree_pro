@@ -1,0 +1,442 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "nav-family",
+      "version": 1,
+      "title": "nav：船与航行词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 nav：核心是拉丁 navis“船”，再看船队与海军、驾船航行、航海术和环绕航行；navy 是历史借入词，不当作现代 nav + -y 的自由构词。",
+      "senses": [
+        {
+          "word": "navy",
+          "pos": "noun",
+          "definition_zh": "一个国家的海上武装力量；海军",
+          "definition_en": "The part of a country's armed forces that is organized to fight at sea.",
+          "example_en": "The navy sent two ships to help with the rescue.",
+          "example_zh": "海军派出两艘舰船协助救援。",
+          "prompt": "The ___ sent two ships to help with the rescue.",
+          "answer": [
+            "navy"
+          ],
+          "sense_key": "navy-nav-network",
+          "domain": "nav-ship-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/navy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "navigate",
+          "pos": "verb",
+          "definition_zh": "为船只、飞机或车辆找到并沿路线行进；航行、导航",
+          "definition_en": "To plan and follow a route for a ship, aircraft, or vehicle, or to steer it along that route.",
+          "example_en": "Sailors used the stars to navigate across the ocean.",
+          "example_zh": "水手们借助星辰横渡海洋。",
+          "prompt": "Sailors used the stars to ___ across the ocean.",
+          "answer": [
+            "navigate"
+          ],
+          "sense_key": "navigate-nav-network",
+          "domain": "nav-ship-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/navigate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "naval",
+          "pos": "adjective",
+          "definition_zh": "与海军或军舰有关的",
+          "definition_en": "Relating to a navy or to warships.",
+          "example_en": "The city has a large naval base near the harbour.",
+          "example_zh": "这座城市在港口附近有一座大型海军基地。",
+          "prompt": "The city has a large ___ base near the harbour.",
+          "answer": [
+            "naval"
+          ],
+          "sense_key": "naval-nav-network",
+          "domain": "nav-ship-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/naval"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "navigation",
+          "pos": "noun",
+          "definition_zh": "航行；航海术；导航技术",
+          "definition_en": "The act or skill of planning and following a route for a ship, aircraft, or vehicle.",
+          "example_en": "Modern ships rely on satellite navigation in poor weather.",
+          "example_zh": "现代船只在恶劣天气中依靠卫星导航。",
+          "prompt": "Modern ships rely on satellite ___ in poor weather.",
+          "answer": [
+            "navigation"
+          ],
+          "sense_key": "navigation-nav-network",
+          "domain": "nav-ship-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/navigation"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "circumnavigate",
+          "pos": "verb",
+          "definition_zh": "环绕（地球、岛屿等）航行一周",
+          "definition_en": "To sail or travel all the way around something, especially the earth.",
+          "example_en": "It took the expedition three years to circumnavigate the globe.",
+          "example_zh": "这支探险队花了三年时间环绕地球航行。",
+          "prompt": "It took the expedition three years to ___ the globe.",
+          "answer": [
+            "circumnavigate"
+          ],
+          "sense_key": "circumnavigate-nav-network",
+          "domain": "nav-ship-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/circumnavigate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "nav：船与航行词族",
+        "focus": "nav",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；navy 是经法语借入的整词，单独标为历史关联，不把同形词都当成现代 nav 派生的新词。",
+        "nodes": [
+          {
+            "word": "navy",
+            "label": "海军"
+          },
+          {
+            "word": "navigate",
+            "label": "航行；导航"
+          },
+          {
+            "word": "naval",
+            "label": "海军的"
+          },
+          {
+            "word": "navigation",
+            "label": "航海术；导航"
+          },
+          {
+            "word": "circumnavigate",
+            "label": "环绕航行"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "navy": {
+            "memory": "nav 是“船”：navy 原指船队，后来指一个国家的海上武装力量。",
+            "caution": "navy 是整体借入词，别按现代英语 nav + -y 随意造词；它还可指深蓝色（navy blue）。",
+            "syllables": [
+              "na",
+              "vy"
+            ],
+            "phonetic": "'neivi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "nav",
+                "kind": "root",
+                "meaning": "船"
+              },
+              {
+                "text": "y",
+                "kind": "base",
+                "meaning": "借入词尾，不作现代后缀理解"
+              }
+            ],
+            "origin_note": "navy 经古法语 navie（船队）进入英语，更早可追溯到拉丁 navigia，与 navis“船”相关；英语把它作为整词借入。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/navy"
+            ]
+          },
+          "navigate": {
+            "memory": "nav（船）+ ig（驱动）+ -ate：把船开动起来 → 航行。",
+            "caution": "navigate 不只用于船：飞机、汽车和手机导航也用这个词；作及物动词时可说 navigate a river。",
+            "syllables": [
+              "nav",
+              "i",
+              "gate"
+            ],
+            "phonetic": "'nævigeit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "nav",
+                "kind": "root",
+                "meaning": "船"
+              },
+              {
+                "text": "ig",
+                "kind": "base",
+                "meaning": "拉丁 agere“驱动”的词干形式"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词后缀"
+              }
+            ],
+            "origin_note": "来自拉丁 navigare“航行”，由 navis“船”和 agere“驱动、驾驶”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/navigate"
+            ]
+          },
+          "naval": {
+            "memory": "nav（船）+ -al（……的）：与舰船有关的 → 海军的。",
+            "caution": "naval 是形容词，修饰 base、battle、officer 等；navy 是名词“海军”，不要混用词性。",
+            "syllables": [
+              "na",
+              "val"
+            ],
+            "phonetic": "'neivl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "nav",
+                "kind": "root",
+                "meaning": "船"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "形容词后缀，与……有关的"
+              }
+            ],
+            "origin_note": "来自拉丁 navalis“船的”，源于 navis“船”；英语形式经法语和拉丁语进入。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/naval"
+            ]
+          },
+          "navigation": {
+            "memory": "navigate 的名词形式：航行这件事，也指航海术和导航技术。",
+            "caution": "拼写是 navigat- + -ion，navigate 的词尾 e 去掉；不要写成 navigateion。",
+            "syllables": [
+              "nav",
+              "i",
+              "ga",
+              "tion"
+            ],
+            "phonetic": ".nævi'geiʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "nav",
+                "kind": "root",
+                "meaning": "船"
+              },
+              {
+                "text": "ig",
+                "kind": "base",
+                "meaning": "拉丁 agere“驱动”的词干形式"
+              },
+              {
+                "text": "ation",
+                "kind": "suffix",
+                "meaning": "名词后缀"
+              }
+            ],
+            "origin_note": "来自拉丁 navigatio，源于 navigare“航行”；核心仍是 navis“船”+ agere“驱动”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/navigation"
+            ]
+          },
+          "circumnavigate": {
+            "memory": "circum-（环绕）+ navigate（航行）：绕着走一圈 → 环绕航行。",
+            "caution": "circum- 表示“环绕”，不是“圆圈”本身；circumnavigate 通常带宾语（地球、岛屿等），拼写中保留 navigate 全词。",
+            "syllables": [
+              "cir",
+              "cum",
+              "nav",
+              "i",
+              "gate"
+            ],
+            "phonetic": ".sә:kәm'nævigeit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "circum",
+                "kind": "prefix",
+                "meaning": "环绕"
+              },
+              {
+                "text": "nav",
+                "kind": "root",
+                "meaning": "船"
+              },
+              {
+                "text": "ig",
+                "kind": "base",
+                "meaning": "拉丁 agere“驱动”的词干形式"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词后缀"
+              }
+            ],
+            "origin_note": "英语 circumnavigate 源出拉丁 circumnavigare“环绕航行”的相关形式，由 circum-“环绕”+ navigare“航行”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/circumnavigate"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "nav-root",
+          "nodes": [
+            {
+              "id": "nav-root",
+              "kind": "root",
+              "title": "nav",
+              "meaning": "船 · navis"
+            },
+            {
+              "id": "ship-rule",
+              "kind": "rule",
+              "title": "船 · 舰船",
+              "meaning": "船队与海军：navy / naval"
+            },
+            {
+              "id": "sail-rule",
+              "kind": "rule",
+              "title": "驾船航行",
+              "meaning": "navis + agere：navigate / navigation"
+            },
+            {
+              "id": "around-rule",
+              "kind": "rule",
+              "title": "环绕航行",
+              "meaning": "circum- + navigate"
+            },
+            {
+              "id": "navy",
+              "kind": "word",
+              "word": "navy"
+            },
+            {
+              "id": "navigate",
+              "kind": "word",
+              "word": "navigate"
+            },
+            {
+              "id": "naval",
+              "kind": "word",
+              "word": "naval"
+            },
+            {
+              "id": "navigation",
+              "kind": "word",
+              "word": "navigation"
+            },
+            {
+              "id": "circumnavigate",
+              "kind": "word",
+              "word": "circumnavigate"
+            }
+          ],
+          "edges": [
+            {
+              "source": "nav-root",
+              "target": "ship-rule",
+              "label": "船 · 舰船",
+              "explanation": "nav 的第一层是“船”。从船队、舰船到海军，都围绕这个核心。",
+              "basis": "grouping"
+            },
+            {
+              "source": "nav-root",
+              "target": "sail-rule",
+              "label": "驾船航行",
+              "explanation": "把船开动起来就有了“航行”；这一支还包含拉丁 agere“驱动”的成分。",
+              "basis": "grouping"
+            },
+            {
+              "source": "nav-root",
+              "target": "around-rule",
+              "label": "环绕 · 航行",
+              "explanation": "在“航行”之外再加 circum-“环绕”，表示绕着一圈走。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ship-rule",
+              "target": "navy",
+              "label": "整体借入 · 与 navis 相关",
+              "explanation": "navy 经古法语 navie 来自拉丁 navigia（船队、船只），与 navis“船”相关；英语里是整词借入，不是现代 nav + -y 的自由构词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/navy"
+              ]
+            },
+            {
+              "source": "ship-rule",
+              "target": "naval",
+              "label": "nav + -al",
+              "explanation": "naval 可分析为 nav“船”+ -al“与……有关的”，表示海军的、军舰的；词源上经法语和拉丁语借入。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "sail-rule",
+              "target": "navigate",
+              "label": "nav + ig + -ate",
+              "explanation": "nav“船”+ ig（拉丁 agere“驱动”的词干）+ -ate；驾船前行就是航行，现代也用于导航。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "navigate",
+              "target": "navigation",
+              "label": "navigat- + -ion",
+              "explanation": "navigate 加 -ion 构成名词时去掉词尾 e：navigat- + -ion → navigation，表示航行、航海术或导航。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "around-rule",
+              "target": "circumnavigate",
+              "label": "circum- + navigate",
+              "explanation": "circum-“环绕”+ navigate“航行”，表示环绕地球、岛屿等航行。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "nav 词族的核心是拉丁 navis“船”。navigate、navigation、circumnavigate 还含有拉丁 agere“驱动”的成分，表示驾船前行；navy、naval 经法语或拉丁语整体借入，现代英语里可按“船/海军”的语义联系学习，但不要把所有词都当成现代自由拼装。",
+          "stages": [
+            {
+              "label": "拉丁 navis",
+              "meaning": "船"
+            },
+            {
+              "label": "拉丁 navigare",
+              "meaning": "navis“船”+ agere“驱动”→ 驾船航行"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "navy、naval 等进入英语"
+            },
+            {
+              "label": "circum- 复合",
+              "meaning": "circum-“环绕”+ navigare → 环绕航行"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/navy",
+            "https://en.wiktionary.org/wiki/navigate",
+            "https://en.wiktionary.org/wiki/naval",
+            "https://en.wiktionary.org/wiki/circumnavigate"
+          ]
+        }
+      }
+    }
+  ]
+}

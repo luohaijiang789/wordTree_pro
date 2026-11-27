@@ -1,0 +1,491 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ex-e-prefix",
+      "version": 1,
+      "title": "ex- / e-：向外与前任前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 ex-/e-：核心是拉丁 ex-“向外、离开”，加词根后可表示送出、呼出、抽出、排除、走出；另一个现代用法是加身份名词表示“前任”。exit 是拉丁整词借入，单独标为历史关系；e- 是同一前缀在部分辅音前的缩短形式，本课词例均写作 ex-。",
+      "senses": [
+        {
+          "word": "export",
+          "pos": "verb / noun",
+          "definition_zh": "把本国生产的商品或数据发送到别的国家或系统；出口",
+          "definition_en": "To send goods or data from one country or system to another; the goods or data sent in this way.",
+          "example_en": "The company exports medical equipment to more than forty countries.",
+          "example_zh": "这家公司向四十多个国家出口医疗设备。",
+          "prompt": "The company plans to ___ medical equipment to more than forty countries.",
+          "answer": [
+            "export"
+          ],
+          "sense_key": "export-ex-prefix-network",
+          "domain": "ex-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/export"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "exhale",
+          "pos": "verb",
+          "definition_zh": "把肺里的气呼出；呼气",
+          "definition_en": "To breathe air out from your lungs.",
+          "example_en": "She exhaled slowly and counted to ten before answering.",
+          "example_zh": "她缓缓呼气，数到十才回答。",
+          "prompt": "Try to ___ slowly and count to ten before you answer.",
+          "answer": [
+            "exhale"
+          ],
+          "sense_key": "exhale-ex-prefix-network",
+          "domain": "ex-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/exhale"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "extract",
+          "pos": "verb",
+          "definition_zh": "（费力地）取出；从某物中提取或摘录",
+          "definition_en": "To take or pull something out, especially with effort, or to obtain a substance or passage from something.",
+          "example_en": "Researchers extract DNA from small samples of blood.",
+          "example_zh": "研究人员从少量血液样本中提取 DNA。",
+          "prompt": "Researchers ___ DNA from small samples of blood.",
+          "answer": [
+            "extract"
+          ],
+          "sense_key": "extract-ex-prefix-network",
+          "domain": "ex-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/extract"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "exclude",
+          "pos": "verb",
+          "definition_zh": "故意不把某人或某物包括在内；排除",
+          "definition_en": "To deliberately leave someone or something out.",
+          "example_en": "The new policy excludes companies that have not registered locally.",
+          "example_zh": "新政策把未在本地注册的公司排除在外。",
+          "prompt": "The new policy will ___ companies that have not registered locally.",
+          "answer": [
+            "exclude"
+          ],
+          "sense_key": "exclude-ex-prefix-network",
+          "domain": "ex-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/exclude"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "exit",
+          "pos": "noun / verb",
+          "definition_zh": "出口；离开某处或退出程序",
+          "definition_en": "A way out of a place, or the act of leaving a place or program.",
+          "example_en": "The audience left through the emergency exit after the performance.",
+          "example_zh": "演出结束后，观众从紧急出口离开。",
+          "prompt": "The audience left through the emergency ___ after the performance.",
+          "answer": [
+            "exit"
+          ],
+          "sense_key": "exit-ex-prefix-network",
+          "domain": "ex-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/exit"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "ex-president",
+          "pos": "noun",
+          "definition_zh": "已经卸任的总统；前任总统",
+          "definition_en": "A former president.",
+          "example_en": "The ex-president spoke at the university about international trade.",
+          "example_zh": "这位前总统在大学里谈国际贸易。",
+          "prompt": "The ___ spoke at the university about international trade.",
+          "answer": [
+            "ex-president"
+          ],
+          "sense_key": "ex-president-ex-prefix-network",
+          "domain": "ex-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://dictionary.cambridge.org/dictionary/english/ex-president"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "ex- / e-：向外与前任前缀",
+        "focus": "ex-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：export、exhale、extract、exclude 按 ex- 加拉丁词根理解；exit 是拉丁 exire 的整体借入，按历史关系标注；ex-president 的 ex- 表示“前任”，不是“向外”。",
+        "nodes": [
+          {
+            "word": "export",
+            "label": "出口；输出"
+          },
+          {
+            "word": "exhale",
+            "label": "呼气"
+          },
+          {
+            "word": "extract",
+            "label": "提取；抽出"
+          },
+          {
+            "word": "exclude",
+            "label": "排除"
+          },
+          {
+            "word": "exit",
+            "label": "出口；退出"
+          },
+          {
+            "word": "ex-president",
+            "label": "前总统"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "export": {
+            "memory": "ex-（向外）+ port（携带）：把货物带出国门，就是出口。",
+            "caution": "export 也可作名词，表示“出口商品、出口额”；与 import“进口”方向相反。",
+            "syllables": [
+              "ex",
+              "port"
+            ],
+            "phonetic": "ik'sɒ:t",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ex",
+                "kind": "prefix",
+                "meaning": "向外"
+              },
+              {
+                "text": "port",
+                "kind": "root",
+                "meaning": "携带"
+              }
+            ],
+            "origin_note": "来自拉丁 exportare，ex-“向外”+ portare“携带”；现代英语可按 ex- + port 理解。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/export"
+            ]
+          },
+          "exhale": {
+            "memory": "ex-（向外）+ hale（呼吸，拉丁 halare）：把气往外送，就是呼气。",
+            "caution": "反义词是 inhale“吸入”；hale 在这里是拉丁词根“呼吸”，不是英语形容词 hale“健壮的”。",
+            "syllables": [
+              "ex",
+              "hale"
+            ],
+            "phonetic": "eks'heil",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ex",
+                "kind": "prefix",
+                "meaning": "向外"
+              },
+              {
+                "text": "hale",
+                "kind": "root",
+                "meaning": "呼吸（拉丁 halare）"
+              }
+            ],
+            "origin_note": "来自拉丁 exhalare，ex-“向外”+ halare“呼吸”；英语把整词借入，现代 hale 不再独立表示“呼吸”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/exhale"
+            ]
+          },
+          "extract": {
+            "memory": "ex-（向外）+ tract（拉、抽）：往外拉出来，就是取出、提取。",
+            "caution": "作动词时重音在第二音节；作名词“提取物、摘录”时重音在第一音节。本课取动词义。",
+            "syllables": [
+              "ex",
+              "tract"
+            ],
+            "phonetic": "ik'strækt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ex",
+                "kind": "prefix",
+                "meaning": "向外"
+              },
+              {
+                "text": "tract",
+                "kind": "root",
+                "meaning": "拉；抽"
+              }
+            ],
+            "origin_note": "来自拉丁 extrahere 的过去分词 extractus，ex-“向外”+ trahere“拉、抽”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/extract"
+            ]
+          },
+          "exclude": {
+            "memory": "ex-（向外）+ clude（关闭）：把人关在门外，就是排除。",
+            "caution": "exclude 强调“不纳入”，不是 refuse“拒绝”；名词是 exclusion，形容词是 exclusive。",
+            "syllables": [
+              "ex",
+              "clude"
+            ],
+            "phonetic": "iks'klu:d",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ex",
+                "kind": "prefix",
+                "meaning": "向外"
+              },
+              {
+                "text": "clude",
+                "kind": "root",
+                "meaning": "关闭（拉丁 claudere）"
+              }
+            ],
+            "origin_note": "来自拉丁 excludere，ex-“向外”+ claudere“关闭”，字面是“关在外面”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/exclude"
+            ]
+          },
+          "exit": {
+            "memory": "ex-（向外）+ it（走，拉丁 ire）：走出去的地方是出口，走出去是退出。",
+            "caution": "exit 的 it 不是现代英语代词 it，而是拉丁 ire“走”的残留；不要按现代英语逐字解释。程序里的“退出”也是同一“离开”方向。",
+            "syllables": [
+              "ex",
+              "it"
+            ],
+            "phonetic": "'eksit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ex",
+                "kind": "prefix",
+                "meaning": "向外"
+              },
+              {
+                "text": "it",
+                "kind": "base",
+                "meaning": "走（拉丁 ire）"
+              }
+            ],
+            "origin_note": "来自拉丁 exitus，是 exire“走出去”的过去分词名词化；ex-“向外”+ ire“走”。英语整词借入，不宜当作现代 ex- + it 的自由组合。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/exit"
+            ]
+          },
+          "ex-president": {
+            "memory": "ex-（前任）+ president（总统）：前任总统。",
+            "caution": "表示“前任”的 ex- 通常带连字符，如 ex-president、ex-manager；这里的 ex- 不表示“向外”。",
+            "syllables": [
+              "ex-",
+              "pres",
+              "i",
+              "dent"
+            ],
+            "phonetic": "'eks'prezidәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ex-",
+                "kind": "prefix",
+                "meaning": "前任"
+              },
+              {
+                "text": "president",
+                "kind": "base",
+                "meaning": "总统"
+              }
+            ],
+            "origin_note": "由 ex-“前任”加 president 构成，是现代英语中能产的用法；ex- 的“前任”义与拉丁 ex-“出、离开”有关，但本词按现代构词理解。",
+            "origin_evidence": [
+              "https://dictionary.cambridge.org/dictionary/english/ex-president",
+              "https://en.wiktionary.org/wiki/ex-"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ex-root",
+          "nodes": [
+            {
+              "id": "ex-root",
+              "kind": "root",
+              "title": "ex- / e-",
+              "meaning": "向外；前任 · 拉丁 ex-"
+            },
+            {
+              "id": "send-rule",
+              "kind": "rule",
+              "title": "向外 · 送出",
+              "meaning": "ex- + port / hale"
+            },
+            {
+              "id": "draw-rule",
+              "kind": "rule",
+              "title": "向外 · 抽出与排除",
+              "meaning": "ex- + tract / clude"
+            },
+            {
+              "id": "go-rule",
+              "kind": "rule",
+              "title": "向外 · 走出",
+              "meaning": "ex- + ire（拉丁语“走”）"
+            },
+            {
+              "id": "former-rule",
+              "kind": "rule",
+              "title": "前任",
+              "meaning": "ex- + 身份名词"
+            },
+            {
+              "id": "export",
+              "kind": "word",
+              "word": "export"
+            },
+            {
+              "id": "exhale",
+              "kind": "word",
+              "word": "exhale"
+            },
+            {
+              "id": "extract",
+              "kind": "word",
+              "word": "extract"
+            },
+            {
+              "id": "exclude",
+              "kind": "word",
+              "word": "exclude"
+            },
+            {
+              "id": "exit",
+              "kind": "word",
+              "word": "exit"
+            },
+            {
+              "id": "ex-president",
+              "kind": "word",
+              "word": "ex-president"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ex-root",
+              "target": "send-rule",
+              "label": "送出 · 呼出",
+              "explanation": "ex- 表示“向外”；export 把货物送出去，exhale 把气呼出去。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ex-root",
+              "target": "draw-rule",
+              "label": "抽出 · 排除",
+              "explanation": "ex- 仍表示“向外”：extract 往外拉出，exclude 把人或物关在门外。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ex-root",
+              "target": "go-rule",
+              "label": "走出",
+              "explanation": "exit 表示走出去、出口；这是拉丁 exire 的整体借入，单独成支。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ex-root",
+              "target": "former-rule",
+              "label": "前任",
+              "explanation": "ex- 加在身份名词前表示“以前的”，如 ex-president。",
+              "basis": "grouping"
+            },
+            {
+              "source": "send-rule",
+              "target": "export",
+              "label": "ex- + port",
+              "explanation": "ex-“向外”+ port“携带”，把货物带出国门，就是出口。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "send-rule",
+              "target": "exhale",
+              "label": "ex- + hale（呼吸）",
+              "explanation": "ex-“向外”+ hale“呼吸”（拉丁 halare），把气呼出就是呼气。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "draw-rule",
+              "target": "extract",
+              "label": "ex- + tract（拉、抽）",
+              "explanation": "ex-“向外”+ tract“拉、抽”，往外拉出来就是取出、提取。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "draw-rule",
+              "target": "exclude",
+              "label": "ex- + clude（关闭）",
+              "explanation": "ex-“向外”+ clude“关闭”（拉丁 claudere），关在门外就是排除。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "go-rule",
+              "target": "exit",
+              "label": "拉丁 exire：走出去",
+              "explanation": "exit 是拉丁 exire 的过去分词 exitus 的整体借入，ex-“向外”+ ire“走”；现代英语的 it 不是自由的“走”词素，因此按历史关系标注。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/exit"
+              ]
+            },
+            {
+              "source": "former-rule",
+              "target": "ex-president",
+              "label": "ex- + president",
+              "explanation": "ex-“前任”+ president“总统”，构成前任总统；这里是现代能产用法，不表示“向外”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "ex- / e- 的核心来自拉丁 ex-“向外、离开”。本课的 export、exhale、extract、exclude 可按 ex- 加拉丁词根理解；exit 是拉丁 exire 的整体借入，标为历史关系；ex-president 的 ex- 表示“前任”，是现代英语中能产的用法。e- 是同一前缀在部分辅音前的缩短形式，本课词例都用 ex-。",
+          "stages": [
+            {
+              "label": "拉丁 ex-",
+              "meaning": "向外；离开"
+            },
+            {
+              "label": "拉丁语来源",
+              "meaning": "export、exhale、extract、exclude、exit 的词干可追溯到拉丁语"
+            },
+            {
+              "label": "现代构词",
+              "meaning": "ex- 加身份名词表示“前任”，如 ex-president"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/export",
+            "https://en.wiktionary.org/wiki/exhale",
+            "https://en.wiktionary.org/wiki/extract",
+            "https://en.wiktionary.org/wiki/exclude",
+            "https://en.wiktionary.org/wiki/exit",
+            "https://dictionary.cambridge.org/dictionary/english/ex-president"
+          ]
+        }
+      }
+    }
+  ]
+}

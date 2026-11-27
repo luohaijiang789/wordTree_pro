@@ -1,0 +1,472 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ced-cess-family",
+      "version": 1,
+      "title": "ced/cess：走与让出词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 ced/cess：核心是拉丁 cedere“走；让出”，再分清 pro- 向前推进、ex-/ac- 走出与趋近、re-/con- 后退与让步；ceed、cede、cess 是同一词根在不同词形中的拼写形式，学习时按整词记忆，不硬造英语内部派生链。",
+      "senses": [
+        {
+          "word": "proceed",
+          "pos": "verb",
+          "definition_zh": "继续进行；接着做下一步",
+          "definition_en": "To continue with an action or move on to the next step.",
+          "example_en": "After checking the documents, the officer told us to proceed.",
+          "example_zh": "检查完文件后，官员让我们继续办理。",
+          "prompt": "After checking the documents, the officer told us to ___.",
+          "answer": [
+            "proceed"
+          ],
+          "sense_key": "proceed-ced-network",
+          "domain": "ced-cess-go-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/proceed"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "exceed",
+          "pos": "verb",
+          "definition_zh": "超过（数量、限度或预期）",
+          "definition_en": "To be greater than a particular number, amount, or limit.",
+          "example_en": "The final cost exceeded our budget by ten percent.",
+          "example_zh": "最终费用超出了我们的预算百分之十。",
+          "prompt": "The final cost may ___ our budget by ten percent.",
+          "answer": [
+            "exceed"
+          ],
+          "sense_key": "exceed-ced-network",
+          "domain": "ced-cess-go-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/exceed"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "access",
+          "pos": "noun",
+          "definition_zh": "使用、进入或接近某事物的机会或权利",
+          "definition_en": "The opportunity or right to use, enter, or approach something.",
+          "example_en": "Many rural villages still lack access to clean drinking water.",
+          "example_zh": "许多乡村仍然缺乏获得清洁饮用水的途径。",
+          "prompt": "Many rural villages still lack ___ to clean drinking water.",
+          "answer": [
+            "access"
+          ],
+          "sense_key": "access-ced-network",
+          "domain": "ced-cess-go-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/access"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "process",
+          "pos": "noun",
+          "definition_zh": "过程；为达到某结果而进行的一系列步骤",
+          "definition_en": "A series of actions taken to achieve a particular result.",
+          "example_en": "The application process usually takes about three weeks.",
+          "example_zh": "申请流程通常需要大约三周。",
+          "prompt": "The application ___ usually takes about three weeks.",
+          "answer": [
+            "process"
+          ],
+          "sense_key": "process-ced-network",
+          "domain": "ced-cess-go-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/process"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "recede",
+          "pos": "verb",
+          "definition_zh": "（水位、潮水等）退去；逐渐远离、减弱",
+          "definition_en": "To move back or away gradually, especially of water or a memory.",
+          "example_en": "The floodwater slowly receded after the storm.",
+          "example_zh": "暴风雨过后，洪水慢慢退去。",
+          "prompt": "The floodwater slowly began to ___ after the storm.",
+          "answer": [
+            "recede"
+          ],
+          "sense_key": "recede-ced-network",
+          "domain": "ced-cess-go-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/recede"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "concede",
+          "pos": "verb",
+          "definition_zh": "（不情愿地）承认某事属实",
+          "definition_en": "To admit that something is true, often unwillingly.",
+          "example_en": "He finally conceded that the other team had played better.",
+          "example_zh": "他最终承认另一支队伍表现得更好。",
+          "prompt": "He refused to ___ that he had made a mistake.",
+          "answer": [
+            "concede"
+          ],
+          "sense_key": "concede-ced-network",
+          "domain": "ced-cess-go-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/concede"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "ced/cess：走与让出词族",
+        "focus": "ced/cess",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；ceed、cede、cess 是同一词根在不同词形中的拼写形式，本课把每个词作为整体词形来记，不把同形词当成一条历史派生链。",
+        "nodes": [
+          {
+            "word": "proceed",
+            "label": "继续进行"
+          },
+          {
+            "word": "exceed",
+            "label": "超过"
+          },
+          {
+            "word": "access",
+            "label": "进入机会"
+          },
+          {
+            "word": "process",
+            "label": "过程"
+          },
+          {
+            "word": "recede",
+            "label": "退去"
+          },
+          {
+            "word": "concede",
+            "label": "不情愿承认"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "proceed": {
+            "memory": "pro-（向前）+ ceed（走，cede 的拼写变体）：向前走 → 继续进行。",
+            "caution": "proceed 是不及物动词，常说 proceed with sth；不要与 precede（在……之前）混淆，precede 的 pre- 表示“在前”。",
+            "syllables": [
+              "pro",
+              "ceed"
+            ],
+            "phonetic": "prәu'si:d",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pro",
+                "kind": "prefix",
+                "meaning": "向前"
+              },
+              {
+                "text": "ceed",
+                "kind": "root",
+                "meaning": "走（cede 的拼写变体）"
+              }
+            ],
+            "origin_note": "经古法语 proceder 进入英语，可回溯到拉丁 prōcēdere，prō-“向前”+ cēdere“走”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/proceed"
+            ]
+          },
+          "exceed": {
+            "memory": "ex-（向外、超出）+ ceed（走）：走出界限 → 超过。",
+            "caution": "exceed 是及物动词，直接跟被超过的对象；注意拼写是 -ceed，不要写成 excede。",
+            "syllables": [
+              "ex",
+              "ceed"
+            ],
+            "phonetic": "ik'si:d",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ex",
+                "kind": "prefix",
+                "meaning": "向外"
+              },
+              {
+                "text": "ceed",
+                "kind": "root",
+                "meaning": "走（cede 的拼写变体）"
+              }
+            ],
+            "origin_note": "经古法语 exceder 进入英语，可回溯到拉丁 excēdere，ex-“向外”+ cēdere“走”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/exceed"
+            ]
+          },
+          "access": {
+            "memory": "ac-（ad- 的拼写变体，表示朝向）+ cess（走）：走向某处 → 接近、进入的机会。",
+            "caution": "本课取名词“使用权、进入机会”；动词“访问、存取”是后来的技术扩展，本课不取。",
+            "syllables": [
+              "ac",
+              "cess"
+            ],
+            "phonetic": "'ækses",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ac",
+                "kind": "prefix",
+                "meaning": "ad- 的拼写变体，表示朝向"
+              },
+              {
+                "text": "cess",
+                "kind": "root",
+                "meaning": "走（cede 的名词词干）"
+              }
+            ],
+            "origin_note": "可回溯到拉丁 accessus“接近、进入”，源于 accēdere，ad-“朝向”+ cēdere“走”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/access"
+            ]
+          },
+          "process": {
+            "memory": "pro-（向前）+ cess（走）：向前推进的过程 → 过程、步骤。",
+            "caution": "本课取名词“过程”，重音在第一音节；动词“处理、加工”重音后移，是另一用法。",
+            "syllables": [
+              "pro",
+              "cess"
+            ],
+            "phonetic": "'prɒses",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pro",
+                "kind": "prefix",
+                "meaning": "向前"
+              },
+              {
+                "text": "cess",
+                "kind": "root",
+                "meaning": "走（cede 的名词词干）"
+              }
+            ],
+            "origin_note": "经古法语 proces 进入英语，可回溯到拉丁 processus“前进、进程”，源于 prōcēdere。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/process"
+            ]
+          },
+          "recede": {
+            "memory": "re-（向后）+ cede（走）：向后走 → 退去、减弱。",
+            "caution": "recede 是不及物动词，常描述水位、潮水、发际线或记忆逐渐退去；不要与 re-seed（重新播种）混同。",
+            "syllables": [
+              "re",
+              "cede"
+            ],
+            "phonetic": "ri'si:d",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "向后"
+              },
+              {
+                "text": "cede",
+                "kind": "root",
+                "meaning": "走；让出"
+              }
+            ],
+            "origin_note": "可回溯到拉丁 recēdere，re-“向后”+ cēdere“走”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/recede"
+            ]
+          },
+          "concede": {
+            "memory": "con-（加强、共同）+ cede（让出）：让一步 → 不情愿地承认。",
+            "caution": "concede 还可表示“让出（领土、权利）”或在比赛中“认输”；本课取“不情愿地承认”义。",
+            "syllables": [
+              "con",
+              "cede"
+            ],
+            "phonetic": "kәn'si:d",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "con",
+                "kind": "prefix",
+                "meaning": "加强；共同"
+              },
+              {
+                "text": "cede",
+                "kind": "root",
+                "meaning": "走；让出"
+              }
+            ],
+            "origin_note": "经法语进入英语，可回溯到拉丁 concēdere，con-（加强、共同）+ cēdere“让出、走”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/concede"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ced-root",
+          "nodes": [
+            {
+              "id": "ced-root",
+              "kind": "root",
+              "title": "ced/cess",
+              "meaning": "走；让出 · cedere"
+            },
+            {
+              "id": "forward-rule",
+              "kind": "rule",
+              "title": "向前 · 推进",
+              "meaning": "pro- + ceed/cess：向前走"
+            },
+            {
+              "id": "out-rule",
+              "kind": "rule",
+              "title": "走出 · 趋近",
+              "meaning": "ex- / ac- + ceed/cess：越过、走向"
+            },
+            {
+              "id": "back-rule",
+              "kind": "rule",
+              "title": "后退 · 让出",
+              "meaning": "re- / con- + cede：退回、让步"
+            },
+            {
+              "id": "proceed",
+              "kind": "word",
+              "word": "proceed"
+            },
+            {
+              "id": "exceed",
+              "kind": "word",
+              "word": "exceed"
+            },
+            {
+              "id": "access",
+              "kind": "word",
+              "word": "access"
+            },
+            {
+              "id": "process",
+              "kind": "word",
+              "word": "process"
+            },
+            {
+              "id": "recede",
+              "kind": "word",
+              "word": "recede"
+            },
+            {
+              "id": "concede",
+              "kind": "word",
+              "word": "concede"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ced-root",
+              "target": "forward-rule",
+              "label": "向前走 · 推进",
+              "explanation": "pro- 表示“向前”。向前走，引申为继续推进、向前发展的过程。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ced-root",
+              "target": "out-rule",
+              "label": "走出 · 走向",
+              "explanation": "ex- 表示“向外”，ac- 是 ad- 的拼写变体表示“朝向”；走出界限是超过，走向某处是接近、进入。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ced-root",
+              "target": "back-rule",
+              "label": "后退 · 让出",
+              "explanation": "re- 表示“向后”，con- 有加强、共同义；向后走是退去，让出一步是不情愿地承认。",
+              "basis": "grouping"
+            },
+            {
+              "source": "forward-rule",
+              "target": "proceed",
+              "label": "pro- + ceed",
+              "explanation": "pro-“向前”+ ceed“走”（cede 的拼写变体），proceed 表示继续向前进行。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "forward-rule",
+              "target": "process",
+              "label": "pro- + cess",
+              "explanation": "pro-“向前”+ cess（cede 的名词词干），process 表示向前推进的过程、步骤。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "out-rule",
+              "target": "exceed",
+              "label": "ex- + ceed",
+              "explanation": "ex-“向外”+ ceed“走”，走出界限就是超过、胜过。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "out-rule",
+              "target": "access",
+              "label": "ac- + cess",
+              "explanation": "ac- 是 ad- 在 c 前的拼写变体，表示“朝向”；cess 是“走”的名词词干，access 表示走近、进入的机会。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "back-rule",
+              "target": "recede",
+              "label": "re- + cede",
+              "explanation": "re-“向后”+ cede“走”，recede 表示向后退去、逐渐减弱。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "back-rule",
+              "target": "concede",
+              "label": "con- + cede",
+              "explanation": "con-（加强、共同）+ cede“让出”，concede 表示让一步、不情愿地承认。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "ced/cess 词族的核心是拉丁 cedere“走；让出、退让”。proceed、exceed、process 与 pro-/ex- 等方向前缀相关；access 来自“走向”的名词形式；recede、concede 保留“退回、让出”的意象。这些词多经法语或拉丁整体借入，ceed/cede/cess 是同一词根的拼写变体，不表示英语内部有一条统一的派生规则。",
+          "stages": [
+            {
+              "label": "拉丁 cedere",
+              "meaning": "走；退让、让出"
+            },
+            {
+              "label": "复合形式",
+              "meaning": "前缀 prō-、ex-、ad-、re-、con- 与 cēdere 结合，形成向前、越过、接近、退回、让出等方向"
+            },
+            {
+              "label": "借入英语",
+              "meaning": "中古英语时期经法语或直接借自拉丁，形成现代词形"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/proceed",
+            "https://en.wiktionary.org/wiki/exceed",
+            "https://en.wiktionary.org/wiki/access",
+            "https://en.wiktionary.org/wiki/process",
+            "https://en.wiktionary.org/wiki/recede",
+            "https://en.wiktionary.org/wiki/concede"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "cogn-family",
+      "version": 1,
+      "title": "cogn：知道与认知词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 cogn：核心是拉丁 cognoscere“知道、认识”，再分清“再次认出”“认知过程”“隐藏身份”和希腊语来源的“诊断”。incognito 是意大利语整体借入，diagnose 的 gnō- 只是更早语源上的远亲，不能硬套成现代 cogn 派生。",
+      "senses": [
+        {
+          "word": "recognize",
+          "pos": "verb",
+          "definition_zh": "认出以前见过、听过或经历过的人或事物",
+          "definition_en": "To know someone or something because you have seen, heard, or experienced them before.",
+          "example_en": "I did not recognize the street until I saw the old bakery.",
+          "example_zh": "直到看见那家老面包店，我才认出这条街。",
+          "prompt": "I did not ___ the street until I saw the old bakery.",
+          "answer": [
+            "recognize"
+          ],
+          "sense_key": "recognize-cogn-network",
+          "domain": "cogn-know-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/recognize"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "cognitive",
+          "pos": "adjective",
+          "definition_zh": "与思考、学习、记忆和理解等心智活动有关的；认知的",
+          "definition_en": "Relating to mental activities such as thinking, learning, memory, and understanding.",
+          "example_en": "The study found that poor sleep can affect cognitive performance.",
+          "example_zh": "研究发现，睡眠不足会影响认知表现。",
+          "prompt": "The study found that poor sleep can affect ___ performance.",
+          "answer": [
+            "cognitive"
+          ],
+          "sense_key": "cognitive-cogn-network",
+          "domain": "cogn-know-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/cognitive"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "cognition",
+          "pos": "noun",
+          "definition_zh": "获取知识和理解的心智过程；认知",
+          "definition_en": "The mental process of gaining knowledge and understanding.",
+          "example_en": "Scientists are studying how language shapes human cognition.",
+          "example_zh": "科学家正在研究语言如何塑造人类的认知。",
+          "prompt": "Scientists are studying how language shapes human ___.",
+          "answer": [
+            "cognition"
+          ],
+          "sense_key": "cognition-cogn-network",
+          "domain": "cogn-know-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/cognition"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "incognito",
+          "pos": "adverb / adjective / noun",
+          "definition_zh": "隐藏真实身份地；隐姓埋名地",
+          "definition_en": "In a way that hides your real identity from other people.",
+          "example_en": "The singer visited the small town incognito to avoid the press.",
+          "example_zh": "这位歌手隐姓埋名地造访小镇，以避开媒体。",
+          "prompt": "The singer visited the small town ___ to avoid the press.",
+          "answer": [
+            "incognito"
+          ],
+          "sense_key": "incognito-cogn-network",
+          "domain": "cogn-know-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/incognito"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "diagnose",
+          "pos": "verb",
+          "definition_zh": "通过检查症状判断疾病或问题的性质；诊断",
+          "definition_en": "To identify an illness or problem by examining its signs.",
+          "example_en": "Doctors can diagnose the condition with a simple blood test.",
+          "example_zh": "医生可以通过简单的血液检查诊断这种病。",
+          "prompt": "Doctors can ___ the condition with a simple blood test.",
+          "answer": [
+            "diagnose"
+          ],
+          "sense_key": "diagnose-cogn-network",
+          "domain": "cogn-know-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/diagnose"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "cogn：知道与认知词族",
+        "focus": "cogn",
+        "note": "从左向右沿规则学习。箭头表示现代构词、借入或历史同源关系；incognito 的意大利语整体借入与 diagnose 的希腊语来源分别标注，不把远亲当成直接派生。",
+        "nodes": [
+          {
+            "word": "recognize",
+            "label": "认出"
+          },
+          {
+            "word": "cognitive",
+            "label": "认知的"
+          },
+          {
+            "word": "cognition",
+            "label": "认知"
+          },
+          {
+            "word": "incognito",
+            "label": "隐姓埋名地"
+          },
+          {
+            "word": "diagnose",
+            "label": "诊断"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "recognize": {
+            "memory": "re-（再次）+ cogn（知道）+ -ize：再次认出来 → 认出。",
+            "caution": "recognize 也可表示“承认、认可”，那是从“认出事实”扩展来的；本课取“认出”义。re- 不是“重新学习”。",
+            "syllables": [
+              "rec",
+              "og",
+              "nize"
+            ],
+            "phonetic": "'rekәgnaiz",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "再次"
+              },
+              {
+                "text": "cogn",
+                "kind": "root",
+                "meaning": "知道"
+              },
+              {
+                "text": "ize",
+                "kind": "suffix",
+                "meaning": "动词形式"
+              }
+            ],
+            "origin_note": "recognize 经古法语 reconoistre 进入英语，可回到拉丁 recognoscere：re-“再次”+ cognoscere“知道、认识”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/recognize"
+            ]
+          },
+          "cognitive": {
+            "memory": "cognit-（知道、认识）+ -ive（形容词）：与认知过程有关的。",
+            "caution": "cognitive 描述心智过程，是形容词；cognition 是名词。不要把它理解成“能被知道的”。",
+            "syllables": [
+              "cog",
+              "ni",
+              "tive"
+            ],
+            "phonetic": "'kɒgnitiv",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "cognit",
+                "kind": "root",
+                "meaning": "知道；认识（cogn 的拉丁分词词干）"
+              },
+              {
+                "text": "ive",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 cognitivus，源于 cognoscere“知道、认识”的过去分词 cognitus。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/cognitive"
+            ]
+          },
+          "cognition": {
+            "memory": "cognit-（知道、认识）+ -ion（名词）：认识事物的心智过程。",
+            "caution": "cognition 是学术名词，指认知过程；不要与 perception（知觉）、consciousness（意识）完全等同。",
+            "syllables": [
+              "cog",
+              "ni",
+              "tion"
+            ],
+            "phonetic": "kɒg'niʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "cognit",
+                "kind": "root",
+                "meaning": "知道；认识（cogn 的拉丁分词词干）"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 cognitio“认识、了解”，源于 cognoscere“知道”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/cognition"
+            ]
+          },
+          "incognito": {
+            "memory": "in-（不）+ cognit（已知）+ -o（意大利语词尾）：不让别人知道身份 → 隐姓埋名。",
+            "caution": "incognito 是整体借自意大利语的词，现代英语不按 in- + cognit- 自由造新词；本课只取“隐藏身份”义。",
+            "syllables": [
+              "in",
+              "cog",
+              "ni",
+              "to"
+            ],
+            "phonetic": "in'kɒgnitәu",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "不"
+              },
+              {
+                "text": "cognit",
+                "kind": "root",
+                "meaning": "已知（拉丁 cognitus）"
+              },
+              {
+                "text": "o",
+                "kind": "base",
+                "meaning": "意大利语词尾"
+              }
+            ],
+            "origin_note": "incognito 借自意大利语 incognito，源于拉丁 incognitus“未知的”：in-“不”+ cognitus“已知”，后者是 cognoscere 的过去分词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/incognito"
+            ]
+          },
+          "diagnose": {
+            "memory": "dia-（分开；彻底）+ gnose（希腊语“知道”）：彻底辨明 → 诊断。gnō- 与拉丁 cogn- 是远亲。",
+            "caution": "diagnose 是英语从 diagnosis 回构的动词，词源是希腊语 diagignōskein，不是拉丁 cognoscere 的直接派生；不要把它硬拆成 con-/de- 之类的前缀。",
+            "syllables": [
+              "di",
+              "ag",
+              "nose"
+            ],
+            "phonetic": "'daiәgnәuz",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dia",
+                "kind": "prefix",
+                "meaning": "分开；彻底"
+              },
+              {
+                "text": "gnose",
+                "kind": "base",
+                "meaning": "希腊语 gnōsis“知道”的词干"
+              }
+            ],
+            "origin_note": "diagnose 由 diagnosis 回构而来；diagnosis 来自希腊语 diagignōskein“辨别、判断”，由 dia-“分开”和 gignōskein“知道”组成。gnō- 与拉丁 (g)nōscere 有更早的共同语源，但不是 cognoscere 的直接后代。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/diagnose"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "cogn-root",
+          "nodes": [
+            {
+              "id": "cogn-root",
+              "kind": "root",
+              "title": "cogn",
+              "meaning": "知道 · cognoscere"
+            },
+            {
+              "id": "know-again",
+              "kind": "rule",
+              "title": "再次知道 · 认出",
+              "meaning": "re- + cogn + -ize"
+            },
+            {
+              "id": "mental-rule",
+              "kind": "rule",
+              "title": "认知 · 心智过程",
+              "meaning": "cognit- + -ive / -ion"
+            },
+            {
+              "id": "hidden-rule",
+              "kind": "rule",
+              "title": "未知 · 隐藏身份",
+              "meaning": "in- + cognit-，意大利语整体借入"
+            },
+            {
+              "id": "greek-rule",
+              "kind": "rule",
+              "title": "希腊远亲 · 诊断",
+              "meaning": "dia- + 希腊语 gnōsis"
+            },
+            {
+              "id": "recognize",
+              "kind": "word",
+              "word": "recognize"
+            },
+            {
+              "id": "cognitive",
+              "kind": "word",
+              "word": "cognitive"
+            },
+            {
+              "id": "cognition",
+              "kind": "word",
+              "word": "cognition"
+            },
+            {
+              "id": "incognito",
+              "kind": "word",
+              "word": "incognito"
+            },
+            {
+              "id": "diagnose",
+              "kind": "word",
+              "word": "diagnose"
+            }
+          ],
+          "edges": [
+            {
+              "source": "cogn-root",
+              "target": "know-again",
+              "label": "再次知道 · 认出",
+              "explanation": "re- 表示“再次”，cogn 表示“知道”：再次认出来就是 recognize。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cogn-root",
+              "target": "mental-rule",
+              "label": "认识 · 心智过程",
+              "explanation": "cogn 的拉丁分词词干 cognit- 加不同后缀，形成认知的形容词和名词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cogn-root",
+              "target": "hidden-rule",
+              "label": "不知道 · 隐藏身份",
+              "explanation": "in-“不”加 cognit“已知”，表示身份不为人知；incognito 是意大利语整体借入。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cogn-root",
+              "target": "greek-rule",
+              "label": "希腊语同源 · 远亲",
+              "explanation": "希腊语 gnō- 与拉丁 cogn- 有更早的共同语源；diagnose 经希腊语进入英语，不按拉丁构词硬拆。",
+              "basis": "grouping"
+            },
+            {
+              "source": "know-again",
+              "target": "recognize",
+              "label": "re- + cogn + -ize",
+              "explanation": "re-“再次”+ cogn“知道”+ -ize 动词后缀，表示再次认出来。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "mental-rule",
+              "target": "cognitive",
+              "label": "cognit- + -ive",
+              "explanation": "拉丁分词词干 cognit-“知道”加 -ive，表示与认知过程有关的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "mental-rule",
+              "target": "cognition",
+              "label": "cognit- + -ion",
+              "explanation": "cognit-“知道”加 -ion 构成名词，表示认知过程。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "hidden-rule",
+              "target": "incognito",
+              "label": "意大利语整体借入",
+              "explanation": "incognito 借自意大利语 incognito，源于拉丁 incognitus“未知的”（in-“不”+ cognitus“已知”）；英语不把它当作现代自由构词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/incognito"
+              ]
+            },
+            {
+              "source": "greek-rule",
+              "target": "diagnose",
+              "label": "希腊 dia- + gnōsis",
+              "explanation": "diagnose 由 diagnosis 回构，diagnosis 来自希腊语 diagignōskein“辨别”；gnō- 与拉丁 cogn- 只在更早的共同语源上相关。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/diagnose"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "cogn 词族的核心是拉丁 cognoscere“知道、认识”（co-“一起”+ gnoscere“知道”）。recognize、cognitive、cognition、incognito 都经法语、拉丁语或意大利语进入英语；diagnose 的 gnō- 来自希腊语，与拉丁 cognoscere 是更早共同语源上的远亲，不是直接派生。",
+          "stages": [
+            {
+              "label": "拉丁 cognoscere",
+              "meaning": "知道、认识；过去分词 cognitus"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "recognize、cognitive、cognition 进入英语"
+            },
+            {
+              "label": "意大利语借入",
+              "meaning": "incognito 以整体词形进入英语"
+            },
+            {
+              "label": "希腊语远亲",
+              "meaning": "diagnose 经 diagnosis 回构，gnō- 与拉丁 cogn- 同出更早语根"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/recognize",
+            "https://en.wiktionary.org/wiki/cognitive",
+            "https://en.wiktionary.org/wiki/cognition",
+            "https://en.wiktionary.org/wiki/incognito",
+            "https://en.wiktionary.org/wiki/diagnose"
+          ]
+        }
+      }
+    }
+  ]
+}

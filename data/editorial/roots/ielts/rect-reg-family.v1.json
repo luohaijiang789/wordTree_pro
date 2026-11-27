@@ -1,0 +1,485 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "rect-reg-family",
+      "version": 1,
+      "title": "rect/reg：直、矫正与治理词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 rect/reg：核心是拉丁 regere“引导、使直”及其分词词干 rect-“直的、正的”；先分清“使直/引导”的 correct、direct，再看“规则、划界、统治”的 regular、region，最后分清整体借入的 regime 和用 rect + angle 构成的 rectangle。",
+      "senses": [
+        {
+          "word": "correct",
+          "pos": "adjective",
+          "definition_zh": "正确的；符合事实、标准或规则的",
+          "definition_en": "Right and accurate; agreeing with facts, standards, or rules.",
+          "example_en": "Please check that the address on the form is correct before you send it.",
+          "example_zh": "寄出前请检查表格上的地址是否正确。",
+          "prompt": "Please check that the address on the form is ___ before you send it.",
+          "answer": [
+            "correct"
+          ],
+          "sense_key": "correct-rect-reg-network",
+          "domain": "rect-reg-straight-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/correct"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "direct",
+          "pos": "adjective",
+          "definition_zh": "直接的；不经绕行或中间环节的",
+          "definition_en": "Going straight from one place or stage to another, without anything in between.",
+          "example_en": "The direct train to the airport takes about twenty minutes.",
+          "example_zh": "直达机场的火车大约需要二十分钟。",
+          "prompt": "The ___ train to the airport takes about twenty minutes.",
+          "answer": [
+            "direct"
+          ],
+          "sense_key": "direct-rect-reg-network",
+          "domain": "rect-reg-straight-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/direct"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "regular",
+          "pos": "adjective",
+          "definition_zh": "规则的；按固定间隔发生的；定期的",
+          "definition_en": "Happening at fixed intervals or following a steady pattern.",
+          "example_en": "Regular breaks help students stay focused during long study sessions.",
+          "example_zh": "在长时间学习中，定期休息能帮助学生保持专注。",
+          "prompt": "___ breaks help students stay focused during long study sessions.",
+          "answer": [
+            "regular"
+          ],
+          "sense_key": "regular-rect-reg-network",
+          "domain": "rect-reg-straight-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/regular"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "region",
+          "pos": "noun",
+          "definition_zh": "地区；区域；具有某种共同特点的地带",
+          "definition_en": "A particular area of a country or the world, often with features of its own.",
+          "example_en": "This region is known for its coffee and cool mountain climate.",
+          "example_zh": "这个地区以咖啡和凉爽的山地气候闻名。",
+          "prompt": "This ___ is known for its coffee and cool mountain climate.",
+          "answer": [
+            "region"
+          ],
+          "sense_key": "region-rect-reg-network",
+          "domain": "rect-reg-straight-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/region"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "regime",
+          "pos": "noun",
+          "definition_zh": "政权；政体；统治制度",
+          "definition_en": "A government or system of rule, especially one that is strict or newly established.",
+          "example_en": "The new regime promised to improve public services and reduce waste.",
+          "example_zh": "新政权承诺改善公共服务并减少浪费。",
+          "prompt": "The new ___ promised to improve public services and reduce waste.",
+          "answer": [
+            "regime"
+          ],
+          "sense_key": "regime-rect-reg-network",
+          "domain": "rect-reg-straight-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/regime"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "rectangle",
+          "pos": "noun",
+          "definition_zh": "长方形；矩形",
+          "definition_en": "A flat shape with four straight sides and four right angles.",
+          "example_en": "The teacher drew a rectangle on the board and divided it into four equal parts.",
+          "example_zh": "老师在黑板上画了一个长方形，并把它分成四个相等的部分。",
+          "prompt": "The teacher drew a ___ on the board and divided it into four equal parts.",
+          "answer": [
+            "rectangle"
+          ],
+          "sense_key": "rectangle-rect-reg-network",
+          "domain": "rect-reg-straight-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/rectangle"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "rect/reg：直、矫正与治理词族",
+        "focus": "rect/reg",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；rect/reg 是同一拉丁词根的两个常见拼写形式。regime 是法语整体借入，单独放在历史分支，不按现代英语 reg + -ime 硬拆。",
+        "nodes": [
+          {
+            "word": "correct",
+            "label": "正确的"
+          },
+          {
+            "word": "direct",
+            "label": "直接的"
+          },
+          {
+            "word": "regular",
+            "label": "规则的；定期的"
+          },
+          {
+            "word": "region",
+            "label": "地区"
+          },
+          {
+            "word": "regime",
+            "label": "政权；政体"
+          },
+          {
+            "word": "rectangle",
+            "label": "长方形"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "correct": {
+            "memory": "cor-（com- 的拼写变体，起加强作用）+ rect（直）：把不对的变直 → 正确的。",
+            "caution": "本课取形容词“正确的”义；correct 也可作动词“改正、订正”。拼写是 cor-，不是把 com- 原样接在 rect 前。",
+            "syllables": [
+              "cor",
+              "rect"
+            ],
+            "phonetic": "kә'rekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "cor",
+                "kind": "prefix",
+                "meaning": "com- 的拼写变体，起加强作用"
+              },
+              {
+                "text": "rect",
+                "kind": "root",
+                "meaning": "直；使直"
+              }
+            ],
+            "origin_note": "来自拉丁 corrigere 的过去分词 correctus：cor-（com- 的变体）+ regere“使直、引导”，原意是“使变直、纠正”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/correct"
+            ]
+          },
+          "direct": {
+            "memory": "di-（dis- 的拼写变体，表示分开、朝向）+ rect（直）：把路线拉直 → 直接的。",
+            "caution": "本课取形容词“直接的”义；direct 还可作动词“指导、导演”和副词“直接地”。不要把 di- 讲成“两次”。",
+            "syllables": [
+              "di",
+              "rect"
+            ],
+            "phonetic": "di'rekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "di",
+                "kind": "prefix",
+                "meaning": "dis- 的拼写变体，表示分开、朝向"
+              },
+              {
+                "text": "rect",
+                "kind": "root",
+                "meaning": "直；引导"
+              }
+            ],
+            "origin_note": "来自拉丁 dirigere 的过去分词 directus：dis-“分开、朝不同方向”+ regere“引导、使直”；英语形式也受法语影响。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/direct"
+            ]
+          },
+          "regular": {
+            "memory": "regul-（拉丁 regula“尺子、规则”）+ -ar：按尺子量好的 → 规则的、定期的。",
+            "caution": "本课取“按固定规律或间隔”义；regular 还可指“常客的、正规军的”。词干是 regul-，不要硬拆成 reg + ular。",
+            "syllables": [
+              "reg",
+              "u",
+              "lar"
+            ],
+            "phonetic": "'regjulә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "regul",
+                "kind": "base",
+                "meaning": "拉丁 regula“尺子、规则”的词干"
+              },
+              {
+                "text": "ar",
+                "kind": "suffix",
+                "meaning": "……的（形容词）"
+              }
+            ],
+            "origin_note": "来自拉丁 regularis，源于 regula“尺子、规则”；regula 与 regere“引导、统治”同源。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/regular"
+            ]
+          },
+          "region": {
+            "memory": "reg（统治、划界）+ -ion：被划出来的一片地 → 地区。",
+            "caution": "region 指地理或行政区域；不要与拼写相近的 religion（宗教）混淆。",
+            "syllables": [
+              "re",
+              "gion"
+            ],
+            "phonetic": "'ri:dʒәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "reg",
+                "kind": "root",
+                "meaning": "直；统治；划界"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 regio（属格 regionis）“方向、边界、地区”，源于 regere“引导、统治”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/region"
+            ]
+          },
+          "regime": {
+            "memory": "reg（统治）藏在 regime 里：法语 régime 指一套统治制度或政体。",
+            "caution": "regime 借自法语，是整体词，不要按现代英语 reg + -ime 硬拆；本课取政权/政体义，它也可指饮食、锻炼的一套制度。",
+            "syllables": [
+              "re",
+              "gime"
+            ],
+            "phonetic": "rei'ʒi:m",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "regime",
+                "kind": "base",
+                "meaning": "法语整体借入，源于拉丁 regimen“统治”"
+              }
+            ],
+            "origin_note": "借自法语 régime，源于拉丁 regimen“统治、指导”，与 regere“统治”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/regime"
+            ]
+          },
+          "rectangle": {
+            "memory": "rect（直、正）+ angle（角）：四个角都是直角的四边形。",
+            "caution": "rectangle 是长方形/矩形；square（正方形）是四边相等的特例，本课不把 square 并入 rectangle。",
+            "syllables": [
+              "rec",
+              "tan",
+              "gle"
+            ],
+            "phonetic": "'rektæŋgl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "rect",
+                "kind": "root",
+                "meaning": "直；正"
+              },
+              {
+                "text": "angle",
+                "kind": "base",
+                "meaning": "角（拉丁 angulus）"
+              }
+            ],
+            "origin_note": "来自法语 rectangle，源于拉丁 rectangulus，由 rectus“直的、正的”+ angulus“角”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/rectangle"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "rect-reg-root",
+          "nodes": [
+            {
+              "id": "rect-reg-root",
+              "kind": "root",
+              "title": "rect/reg",
+              "meaning": "直；统治 · regere / rectus"
+            },
+            {
+              "id": "straight-rule",
+              "kind": "rule",
+              "title": "使直 · 引导",
+              "meaning": "cor- / di- + rect"
+            },
+            {
+              "id": "govern-rule",
+              "kind": "rule",
+              "title": "规则 · 治理",
+              "meaning": "reg- + -ular / -ion"
+            },
+            {
+              "id": "loan-rule",
+              "kind": "rule",
+              "title": "历史借入 · 政体",
+              "meaning": "法语 régime，整体借入"
+            },
+            {
+              "id": "angle-rule",
+              "kind": "rule",
+              "title": "直角 · 构形",
+              "meaning": "rect + angle"
+            },
+            {
+              "id": "correct",
+              "kind": "word",
+              "word": "correct"
+            },
+            {
+              "id": "direct",
+              "kind": "word",
+              "word": "direct"
+            },
+            {
+              "id": "regular",
+              "kind": "word",
+              "word": "regular"
+            },
+            {
+              "id": "region",
+              "kind": "word",
+              "word": "region"
+            },
+            {
+              "id": "regime",
+              "kind": "word",
+              "word": "regime"
+            },
+            {
+              "id": "rectangle",
+              "kind": "word",
+              "word": "rectangle"
+            }
+          ],
+          "edges": [
+            {
+              "source": "rect-reg-root",
+              "target": "straight-rule",
+              "label": "使直 · 矫正",
+              "explanation": "rect/reg 的核心是“直”。把弯的、不对的变直，就是矫正、纠正；把路线朝正方向引导，就是 direct。",
+              "basis": "grouping"
+            },
+            {
+              "source": "rect-reg-root",
+              "target": "govern-rule",
+              "label": "规则 · 治理",
+              "explanation": "reg 还表示“引导、统治”。从 regula“尺子、规则”到 regio“划定的地带”，都围绕按规则划定和治理。",
+              "basis": "grouping"
+            },
+            {
+              "source": "rect-reg-root",
+              "target": "loan-rule",
+              "label": "历史借入",
+              "explanation": "有些词不是现代英语内部拼接，而是从法语或拉丁语整体借入；单独标出，避免硬拆。",
+              "basis": "grouping"
+            },
+            {
+              "source": "rect-reg-root",
+              "target": "angle-rule",
+              "label": "直角 · 几何",
+              "explanation": "rect 的“直、正”与“角”组合，构成几何里的矩形。",
+              "basis": "grouping"
+            },
+            {
+              "source": "straight-rule",
+              "target": "correct",
+              "label": "cor- + rect",
+              "explanation": "cor- 是 com- 的拼写变体，起加强作用；rect“直” → 使变直、纠正 → 正确的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "straight-rule",
+              "target": "direct",
+              "label": "di- + rect",
+              "explanation": "di- 是 dis- 的拼写变体，表示分开、朝向；direct 原意是“使成直线、引导”，现代义为直接的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "govern-rule",
+              "target": "regular",
+              "label": "regul + -ar",
+              "explanation": "regul- 来自拉丁 regula“尺子、规则”，加 -ar 构成形容词，表示按规则、定期的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "govern-rule",
+              "target": "region",
+              "label": "reg + -ion",
+              "explanation": "reg“统治、划界”加 -ion 构成名词；region 原指被划定的方向或地带。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "loan-rule",
+              "target": "regime",
+              "label": "法语 régime 借入",
+              "explanation": "regime 借自法语 régime，源于拉丁 regimen“统治”；现代英语不按 reg + -ime 自由构词，只作整体词学习。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/regime"
+              ]
+            },
+            {
+              "source": "angle-rule",
+              "target": "rectangle",
+              "label": "rect + angle",
+              "explanation": "rect“直、正”+ angle“角”：四个角都是直角的四边形。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "rect/reg 词族的核心是拉丁 regere“引导、使直”及其分词词干 rect-“直的、正的”。correct、direct 走“使直、引导”一线；regular、region、regime 走“规则、划界、统治”一线；rectangle 用 rectus“直”+ angulus“角”。其中若干词经法语或拉丁语整体借入，现代箭头表示学习上的构词关系，不等同于英语内部新造。",
+          "stages": [
+            {
+              "label": "拉丁 regere / rectus",
+              "meaning": "引导、统治；直的、正的"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "correct、direct、regular、region、regime、rectangle 等进入英语"
+            },
+            {
+              "label": "现代词族",
+              "meaning": "按 rect / reg 词根与前后缀关系组织学习"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/correct",
+            "https://en.wiktionary.org/wiki/direct",
+            "https://en.wiktionary.org/wiki/regular",
+            "https://en.wiktionary.org/wiki/region",
+            "https://en.wiktionary.org/wiki/regime",
+            "https://en.wiktionary.org/wiki/rectangle"
+          ]
+        }
+      }
+    }
+  ]
+}

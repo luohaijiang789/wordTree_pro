@@ -1,0 +1,430 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "flect-flex-family",
+      "version": 1,
+      "title": "flect/flex：弯曲词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 flect/flex：核心是拉丁 flectere“弯曲”，再看方向如何改变意义——向后弯成反射，弯开成偏转，能弯成灵活，向内弯成变调；区分同一词根的 flect- 与 flex- 两种词干，不把每组同根词都当成英语内部的逐层派生。",
+      "senses": [
+        {
+          "word": "reflect",
+          "pos": "verb",
+          "definition_zh": "（表面）把光、热或声音反射回来；映出影像",
+          "definition_en": "To send back light, heat, or sound from a surface; to show an image of something.",
+          "example_en": "The still lake reflected the mountains and the sky.",
+          "example_zh": "平静的湖面映出了群山和天空。",
+          "prompt": "The still lake ___ the mountains and the sky.",
+          "answer": [
+            "reflect"
+          ],
+          "sense_key": "reflect-bend-back-network",
+          "domain": "flect-bend-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/reflect"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "deflect",
+          "pos": "verb",
+          "definition_zh": "使偏离原来的方向；使偏斜",
+          "definition_en": "To make something change direction, especially so that it moves away from its original path.",
+          "example_en": "The new bypass deflects heavy traffic away from the town centre.",
+          "example_zh": "新的绕行道路把大量车流从市中心引开。",
+          "prompt": "The new bypass ___ heavy traffic away from the town centre.",
+          "answer": [
+            "deflect"
+          ],
+          "sense_key": "deflect-bend-aside-network",
+          "domain": "flect-bend-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/deflect"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "flexible",
+          "pos": "adjective",
+          "definition_zh": "易弯曲的；可灵活调整的",
+          "definition_en": "Able to bend easily without breaking, or able to change to suit different conditions.",
+          "example_en": "The course offers a flexible schedule for students who work part-time.",
+          "example_zh": "这门课程为兼职学生提供灵活的时间安排。",
+          "prompt": "The course offers a ___ schedule for students who work part-time.",
+          "answer": [
+            "flexible"
+          ],
+          "sense_key": "flexible-bendable-network",
+          "domain": "flect-bend-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/flexible"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "inflection",
+          "pos": "noun",
+          "definition_zh": "说话时音调的高低起伏；变调",
+          "definition_en": "A change in the pitch of someone's voice as they speak.",
+          "example_en": "She ended each question with a rising inflection.",
+          "example_zh": "她每个问题结尾都用上扬的音调。",
+          "prompt": "She ended each question with a rising ___.",
+          "answer": [
+            "inflection"
+          ],
+          "sense_key": "inflection-bend-in-network",
+          "domain": "flect-bend-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/inflection"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "reflex",
+          "pos": "noun",
+          "definition_zh": "反射动作；不假思索的本能反应",
+          "definition_en": "A sudden automatic reaction that your body makes without conscious thought.",
+          "example_en": "Blinking when something moves toward your eye is a natural reflex.",
+          "example_zh": "有东西朝眼睛靠近时眨眼，是一种自然的反射。",
+          "prompt": "Blinking when something moves toward your eye is a natural ___.",
+          "answer": [
+            "reflex"
+          ],
+          "sense_key": "reflex-bend-back-network",
+          "domain": "flect-bend-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/reflex"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "flect/flex：弯曲词族",
+        "focus": "flect/flex",
+        "note": "从左向右沿规则学习。箭头表示现代可理解的构词关系；flect- 与 flex- 是同一拉丁词根的不同词干形态，历史借入与同源关系在说明中标注，不把英语词形当成逐层派生。",
+        "nodes": [
+          {
+            "word": "reflect",
+            "label": "反射；映出"
+          },
+          {
+            "word": "deflect",
+            "label": "使偏转"
+          },
+          {
+            "word": "flexible",
+            "label": "易弯曲的；灵活的"
+          },
+          {
+            "word": "inflection",
+            "label": "音调起伏"
+          },
+          {
+            "word": "reflex",
+            "label": "反射动作"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "reflect": {
+            "memory": "re-（向后）+ flect（弯曲）：光线碰到表面弯回来 → 反射。",
+            "caution": "本课取光线、声音或影像的物理反射义；reflect 还可表示“反映、深思”，那是同一“折回”意象的引申，不在本题答案范围。",
+            "syllables": [
+              "re",
+              "flect"
+            ],
+            "phonetic": "ri'flekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "向后"
+              },
+              {
+                "text": "flect",
+                "kind": "root",
+                "meaning": "弯曲"
+              }
+            ],
+            "origin_note": "英语 reflect 可回溯到拉丁 reflectere：re-“向后”+ flectere“弯曲”，字面是“弯回去”，由此得到光线折回、影像映出的意思；“反映、深思”是后来的语义扩展。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/reflect"
+            ]
+          },
+          "deflect": {
+            "memory": "de-（离开）+ flect（弯曲）：把方向弯开 → 使偏转。",
+            "caution": "deflect 强调改变方向，不表示完全挡住；它也可不及物，如 the ball deflected off the post。",
+            "syllables": [
+              "de",
+              "flect"
+            ],
+            "phonetic": "di'flekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "de",
+                "kind": "prefix",
+                "meaning": "离开；偏向一旁"
+              },
+              {
+                "text": "flect",
+                "kind": "root",
+                "meaning": "弯曲"
+              }
+            ],
+            "origin_note": "来自拉丁 deflectere：de- 表示“离开、偏向一旁”，flectere 表示“弯曲”，合起来就是把方向弯开、使偏转。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/deflect"
+            ]
+          },
+          "flexible": {
+            "memory": "flex（弯曲）+ -ible（能……的）：能弯而不折断 → 灵活的。",
+            "caution": "本课同时覆盖“物体可弯曲”和“安排可调整”两层常见用法；不要与反义词 rigid“僵硬的、固定不变的”混淆。",
+            "syllables": [
+              "flex",
+              "i",
+              "ble"
+            ],
+            "phonetic": "'fleksәbl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "flex",
+                "kind": "root",
+                "meaning": "弯曲"
+              },
+              {
+                "text": "ible",
+                "kind": "suffix",
+                "meaning": "能……的"
+              }
+            ],
+            "origin_note": "来自拉丁 flexibilis，源于 flectere“弯曲”；-ibilis 是表示“能……的”的形容词后缀。英语 flexible 经法语或拉丁学术词形进入。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/flexible"
+            ]
+          },
+          "inflection": {
+            "memory": "in-（向内）+ flect（弯曲）+ -ion（名词）：声音向内弯折 → 音调起伏。",
+            "caution": "inflection 在语法学里还指词的屈折变化（如复数 -s）；本课取语音音调义，两个术语不要混为同一题。英式拼写也作 inflexion。",
+            "syllables": [
+              "in",
+              "flec",
+              "tion"
+            ],
+            "phonetic": "in'flekʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "向内"
+              },
+              {
+                "text": "flect",
+                "kind": "root",
+                "meaning": "弯曲"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 inflexio，源于 inflectere：in-“向内”+ flectere“弯曲”；原义与弯入、调节有关，后来用于声音的抑扬变化，也用于语法屈折。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/inflection"
+            ]
+          },
+          "reflex": {
+            "memory": "re-（向后）+ flex（弯曲）：身体自动“弯回去”的反应 → 反射动作。",
+            "caution": "reflex 还可作形容词“反射的”，并出现在 reflex camera 等固定说法中；本课只取名词“反射动作、本能反应”义。",
+            "syllables": [
+              "re",
+              "flex"
+            ],
+            "phonetic": "'ri:fleks",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "向后"
+              },
+              {
+                "text": "flex",
+                "kind": "root",
+                "meaning": "弯曲"
+              }
+            ],
+            "origin_note": "来自拉丁 reflexus，是 reflectere 的过去分词：re-“向后”+ flectere“弯曲”，字面为“弯回来的”，因此指不经过意识控制的反射反应。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/reflex"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "flect-flex-root",
+          "nodes": [
+            {
+              "id": "flect-flex-root",
+              "kind": "root",
+              "title": "flect / flex",
+              "meaning": "弯曲 · flectere"
+            },
+            {
+              "id": "bend-back-rule",
+              "kind": "rule",
+              "title": "向后弯 · 反射",
+              "meaning": "re- + flect / flex：折回"
+            },
+            {
+              "id": "bend-aside-rule",
+              "kind": "rule",
+              "title": "弯开 · 偏转",
+              "meaning": "de- + flect：离开原方向"
+            },
+            {
+              "id": "bendable-rule",
+              "kind": "rule",
+              "title": "能弯 · 灵活",
+              "meaning": "flex + -ible：可弯曲的"
+            },
+            {
+              "id": "bend-in-rule",
+              "kind": "rule",
+              "title": "弯入 · 变调",
+              "meaning": "in- + flect + -ion：音调起伏"
+            },
+            {
+              "id": "reflect",
+              "kind": "word",
+              "word": "reflect"
+            },
+            {
+              "id": "reflex",
+              "kind": "word",
+              "word": "reflex"
+            },
+            {
+              "id": "deflect",
+              "kind": "word",
+              "word": "deflect"
+            },
+            {
+              "id": "flexible",
+              "kind": "word",
+              "word": "flexible"
+            },
+            {
+              "id": "inflection",
+              "kind": "word",
+              "word": "inflection"
+            }
+          ],
+          "edges": [
+            {
+              "source": "flect-flex-root",
+              "target": "bend-back-rule",
+              "label": "向后弯 · 折回",
+              "explanation": "re- 表示“向后”。光线、声音或身体反应像被弯回来，这一支通向 reflect 与 reflex 的反射义。",
+              "basis": "grouping"
+            },
+            {
+              "source": "flect-flex-root",
+              "target": "bend-aside-rule",
+              "label": "弯开 · 偏离",
+              "explanation": "de- 表示“离开、偏向一旁”。把原来的方向弯开，就是 deflect 的偏转。",
+              "basis": "grouping"
+            },
+            {
+              "source": "flect-flex-root",
+              "target": "bendable-rule",
+              "label": "能弯 · 不断",
+              "explanation": "flex 词干加 -ible“能……的”，表示可以被弯曲而不折断，也可引申为安排上的灵活。",
+              "basis": "grouping"
+            },
+            {
+              "source": "flect-flex-root",
+              "target": "bend-in-rule",
+              "label": "向内弯 · 起伏",
+              "explanation": "in- 表示“向内”。声音向内弯折、起伏，形成 inflection 的音调变化义。",
+              "basis": "grouping"
+            },
+            {
+              "source": "bend-back-rule",
+              "target": "reflect",
+              "label": "re- + flect",
+              "explanation": "re-“向后”+ flect“弯曲”，reflect 表示光线、声音或影像从表面折回；现代英语词形可回溯到拉丁 reflectere。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "bend-back-rule",
+              "target": "reflex",
+              "label": "re- + flex",
+              "explanation": "re-“向后”+ flex“弯曲”，reflex 指身体自动折回的反应。它与 reflect 同出拉丁 reflectere，但在现代英语中是独立名词，不当作 reflect 的派生词。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "bend-aside-rule",
+              "target": "deflect",
+              "label": "de- + flect",
+              "explanation": "de-“离开、偏向一旁”+ flect“弯曲”，deflect 表示使某物改变方向、偏离原路。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "bendable-rule",
+              "target": "flexible",
+              "label": "flex + -ible",
+              "explanation": "flex“弯曲”+ -ible“能……的”，flexible 表示易弯曲的，也可指计划、安排等可灵活调整。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "bend-in-rule",
+              "target": "inflection",
+              "label": "in- + flect + -ion",
+              "explanation": "in-“向内”+ flect“弯曲”+ -ion（名词），inflection 表示说话时音调的高低起伏；语法上的屈折变化是另一个相关义项。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "flect/flex 词族的核心是拉丁 flectere“弯曲”。flect- 与 flex- 是同一词根的不同词干形态：flect- 常见于动词和名词词干，flex- 常见于分词性词干。reflect、reflex 把“弯曲”与“向后”结合，deflect 表示弯开，flexible 表示能弯，inflection 表示声音的弯折起伏。现代英语中这些词多经法语或拉丁借入，箭头表示可理解的构词关系，不等同于英语内部的逐层派生。",
+          "stages": [
+            {
+              "label": "拉丁 flectere / flexus",
+              "meaning": "弯曲；弯回"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "reflect、deflect、flexible、inflection、reflex 进入英语"
+            },
+            {
+              "label": "现代词族",
+              "meaning": "re-、de-、in- 与 flect/flex 形成方向分支，-ible、-ion 构成派生词"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/reflect",
+            "https://en.wiktionary.org/wiki/deflect",
+            "https://en.wiktionary.org/wiki/flexible",
+            "https://en.wiktionary.org/wiki/inflection",
+            "https://en.wiktionary.org/wiki/reflex"
+          ]
+        }
+      }
+    }
+  ]
+}

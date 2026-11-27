@@ -1,0 +1,412 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "en-suffix",
+      "version": 1,
+      "title": "-en：使动与材质后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -en 的三种用法：形容词或名词加 -en 构成表示“使……、变成……”的动词（strengthen、widen），名词加 -en 构成表示“由……制成”的形容词（wooden、golden），以及强动词过去分词保留的 -en 词尾（frozen）。先按功能分支，再逐词还原拼写；frozen 的 -en 与派生后缀同形但功能不同，不能套用“使动/材质”的解释。",
+      "senses": [
+        {
+          "word": "strengthen",
+          "pos": "verb",
+          "definition_zh": "使更强、更牢固；变强",
+          "definition_en": "To make something stronger, or to become stronger.",
+          "example_en": "Regular exercise can strengthen the muscles around the knee.",
+          "example_zh": "规律锻炼可以增强膝关节周围的肌肉。",
+          "prompt": "Regular exercise can ___ the muscles around the knee.",
+          "answer": [
+            "strengthen"
+          ],
+          "sense_key": "strengthen-en-suffix-network",
+          "domain": "en-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/strengthen"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "widen",
+          "pos": "verb",
+          "definition_zh": "使变宽；拓宽；变宽",
+          "definition_en": "To make something wider, or to become wider.",
+          "example_en": "The council plans to widen the road next year.",
+          "example_zh": "议会计划明年拓宽这条道路。",
+          "prompt": "The council plans to ___ the road next year.",
+          "answer": [
+            "widen"
+          ],
+          "sense_key": "widen-en-suffix-network",
+          "domain": "en-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/widen"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "wooden",
+          "pos": "adjective",
+          "definition_zh": "木制的；由木头制成的",
+          "definition_en": "Made of wood.",
+          "example_en": "She keeps her grandmother's wooden spoon in the kitchen drawer.",
+          "example_zh": "她把祖母的木勺放在厨房抽屉里。",
+          "prompt": "She keeps her grandmother's ___ spoon in the kitchen drawer.",
+          "answer": [
+            "wooden"
+          ],
+          "sense_key": "wooden-en-suffix-network",
+          "domain": "en-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/wooden"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "golden",
+          "pos": "adjective",
+          "definition_zh": "金色的；用黄金制成的",
+          "definition_en": "Having the colour of gold, or made of gold.",
+          "example_en": "The old church is famous for its golden dome.",
+          "example_zh": "这座老教堂以金色的圆顶闻名。",
+          "prompt": "The old church is famous for its ___ dome.",
+          "answer": [
+            "golden"
+          ],
+          "sense_key": "golden-en-suffix-network",
+          "domain": "en-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/golden"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "frozen",
+          "pos": "adjective",
+          "definition_zh": "冻结的；冰冻的",
+          "definition_en": "Turned into ice or kept at a very low temperature.",
+          "example_en": "The lake stays frozen for most of the winter.",
+          "example_zh": "这个湖在冬天大部分时间都结着冰。",
+          "prompt": "The lake stays ___ for most of the winter.",
+          "answer": [
+            "frozen"
+          ],
+          "sense_key": "frozen-en-suffix-network",
+          "domain": "en-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/frozen"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-en：使动与材质后缀",
+        "focus": "-en",
+        "note": "从左向右沿功能分支学习。根节点是 -en 后缀；先分出动词“使……/变成……”、形容词“由……制成”和过去分词三个分支，再看每个词如何还原拼写。箭头表示现代构词或学习分支；frozen 的 -en 是过去分词词尾，与派生后缀同形不同功能，单独放在历史分支。",
+        "nodes": [
+          {
+            "word": "strengthen",
+            "label": "加强"
+          },
+          {
+            "word": "widen",
+            "label": "拓宽"
+          },
+          {
+            "word": "wooden",
+            "label": "木制的"
+          },
+          {
+            "word": "golden",
+            "label": "金色的"
+          },
+          {
+            "word": "frozen",
+            "label": "冻结的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "strengthen": {
+            "memory": "strength（力量）+ -en（使……）：使有力量 → 加强、变强。",
+            "caution": "现代词基是名词 strength，不要拆成 strong + -en；strengthen 既可及物（加强某物）也可不及物（变强），宾语常是能力、关系或结构。",
+            "syllables": [
+              "streng",
+              "then"
+            ],
+            "phonetic": "'streŋθәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "strength",
+                "kind": "base",
+                "meaning": "力量；强度"
+              },
+              {
+                "text": "en",
+                "kind": "suffix",
+                "meaning": "使……；变成……"
+              }
+            ],
+            "origin_note": "strengthen 由名词 strength 加 -en 构成，中古英语时期已出现；strength 可追溯到古英语 strengþu，与 strong 同源。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/strengthen"
+            ]
+          },
+          "widen": {
+            "memory": "wide（宽的）+ -en（使……）：使变宽 → 拓宽、扩大。",
+            "caution": "拼写上 wide 去 e 再加 -en，所以是 widen，不是 wideen；parts 用 wid 表示这个变化后的词干，不要硬拆成 wide + en。",
+            "syllables": [
+              "wi",
+              "den"
+            ],
+            "phonetic": "'waidn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "wid",
+                "kind": "base",
+                "meaning": "wide 去 e 后的词干"
+              },
+              {
+                "text": "en",
+                "kind": "suffix",
+                "meaning": "使……；变成……"
+              }
+            ],
+            "origin_note": "widen 由形容词 wide 加 -en 构成，约在近代英语早期出现；加后缀时 wide 的词尾 e 省略。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/widen"
+            ]
+          },
+          "wooden": {
+            "memory": "wood（木头）+ -en（由……制成）：由木头制成的。",
+            "caution": "wooden 还可比喻“呆板、僵硬的”；本课取字面的“木制的”义。wooden 是形容词，wood 是名词，注意词性区别。",
+            "syllables": [
+              "wood",
+              "en"
+            ],
+            "phonetic": "'wudn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "wood",
+                "kind": "base",
+                "meaning": "木头"
+              },
+              {
+                "text": "en",
+                "kind": "suffix",
+                "meaning": "由……制成的"
+              }
+            ],
+            "origin_note": "wooden 由 wood 加形容词后缀 -en 构成，-en 表示“由……制成”；这一构词方式可追溯到古英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/wooden"
+            ]
+          },
+          "golden": {
+            "memory": "gold（黄金）+ -en（由……制成；像……的）：黄金制成的、金色的。",
+            "caution": "golden 常指“金色的”，也可指“黄金制成的”；比喻义如 a golden opportunity 表示“良机”，本课不取。现代英语中 gold 也可直接作定语（a gold ring），与 golden 搭配有别。",
+            "syllables": [
+              "gold",
+              "en"
+            ],
+            "phonetic": "'gәuldn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "gold",
+                "kind": "base",
+                "meaning": "黄金"
+              },
+              {
+                "text": "en",
+                "kind": "suffix",
+                "meaning": "由……制成的；像……的"
+              }
+            ],
+            "origin_note": "golden 由 gold 加 -en 构成，历史上兼有“金制的”与“金色的”用法。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/golden"
+            ]
+          },
+          "frozen": {
+            "memory": "freeze（结冰）→ froze → frozen：冻住的；把 frozen 作为 freeze 的过去分词整体记忆。",
+            "caution": "这里的 -en 是强动词过去分词词尾，不是 strengthen/wooden 中表示“使……/由……制成”的派生后缀；不要用本课另外两个分支的规则解释 frozen。frozen 可作形容词，也可作 freeze 的过去分词。",
+            "syllables": [
+              "fro",
+              "zen"
+            ],
+            "phonetic": "'frәuzn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "froz",
+                "kind": "base",
+                "meaning": "freeze 的过去分词词干变化"
+              },
+              {
+                "text": "en",
+                "kind": "suffix",
+                "meaning": "过去分词词尾"
+              }
+            ],
+            "origin_note": "frozen 是 freeze 的过去分词，可追溯到古英语 gefroren；-en 是强动词过去分词词尾，与本课中表示“使……/由……制成”的派生后缀同形但功能不同。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/frozen"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "en-root",
+          "nodes": [
+            {
+              "id": "en-root",
+              "kind": "root",
+              "title": "-en",
+              "meaning": "使……；由……制成 · 古英语 -en"
+            },
+            {
+              "id": "verb-en",
+              "kind": "rule",
+              "title": "使动 · 变成",
+              "meaning": "形容词/名词 + -en：strengthen、widen"
+            },
+            {
+              "id": "adj-en",
+              "kind": "rule",
+              "title": "材质 · 由……制成",
+              "meaning": "名词 + -en：wooden、golden"
+            },
+            {
+              "id": "participle-en",
+              "kind": "rule",
+              "title": "过去分词 · 形式相同",
+              "meaning": "freeze → frozen；-en 是分词词尾，功能不同"
+            },
+            {
+              "id": "strengthen",
+              "kind": "word",
+              "word": "strengthen"
+            },
+            {
+              "id": "widen",
+              "kind": "word",
+              "word": "widen"
+            },
+            {
+              "id": "wooden",
+              "kind": "word",
+              "word": "wooden"
+            },
+            {
+              "id": "golden",
+              "kind": "word",
+              "word": "golden"
+            },
+            {
+              "id": "frozen",
+              "kind": "word",
+              "word": "frozen"
+            }
+          ],
+          "edges": [
+            {
+              "source": "en-root",
+              "target": "verb-en",
+              "label": "使…… · 变成……",
+              "explanation": "形容词或名词加 -en，构成表示“使……、变成……”的动词；本支收 strengthen 与 widen。",
+              "basis": "grouping"
+            },
+            {
+              "source": "en-root",
+              "target": "adj-en",
+              "label": "由……制成",
+              "explanation": "名词加 -en，构成表示材质的形容词；本支收 wooden 与 golden。",
+              "basis": "grouping"
+            },
+            {
+              "source": "en-root",
+              "target": "participle-en",
+              "label": "过去分词 · 同形不同功能",
+              "explanation": "frozen 也以 -en 结尾，但它是 freeze 的过去分词，-en 是分词词尾；单独成支，避免与派生后缀混淆。",
+              "basis": "grouping"
+            },
+            {
+              "source": "verb-en",
+              "target": "strengthen",
+              "label": "strength + -en",
+              "explanation": "名词 strength“力量”加 -en“使……”，得到“加强、使变强”；不是 strong + -en。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "verb-en",
+              "target": "widen",
+              "label": "wide + -en（去 e）",
+              "explanation": "形容词 wide“宽的”加 -en“使……”，拼写时去掉 wide 的词尾 e，得到 widen。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "adj-en",
+              "target": "wooden",
+              "label": "wood + -en",
+              "explanation": "名词 wood“木头”加 -en“由……制成”，得到“木制的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "adj-en",
+              "target": "golden",
+              "label": "gold + -en",
+              "explanation": "名词 gold“黄金”加 -en“由……制成/像……的”，得到“金色的、黄金制成的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "participle-en",
+              "target": "frozen",
+              "label": "freeze → frozen",
+              "explanation": "frozen 是 freeze 的过去分词，-en 为强动词过去分词词尾，与另外两支的派生后缀同形不同功能。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/frozen"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-en 在英语中是一个同形多功能的词尾：加在形容词或名词后构成动词，表示“使……、变成……”（strengthen、widen）；加在名词后构成形容词，表示“由……制成”（wooden、golden）；强动词的过去分词也保留 -en（frozen）。学习时要先看词基和功能，不能把所有 -en 都套成同一条现代构词规则。",
+          "stages": [
+            {
+              "label": "古英语 -en 构词传统",
+              "meaning": "动词 -en 与形容词 -en 的构词方式都可追溯到古英语；过去分词 -en 也保留在强动词中"
+            },
+            {
+              "label": "中古英语与近代英语定型",
+              "meaning": "strengthen、widen、wooden、golden 等词形在英语中稳定下来"
+            },
+            {
+              "label": "同形词尾的区分",
+              "meaning": "frozen 的 -en 是过去分词词尾，与派生后缀同形但功能不同"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-en",
+            "https://en.wiktionary.org/wiki/strengthen",
+            "https://en.wiktionary.org/wiki/wooden",
+            "https://en.wiktionary.org/wiki/frozen"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,412 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ance-ence-suffix",
+      "version": 1,
+      "title": "-ance/-ence：状态与性质名词后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -ance/-ence：两者都加在动词或词干后，构成表示状态、性质或行为的抽象名词；importance、performance 取 -ance 拼写，difference、independence、confidence 取 -ence 拼写。两组语义功能相近，但 a/e 的选择需要按词记忆，不能只凭读音推断。",
+      "senses": [
+        {
+          "word": "importance",
+          "pos": "noun",
+          "definition_zh": "重要；重要性——某人或某事物具有重大影响或价值的性质",
+          "definition_en": "The quality of being important, valuable, or influential.",
+          "example_en": "The report stresses the importance of regular exercise for older adults.",
+          "example_zh": "报告强调了老年人规律锻炼的重要性。",
+          "prompt": "The report stresses the ___ of regular exercise for older adults.",
+          "answer": [
+            "importance"
+          ],
+          "sense_key": "importance-ance-ence-suffix-network",
+          "domain": "ance-ence-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/importance"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "performance",
+          "pos": "noun",
+          "definition_zh": "做某事时表现出的水平；表现、执行情况或性能",
+          "definition_en": "How well someone or something carries out a task or activity.",
+          "example_en": "The new engine improved the car's performance on steep roads.",
+          "example_zh": "新发动机提升了这辆车在陡坡上的性能。",
+          "prompt": "The new engine improved the car's ___ on steep roads.",
+          "answer": [
+            "performance"
+          ],
+          "sense_key": "performance-ance-ence-suffix-network",
+          "domain": "ance-ence-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/performance"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "difference",
+          "pos": "noun",
+          "definition_zh": "差异；不同之处",
+          "definition_en": "The way in which two or more things are not the same.",
+          "example_en": "There is a clear difference between the two designs.",
+          "example_zh": "这两个设计之间有明显的差异。",
+          "prompt": "There is a clear ___ between the two designs.",
+          "answer": [
+            "difference"
+          ],
+          "sense_key": "difference-ance-ence-suffix-network",
+          "domain": "ance-ence-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/difference"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "independence",
+          "pos": "noun",
+          "definition_zh": "独立；自主——不依赖他人或不受外部控制的状态",
+          "definition_en": "The state of not depending on or being controlled by others.",
+          "example_en": "Learning to manage money gave her a sense of independence.",
+          "example_zh": "学会理财给了她一种独立感。",
+          "prompt": "Learning to manage money gave her a sense of ___.",
+          "answer": [
+            "independence"
+          ],
+          "sense_key": "independence-ance-ence-suffix-network",
+          "domain": "ance-ence-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/independence"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "confidence",
+          "pos": "noun",
+          "definition_zh": "信心；自信——相信自己或相信某事会成功的状态",
+          "definition_en": "The feeling that you can trust yourself or that something will succeed.",
+          "example_en": "Practice gave him the confidence to speak in public.",
+          "example_zh": "练习给了他公开发言的信心。",
+          "prompt": "Practice gave him the ___ to speak in public.",
+          "answer": [
+            "confidence"
+          ],
+          "sense_key": "confidence-ance-ence-suffix-network",
+          "domain": "ance-ence-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/confidence"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-ance/-ence：状态与性质名词后缀",
+        "focus": "-ance/-ence",
+        "note": "从左向右沿规则学习。根节点是表示“状态、性质”的 -ance/-ence 后缀；先按拼写分成 -ance 与 -ence 两支，再看每个词基如何加后缀。a/e 的选择属于词形记忆，不是可推导的语义规则；图中箭头只表示现代构词与学习分支。",
+        "nodes": [
+          {
+            "word": "importance",
+            "label": "重要性"
+          },
+          {
+            "word": "performance",
+            "label": "表现；性能"
+          },
+          {
+            "word": "difference",
+            "label": "差异"
+          },
+          {
+            "word": "independence",
+            "label": "独立"
+          },
+          {
+            "word": "confidence",
+            "label": "信心"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "importance": {
+            "memory": "import（有分量、含有重要性）+ -ance（状态）：具有分量的状态 → 重要性。",
+            "caution": "现代英语 import 更常指“进口”；importance 里的 import- 取“有分量、重要”的旧义，不要把整词讲成“进口的状态”。拼写是 import + ance，不是 important + ance。",
+            "syllables": [
+              "im",
+              "por",
+              "tance"
+            ],
+            "phonetic": "im'pɒ:tәns",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "import",
+                "kind": "base",
+                "meaning": "带来；有分量（拉丁 importare）"
+              },
+              {
+                "text": "ance",
+                "kind": "suffix",
+                "meaning": "状态；性质"
+              }
+            ],
+            "origin_note": "importance 经中古法语 importance 进入英语，可追溯到中世纪拉丁 importantia，与拉丁 importare“带入；有分量”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/importance"
+            ]
+          },
+          "performance": {
+            "memory": "perform（执行、表演）+ -ance（行为或结果）：执行的过程与结果 → 表现、性能。",
+            "caution": "performance 可指人的“表现”、机器或系统的“性能”，也可指“演出”；本课统一取“完成某事所表现出的水平”。拼写是 perform + ance。",
+            "syllables": [
+              "per",
+              "for",
+              "mance"
+            ],
+            "phonetic": "pә'fɒ:mәns",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "perform",
+                "kind": "base",
+                "meaning": "执行；表演"
+              },
+              {
+                "text": "ance",
+                "kind": "suffix",
+                "meaning": "行为；结果"
+              }
+            ],
+            "origin_note": "performance 由动词 perform 加 -ance 构成；perform 经中古英语 performen、古法语 parfornir 进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/performance"
+            ]
+          },
+          "difference": {
+            "memory": "differ（不同、相异）+ -ence（状态）：彼此不同的状态 → 差异。",
+            "caution": "difference 是名词，different 是形容词，differ 是动词，注意词性区别；拼写保留 differ 的两个 f，再加 -ence。",
+            "syllables": [
+              "dif",
+              "fer",
+              "ence"
+            ],
+            "phonetic": "'difәrәns",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "differ",
+                "kind": "base",
+                "meaning": "不同；相异"
+              },
+              {
+                "text": "ence",
+                "kind": "suffix",
+                "meaning": "状态；性质"
+              }
+            ],
+            "origin_note": "difference 经古法语 difference 来自拉丁 differentia，与 differre“分开、相异”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/difference"
+            ]
+          },
+          "independence": {
+            "memory": "in-（不）+ depend（依赖）+ -ence（状态）：不依赖他者的状态 → 独立、自主。",
+            "caution": "independence 是名词；形容词是 independent，拼写末尾为 -ent。名词可直接还原为 in + depend + ence，不要写成 independ + ence。",
+            "syllables": [
+              "in",
+              "de",
+              "pen",
+              "dence"
+            ],
+            "phonetic": ".indi'pendәns",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "不；否定"
+              },
+              {
+                "text": "depend",
+                "kind": "base",
+                "meaning": "依赖"
+              },
+              {
+                "text": "ence",
+                "kind": "suffix",
+                "meaning": "状态；性质"
+              }
+            ],
+            "origin_note": "independence 由否定前缀 in- 加 dependence 构成，可追溯到拉丁 dependentia；同族形容词为 independent。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/independence"
+            ]
+          },
+          "confidence": {
+            "memory": "con-（加强）+ fid（信任）+ -ence（状态）：完全信任的状态 → 信心。",
+            "caution": "con- 是 com- 在 f 前的拼写变体，这里起加强作用，不表示“共同”；confident 是形容词，confidential 是“机密的”，不要混淆。",
+            "syllables": [
+              "con",
+              "fi",
+              "dence"
+            ],
+            "phonetic": "'kɒnfidәns",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "con",
+                "kind": "prefix",
+                "meaning": "com- 的拼写变体，表示加强"
+              },
+              {
+                "text": "fid",
+                "kind": "root",
+                "meaning": "信任"
+              },
+              {
+                "text": "ence",
+                "kind": "suffix",
+                "meaning": "状态；性质"
+              }
+            ],
+            "origin_note": "confidence 来自拉丁 confidentia，源于 confidere“完全信任”，由 com-（加强）+ fidere“信任”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/confidence"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ance-ence-root",
+          "nodes": [
+            {
+              "id": "ance-ence-root",
+              "kind": "root",
+              "title": "-ance / -ence",
+              "meaning": "状态；性质 · 拉丁 -antia / -entia"
+            },
+            {
+              "id": "ance-rule",
+              "kind": "rule",
+              "title": "-ance 拼写",
+              "meaning": "词基 + -ance：importance、performance"
+            },
+            {
+              "id": "ence-rule",
+              "kind": "rule",
+              "title": "-ence 拼写",
+              "meaning": "词基 + -ence：difference、independence、confidence"
+            },
+            {
+              "id": "importance",
+              "kind": "word",
+              "word": "importance"
+            },
+            {
+              "id": "performance",
+              "kind": "word",
+              "word": "performance"
+            },
+            {
+              "id": "difference",
+              "kind": "word",
+              "word": "difference"
+            },
+            {
+              "id": "independence",
+              "kind": "word",
+              "word": "independence"
+            },
+            {
+              "id": "confidence",
+              "kind": "word",
+              "word": "confidence"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ance-ence-root",
+              "target": "ance-rule",
+              "label": "-ance 拼写",
+              "explanation": "-ance 构成表示状态、性质或行为的抽象名词，源自拉丁 -antia 及法语 -ance；本支收纳以 -ance 结尾的词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ance-ence-root",
+              "target": "ence-rule",
+              "label": "-ence 拼写",
+              "explanation": "-ence 与 -ance 功能相近，源自拉丁 -entia；本支收纳以 -ence 结尾的词。两组语义相近，a/e 的拼写区别需要按词记忆。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ance-rule",
+              "target": "importance",
+              "label": "import + -ance",
+              "explanation": "import-（有分量、带重要性）加 -ance“状态”，得到“重要性”；拼写是 import + ance。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "ance-rule",
+              "target": "performance",
+              "label": "perform + -ance",
+              "explanation": "perform“执行、表演”加 -ance“行为或结果”，得到“表现、性能”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "ence-rule",
+              "target": "difference",
+              "label": "differ + -ence",
+              "explanation": "differ“不同”加 -ence“状态”，得到“差异”；拼写保留 differ 的双 f。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "ence-rule",
+              "target": "independence",
+              "label": "in- + depend + -ence",
+              "explanation": "in-“不”加 depend“依赖”再加 -ence“状态”，得到“独立、自主”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "ence-rule",
+              "target": "confidence",
+              "label": "con- + fid + -ence",
+              "explanation": "con-（com- 的拼写变体，起加强作用）加 fid“信任”再加 -ence“状态”，得到“信心”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-ance/-ence 主要源自拉丁 -antia/-entia 及其法语形式，加在动词或词干后构成表示状态、性质或行为的抽象名词。importance、performance 采用 -ance 拼写；difference、independence、confidence 采用 -ence 拼写。两组都表状态或性质，但具体拼写需按词记忆，不能只靠读音判断。",
+          "stages": [
+            {
+              "label": "拉丁 -antia / -entia",
+              "meaning": "构成状态、性质名词的后缀"
+            },
+            {
+              "label": "法语借入",
+              "meaning": "importance、difference 等经法语进入英语"
+            },
+            {
+              "label": "现代词基记忆",
+              "meaning": "performance、independence、confidence 可用词基 + 后缀辅助理解"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-ance",
+            "https://en.wiktionary.org/wiki/-ence",
+            "https://en.wiktionary.org/wiki/importance",
+            "https://en.wiktionary.org/wiki/confidence"
+          ]
+        }
+      }
+    }
+  ]
+}

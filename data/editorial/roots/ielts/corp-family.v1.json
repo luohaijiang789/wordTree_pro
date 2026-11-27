@@ -1,0 +1,418 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "corp-family",
+      "version": 1,
+      "title": "corp：身体与法人团体词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 corp/corpor：核心是拉丁 corpus“身体”（属格 corporis）。corporation 与 incorporate 走“合为一体、法人团体”的方向，corporal 与 corpulent 直接描述身体及其状态；corpse 经古法语整体借入，拼写受拉丁影响，不能按现代 corp + se 硬拆。",
+      "senses": [
+        {
+          "word": "corporation",
+          "pos": "noun",
+          "definition_zh": "依法成立、可作为单一法律主体行动的公司或法人团体",
+          "definition_en": "A company or group of people authorized by law to act as a single legal entity.",
+          "example_en": "The corporation employs more than five thousand people across three countries.",
+          "example_zh": "这家公司在三个国家雇用了五千多名员工。",
+          "prompt": "The ___ employs more than five thousand people across three countries.",
+          "answer": [
+            "corporation"
+          ],
+          "sense_key": "corporation-corp-network",
+          "domain": "corp-body-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/corporation"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "corpse",
+          "pos": "noun",
+          "definition_zh": "人的尸体",
+          "definition_en": "The dead body of a person.",
+          "example_en": "The rescue team recovered the corpse from the river.",
+          "example_zh": "救援队从河里打捞起那具尸体。",
+          "prompt": "The rescue team recovered the ___ from the river.",
+          "answer": [
+            "corpse"
+          ],
+          "sense_key": "corpse-corp-network",
+          "domain": "corp-body-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/corpse"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "corporal",
+          "pos": "adjective",
+          "definition_zh": "与身体有关的；肉体的",
+          "definition_en": "Relating to the body rather than the mind or spirit.",
+          "example_en": "The old school banned corporal punishment decades ago.",
+          "example_zh": "这所老学校几十年前就禁止了体罚。",
+          "prompt": "The old school banned ___ punishment decades ago.",
+          "answer": [
+            "corporal"
+          ],
+          "sense_key": "corporal-corp-network",
+          "domain": "corp-body-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/corporal"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "incorporate",
+          "pos": "verb",
+          "definition_zh": "把某事物纳入更大的整体；合并",
+          "definition_en": "To include something as part of a larger whole.",
+          "example_en": "The report incorporates data from several recent studies.",
+          "example_zh": "这份报告纳入了多项近期研究的数据。",
+          "prompt": "The report will ___ data from several recent studies.",
+          "answer": [
+            "incorporate"
+          ],
+          "sense_key": "incorporate-corp-network",
+          "domain": "corp-body-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/incorporate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "corpulent",
+          "pos": "adjective",
+          "definition_zh": "肥胖的（正式用语，强调身体多肉）",
+          "definition_en": "Having a large, fleshy body; obese (formal).",
+          "example_en": "The portrait shows a corpulent merchant seated beside a table of food.",
+          "example_zh": "这幅肖像画着一位体态肥胖的商人坐在摆满食物的桌旁。",
+          "prompt": "The portrait shows a ___ merchant seated beside a table of food.",
+          "answer": [
+            "corpulent"
+          ],
+          "sense_key": "corpulent-corp-network",
+          "domain": "corp-body-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/corpulent"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "corp：身体与法人团体词族",
+        "focus": "corp",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；corpse 经古法语借入、拼写受拉丁影响，单独放在历史分支，不按现代词缀硬拆。",
+        "nodes": [
+          {
+            "word": "corporation",
+            "label": "公司；法人团体"
+          },
+          {
+            "word": "corpse",
+            "label": "尸体"
+          },
+          {
+            "word": "corporal",
+            "label": "身体的；肉体的"
+          },
+          {
+            "word": "incorporate",
+            "label": "纳入；合并"
+          },
+          {
+            "word": "corpulent",
+            "label": "肥胖的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "corporation": {
+            "memory": "corpor（身体）+ -ation：结成一个“法人身体” → 公司、法人团体。",
+            "caution": "corporation 是依法成立的法人实体，不等于任意一群人；不要与 corpse（尸体）因同源而混义。拼写是 corpor + ation。",
+            "syllables": [
+              "cor",
+              "po",
+              "ra",
+              "tion"
+            ],
+            "phonetic": ".kɒ:pә'reiʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "corpor",
+                "kind": "root",
+                "meaning": "身体（corpus 的词干）"
+              },
+              {
+                "text": "ation",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "corporation 来自晚期拉丁 corporatio“结为一体”，源于 corporare“使成为一体”和 corpus“身体”；现代义指依法组成的法人团体或公司。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/corporation"
+            ]
+          },
+          "corpse": {
+            "memory": "corpse 与 corp/corpor“身体”同源，但现代专指死者的身体。",
+            "caution": "词源上 corpse 与 corporal、corporation 同出一系，但现代英语不能把 corpse 当 corp + se 自由拆分；词尾的 p 不发音。",
+            "syllables": [
+              "corpse"
+            ],
+            "phonetic": "kɒ:ps",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "corpse",
+                "kind": "base",
+                "meaning": "经法语借入并受拉丁拼写影响的整体词形"
+              }
+            ],
+            "origin_note": "corpse 中古英语作 corps，借自古法语 cors“身体”，源自拉丁 corpus；现代拼写受拉丁词形影响加入 -p- 与词尾 -e。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/corpse"
+            ]
+          },
+          "corporal": {
+            "memory": "corpor（身体）+ -al（……的）→ 身体的、肉体的。",
+            "caution": "名词“下士”虽与 corporal 同形，却来自意大利语 caporale（最终与拉丁 caput“头”相关），不是 corpus；本课只取形容词义。",
+            "syllables": [
+              "cor",
+              "po",
+              "ral"
+            ],
+            "phonetic": "'kɒ:pәrәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "corpor",
+                "kind": "root",
+                "meaning": "身体"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "……的"
+              }
+            ],
+            "origin_note": "corporal（身体的）来自古法语 corporal，源自拉丁 corporalis“身体的”，源于 corpus“身体”；军衔名词是同形异源词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/corporal"
+            ]
+          },
+          "incorporate": {
+            "memory": "in-（进入）+ corpor（身体）+ -ate：把某物纳入同一个“身体”。",
+            "caution": "in- 在这里是“进入”，不是否定；incorporate 还可表示“组成公司”，与 corporation 同线。",
+            "syllables": [
+              "in",
+              "cor",
+              "po",
+              "rate"
+            ],
+            "phonetic": "in'kɒ:pәreit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "进入"
+              },
+              {
+                "text": "corpor",
+                "kind": "root",
+                "meaning": "身体"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词形式"
+              }
+            ],
+            "origin_note": "incorporate 来自晚期拉丁 incorporare“使合为一体”，由 in-“进入”+ corpus“身体”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/incorporate"
+            ]
+          },
+          "corpulent": {
+            "memory": "corp（身体）+ -ulent（多……的）→ 身体多肉的、肥胖的。",
+            "caution": "-ulent 不是现代高频后缀，按整体词基记忆更稳；该词属正式书面语，直接形容人可能失礼。",
+            "syllables": [
+              "cor",
+              "pu",
+              "lent"
+            ],
+            "phonetic": "'kɒ:pjulәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "corp",
+                "kind": "root",
+                "meaning": "身体"
+              },
+              {
+                "text": "ulent",
+                "kind": "suffix",
+                "meaning": "多……的；充满……的"
+              }
+            ],
+            "origin_note": "corpulent 来自拉丁 corpulentus“多肉的、肥胖的”，源于 corpus“身体”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/corpulent"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "corp-root",
+          "nodes": [
+            {
+              "id": "corp-root",
+              "kind": "root",
+              "title": "corp / corpor",
+              "meaning": "身体 · corpus（属格 corporis）"
+            },
+            {
+              "id": "body-rule",
+              "kind": "rule",
+              "title": "身体本身 · 身体状态",
+              "meaning": "corpor + -al；corp + -ulent"
+            },
+            {
+              "id": "whole-rule",
+              "kind": "rule",
+              "title": "合为一体 · 法人团体",
+              "meaning": "in- + corpor + -ate；corpor + -ation"
+            },
+            {
+              "id": "history-rule",
+              "kind": "rule",
+              "title": "法语借入 · 拼写演变",
+              "meaning": "整体借入，不按现代词缀硬拆"
+            },
+            {
+              "id": "corporation",
+              "kind": "word",
+              "word": "corporation"
+            },
+            {
+              "id": "corpse",
+              "kind": "word",
+              "word": "corpse"
+            },
+            {
+              "id": "corporal",
+              "kind": "word",
+              "word": "corporal"
+            },
+            {
+              "id": "incorporate",
+              "kind": "word",
+              "word": "incorporate"
+            },
+            {
+              "id": "corpulent",
+              "kind": "word",
+              "word": "corpulent"
+            }
+          ],
+          "edges": [
+            {
+              "source": "corp-root",
+              "target": "body-rule",
+              "label": "身体 · 身体状态",
+              "explanation": "corp/corpor 直接表示“身体”。这条分支描述身体本身及其外在状态。",
+              "basis": "grouping"
+            },
+            {
+              "source": "corp-root",
+              "target": "whole-rule",
+              "label": "合为一体 · 法人团体",
+              "explanation": "把事物纳入同一个“身体”，引申为合并、纳入以及依法组成的法人团体。",
+              "basis": "grouping"
+            },
+            {
+              "source": "corp-root",
+              "target": "history-rule",
+              "label": "法语借入 · 拼写演变",
+              "explanation": "corpse 不是现代英语中 corp 加后缀的自由组合，单独看它的借入与拼写历史。",
+              "basis": "grouping"
+            },
+            {
+              "source": "body-rule",
+              "target": "corporal",
+              "label": "corpor + -al",
+              "explanation": "corpor“身体”加形容词后缀 -al，得到“身体的、肉体的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "body-rule",
+              "target": "corpulent",
+              "label": "corp + -ulent",
+              "explanation": "corp“身体”加 -ulent“多……的”，得到“身体多肉的、肥胖的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "whole-rule",
+              "target": "incorporate",
+              "label": "in- + corpor + -ate",
+              "explanation": "in-“进入”+ corpor“身体”+ 动词后缀 -ate，把事物纳入同一个整体。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "whole-rule",
+              "target": "corporation",
+              "label": "corpor + -ation",
+              "explanation": "corpor“身体”+ 名词后缀 -ation，形成“法人身体”，即依法成立的公司或法人团体。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "history-rule",
+              "target": "corpse",
+              "label": "古法语 cors → corpse",
+              "explanation": "corpse 中古英语作 corps，借自古法语 cors“身体”，源自拉丁 corpus；现代拼写受拉丁影响加入 -p- 与词尾 -e。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/corpse"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "corp/corpor 词族的核心是拉丁 corpus“身体”（属格 corporis）。corporation、incorporate 走“合为一体、法人团体”的方向，corporal、corpulent 直接描述身体及其状态；corpse 经古法语整体借入，拼写受拉丁影响，不按现代词缀拆分。",
+          "stages": [
+            {
+              "label": "拉丁 corpus",
+              "meaning": "身体（属格 corporis）"
+            },
+            {
+              "label": "拉丁派生形式",
+              "meaning": "corporalis、corporare、corpulentus 等围绕“身体”构成"
+            },
+            {
+              "label": "法语与英语词形",
+              "meaning": "corpse 经古法语 cors 借入；corporation 等经拉丁与法语进入现代英语"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/corporation",
+            "https://en.wiktionary.org/wiki/corpse",
+            "https://en.wiktionary.org/wiki/corporal",
+            "https://en.wiktionary.org/wiki/incorporate",
+            "https://en.wiktionary.org/wiki/corpulent"
+          ]
+        }
+      }
+    }
+  ]
+}

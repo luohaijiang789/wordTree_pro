@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "grat-family",
+      "version": 1,
+      "title": "grat：愉快与感谢词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 grat：核心是拉丁 gratus“令人愉快的、受欢迎的”，并延伸到“感谢”。分清感谢之心（grateful、gratitude）、使人满足（gratify）、共同道喜（congratulate）和整体借入的恩惠与优雅（grace）；不要把所有词都当成英语内部同一条派生链。",
+      "senses": [
+        {
+          "word": "grateful",
+          "pos": "adjective",
+          "definition_zh": "因得到帮助、好意而感到感谢的",
+          "definition_en": "Feeling or showing thanks because someone has helped you or been kind to you.",
+          "example_en": "We are grateful to the volunteers who cleaned the beach.",
+          "example_zh": "我们感谢清理海滩的志愿者们。",
+          "prompt": "We are ___ to the volunteers who cleaned the beach.",
+          "answer": [
+            "grateful"
+          ],
+          "sense_key": "grateful-grat-network",
+          "domain": "grat-pleasing-thanks-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/grateful"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "gratitude",
+          "pos": "noun",
+          "definition_zh": "因受到帮助或好意而想表示感谢的情感；感激之情",
+          "definition_en": "The feeling of being grateful and wanting to express thanks.",
+          "example_en": "She wrote a short letter to express her gratitude.",
+          "example_zh": "她写了一封短信表达感激之情。",
+          "prompt": "She wrote a short letter to express her ___.",
+          "answer": [
+            "gratitude"
+          ],
+          "sense_key": "gratitude-grat-network",
+          "domain": "grat-pleasing-thanks-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/gratitude"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "gratify",
+          "pos": "verb",
+          "definition_zh": "使某人高兴，或满足某种愿望、好奇心",
+          "definition_en": "To please someone or satisfy a desire or curiosity.",
+          "example_en": "He gratified his love of music by attending concerts every week.",
+          "example_zh": "他每周都去听音乐会，满足自己对音乐的热爱。",
+          "prompt": "He ___ his love of music by attending concerts every week.",
+          "answer": [
+            "gratify"
+          ],
+          "sense_key": "gratify-grat-network",
+          "domain": "grat-pleasing-thanks-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/gratify"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "congratulate",
+          "pos": "verb",
+          "definition_zh": "对某人的成功或喜事表示高兴；祝贺",
+          "definition_en": "To tell someone that you are happy about their success or good fortune.",
+          "example_en": "Her friends congratulated her on passing the exam.",
+          "example_zh": "朋友们祝贺她通过考试。",
+          "prompt": "Her friends ___ her on passing the exam.",
+          "answer": [
+            "congratulate"
+          ],
+          "sense_key": "congratulate-grat-network",
+          "domain": "grat-pleasing-thanks-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/congratulate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "grace",
+          "pos": "noun",
+          "definition_zh": "优雅、从容的举止或风度",
+          "definition_en": "A smooth, relaxed, and attractive way of moving or behaving.",
+          "example_en": "She moved across the stage with natural grace.",
+          "example_zh": "她以自然的优雅走过舞台。",
+          "prompt": "She moved across the stage with natural ___.",
+          "answer": [
+            "grace"
+          ],
+          "sense_key": "grace-grat-network",
+          "domain": "grat-pleasing-thanks-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/grace"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "grat：愉快与感谢词族",
+        "focus": "grat",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；grace 是整体借入，单独标为历史关系，不把同源词都当成英语内部的直接派生。",
+        "nodes": [
+          {
+            "word": "grateful",
+            "label": "感激的"
+          },
+          {
+            "word": "gratitude",
+            "label": "感激之情"
+          },
+          {
+            "word": "gratify",
+            "label": "使满足"
+          },
+          {
+            "word": "congratulate",
+            "label": "祝贺"
+          },
+          {
+            "word": "grace",
+            "label": "优雅"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "grateful": {
+            "memory": "grate（令人愉快的、感谢的，源自拉丁 gratus）+ -ful（充满……的）：心怀感谢的。",
+            "caution": "grateful 是形容词；名词是 gratitude。常见搭配是 be grateful to sb for sth，不要说 grateful of sb。",
+            "syllables": [
+              "grate",
+              "ful"
+            ],
+            "phonetic": "'greitful",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "grate",
+                "kind": "base",
+                "meaning": "古词 grate，令人愉快的、感谢的；源自拉丁 gratus"
+              },
+              {
+                "text": "ful",
+                "kind": "suffix",
+                "meaning": "充满……的"
+              }
+            ],
+            "origin_note": "grateful 由古词 grate“令人愉快的、感谢的”（源自拉丁 gratus）加 -ful 构成；现代英语中 grate 的形容词义已废弃，grateful 保留下来。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/grateful"
+            ]
+          },
+          "gratitude": {
+            "memory": "grat（感谢；令人愉快）+ -itude（名词后缀）：感激的状态 → 感激之情。",
+            "caution": "gratitude 是不可数名词，常说 express/show gratitude；不要与形容词 grateful 混用词性。",
+            "syllables": [
+              "grat",
+              "i",
+              "tude"
+            ],
+            "phonetic": "'grætitju:d",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "grat",
+                "kind": "root",
+                "meaning": "感谢；令人愉快"
+              },
+              {
+                "text": "itude",
+                "kind": "suffix",
+                "meaning": "名词后缀，表示状态"
+              }
+            ],
+            "origin_note": "gratitude 经法语 gratitude 来自中世纪拉丁 grātitūdō“感谢”，源头是拉丁 grātus“感谢的、令人愉快的”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/gratitude"
+            ]
+          },
+          "gratify": {
+            "memory": "grat（令人愉快）+ -ify（使……）：使人愉快、满足。",
+            "caution": "gratify 的过去分词 gratified 常表示“感到欣慰、满足”，不是“被感谢”；名词 gratification 也可指满足。",
+            "syllables": [
+              "grat",
+              "i",
+              "fy"
+            ],
+            "phonetic": "'grætifai",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "grat",
+                "kind": "root",
+                "meaning": "令人愉快"
+              },
+              {
+                "text": "ify",
+                "kind": "suffix",
+                "meaning": "使……；使成为"
+              }
+            ],
+            "origin_note": "gratify 经法语 gratifier 来自拉丁 grātificō，由 grātus“令人愉快的”与 faciō“做、使”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/gratify"
+            ]
+          },
+          "congratulate": {
+            "memory": "con-（共同）+ gratul-（表达喜悦，与 gratus 同源）+ -ate（动词）：一起道喜 → 祝贺。",
+            "caution": "用法是 congratulate sb on sth；名词 congratulation 通常用复数 congratulations 表示祝贺。",
+            "syllables": [
+              "con",
+              "grat",
+              "u",
+              "late"
+            ],
+            "phonetic": "kәn'grætʃәleit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "con",
+                "kind": "prefix",
+                "meaning": "共同"
+              },
+              {
+                "text": "gratul",
+                "kind": "base",
+                "meaning": "表达喜悦；源自拉丁 grātulor，与 gratus 同源"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词后缀"
+              }
+            ],
+            "origin_note": "congratulate 借自拉丁 congrātulātus，源于 congrātulor“共同表达喜悦”，其中 grātulor 与 grātus“令人愉快的”同源。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/congratulate"
+            ]
+          },
+          "grace": {
+            "memory": "grace 经古法语来自拉丁 gratia“恩惠、好意”，与 gratus“令人愉快的”同源；由“讨人喜欢”发展出“优雅风度”。",
+            "caution": "grace 还可指“恩惠、恩典”或饭前谢恩祷告；本课取“优雅”义，其他义同源但用法不同。",
+            "syllables": [
+              "grace"
+            ],
+            "phonetic": "greis",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "grace",
+                "kind": "base",
+                "meaning": "经古法语借自拉丁 gratia 的整体词"
+              }
+            ],
+            "origin_note": "grace 来自中古英语 grace、古法语 grace，源头是拉丁 grātia“好意、恩惠”，再往前与 grātus“令人愉快的”相关；英语是整体借入，不按现代词缀拆分。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/grace"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "grat-root",
+          "nodes": [
+            {
+              "id": "grat-root",
+              "kind": "root",
+              "title": "grat",
+              "meaning": "令人愉快；感谢 · gratus"
+            },
+            {
+              "id": "thanks-rule",
+              "kind": "rule",
+              "title": "感谢之心",
+              "meaning": "grate / grat + -ful / -itude"
+            },
+            {
+              "id": "please-rule",
+              "kind": "rule",
+              "title": "使人愉快",
+              "meaning": "grat + -ify：使满足"
+            },
+            {
+              "id": "joy-rule",
+              "kind": "rule",
+              "title": "共同道喜",
+              "meaning": "con- + gratul- + -ate"
+            },
+            {
+              "id": "favor-rule",
+              "kind": "rule",
+              "title": "恩惠与优雅",
+              "meaning": "拉丁 gratia 整体借入"
+            },
+            {
+              "id": "grateful",
+              "kind": "word",
+              "word": "grateful"
+            },
+            {
+              "id": "gratitude",
+              "kind": "word",
+              "word": "gratitude"
+            },
+            {
+              "id": "gratify",
+              "kind": "word",
+              "word": "gratify"
+            },
+            {
+              "id": "congratulate",
+              "kind": "word",
+              "word": "congratulate"
+            },
+            {
+              "id": "grace",
+              "kind": "word",
+              "word": "grace"
+            }
+          ],
+          "edges": [
+            {
+              "source": "grat-root",
+              "target": "thanks-rule",
+              "label": "感谢",
+              "explanation": "gratus 兼有“令人愉快”与“感谢”两面；先看由“感谢”直接发展出的形容词和名词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "grat-root",
+              "target": "please-rule",
+              "label": "使人愉快",
+              "explanation": "从“令人愉快”这一面出发，-ify 构成“使某人愉快、满足”的动词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "grat-root",
+              "target": "joy-rule",
+              "label": "共同欢喜",
+              "explanation": "拉丁 grātulor 表示表达喜悦，与 gratus 同源；con- 表示“共同”，形成“共同道喜”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "grat-root",
+              "target": "favor-rule",
+              "label": "恩惠与优雅",
+              "explanation": "拉丁 grātia 从“好意、恩惠”发展出“优雅风度”，英语 grace 整体借入。",
+              "basis": "grouping"
+            },
+            {
+              "source": "thanks-rule",
+              "target": "grateful",
+              "label": "grate + -ful",
+              "explanation": "古词 grate“令人愉快的、感谢的”（源自拉丁 gratus）加 -ful“充满……的”，得到“心怀感谢的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "thanks-rule",
+              "target": "gratitude",
+              "label": "grat + -itude",
+              "explanation": "grat- 加名词后缀 -itude，表示感激之情。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "please-rule",
+              "target": "gratify",
+              "label": "grat + -ify",
+              "explanation": "grat-“令人愉快”加 -ify“使……”，表示使某人愉快、满足。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "joy-rule",
+              "target": "congratulate",
+              "label": "con- + gratul- + -ate",
+              "explanation": "con-“共同”+ gratul-（表达喜悦，与 gratus 同源）+ -ate 动词后缀，表示向某人祝贺。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "favor-rule",
+              "target": "grace",
+              "label": "拉丁 gratia 整体借入",
+              "explanation": "grace 经古法语来自拉丁 grātia“好意、恩惠”，英语按整体词借入，不按现代 grat + 后缀拆分。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/grace"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "grat 词族的核心是拉丁 gratus“令人愉快的、受欢迎的”，同时可表示“感谢的”。英语中的 grateful、gratitude、gratify、congratulate 经法语或拉丁语进入，grace 是整体借入；现代词形可用 gratus 这一共同来源理解，但不应把每个词都当成英语内部逐层派生。",
+          "stages": [
+            {
+              "label": "拉丁 gratus",
+              "meaning": "令人愉快的、受欢迎的；也有“感谢的”一面"
+            },
+            {
+              "label": "同源拉丁形式",
+              "meaning": "grātia“恩惠”、grātificō“使愉快”、grātulor“表达喜悦”"
+            },
+            {
+              "label": "法语与拉丁借入英语",
+              "meaning": "grace、grateful、gratitude、gratify、congratulate 形成现代词族"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/grateful",
+            "https://en.wiktionary.org/wiki/gratitude",
+            "https://en.wiktionary.org/wiki/gratify",
+            "https://en.wiktionary.org/wiki/congratulate",
+            "https://en.wiktionary.org/wiki/grace"
+          ]
+        }
+      }
+    }
+  ]
+}

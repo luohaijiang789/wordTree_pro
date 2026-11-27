@@ -1,0 +1,416 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ward-suffix",
+      "version": 1,
+      "title": "-ward：方向后缀词族",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -ward：它源自古英语 -weard，表示“朝……方向”，加在表示前、后、上、家、东等方位或目标的词干后，构成 forward、backward、upward、homeward、eastward。forward 的现代拼写中 fore- 缩为 for-；其余词干直接加 -ward。注意 -ward 是后缀而不是独立单词，且 -ward 与 -wards 两种副词形式并存，美式英语更常用 -ward。",
+      "senses": [
+        {
+          "word": "forward",
+          "pos": "adjective / adverb",
+          "definition_zh": "朝前方的；向前（可作形容词或副词）",
+          "definition_en": "Directed or moving toward the front; in the direction ahead.",
+          "example_en": "She took a step forward to get a better view.",
+          "example_zh": "她向前迈了一步，以便看得更清楚。",
+          "prompt": "She took a step ___ to get a better view.",
+          "answer": [
+            "forward"
+          ],
+          "sense_key": "forward-ward-suffix-network",
+          "domain": "ward-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/forward"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "backward",
+          "pos": "adjective / adverb",
+          "definition_zh": "朝后方的；向后",
+          "definition_en": "Directed or moving toward the back; in the direction behind.",
+          "example_en": "He glanced backward before reversing the car.",
+          "example_zh": "倒车前，他向后看了一眼。",
+          "prompt": "He glanced ___ before reversing the car.",
+          "answer": [
+            "backward"
+          ],
+          "sense_key": "backward-ward-suffix-network",
+          "domain": "ward-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/backward"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "upward",
+          "pos": "adjective / adverb",
+          "definition_zh": "朝上方的；向上",
+          "definition_en": "Moving or directed toward a higher place or level.",
+          "example_en": "The balloon rose upward until it disappeared.",
+          "example_zh": "气球向上升，直到消失不见。",
+          "prompt": "The balloon rose ___ until it disappeared.",
+          "answer": [
+            "upward"
+          ],
+          "sense_key": "upward-ward-suffix-network",
+          "domain": "ward-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/upward"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "homeward",
+          "pos": "adjective / adverb",
+          "definition_zh": "朝家的；在归途上的",
+          "definition_en": "Directed or going toward home.",
+          "example_en": "After the long meeting, she began the homeward journey.",
+          "example_zh": "漫长的会议结束后，她踏上了回家的路。",
+          "prompt": "After the long meeting, she began the ___ journey.",
+          "answer": [
+            "homeward"
+          ],
+          "sense_key": "homeward-ward-suffix-network",
+          "domain": "ward-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/homeward"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "eastward",
+          "pos": "adjective / adverb",
+          "definition_zh": "朝东的；向东",
+          "definition_en": "Directed or moving toward the east.",
+          "example_en": "The ship sailed eastward along the coast.",
+          "example_zh": "船沿着海岸向东航行。",
+          "prompt": "The ship sailed ___ along the coast.",
+          "answer": [
+            "eastward"
+          ],
+          "sense_key": "eastward-ward-suffix-network",
+          "domain": "ward-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/eastward"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-ward：方向后缀词族",
+        "focus": "-ward",
+        "note": "从左向右沿规则学习。箭头表示现代构词与学习分支：fore-、back、up、home、east 加 -ward 构成方向词。forward 的现代拼写把 fore- 缩为 for-，历史形式 foreweard 只写在 origin_note 里。-ward 与 -wards 的副词变体不在图中展开。",
+        "nodes": [
+          {
+            "word": "forward",
+            "label": "向前的；向前"
+          },
+          {
+            "word": "backward",
+            "label": "向后的；向后"
+          },
+          {
+            "word": "upward",
+            "label": "向上的；向上"
+          },
+          {
+            "word": "homeward",
+            "label": "向家的；归途的"
+          },
+          {
+            "word": "eastward",
+            "label": "向东的；向东"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "forward": {
+            "memory": "fore-（前面；现代拼写缩为 for-）+ -ward（向……方向）：朝前面 → 向前。",
+            "caution": "forward 与 foreword（前言）拼写和读音都相近，但 foreword 由 fore + word 构成，意思是“前言”，不要混写。",
+            "syllables": [
+              "for",
+              "ward"
+            ],
+            "phonetic": "'fɒ:wәd",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "for",
+                "kind": "base",
+                "meaning": "fore- 的缩略形式，意为“前面”"
+              },
+              {
+                "text": "ward",
+                "kind": "suffix",
+                "meaning": "向……方向"
+              }
+            ],
+            "origin_note": "古英语 foreweard，由 fore“前面”与 -weard“向……方向”构成；现代拼写中 fore- 缩为 for-。-ward 是英语本土后缀，不是独立单词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/forward",
+              "https://en.wiktionary.org/wiki/-ward"
+            ]
+          },
+          "backward": {
+            "memory": "back（后面）+ -ward（向……方向）：朝后面 → 向后。",
+            "caution": "backward 与 backwards 意思相近；英式英语的副词常用 backwards，本课统一记 -ward 形式。",
+            "syllables": [
+              "back",
+              "ward"
+            ],
+            "phonetic": "'bækwәd",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "back",
+                "kind": "base",
+                "meaning": "后面；背部"
+              },
+              {
+                "text": "ward",
+                "kind": "suffix",
+                "meaning": "向……方向"
+              }
+            ],
+            "origin_note": "古英语 bæcweard，由 bæc“背、后面”与 -weard“向……方向”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/backward",
+              "https://en.wiktionary.org/wiki/-ward"
+            ]
+          },
+          "upward": {
+            "memory": "up（向上）+ -ward（向……方向）：朝上方。",
+            "caution": "upward 与 upwards 并存；美式英语更常用 upward，英式英语的副词常用 upwards。",
+            "syllables": [
+              "up",
+              "ward"
+            ],
+            "phonetic": "'ʌpwәd",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "up",
+                "kind": "base",
+                "meaning": "向上"
+              },
+              {
+                "text": "ward",
+                "kind": "suffix",
+                "meaning": "向……方向"
+              }
+            ],
+            "origin_note": "古英语 upweard，由 up“向上”与 -weard“向……方向”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/upward",
+              "https://en.wiktionary.org/wiki/-ward"
+            ]
+          },
+          "homeward": {
+            "memory": "home（家）+ -ward（向……方向）：朝家的方向。",
+            "caution": "homeward 可作形容词修饰 journey 等名词；homewards 是副词变体，本课取 -ward 形式。",
+            "syllables": [
+              "home",
+              "ward"
+            ],
+            "phonetic": "'hәumwәd",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "home",
+                "kind": "base",
+                "meaning": "家"
+              },
+              {
+                "text": "ward",
+                "kind": "suffix",
+                "meaning": "向……方向"
+              }
+            ],
+            "origin_note": "古英语 hāmweard，由 hām“家、住处”与 -weard“向……方向”构成；现代拼写为 home + -ward。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/homeward",
+              "https://en.wiktionary.org/wiki/-ward"
+            ]
+          },
+          "eastward": {
+            "memory": "east（东）+ -ward（向……方向）：朝东。",
+            "caution": "ECDICT 还列出 eastward 的名词义“朝东方向”；本课取形容词/副词的方向义。",
+            "syllables": [
+              "east",
+              "ward"
+            ],
+            "phonetic": "'i:stwәd",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "east",
+                "kind": "base",
+                "meaning": "东"
+              },
+              {
+                "text": "ward",
+                "kind": "suffix",
+                "meaning": "向……方向"
+              }
+            ],
+            "origin_note": "古英语 ēastweard，由 ēast“东”与 -weard“向……方向”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/eastward",
+              "https://en.wiktionary.org/wiki/-ward"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ward-root",
+          "nodes": [
+            {
+              "id": "ward-root",
+              "kind": "root",
+              "title": "-ward",
+              "meaning": "向……方向 · 古英语 -weard"
+            },
+            {
+              "id": "front-back-rule",
+              "kind": "rule",
+              "title": "前与后",
+              "meaning": "fore- / back + -ward"
+            },
+            {
+              "id": "up-rule",
+              "kind": "rule",
+              "title": "向上",
+              "meaning": "up + -ward"
+            },
+            {
+              "id": "goal-rule",
+              "kind": "rule",
+              "title": "归家与东向",
+              "meaning": "home / east + -ward"
+            },
+            {
+              "id": "forward",
+              "kind": "word",
+              "word": "forward"
+            },
+            {
+              "id": "backward",
+              "kind": "word",
+              "word": "backward"
+            },
+            {
+              "id": "upward",
+              "kind": "word",
+              "word": "upward"
+            },
+            {
+              "id": "homeward",
+              "kind": "word",
+              "word": "homeward"
+            },
+            {
+              "id": "eastward",
+              "kind": "word",
+              "word": "eastward"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ward-root",
+              "target": "front-back-rule",
+              "label": "前 · 后",
+              "explanation": "fore- 表示“前”，back 表示“后”；两者是相对的方位词干，加 -ward 后表示朝前或朝后。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ward-root",
+              "target": "up-rule",
+              "label": "向上",
+              "explanation": "up 表示“向上”，加 -ward 强调朝上方的方向。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ward-root",
+              "target": "goal-rule",
+              "label": "归家 · 向东",
+              "explanation": "home 给出归向的目标，east 给出方位；-ward 把它们变成“朝……方向”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "front-back-rule",
+              "target": "forward",
+              "label": "fore- + -ward",
+              "explanation": "fore-“前面”在现代拼写中缩为 for-，加 -ward“向……方向”，表示向前。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "front-back-rule",
+              "target": "backward",
+              "label": "back + -ward",
+              "explanation": "back“后面”加 -ward“向……方向”，表示向后。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "up-rule",
+              "target": "upward",
+              "label": "up + -ward",
+              "explanation": "up“向上”加 -ward“向……方向”，表示朝上方。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "goal-rule",
+              "target": "homeward",
+              "label": "home + -ward",
+              "explanation": "home“家”加 -ward“向……方向”，表示朝家的方向。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "goal-rule",
+              "target": "eastward",
+              "label": "east + -ward",
+              "explanation": "east“东”加 -ward“向……方向”，表示朝东。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-ward 源自古英语 -weard，是英语本土的日耳曼语后缀，表示“朝……方向”。forward、backward、upward、homeward、eastward 都由方位或目标词干加 -ward 构成；forward 的现代拼写是 fore- 缩为 for- 的结果。现代英语中 -ward 与 -wards 两种副词形式并存。",
+          "stages": [
+            {
+              "label": "古英语 -weard",
+              "meaning": "加在方位或目标词干后，表示“朝……方向”"
+            },
+            {
+              "label": "中古英语 -ward / -warde",
+              "meaning": "拼写延续，继续构成方向词"
+            },
+            {
+              "label": "现代英语 -ward",
+              "meaning": "-ward 与 -wards 并存，美式英语更常用 -ward"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-ward",
+            "https://en.wiktionary.org/wiki/forward",
+            "https://en.wiktionary.org/wiki/backward",
+            "https://en.wiktionary.org/wiki/upward",
+            "https://en.wiktionary.org/wiki/homeward",
+            "https://en.wiktionary.org/wiki/eastward"
+          ]
+        }
+      }
+    }
+  ]
+}

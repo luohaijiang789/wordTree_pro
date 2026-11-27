@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "al-suffix",
+      "version": 1,
+      "title": "-al：形容词与名词后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -al：加在名词或词干后构成形容词，表示“与……有关”（national、natural、personal、cultural）；另有一支同形后缀加在动词词干后构成名词，表示动作或结果（arrival、approval）。两支用法分开，不把 arrival、approval 解释成“与……有关的形容词”。",
+      "senses": [
+        {
+          "word": "national",
+          "pos": "adjective",
+          "definition_zh": "与整个国家有关的；全国性的",
+          "definition_en": "Relating to a whole country, its people, or its government.",
+          "example_en": "The museum holds a collection of national treasures.",
+          "example_zh": "这家博物馆收藏着一批国家珍宝。",
+          "prompt": "The museum holds a collection of ___ treasures.",
+          "answer": [
+            "national"
+          ],
+          "sense_key": "national-al-suffix-network",
+          "domain": "al-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/national"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "natural",
+          "pos": "adjective",
+          "definition_zh": "存在于自然界、非人造的；天然的",
+          "definition_en": "Existing in nature and not made or caused by people.",
+          "example_en": "The park is known for its natural beauty.",
+          "example_zh": "这座公园以自然美景闻名。",
+          "prompt": "The park is known for its ___ beauty.",
+          "answer": [
+            "natural"
+          ],
+          "sense_key": "natural-al-suffix-network",
+          "domain": "al-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/natural"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "personal",
+          "pos": "adjective",
+          "definition_zh": "属于或关于某个人的；私人的",
+          "definition_en": "Belonging to or concerning one particular person rather than others.",
+          "example_en": "She keeps her personal documents in a locked drawer.",
+          "example_zh": "她把私人文件放在上锁的抽屉里。",
+          "prompt": "She keeps her ___ documents in a locked drawer.",
+          "answer": [
+            "personal"
+          ],
+          "sense_key": "personal-al-suffix-network",
+          "domain": "al-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/personal"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "cultural",
+          "pos": "adjective",
+          "definition_zh": "与文化有关的",
+          "definition_en": "Relating to the culture of a society or group.",
+          "example_en": "The festival celebrates the cultural heritage of the region.",
+          "example_zh": "这个节日庆祝该地区的文化遗产。",
+          "prompt": "The festival celebrates the ___ heritage of the region.",
+          "answer": [
+            "cultural"
+          ],
+          "sense_key": "cultural-al-suffix-network",
+          "domain": "al-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/cultural"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "arrival",
+          "pos": "noun",
+          "definition_zh": "到达；抵达",
+          "definition_en": "The act of reaching a place.",
+          "example_en": "The arrival of the train was delayed by heavy snow.",
+          "example_zh": "火车因大雪而延迟抵达。",
+          "prompt": "The ___ of the train was delayed by heavy snow.",
+          "answer": [
+            "arrival"
+          ],
+          "sense_key": "arrival-al-suffix-network",
+          "domain": "al-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/arrival"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "approval",
+          "pos": "noun",
+          "definition_zh": "批准；赞成",
+          "definition_en": "Official permission or agreement for something.",
+          "example_en": "The new building plan is waiting for approval from the council.",
+          "example_zh": "新建筑方案正在等待委员会批准。",
+          "prompt": "The new building plan is waiting for ___ from the council.",
+          "answer": [
+            "approval"
+          ],
+          "sense_key": "approval-al-suffix-network",
+          "domain": "al-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/approval"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-al：形容词与名词后缀",
+        "focus": "-al",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：形容词 -al 表示“与……有关”，名词 -al 构成动作或结果名词；natural、cultural、arrival、approval 加 -al 时词尾 e 脱落，边上的说明保留真实拼写变化。",
+        "nodes": [
+          {
+            "word": "national",
+            "label": "国家的"
+          },
+          {
+            "word": "natural",
+            "label": "天然的"
+          },
+          {
+            "word": "personal",
+            "label": "个人的"
+          },
+          {
+            "word": "cultural",
+            "label": "文化的"
+          },
+          {
+            "word": "arrival",
+            "label": "到达"
+          },
+          {
+            "word": "approval",
+            "label": "批准"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "national": {
+            "memory": "nation（国家、民族）+ -al（与……有关）：与国家有关的。",
+            "caution": "national 形容与国家整体有关的事物；nationality 是“国籍、民族”，词性和后缀都不同，不要混用。",
+            "syllables": [
+              "na",
+              "tion",
+              "al"
+            ],
+            "phonetic": "'næʃәnәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "nation",
+                "kind": "base",
+                "meaning": "国家；民族"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "与……有关的"
+              }
+            ],
+            "origin_note": "national 经法语 national 进入英语，可追溯到拉丁 nātīōnālis，由 nātiō“出生、民族”加 -ālis 构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/national"
+            ]
+          },
+          "natural": {
+            "memory": "nature（自然）+ -al（与……有关）：与自然有关的、天然的。",
+            "caution": "nature 加 -al 时词尾 e 脱落，写作 natur- + -al；natural 也可指“本能的、正常的”，本课取“天然的”这一义。",
+            "syllables": [
+              "nat",
+              "u",
+              "ral"
+            ],
+            "phonetic": "'nætʃәrәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "natur",
+                "kind": "base",
+                "meaning": "nature 的词干变化：自然"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "与……有关的"
+              }
+            ],
+            "origin_note": "natural 经古法语 natural 进入英语，可追溯到拉丁 nātūrālis，由 nātūra“自然”加 -ālis 构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/natural"
+            ]
+          },
+          "personal": {
+            "memory": "person（人）+ -al（与……有关）：与个人有关的、私人的。",
+            "caution": "personal 是“个人的、私人的”；personnel 是“全体员工”，拼写与词性都不同。",
+            "syllables": [
+              "per",
+              "son",
+              "al"
+            ],
+            "phonetic": "'pә:snl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "person",
+                "kind": "base",
+                "meaning": "人"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "与……有关的"
+              }
+            ],
+            "origin_note": "personal 经古法语进入英语，可追溯到拉丁 persōnālis，由 persōna“人、角色”加 -ālis 构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/personal"
+            ]
+          },
+          "cultural": {
+            "memory": "culture（文化）+ -al（与……有关）：与文化有关的。",
+            "caution": "culture 加 -al 时词尾 e 脱落，写作 cultur- + -al；不要与 cultured“有教养的”混淆。",
+            "syllables": [
+              "cul",
+              "tur",
+              "al"
+            ],
+            "phonetic": "'kʌltʃәrәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "cultur",
+                "kind": "base",
+                "meaning": "culture 的词干变化：文化"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "与……有关的"
+              }
+            ],
+            "origin_note": "cultural 由 culture 加 -al 构成；-al 与拉丁形容词后缀 -ālis 同源，culture 则来自拉丁 cultūra“耕作、培养”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/cultural"
+            ]
+          },
+          "arrival": {
+            "memory": "arrive（到达）+ -al（名词后缀）：到达这件事。",
+            "caution": "arrive 加 -al 时词尾 e 脱落，写作 arriv- + -al；arrival 是名词，arrive 是动词。这里的 -al 构成名词，不表示“与……有关”。",
+            "syllables": [
+              "ar",
+              "ri",
+              "val"
+            ],
+            "phonetic": "ә'raivl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "arriv",
+                "kind": "base",
+                "meaning": "arrive 的词干变化：到达"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "动作或结果的名词后缀"
+              }
+            ],
+            "origin_note": "arrival 经中古英语 arivaille 等英法形式进入英语，与动词 arrive 同源；这里的 -al 构成动作或结果名词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/arrival"
+            ]
+          },
+          "approval": {
+            "memory": "approve（批准、赞成）+ -al（名词后缀）：批准这件事或结果。",
+            "caution": "approve 加 -al 时词尾 e 脱落，写作 approv- + -al；approval 是名词，approve 是动词。",
+            "syllables": [
+              "ap",
+              "prov",
+              "al"
+            ],
+            "phonetic": "ә'pru:vl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "approv",
+                "kind": "base",
+                "meaning": "approve 的词干变化：批准；赞成"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "动作或结果的名词后缀"
+              }
+            ],
+            "origin_note": "approval 由 approve 加 -al 构成；approve 经古法语 aprover 来自拉丁 approbāre。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/approval"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "al-root",
+          "nodes": [
+            {
+              "id": "al-root",
+              "kind": "root",
+              "title": "-al",
+              "meaning": "与……有关（形容词后缀）；动作或结果（名词后缀）"
+            },
+            {
+              "id": "al-adj-rule",
+              "kind": "rule",
+              "title": "形容词 · 与……有关",
+              "meaning": "名词或词干 + -al"
+            },
+            {
+              "id": "al-noun-rule",
+              "kind": "rule",
+              "title": "名词 · 动作或结果",
+              "meaning": "动词词干 + -al"
+            },
+            {
+              "id": "national",
+              "kind": "word",
+              "word": "national"
+            },
+            {
+              "id": "natural",
+              "kind": "word",
+              "word": "natural"
+            },
+            {
+              "id": "personal",
+              "kind": "word",
+              "word": "personal"
+            },
+            {
+              "id": "cultural",
+              "kind": "word",
+              "word": "cultural"
+            },
+            {
+              "id": "arrival",
+              "kind": "word",
+              "word": "arrival"
+            },
+            {
+              "id": "approval",
+              "kind": "word",
+              "word": "approval"
+            }
+          ],
+          "edges": [
+            {
+              "source": "al-root",
+              "target": "al-adj-rule",
+              "label": "与……有关",
+              "explanation": "加在名词或词干后，构成表示“与……有关”的形容词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "al-root",
+              "target": "al-noun-rule",
+              "label": "动作 · 结果",
+              "explanation": "同形的 -al 也可加在动词词干后构成名词，表示动作、过程或结果；这一支不表示“与……有关”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "al-adj-rule",
+              "target": "national",
+              "label": "nation + -al",
+              "explanation": "nation“国家、民族”加 -al，得到“国家的、全国性的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "al-adj-rule",
+              "target": "natural",
+              "label": "natur- + -al",
+              "explanation": "nature 加 -al 时词尾 e 脱落，natur- 加 -al 得到“自然的、天然的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "al-adj-rule",
+              "target": "personal",
+              "label": "person + -al",
+              "explanation": "person“人”加 -al，得到“个人的、私人的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "al-adj-rule",
+              "target": "cultural",
+              "label": "cultur- + -al",
+              "explanation": "culture 加 -al 时词尾 e 脱落，cultur- 加 -al 得到“文化的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "al-noun-rule",
+              "target": "arrival",
+              "label": "arriv- + -al",
+              "explanation": "arrive 加 -al 时词尾 e 脱落，arriv- 加名词后缀 -al 得到“到达”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "al-noun-rule",
+              "target": "approval",
+              "label": "approv- + -al",
+              "explanation": "approve 加 -al 时词尾 e 脱落，approv- 加名词后缀 -al 得到“批准、赞成”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-al 主要源自拉丁形容词后缀 -ālis，表示“与……有关的”，经法语大量进入英语，形成 national、natural、personal、cultural 等词。英语另有一支同形的名词后缀 -al，加在动词词干后表示动作或结果，如 arrival、approval；本课把两种用法分开，不把名词 -al 解释成形容词后缀。",
+          "stages": [
+            {
+              "label": "拉丁 -ālis",
+              "meaning": "形容词后缀：与……有关的"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "national、natural、personal 等进入英语"
+            },
+            {
+              "label": "英语名词 -al",
+              "meaning": "arrival、approval 由动词词干加 -al 构成"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-al",
+            "https://en.wiktionary.org/wiki/national",
+            "https://en.wiktionary.org/wiki/approval"
+          ]
+        }
+      }
+    }
+  ]
+}

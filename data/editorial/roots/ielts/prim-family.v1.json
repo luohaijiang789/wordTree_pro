@@ -1,0 +1,409 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "prim-family",
+      "version": 1,
+      "title": "prim：第一与最初词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 prim：核心是拉丁 primus“第一”，再分清“排在第一、最重要”“最早阶段、原始”“开端引申为原理”三条路径；prime 是整体借入，principle 的 princip- 与 prim 只是历史同源，不硬套现代构词。",
+      "senses": [
+        {
+          "word": "primary",
+          "pos": "adjective",
+          "definition_zh": "最重要、排在首位的；主要的",
+          "definition_en": "More important than anything else; first in order or rank.",
+          "example_en": "Clean water is a primary need for every community.",
+          "example_zh": "清洁用水是每个社区的首要需求。",
+          "prompt": "Clean water is a ___ need for every community.",
+          "answer": [
+            "primary"
+          ],
+          "sense_key": "primary-prim-network",
+          "domain": "prim-first-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/primary"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "prime",
+          "pos": "adjective",
+          "definition_zh": "最重要、质量最好的；首要的",
+          "definition_en": "Of the highest importance or quality; first in rank.",
+          "example_en": "Location is the prime factor in the success of the shop.",
+          "example_zh": "位置是这家店成功的主要因素。",
+          "prompt": "Location is the ___ factor in the success of the shop.",
+          "answer": [
+            "prime"
+          ],
+          "sense_key": "prime-prim-network",
+          "domain": "prim-first-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/prime"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "primitive",
+          "pos": "adjective",
+          "definition_zh": "属于早期发展阶段的；原始的、简单的",
+          "definition_en": "Belonging to the earliest stage of development; basic rather than advanced.",
+          "example_en": "The tools found in the cave are primitive but well made.",
+          "example_zh": "洞穴中发现的工具虽然原始，但制作精良。",
+          "prompt": "The tools found in the cave are ___ but well made.",
+          "answer": [
+            "primitive"
+          ],
+          "sense_key": "primitive-prim-network",
+          "domain": "prim-first-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/primitive"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "principle",
+          "pos": "noun",
+          "definition_zh": "作为推理或行为基础的基本规则与道理；原则、原理",
+          "definition_en": "A basic rule, belief, or truth that guides reasoning or behavior.",
+          "example_en": "The machine works on a simple principle: hot air rises.",
+          "example_zh": "这台机器遵循一个简单的原理：热空气上升。",
+          "prompt": "The machine works on a simple ___: hot air rises.",
+          "answer": [
+            "principle"
+          ],
+          "sense_key": "principle-prim-network",
+          "domain": "prim-first-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/principle"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "primeval",
+          "pos": "adjective",
+          "definition_zh": "属于极早期时代的；远古的、原始状态的",
+          "definition_en": "Belonging to the earliest ages of the world; ancient and unchanged.",
+          "example_en": "A primeval forest still covers the slopes of the mountain.",
+          "example_zh": "一片原始森林仍覆盖着山坡。",
+          "prompt": "A ___ forest still covers the slopes of the mountain.",
+          "answer": [
+            "primeval"
+          ],
+          "sense_key": "primeval-prim-network",
+          "domain": "prim-first-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/primeval"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "prim：第一与最初词族",
+        "focus": "prim",
+        "note": "从左向右沿规则学习。箭头表示现代可讲解的词形或历史借入；prime 是整体借入，principle 的 princip- 与 prim 是历史同源，不把整棵树都当成英语内部的直接派生。",
+        "nodes": [
+          {
+            "word": "primary",
+            "label": "首要的；主要的"
+          },
+          {
+            "word": "prime",
+            "label": "首要的；最好的"
+          },
+          {
+            "word": "primitive",
+            "label": "原始的；早期的"
+          },
+          {
+            "word": "principle",
+            "label": "原则；原理"
+          },
+          {
+            "word": "primeval",
+            "label": "远古的；原始的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "primary": {
+            "memory": "prim（第一）+ -ary（形容词词尾）：排在第一位的 → 首要的。",
+            "caution": "primary 也可作名词指美国初选或原色；本课取形容词“首要的”。不要与 primacy（首位）或 primarily（主要地）混淆。",
+            "syllables": [
+              "pri",
+              "ma",
+              "ry"
+            ],
+            "phonetic": "'praimәri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "prim",
+                "kind": "root",
+                "meaning": "第一；最先"
+              },
+              {
+                "text": "ary",
+                "kind": "suffix",
+                "meaning": "形容词词尾"
+              }
+            ],
+            "origin_note": "经古法语 primaire 或直接来自拉丁 primarius“第一等的”，根源是拉丁 primus“第一”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/primary"
+            ]
+          },
+          "prime": {
+            "memory": "prime 整体借自拉丁 primus“第一”：排在最前、质量最好，就是首要的、最好的。",
+            "caution": "prime 还可作名词“全盛期”和动词“使准备好、涂底漆”；本课取形容词“首要的、最好的”。不要与 primary 的“初级的”随意互换。",
+            "syllables": [
+              "prime"
+            ],
+            "phonetic": "praim",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "prime",
+                "kind": "root",
+                "meaning": "第一；首要（拉丁 primus 的整体借入）"
+              }
+            ],
+            "origin_note": "经古法语 prime 进入英语，根源是拉丁 primus“第一”；现代英语把 prime 作为独立词使用，不拆成 prim 加后缀。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/prime"
+            ]
+          },
+          "primitive": {
+            "memory": "primit-（拉丁 primitivus“最初的”）+ -ive：属于最早阶段的 → 原始的。",
+            "caution": "primitive 描述早期阶段，不表示“低劣”；用于描述现存人群时可能带有贬义，需谨慎。计算机语境中的 primitive 还可作名词“基元”。",
+            "syllables": [
+              "prim",
+              "i",
+              "tive"
+            ],
+            "phonetic": "'primitiv",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "primit",
+                "kind": "base",
+                "meaning": "拉丁 primitivus 的词干，比 prim 多出 -it-"
+              },
+              {
+                "text": "ive",
+                "kind": "suffix",
+                "meaning": "形容词词尾"
+              }
+            ],
+            "origin_note": "经古法语 primitif 来自拉丁 primitivus“最初的、第一类的”，根源是 primus“第一”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/primitive"
+            ]
+          },
+          "principle": {
+            "memory": "princip- 来自拉丁 principium“开端、基础”：作为推理起点的基本道理 → 原则、原理。",
+            "caution": "不要与 principal（校长；主要的）混淆，两者读音相同、拼写不同。principle 与 prim 是历史同源，现代英语不把它当作 prim 加后缀的构词。",
+            "syllables": [
+              "prin",
+              "ci",
+              "ple"
+            ],
+            "phonetic": "'prinsipl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "principle",
+                "kind": "base",
+                "meaning": "整体借入；拉丁 principium“开端、原理”"
+              }
+            ],
+            "origin_note": "经古法语 principe 来自拉丁 principium“开端、基础”，而 principium 来自 princeps“首领”，由 primus“第一”+ capere“取”构成；与 prim 是历史同源，不是现代英语里的直接派生。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/principle"
+            ]
+          },
+          "primeval": {
+            "memory": "primev-（拉丁 primaevus“第一时代”）+ -al：属于最初年代的 → 远古的。",
+            "caution": "primeval 强调极早年代，常修饰森林、地貌；不要与 primary（首要的）或 primitive（原始的、简陋的）随意互换。英式英语也见 primaeval 拼写。",
+            "syllables": [
+              "pri",
+              "me",
+              "val"
+            ],
+            "phonetic": "prai'mi:vl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "primev",
+                "kind": "base",
+                "meaning": "拉丁 primaevus“第一时代”的英语词干"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "形容词词尾"
+              }
+            ],
+            "origin_note": "来自拉丁 primaevus“早年的、初期的”，由 primus“第一”+ aevum“时代”构成，再加 -al；英语拼写把 ae 写作 e。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/primeval"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "prim-root",
+          "nodes": [
+            {
+              "id": "prim-root",
+              "kind": "root",
+              "title": "prim",
+              "meaning": "第一 · 最先 · primus"
+            },
+            {
+              "id": "first-rule",
+              "kind": "rule",
+              "title": "最先 · 首要",
+              "meaning": "排在第一位：primary、prime"
+            },
+            {
+              "id": "early-rule",
+              "kind": "rule",
+              "title": "最初 · 原始",
+              "meaning": "最早阶段：primitive、primeval"
+            },
+            {
+              "id": "origin-rule",
+              "kind": "rule",
+              "title": "开端 · 原理",
+              "meaning": "princip-：历史同源，指开端与基本道理"
+            },
+            {
+              "id": "primary",
+              "kind": "word",
+              "word": "primary"
+            },
+            {
+              "id": "prime",
+              "kind": "word",
+              "word": "prime"
+            },
+            {
+              "id": "primitive",
+              "kind": "word",
+              "word": "primitive"
+            },
+            {
+              "id": "principle",
+              "kind": "word",
+              "word": "principle"
+            },
+            {
+              "id": "primeval",
+              "kind": "word",
+              "word": "primeval"
+            }
+          ],
+          "edges": [
+            {
+              "source": "prim-root",
+              "target": "first-rule",
+              "label": "第一 → 首要",
+              "explanation": "primus 的“第一”落到重要性或等级上，就是排在最前、最重要。",
+              "basis": "grouping"
+            },
+            {
+              "source": "prim-root",
+              "target": "early-rule",
+              "label": "第一 → 最早",
+              "explanation": "把“第一”放到时间轴上，就是最早的阶段、远古的状态。",
+              "basis": "grouping"
+            },
+            {
+              "source": "prim-root",
+              "target": "origin-rule",
+              "label": "第一 → 开端",
+              "explanation": "拉丁 principium 本义是“开端”，与 primus“第一”历史同源；这条分支只讲历史联系，不当作现代构词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "first-rule",
+              "target": "primary",
+              "label": "prim + -ary",
+              "explanation": "prim“第一”加形容词词尾 -ary，表示排在第一位的、首要的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "first-rule",
+              "target": "prime",
+              "label": "prime：拉丁 primus 整体借入",
+              "explanation": "prime 经古法语进入英语，整体保留拉丁 primus“第一”的意义，现代英语不把它拆成 prim 加后缀。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/prime"
+              ]
+            },
+            {
+              "source": "early-rule",
+              "target": "primitive",
+              "label": "primit- + -ive",
+              "explanation": "拉丁 primitivus 的词干 primit- 加 -ive，表示属于最早阶段的；词干比 prim 多出 -it-。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "early-rule",
+              "target": "primeval",
+              "label": "primev- + -al",
+              "explanation": "拉丁 primaevus“第一时代”的词干在英语中写作 primev-，再加 -al，表示远古的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "origin-rule",
+              "target": "principle",
+              "label": "princip-：拉丁 principium",
+              "explanation": "principle 经古法语来自拉丁 principium“开端、原理”，词干 princip- 与 primus 历史同源；现代英语不把它拆成 prim 加后缀。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/principle"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "prim 词族的核心是拉丁 primus“第一”。primary、prime 把“第一”引申为最重要；primitive、primeval 把它放到时间上，指最早阶段；principle 经拉丁 principium“开端”与 primus 历史同源，现代拼写已看不出直接构词。",
+          "stages": [
+            {
+              "label": "拉丁 primus",
+              "meaning": "第一；最先"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "primary、prime、primitive、primeval 等进入英语"
+            },
+            {
+              "label": "历史同源分支",
+              "meaning": "principium“开端”发展为 principle"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/primary",
+            "https://en.wiktionary.org/wiki/prime",
+            "https://en.wiktionary.org/wiki/primitive",
+            "https://en.wiktionary.org/wiki/principle",
+            "https://en.wiktionary.org/wiki/primeval"
+          ]
+        }
+      }
+    }
+  ]
+}

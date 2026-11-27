@@ -1,0 +1,430 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "liter-family",
+      "version": 1,
+      "title": "liter：文字与读写词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 liter：核心是拉丁 littera“字母、文字”，再分清字面义与文学作品、读写能力与文盲、以及首字母相同的头韵；不要把 liter 当成可随意加在任何词前的现代词缀。",
+      "senses": [
+        {
+          "word": "literature",
+          "pos": "noun",
+          "definition_zh": "以语言文字创作的小说、诗歌、戏剧等作品；文学",
+          "definition_en": "Written works such as novels, poems, and plays, especially those valued as art.",
+          "example_en": "She studied English literature at university and now teaches poetry.",
+          "example_zh": "她在大学学习英国文学，现在教诗歌。",
+          "prompt": "She studied English ___ at university and now teaches poetry.",
+          "answer": [
+            "literature"
+          ],
+          "sense_key": "literature-liter-network",
+          "domain": "liter-letter-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/literature"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "literal",
+          "pos": "adjective",
+          "definition_zh": "按词语最基础、最字面的意义理解，不作比喻或引申的",
+          "definition_en": "Following the exact basic meaning of words rather than a figurative or implied one.",
+          "example_en": "A literal translation of the idiom sounded strange to English speakers.",
+          "example_zh": "这个习语逐字直译出来，英语母语者听着很奇怪。",
+          "prompt": "A ___ translation of the idiom sounded strange to English speakers.",
+          "answer": [
+            "literal"
+          ],
+          "sense_key": "literal-liter-network",
+          "domain": "liter-letter-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/literal"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "literacy",
+          "pos": "noun",
+          "definition_zh": "读和写的基本能力；识字水平",
+          "definition_en": "The ability to read and write.",
+          "example_en": "The programme aims to improve adult literacy in rural areas.",
+          "example_zh": "该项目旨在提高农村地区的成人读写能力。",
+          "prompt": "The programme aims to improve adult ___ in rural areas.",
+          "answer": [
+            "literacy"
+          ],
+          "sense_key": "literacy-liter-network",
+          "domain": "liter-letter-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/literacy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "illiterate",
+          "pos": "adjective / noun",
+          "definition_zh": "不具备读写能力的；不识字的人",
+          "definition_en": "Unable to read or write; (as a noun) a person who cannot read or write.",
+          "example_en": "Older records show that many labourers were illiterate and signed with a mark.",
+          "example_zh": "较早的记录显示，许多劳工不识字，只能画押签名。",
+          "prompt": "Older records show that many labourers were ___ and signed with a mark.",
+          "answer": [
+            "illiterate"
+          ],
+          "sense_key": "illiterate-liter-network",
+          "domain": "liter-letter-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/illiterate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "alliteration",
+          "pos": "noun",
+          "definition_zh": "相邻或紧密相连的几个词以相同首音开头（常表现为相同首字母）的修辞手法；头韵",
+          "definition_en": "The use of several closely connected words that begin with the same sound, usually the same letter.",
+          "example_en": "The slogan uses alliteration: 'fresh, fast, and free'.",
+          "example_zh": "这条标语用了头韵：“fresh, fast, and free”。",
+          "prompt": "The slogan uses ___: 'fresh, fast, and free'.",
+          "answer": [
+            "alliteration"
+          ],
+          "sense_key": "alliteration-liter-network",
+          "domain": "liter-letter-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/alliteration"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "liter：文字与读写词族",
+        "focus": "liter",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；illiterate 的 il- 与 alliteration 的 al- 都是拉丁前缀在 l 前的拼写同化，边上说明，不当作可随意套用的现代前缀。",
+        "nodes": [
+          {
+            "word": "literature",
+            "label": "文学"
+          },
+          {
+            "word": "literal",
+            "label": "字面的"
+          },
+          {
+            "word": "literacy",
+            "label": "读写能力"
+          },
+          {
+            "word": "illiterate",
+            "label": "不识字的"
+          },
+          {
+            "word": "alliteration",
+            "label": "头韵"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "literature": {
+            "memory": "liter（文字）+ -ature（名词后缀）：用文字写成的作品 → 文学。",
+            "caution": "literature 通常指文学作品或文献，不指单个字母或汉字；也不要把 -ature 再硬拆成 -at + -ure。",
+            "syllables": [
+              "lit",
+              "er",
+              "a",
+              "ture"
+            ],
+            "phonetic": "'litәrәtʃә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "liter",
+                "kind": "root",
+                "meaning": "文字；字母"
+              },
+              {
+                "text": "ature",
+                "kind": "suffix",
+                "meaning": "名词后缀，表示作品或集合"
+              }
+            ],
+            "origin_note": "经古法语与拉丁语进入英语，源于拉丁 litteratura（书写、学问），其词干 littera 意为“字母、文字”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/literature"
+            ]
+          },
+          "literal": {
+            "memory": "liter（文字/字母）+ -al（形容词后缀）：按文字本义的 → 字面的。",
+            "caution": "literal 强调按字面意义理解，不表示“有文学性的”；不要与 literary（文学的）混淆。",
+            "syllables": [
+              "lit",
+              "er",
+              "al"
+            ],
+            "phonetic": "'litәrәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "liter",
+                "kind": "root",
+                "meaning": "文字；字母"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "形容词后缀"
+              }
+            ],
+            "origin_note": "经古法语和晚期拉丁语进入英语，来自 litteralis，源于 littera“字母、文字”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/literal"
+            ]
+          },
+          "literacy": {
+            "memory": "liter（文字）+ -acy（名词后缀，表示性质）：运用文字的能力 → 读写能力。",
+            "caution": "拼作 liter + -acy，不是由 literate 末尾直接加 -cy；literacy 指读写能力，不泛指“文学素养”。",
+            "syllables": [
+              "lit",
+              "er",
+              "a",
+              "cy"
+            ],
+            "phonetic": "'litәrәsi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "liter",
+                "kind": "root",
+                "meaning": "文字；字母"
+              },
+              {
+                "text": "acy",
+                "kind": "suffix",
+                "meaning": "名词后缀，表示性质或状态"
+              }
+            ],
+            "origin_note": "由英语 literate 加名词后缀构成；literate 来自拉丁 litteratus“识字的”，词根仍是 littera“字母、文字”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/literacy"
+            ]
+          },
+          "illiterate": {
+            "memory": "il-（in- 在 l 前的变体，表示否定）+ liter（文字/识字）+ -ate：不识字的。",
+            "caution": "il- 是 in- 在 l 前的拼写同化，不是独立前缀；illiterate 直接指不能读写，语气不含委婉。",
+            "syllables": [
+              "il",
+              "lit",
+              "er",
+              "ate"
+            ],
+            "phonetic": "i'litәrәt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "il",
+                "kind": "prefix",
+                "meaning": "in- 在 l 前的变体，表示否定"
+              },
+              {
+                "text": "liter",
+                "kind": "root",
+                "meaning": "文字；字母"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "形容词后缀，表示具有……的"
+              }
+            ],
+            "origin_note": "来自拉丁 illiteratus，由否定前缀 in-（在 l 前同化为 il-）加 litteratus“识字的”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/illiterate"
+            ]
+          },
+          "alliteration": {
+            "memory": "al-（ad- 在 l 前的变体）+ liter（字母）+ -ation（名词后缀）：几个词以相同首字母开头 → 头韵。",
+            "caution": "al- 是拉丁 ad- 在 l 前的拼写同化，不是现代英语可自由使用的前缀；alliteration 强调首音重复，不要求拼写完全一致。",
+            "syllables": [
+              "al",
+              "lit",
+              "er",
+              "a",
+              "tion"
+            ],
+            "phonetic": "ә.litә'reiʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "al",
+                "kind": "prefix",
+                "meaning": "ad- 在 l 前的变体，表示向"
+              },
+              {
+                "text": "liter",
+                "kind": "root",
+                "meaning": "文字；字母"
+              },
+              {
+                "text": "ation",
+                "kind": "suffix",
+                "meaning": "名词后缀"
+              }
+            ],
+            "origin_note": "来自新拉丁语 alliteratio，由拉丁 ad-（在 l 前同化为 al-）与 littera“字母”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/alliteration"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "liter-root",
+          "nodes": [
+            {
+              "id": "liter-root",
+              "kind": "root",
+              "title": "liter",
+              "meaning": "文字 · littera"
+            },
+            {
+              "id": "text-rule",
+              "kind": "rule",
+              "title": "字面与作品",
+              "meaning": "liter + -al / -ature"
+            },
+            {
+              "id": "read-write-rule",
+              "kind": "rule",
+              "title": "识字与文盲",
+              "meaning": "liter + -ate / -acy；il- 表示否定"
+            },
+            {
+              "id": "same-letter-rule",
+              "kind": "rule",
+              "title": "同首字母",
+              "meaning": "al- + liter + -ation"
+            },
+            {
+              "id": "literature",
+              "kind": "word",
+              "word": "literature"
+            },
+            {
+              "id": "literal",
+              "kind": "word",
+              "word": "literal"
+            },
+            {
+              "id": "literacy",
+              "kind": "word",
+              "word": "literacy"
+            },
+            {
+              "id": "illiterate",
+              "kind": "word",
+              "word": "illiterate"
+            },
+            {
+              "id": "alliteration",
+              "kind": "word",
+              "word": "alliteration"
+            }
+          ],
+          "edges": [
+            {
+              "source": "liter-root",
+              "target": "text-rule",
+              "label": "文字 → 字面/作品",
+              "explanation": "liter 的核心是“字母、文字”。加上形容词或名词后缀，可以表示按字面理解，也可以表示用文字写成的作品。",
+              "basis": "grouping"
+            },
+            {
+              "source": "liter-root",
+              "target": "read-write-rule",
+              "label": "文字 → 读写能力",
+              "explanation": "认识文字意味着能读能写；否定前缀 il- 则把方向翻转为“不识字”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "liter-root",
+              "target": "same-letter-rule",
+              "label": "文字 → 首字母",
+              "explanation": "头韵与词语开头的字母有关，仍以 littera“字母”为核心。",
+              "basis": "grouping"
+            },
+            {
+              "source": "text-rule",
+              "target": "literal",
+              "label": "liter + -al",
+              "explanation": "liter“文字”加 -al“形容词后缀”，表示按文字本义的、字面的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "text-rule",
+              "target": "literature",
+              "label": "liter + -ature",
+              "explanation": "liter“文字”加名词后缀 -ature，表示用文字写成的作品或文献。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "read-write-rule",
+              "target": "literacy",
+              "label": "liter + -acy",
+              "explanation": "liter“文字”加 -acy 表示运用文字的性质，即读写能力。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "read-write-rule",
+              "target": "illiterate",
+              "label": "il- + liter + -ate",
+              "explanation": "il- 是 in- 在 l 前的拼写变体，表示否定；加上 liter 与 -ate，表示不识字的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "same-letter-rule",
+              "target": "alliteration",
+              "label": "al- + liter + -ation",
+              "explanation": "al- 是 ad- 在 l 前的拼写变体；该词以 littera“字母”为核心，表示几个词以相同首字母或首音开头。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "liter 词族的核心是拉丁 littera“字母、文字”。literal、literature、literacy、illiterate 都围绕“文字/识字”发展；alliteration 经新拉丁语 alliteratio 借入，仍以 littera“字母”为核心。英语中这些词多为整体借入或加缀形成，不能把 liter 当作现代自由词缀。",
+          "stages": [
+            {
+              "label": "拉丁 littera",
+              "meaning": "字母；文字"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "literal、literature、illiterate 等进入英语"
+            },
+            {
+              "label": "现代加缀",
+              "meaning": "literacy 等由 literate 加缀形成"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/literature",
+            "https://en.wiktionary.org/wiki/literal",
+            "https://en.wiktionary.org/wiki/literacy",
+            "https://en.wiktionary.org/wiki/illiterate",
+            "https://en.wiktionary.org/wiki/alliteration"
+          ]
+        }
+      }
+    }
+  ]
+}

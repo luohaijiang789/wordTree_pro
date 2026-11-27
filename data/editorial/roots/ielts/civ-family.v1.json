@@ -1,0 +1,399 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "civ-family",
+      "version": 1,
+      "title": "civ：公民词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 civ：核心是拉丁 civis“公民”。civil 侧重公民身份并引申出文明有礼，civic 侧重城市公共生活；civilian、civilization、civics 沿这两条线延伸，不要把 civil 的“有礼”与 city“城市”混成同一条规则。",
+      "senses": [
+        {
+          "word": "civil",
+          "pos": "adjective",
+          "definition_zh": "与公民、公民社会有关的（相对于军事或宗教）",
+          "definition_en": "Relating to citizens and the organization of society, rather than to the military or religion.",
+          "example_en": "The new law strengthened civil rights for all citizens.",
+          "example_zh": "这项新法律加强了全体公民的公民权利。",
+          "prompt": "The new law strengthened ___ rights for all citizens.",
+          "answer": [
+            "civil"
+          ],
+          "sense_key": "civil-civ-network",
+          "domain": "civ-citizen-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/civil"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "civilian",
+          "pos": "noun",
+          "definition_zh": "平民；不属于军队或警察的人",
+          "definition_en": "A person who is not a member of the armed forces or the police.",
+          "example_en": "The soldier helped a civilian find shelter during the attack.",
+          "example_zh": "袭击期间，一名士兵帮助一位平民找到避难所。",
+          "prompt": "The soldier helped a ___ find shelter during the attack.",
+          "answer": [
+            "civilian"
+          ],
+          "sense_key": "civilian-civ-network",
+          "domain": "civ-citizen-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/civilian"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "civilization",
+          "pos": "noun",
+          "definition_zh": "文明；发展出复杂组织的社会及其发展阶段",
+          "definition_en": "A developed and organized society, or the stage of social development it represents.",
+          "example_en": "The museum shows how an ancient civilization developed writing and law.",
+          "example_zh": "博物馆展示了一个古代文明如何发展出文字和法律。",
+          "prompt": "The museum shows how an ancient ___ developed writing and law.",
+          "answer": [
+            "civilization"
+          ],
+          "sense_key": "civilization-civ-network",
+          "domain": "civ-citizen-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/civilization"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "civic",
+          "pos": "adjective",
+          "definition_zh": "与城市、市民或公民身份有关的",
+          "definition_en": "Relating to a city, its citizens, or the duties of citizenship.",
+          "example_en": "The city opened a civic centre where residents can meet and learn.",
+          "example_zh": "这座城市开放了一座市民中心，居民可以在那里聚会和学习。",
+          "prompt": "The city opened a ___ centre where residents can meet and learn.",
+          "answer": [
+            "civic"
+          ],
+          "sense_key": "civic-civ-network",
+          "domain": "civ-citizen-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/civic"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "civics",
+          "pos": "noun",
+          "definition_zh": "公民学；研究公民身份、权利与政府运作的学科",
+          "definition_en": "The study of citizenship, the rights and duties of citizens, and how government works.",
+          "example_en": "In civics class, students discuss how local government makes decisions.",
+          "example_zh": "在公民学课上，学生们讨论地方政府如何做决定。",
+          "prompt": "In ___ class, students discuss how local government makes decisions.",
+          "answer": [
+            "civics"
+          ],
+          "sense_key": "civics-civ-network",
+          "domain": "civ-citizen-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/civics"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "civ：公民词族",
+        "focus": "civ",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；civil 与 civic 同源于拉丁 civis，但分别侧重公民身份与城市公共生活。",
+        "nodes": [
+          {
+            "word": "civil",
+            "label": "公民的"
+          },
+          {
+            "word": "civilian",
+            "label": "平民"
+          },
+          {
+            "word": "civilization",
+            "label": "文明"
+          },
+          {
+            "word": "civic",
+            "label": "城市的；市民的"
+          },
+          {
+            "word": "civics",
+            "label": "公民学"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "civil": {
+            "memory": "civ（公民）+ -il（形容词后缀）：与公民有关的。",
+            "caution": "civil 还有“有礼貌的”和“民事的”义；本课取“公民/公民社会”义。civil war 是固定说法“内战”，不是“公民战争”。",
+            "syllables": [
+              "civ",
+              "il"
+            ],
+            "phonetic": "'sivәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "civ",
+                "kind": "root",
+                "meaning": "公民"
+              },
+              {
+                "text": "il",
+                "kind": "suffix",
+                "meaning": "形容词后缀（拉丁 -ilis）"
+              }
+            ],
+            "origin_note": "civil 经中古英语和古法语进入英语，来自拉丁 cīvīlis“与公民有关的”，源于 cīvis“公民”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/civil"
+            ]
+          },
+          "civilian": {
+            "memory": "civil（公民的）+ -ian（人）：过平民生活的人。",
+            "caution": "civilian 与军人、警察相对；作形容词时表示“民用的、平民的”；不要与 civil（公民的）混用。",
+            "syllables": [
+              "ci",
+              "vil",
+              "ian"
+            ],
+            "phonetic": "si'viljәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "civil",
+                "kind": "base",
+                "meaning": "civil 词干"
+              },
+              {
+                "text": "ian",
+                "kind": "suffix",
+                "meaning": "……的人"
+              }
+            ],
+            "origin_note": "civilian 来自中古英语 cyvylien 和古法语 civilien，可分析为 civil + -ian，最终源于拉丁 cīvis“公民”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/civilian"
+            ]
+          },
+          "civilization": {
+            "memory": "civil（公民的）+ -ization（……化）：形成有序社会的过程与结果。",
+            "caution": "civilization 指文明或文明社会；英式拼写也可作 civilisation。不要把它直接拆成 city（城市）。",
+            "syllables": [
+              "civ",
+              "il",
+              "i",
+              "za",
+              "tion"
+            ],
+            "phonetic": "si.vilai'zeiʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "civil",
+                "kind": "base",
+                "meaning": "civil 词干"
+              },
+              {
+                "text": "ization",
+                "kind": "suffix",
+                "meaning": "……化；名词形式"
+              }
+            ],
+            "origin_note": "civilization 借自法语 civilisation，相当于 civilize + -ation 或 civil + -ization；词源回到拉丁 cīvis“公民”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/civilization"
+            ]
+          },
+          "civic": {
+            "memory": "civ（公民）+ -ic（……的）：与市民和城市公共生活有关的。",
+            "caution": "civic 常指城市公共生活（civic centre、civic pride），civil 更常指公民权利和民事领域；两词同源但搭配不同。",
+            "syllables": [
+              "civ",
+              "ic"
+            ],
+            "phonetic": "'sivik",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "civ",
+                "kind": "root",
+                "meaning": "公民"
+              },
+              {
+                "text": "ic",
+                "kind": "suffix",
+                "meaning": "……的"
+              }
+            ],
+            "origin_note": "civic 直接借自拉丁 cīvicus“与城市或公民有关的”，源于 cīvis“公民”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/civic"
+            ]
+          },
+          "civics": {
+            "memory": "civ（公民）+ -ics（学科）：研究公民事务的学科。",
+            "caution": "civics 作学科名通常按不可数单数处理，动词用单数；不要与形容词 civic 混淆。",
+            "syllables": [
+              "civ",
+              "ics"
+            ],
+            "phonetic": "'siviks",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "civ",
+                "kind": "root",
+                "meaning": "公民"
+              },
+              {
+                "text": "ics",
+                "kind": "suffix",
+                "meaning": "学科名称"
+              }
+            ],
+            "origin_note": "civics 的词源可追溯到拉丁 cīvicus“与公民有关的”，与 civic 同源；现代英语以 -ics 构成学科名。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/civics"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "civ-root",
+          "nodes": [
+            {
+              "id": "civ-root",
+              "kind": "root",
+              "title": "civ",
+              "meaning": "公民 · civis"
+            },
+            {
+              "id": "civil-rule",
+              "kind": "rule",
+              "title": "公民的 · 文明有礼",
+              "meaning": "civ + -il：civil 及其延伸"
+            },
+            {
+              "id": "civic-rule",
+              "kind": "rule",
+              "title": "城市的 · 市民的",
+              "meaning": "civ + -ic：civic 与公民学"
+            },
+            {
+              "id": "civil",
+              "kind": "word",
+              "word": "civil"
+            },
+            {
+              "id": "civilian",
+              "kind": "word",
+              "word": "civilian"
+            },
+            {
+              "id": "civilization",
+              "kind": "word",
+              "word": "civilization"
+            },
+            {
+              "id": "civic",
+              "kind": "word",
+              "word": "civic"
+            },
+            {
+              "id": "civics",
+              "kind": "word",
+              "word": "civics"
+            }
+          ],
+          "edges": [
+            {
+              "source": "civ-root",
+              "target": "civil-rule",
+              "label": "civil 词族",
+              "explanation": "civ“公民”加形容词后缀 -il 形成 civil；从“公民的”引申出文明、有礼与平民等相关词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "civ-root",
+              "target": "civic-rule",
+              "label": "civic 词族",
+              "explanation": "civ“公民”加 -ic 形成 civic，侧重城市公共生活与公民身份，并延伸出学科名 civics。",
+              "basis": "grouping"
+            },
+            {
+              "source": "civil-rule",
+              "target": "civil",
+              "label": "civ + -il",
+              "explanation": "civ“公民”加形容词后缀 -il，得到“公民的、公民社会的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "civil",
+              "target": "civilian",
+              "label": "civil + -ian",
+              "explanation": "civil 加 -ian“人”，得到过平民生活、不属于军队的人。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "civil",
+              "target": "civilization",
+              "label": "civil + -ization",
+              "explanation": "civil 加 -ization“……化”，得到文明或文明社会。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "civic-rule",
+              "target": "civic",
+              "label": "civ + -ic",
+              "explanation": "civ“公民”加 -ic“……的”，得到与城市、市民或公民身份有关的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "civic-rule",
+              "target": "civics",
+              "label": "civ + -ics",
+              "explanation": "civ“公民”加学科后缀 -ics，得到研究公民身份与政府运作的学科；形式上与 civic 同源。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "civ 词族的核心是拉丁 cīvis“公民”。civil 经法语进入英语，来自拉丁 cīvīlis；civic 直接借自拉丁 cīvicus，侧重城市与市民。civilian、civilization、civics 再从 civil 与 civic 延伸。",
+          "stages": [
+            {
+              "label": "拉丁 cīvis",
+              "meaning": "公民"
+            },
+            {
+              "label": "拉丁 cīvīlis / cīvicus",
+              "meaning": "公民的；城市的、市民的"
+            },
+            {
+              "label": "英语词族",
+              "meaning": "civil、civic、civilian、civilization、civics 形成现代词族"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/civil",
+            "https://en.wiktionary.org/wiki/civic",
+            "https://en.wiktionary.org/wiki/civilization"
+          ]
+        }
+      }
+    }
+  ]
+}

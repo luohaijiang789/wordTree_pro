@@ -1,0 +1,427 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "poly-prefix",
+      "version": 1,
+      "title": "poly-：多与复合前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 poly-：核心是希腊语 polys“多”。同样表示“多”，polygon 的“多”落在角，polymer 落在重复单元，polyglot 落在语言，polytechnic 落在技艺门类，polygamy 落在配偶数量；学习时要同时看清 poly- 后面的成分，不能只记一个“多”。",
+      "senses": [
+        {
+          "word": "polygon",
+          "pos": "noun",
+          "definition_zh": "由三条或更多直线段围成的封闭平面图形；多边形",
+          "definition_en": "A closed flat shape bounded by three or more straight sides.",
+          "example_en": "The architect used a computer program to calculate the angles inside each polygon.",
+          "example_zh": "建筑师用计算机程序计算每个多边形内部的角度。",
+          "prompt": "The architect used a computer program to calculate the angles inside each ___.",
+          "answer": [
+            "polygon"
+          ],
+          "sense_key": "polygon-poly-prefix-network",
+          "domain": "poly-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/polygon"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "polyglot",
+          "pos": "noun / adjective",
+          "definition_zh": "通晓或使用多种语言的人；多种语言并用的",
+          "definition_en": "A person who knows or uses several languages; using or written in several languages.",
+          "example_en": "She is a polyglot who moves easily between Spanish, Arabic and English.",
+          "example_zh": "她通晓多种语言，能在西班牙语、阿拉伯语和英语之间自如切换。",
+          "prompt": "She is a ___ who moves easily between Spanish, Arabic and English.",
+          "answer": [
+            "polyglot"
+          ],
+          "sense_key": "polyglot-poly-prefix-network",
+          "domain": "poly-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/polyglot"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "polytechnic",
+          "pos": "noun / adjective",
+          "definition_zh": "以理工和应用技术为主的专科学校或学院；工艺教育的",
+          "definition_en": "A college that teaches technical and practical subjects; relating to education in many technical subjects.",
+          "example_en": "He studied electrical engineering at a polytechnic before joining the company.",
+          "example_zh": "他在加入这家公司之前，在一所理工学院学习电气工程。",
+          "prompt": "He studied electrical engineering at a ___ before joining the company.",
+          "answer": [
+            "polytechnic"
+          ],
+          "sense_key": "polytechnic-poly-prefix-network",
+          "domain": "poly-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/polytechnic"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "polymer",
+          "pos": "noun",
+          "definition_zh": "由许多重复单元连接而成的大分子；聚合物",
+          "definition_en": "A large molecule made of many repeating units joined together.",
+          "example_en": "The lab developed a polymer that can be recycled without losing strength.",
+          "example_zh": "实验室开发出一种可回收且强度不下降的聚合物。",
+          "prompt": "The lab developed a ___ that can be recycled without losing strength.",
+          "answer": [
+            "polymer"
+          ],
+          "sense_key": "polymer-poly-prefix-network",
+          "domain": "poly-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/polymer"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "polygamy",
+          "pos": "noun",
+          "definition_zh": "同时拥有一个以上配偶的婚姻制度；多配偶制",
+          "definition_en": "The practice of having more than one spouse at the same time.",
+          "example_en": "In many countries, polygamy is illegal and can lead to criminal charges.",
+          "example_zh": "在许多国家，多配偶制是非法的，可能导致刑事指控。",
+          "prompt": "In many countries, ___ is illegal and can lead to criminal charges.",
+          "answer": [
+            "polygamy"
+          ],
+          "sense_key": "polygamy-poly-prefix-network",
+          "domain": "poly-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/polygamy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "poly-：多与复合前缀",
+        "focus": "poly-",
+        "note": "从左向右沿规则学习。箭头表示现代词形分析与学习分支：poly- 表示“多”，后续成分分别指向角、部分、语言、技艺或婚姻。这些词多经拉丁语、法语或科学命名整体进入英语，本课按现代词形拆分，不把箭头当作英语内部的历史派生链。",
+        "nodes": [
+          {
+            "word": "polygon",
+            "label": "多边形"
+          },
+          {
+            "word": "polyglot",
+            "label": "多语者"
+          },
+          {
+            "word": "polytechnic",
+            "label": "理工学院"
+          },
+          {
+            "word": "polymer",
+            "label": "聚合物"
+          },
+          {
+            "word": "polygamy",
+            "label": "多配偶制"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "polygon": {
+            "memory": "poly-（多）+ -gon（角）：有很多角的封闭图形 → 多边形。",
+            "caution": "polygon 指边界为直线段的封闭平面图形；圆和椭圆不是 polygon。",
+            "syllables": [
+              "pol",
+              "y",
+              "gon"
+            ],
+            "phonetic": "'pɒligәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "poly",
+                "kind": "prefix",
+                "meaning": "多"
+              },
+              {
+                "text": "gon",
+                "kind": "root",
+                "meaning": "角"
+              }
+            ],
+            "origin_note": "polygon 经拉丁语 polygonum 借自希腊语 polygōnon，由 polys“多”和 gōnia“角”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/polygon"
+            ]
+          },
+          "polyglot": {
+            "memory": "poly-（多）+ glot（舌头、语言）：能使用多种语言的人。",
+            "caution": "polyglot 强调会多种语言，不必然指每种都是母语；作形容词时可指多语并用的文本或环境。",
+            "syllables": [
+              "pol",
+              "y",
+              "glot"
+            ],
+            "phonetic": "'pɒliglɒt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "poly",
+                "kind": "prefix",
+                "meaning": "多"
+              },
+              {
+                "text": "glot",
+                "kind": "root",
+                "meaning": "舌头；语言"
+              }
+            ],
+            "origin_note": "polyglot 来自希腊语 polyglōttos“多舌的、多语的”，由 polys“多”和 glōtta“舌头、语言”构成，经拉丁语和法语进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/polyglot"
+            ]
+          },
+          "polytechnic": {
+            "memory": "poly-（多）+ technic（技艺）：涵盖多种工艺技术的学校 → 理工学院。",
+            "caution": "polytechnic 里的 technic 是构词成分，不等于常用的 technique“技巧”；作名词时多指理工类院校。",
+            "syllables": [
+              "pol",
+              "y",
+              "tech",
+              "nic"
+            ],
+            "phonetic": ".pɒli'teknik",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "poly",
+                "kind": "prefix",
+                "meaning": "多"
+              },
+              {
+                "text": "technic",
+                "kind": "root",
+                "meaning": "技艺；工艺"
+              }
+            ],
+            "origin_note": "polytechnic 经法语 polytechnique 进入英语，源头是希腊语 polytekhnos“精通多种技艺的”，由 polys“多”和 technē“技艺”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/polytechnic"
+            ]
+          },
+          "polymer": {
+            "memory": "poly-（多）+ -mer（部分）：许多小单元连成的大分子 → 聚合物。",
+            "caution": "polymer 是化学上的大分子概念，塑料、蛋白质和 DNA 都可属于 polymer；不要只把 polymer 等同于“塑料”。",
+            "syllables": [
+              "pol",
+              "y",
+              "mer"
+            ],
+            "phonetic": "'pɒlimә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "poly",
+                "kind": "prefix",
+                "meaning": "多"
+              },
+              {
+                "text": "mer",
+                "kind": "root",
+                "meaning": "部分"
+              }
+            ],
+            "origin_note": "polymer 是 1833 年由贝采利乌斯按希腊语词根创造的科学术语，由 polys“多”和 meros“部分”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/polymer"
+            ]
+          },
+          "polygamy": {
+            "memory": "poly-（多）+ gam（婚姻）+ -y：同时有多个配偶的婚姻制度。",
+            "caution": "polygamy 是多配偶制的总称；一夫多妻 polygyny、一妻多夫 polyandry 是更具体的词，不要混用。",
+            "syllables": [
+              "po",
+              "lyg",
+              "a",
+              "my"
+            ],
+            "phonetic": "pә'ligәmi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "poly",
+                "kind": "prefix",
+                "meaning": "多"
+              },
+              {
+                "text": "gam",
+                "kind": "root",
+                "meaning": "婚姻"
+              },
+              {
+                "text": "y",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "polygamy 来自晚期希腊语 polygamia，由 polys“多”和 gamos“婚姻”构成，经法语进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/polygamy"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "poly-root",
+          "nodes": [
+            {
+              "id": "poly-root",
+              "kind": "root",
+              "title": "poly-",
+              "meaning": "多 · 希腊语 polys"
+            },
+            {
+              "id": "shape-part-rule",
+              "kind": "rule",
+              "title": "多角 · 多部分",
+              "meaning": "poly- + gōnia 角 / meros 部分"
+            },
+            {
+              "id": "language-skill-rule",
+              "kind": "rule",
+              "title": "多语言 · 多技艺",
+              "meaning": "poly- + glōtta 语言 / technē 技艺"
+            },
+            {
+              "id": "marriage-rule",
+              "kind": "rule",
+              "title": "多配偶",
+              "meaning": "poly- + gamos 婚姻"
+            },
+            {
+              "id": "polygon",
+              "kind": "word",
+              "word": "polygon"
+            },
+            {
+              "id": "polyglot",
+              "kind": "word",
+              "word": "polyglot"
+            },
+            {
+              "id": "polytechnic",
+              "kind": "word",
+              "word": "polytechnic"
+            },
+            {
+              "id": "polymer",
+              "kind": "word",
+              "word": "polymer"
+            },
+            {
+              "id": "polygamy",
+              "kind": "word",
+              "word": "polygamy"
+            }
+          ],
+          "edges": [
+            {
+              "source": "poly-root",
+              "target": "shape-part-rule",
+              "label": "角与部分",
+              "explanation": "同样是“多个组成部分”：多边形数的是角，聚合物数的是重复单元。",
+              "basis": "grouping"
+            },
+            {
+              "source": "poly-root",
+              "target": "language-skill-rule",
+              "label": "语言与技艺",
+              "explanation": "poly- 加表示语言或技艺的成分，表示“通晓多种语言”或“涵盖多种技艺”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "poly-root",
+              "target": "marriage-rule",
+              "label": "多配偶",
+              "explanation": "poly- 加希腊语 gamos“婚姻”，表示同时有多个配偶。",
+              "basis": "grouping"
+            },
+            {
+              "source": "shape-part-rule",
+              "target": "polygon",
+              "label": "poly- + -gon",
+              "explanation": "poly-“多”+ 希腊语 gōnia“角”，得到有许多角的封闭平面图形。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "shape-part-rule",
+              "target": "polymer",
+              "label": "poly- + -mer",
+              "explanation": "poly-“多”+ 希腊语 meros“部分”，得到由许多重复单元组成的大分子。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "language-skill-rule",
+              "target": "polyglot",
+              "label": "poly- + -glot",
+              "explanation": "poly-“多”+ 希腊语 glōtta“舌头、语言”，得到使用多种语言的人。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "language-skill-rule",
+              "target": "polytechnic",
+              "label": "poly- + technic",
+              "explanation": "poly-“多”+ 与希腊语 technē“技艺”相关的 technic，得到涵盖多种工艺技术的理工学院。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "marriage-rule",
+              "target": "polygamy",
+              "label": "poly- + gam- + -y",
+              "explanation": "poly-“多”+ 希腊语 gamos“婚姻”+ 名词后缀 -y，得到多配偶制。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "poly- 源自希腊语 polys“多”，经拉丁语和法语进入英语，成为能产的前缀。polygon、polyglot、polygamy 是古典借词，polytechnic 经法语借入，polymer 是 19 世纪按希腊语词根创造的科学术语；它们的共同结构都是 poly- 加一个说明“多的是什么”的成分。",
+          "stages": [
+            {
+              "label": "希腊语 polys",
+              "meaning": "多；许多"
+            },
+            {
+              "label": "古典与法语借入",
+              "meaning": "polygon、polyglot、polytechnic、polygamy 等进入英语"
+            },
+            {
+              "label": "科学新造",
+              "meaning": "1833 年 polymer 按希腊语词根构成"
+            },
+            {
+              "label": "现代能产前缀",
+              "meaning": "poly- 继续用于构成新的技术与社会术语"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/poly-",
+            "https://en.wiktionary.org/wiki/polygon",
+            "https://en.wiktionary.org/wiki/polyglot",
+            "https://en.wiktionary.org/wiki/polytechnic",
+            "https://en.wiktionary.org/wiki/polymer",
+            "https://en.wiktionary.org/wiki/polygamy"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "y-suffix",
+      "version": 1,
+      "title": "-y：具有……特征的形容词后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -y：它源自古英语形容词后缀 -iġ，经中古英语 -y / -i 进入现代英语，加在名词后表示“具有……特征、充满……的”。rain、health、sleep、wealth 直接加 -y，拼写不变；noise 以不发音的 e 结尾，加 -y 时去掉 e，写成 nois- + -y。注意 -y 是后缀而不是独立单词，它的作用是把名词变成形容词；本课只取“具有……特征”这一主要用法。",
+      "senses": [
+        {
+          "word": "rainy",
+          "pos": "adjective",
+          "definition_zh": "下雨的；多雨的",
+          "definition_en": "Having a lot of rain; with rain falling.",
+          "example_en": "The match was delayed on a cold, rainy morning.",
+          "example_zh": "比赛因一个寒冷多雨的早晨而推迟。",
+          "prompt": "The match was delayed on a cold, ___ morning.",
+          "answer": [
+            "rainy"
+          ],
+          "sense_key": "rainy-y-suffix-network",
+          "domain": "y-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/rainy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "healthy",
+          "pos": "adjective",
+          "definition_zh": "健康的；有益健康的",
+          "definition_en": "In good physical condition; good for your health.",
+          "example_en": "Doctors encourage children to eat healthy snacks between meals.",
+          "example_zh": "医生鼓励孩子们在正餐之间吃健康零食。",
+          "prompt": "Doctors encourage children to eat ___ snacks between meals.",
+          "answer": [
+            "healthy"
+          ],
+          "sense_key": "healthy-y-suffix-network",
+          "domain": "y-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/healthy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "noisy",
+          "pos": "adjective",
+          "definition_zh": "嘈杂的；喧闹的",
+          "definition_en": "Making a lot of noise; full of loud sounds.",
+          "example_en": "The café was too noisy for us to hear the interview.",
+          "example_zh": "咖啡馆太嘈杂，我们听不清采访。",
+          "prompt": "The café was too ___ for us to hear the interview.",
+          "answer": [
+            "noisy"
+          ],
+          "sense_key": "noisy-y-suffix-network",
+          "domain": "y-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/noisy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "sleepy",
+          "pos": "adjective",
+          "definition_zh": "困倦的；想睡觉的",
+          "definition_en": "Tired and ready to sleep.",
+          "example_en": "After the long drive, the driver felt sleepy and stopped for a rest.",
+          "example_zh": "长途驾驶后，司机感到困倦，停下来休息。",
+          "prompt": "After the long drive, the driver felt ___ and stopped for a rest.",
+          "answer": [
+            "sleepy"
+          ],
+          "sense_key": "sleepy-y-suffix-network",
+          "domain": "y-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/sleepy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "wealthy",
+          "pos": "adjective",
+          "definition_zh": "富有的；有钱的",
+          "definition_en": "Having a lot of money or valuable possessions; rich.",
+          "example_en": "The wealthy family paid for the village school to be rebuilt.",
+          "example_zh": "这个富裕的家庭出资重建了村里的学校。",
+          "prompt": "The ___ family paid for the village school to be rebuilt.",
+          "answer": [
+            "wealthy"
+          ],
+          "sense_key": "wealthy-y-suffix-network",
+          "domain": "y-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/wealthy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-y：具有……特征的形容词后缀",
+        "focus": "-y",
+        "note": "从左向右沿规则学习。箭头表示现代构词与学习分支：rain、health、sleep、wealth 直接加 -y，拼写不变；noise 以 e 结尾，加 -y 时去掉 e，写成 nois- + -y。五个词都可按“名词 + -y”分析，不涉及历史借入。",
+        "nodes": [
+          {
+            "word": "rainy",
+            "label": "多雨的"
+          },
+          {
+            "word": "healthy",
+            "label": "健康的；有益健康的"
+          },
+          {
+            "word": "noisy",
+            "label": "嘈杂的；喧闹的"
+          },
+          {
+            "word": "sleepy",
+            "label": "困倦的"
+          },
+          {
+            "word": "wealthy",
+            "label": "富有的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "rainy": {
+            "memory": "rain（雨）+ -y（具有……特征的）：多雨的。",
+            "caution": "rainy 描述天气或时段多雨；不要与 raining（正在下雨）混用：a rainy day 是“多雨的一天”，it is raining 是“正在下雨”。",
+            "syllables": [
+              "rain",
+              "y"
+            ],
+            "phonetic": "'reini",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "rain",
+                "kind": "base",
+                "meaning": "雨"
+              },
+              {
+                "text": "y",
+                "kind": "suffix",
+                "meaning": "具有……特征的"
+              }
+            ],
+            "origin_note": "rainy 来自中古英语 reyny，可追溯到古英语 reġniġ；现代分析为 rain + -y，-y 源自古英语形容词后缀 -iġ。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/rainy",
+              "https://en.wiktionary.org/wiki/-y"
+            ]
+          },
+          "healthy": {
+            "memory": "health（健康）+ -y（具有……特征的）：健康的。",
+            "caution": "healthy 是形容词，副词是 healthily；healthy 既可修饰人，也可修饰食物、习惯，表示“有益健康的”。",
+            "syllables": [
+              "health",
+              "y"
+            ],
+            "phonetic": "'helθi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "health",
+                "kind": "base",
+                "meaning": "健康"
+              },
+              {
+                "text": "y",
+                "kind": "suffix",
+                "meaning": "具有……特征的"
+              }
+            ],
+            "origin_note": "healthy 由 health + -y 构成；health 源自古英语 hǣlþ，-y 源自古英语形容词后缀 -iġ。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/healthy",
+              "https://en.wiktionary.org/wiki/-y"
+            ]
+          },
+          "noisy": {
+            "memory": "noise（噪声）+ -y（具有……特征的）：充满噪声的。",
+            "caution": "拼写要去 e：noise → noisy，不要写成 noisey。noisy 是形容词；名词仍是 noise。",
+            "syllables": [
+              "noi",
+              "sy"
+            ],
+            "phonetic": "'nɒizi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "nois",
+                "kind": "base",
+                "meaning": "noise 的词干变化（去 e）"
+              },
+              {
+                "text": "y",
+                "kind": "suffix",
+                "meaning": "具有……特征的"
+              }
+            ],
+            "origin_note": "noisy 由 noise + -y 构成，拼写中 noise 的词尾 e 脱落；-y 源自古英语形容词后缀 -iġ。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/noisy",
+              "https://en.wiktionary.org/wiki/-y"
+            ]
+          },
+          "sleepy": {
+            "memory": "sleep（睡眠）+ -y（具有……特征的）：想睡觉的。",
+            "caution": "sleepy 表示“困倦的”，sleeping 表示“睡着的、睡眠中的”；a sleepy child 是困倦的孩子，a sleeping child 是睡着的孩子。",
+            "syllables": [
+              "sleep",
+              "y"
+            ],
+            "phonetic": "'sli:pi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sleep",
+                "kind": "base",
+                "meaning": "睡眠"
+              },
+              {
+                "text": "y",
+                "kind": "suffix",
+                "meaning": "具有……特征的"
+              }
+            ],
+            "origin_note": "sleepy 来自中古英语 slepy，可追溯到古英语 *slǣpiġ（见于 unslǣpiġ“不眠的”），现代分析为 sleep + -y。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/sleepy",
+              "https://en.wiktionary.org/wiki/-y"
+            ]
+          },
+          "wealthy": {
+            "memory": "wealth（财富）+ -y（具有……特征的）：拥有大量财富的。",
+            "caution": "wealthy 是较正式的“富有的”，可修饰人或家庭；不要与名词 wealth 混用词性。",
+            "syllables": [
+              "wealth",
+              "y"
+            ],
+            "phonetic": "'welθi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "wealth",
+                "kind": "base",
+                "meaning": "财富"
+              },
+              {
+                "text": "y",
+                "kind": "suffix",
+                "meaning": "具有……特征的"
+              }
+            ],
+            "origin_note": "wealthy 来自中古英语 welthy / welþi，相当于 wealth + -y；-y 源自古英语形容词后缀 -iġ。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/wealthy",
+              "https://en.wiktionary.org/wiki/-y"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "y-root",
+          "nodes": [
+            {
+              "id": "y-root",
+              "kind": "root",
+              "title": "-y",
+              "meaning": "具有……特征的 · 古英语 -iġ"
+            },
+            {
+              "id": "direct-rule",
+              "kind": "rule",
+              "title": "直接加 -y",
+              "meaning": "rain / health / sleep / wealth + -y，拼写不变"
+            },
+            {
+              "id": "e-drop-rule",
+              "kind": "rule",
+              "title": "去 e 加 -y",
+              "meaning": "noise → nois- + -y"
+            },
+            {
+              "id": "rainy",
+              "kind": "word",
+              "word": "rainy"
+            },
+            {
+              "id": "healthy",
+              "kind": "word",
+              "word": "healthy"
+            },
+            {
+              "id": "noisy",
+              "kind": "word",
+              "word": "noisy"
+            },
+            {
+              "id": "sleepy",
+              "kind": "word",
+              "word": "sleepy"
+            },
+            {
+              "id": "wealthy",
+              "kind": "word",
+              "word": "wealthy"
+            }
+          ],
+          "edges": [
+            {
+              "source": "y-root",
+              "target": "direct-rule",
+              "label": "直接附加",
+              "explanation": "词基以辅音结尾时，直接加 -y，拼写不变。",
+              "basis": "grouping"
+            },
+            {
+              "source": "y-root",
+              "target": "e-drop-rule",
+              "label": "词尾变化",
+              "explanation": "noise 以不发音的 e 结尾，加 -y 时去掉 e，写成 nois- + -y。",
+              "basis": "grouping"
+            },
+            {
+              "source": "direct-rule",
+              "target": "rainy",
+              "label": "rain + -y",
+              "explanation": "rain“雨”加 -y“具有……特征的”，得到“下雨的、多雨的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "direct-rule",
+              "target": "healthy",
+              "label": "health + -y",
+              "explanation": "health“健康”加 -y“具有……特征的”，得到“健康的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "direct-rule",
+              "target": "sleepy",
+              "label": "sleep + -y",
+              "explanation": "sleep“睡眠”加 -y“具有……特征的”，得到“困倦的、想睡觉的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "direct-rule",
+              "target": "wealthy",
+              "label": "wealth + -y",
+              "explanation": "wealth“财富”加 -y“具有……特征的”，得到“富有的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "e-drop-rule",
+              "target": "noisy",
+              "label": "noise → nois- + -y",
+              "explanation": "noise“噪声”加 -y 时去掉词尾 e，得到 noisy“嘈杂的、喧闹的”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-y 是英语本土的形容词后缀，源自古英语 -iġ，经中古英语 -y / -i 进入现代英语，加在名词后表示“具有……特征、充满……的”。本课五个词都可按“名词 + -y”理解：rain、health、sleep、wealth 直接附加，拼写不变；noise 加 -y 时去掉词尾 e，写成 noisy。",
+          "stages": [
+            {
+              "label": "古英语 -iġ",
+              "meaning": "构成形容词，表示“具有……性质的”"
+            },
+            {
+              "label": "中古英语 -y / -i",
+              "meaning": "拼写逐渐固定为 -y，继续构成形容词"
+            },
+            {
+              "label": "现代英语 -y",
+              "meaning": "rain、health、sleep、wealth 直接加；noise 去 e 加 -y"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-y",
+            "https://en.wiktionary.org/wiki/rainy",
+            "https://en.wiktionary.org/wiki/healthy",
+            "https://en.wiktionary.org/wiki/noisy",
+            "https://en.wiktionary.org/wiki/sleepy",
+            "https://en.wiktionary.org/wiki/wealthy"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "multi-prefix",
+      "version": 1,
+      "title": "multi-：多与多个前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 multi-：核心是拉丁 multus“多”。先分清三种现代组合：多种媒介（multimedia）、多种语言（multilingual）、多种文化（multicultural）；再把 multi- 与拉丁 -plex“折”联系到 multiple、multiply 的“多倍、相乘”。五个词共享前缀，但 multiple、multiply 经法语来自拉丁语，其余是较晚出现的组合词，不要把它们当成同一条历史派生链。",
+      "senses": [
+        {
+          "word": "multimedia",
+          "pos": "noun",
+          "definition_zh": "把文字、声音、图像、视频等多种媒介整合在一起的内容或技术；多媒体",
+          "definition_en": "Content or technology that combines several media, such as text, sound, images, and video.",
+          "example_en": "The museum uses multimedia displays to explain how the city grew.",
+          "example_zh": "博物馆用多媒体展示来讲解这座城市的发展历程。",
+          "prompt": "The museum uses ___ displays to explain how the city grew.",
+          "answer": [
+            "multimedia"
+          ],
+          "sense_key": "multimedia-multi-prefix-network",
+          "domain": "multi-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/multimedia"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "multilingual",
+          "pos": "adjective",
+          "definition_zh": "使用或涉及多种语言的；多语言的",
+          "definition_en": "Using or involving several languages.",
+          "example_en": "Multilingual children often move easily between the languages they speak at home and at school.",
+          "example_zh": "多语言儿童往往能自如地在家里和学校使用的语言之间切换。",
+          "prompt": "___ children often move easily between the languages they speak at home and at school.",
+          "answer": [
+            "multilingual"
+          ],
+          "sense_key": "multilingual-multi-prefix-network",
+          "domain": "multi-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/multilingual"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "multiple",
+          "pos": "adjective",
+          "definition_zh": "不止一个的；多个的",
+          "definition_en": "More than one; involving several people or things.",
+          "example_en": "The report lists multiple reasons for the decline in fish stocks.",
+          "example_zh": "这份报告列出了鱼类资源减少的多个原因。",
+          "prompt": "The report lists ___ reasons for the decline in fish stocks.",
+          "answer": [
+            "multiple"
+          ],
+          "sense_key": "multiple-multi-prefix-network",
+          "domain": "multi-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/multiple"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "multiply",
+          "pos": "verb",
+          "definition_zh": "使数量成倍增加；（数学中）把某数乘以另一数",
+          "definition_en": "To increase greatly in number, or to perform the mathematical operation of multiplication.",
+          "example_en": "If you multiply eight by five, you get forty.",
+          "example_zh": "八乘以五等于四十。",
+          "prompt": "If you ___ eight by five, you get forty.",
+          "answer": [
+            "multiply"
+          ],
+          "sense_key": "multiply-multi-prefix-network",
+          "domain": "multi-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/multiply"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "multicultural",
+          "pos": "adjective",
+          "definition_zh": "包含或融合多种文化的；多元文化的",
+          "definition_en": "Including or combining people and customs from several cultures.",
+          "example_en": "Toronto is a multicultural city where people from many backgrounds live and work together.",
+          "example_zh": "多伦多是一座多元文化城市，来自不同背景的人在这里共同生活和工作。",
+          "prompt": "Toronto is a ___ city where people from many backgrounds live and work together.",
+          "answer": [
+            "multicultural"
+          ],
+          "sense_key": "multicultural-multi-prefix-network",
+          "domain": "multi-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/multicultural"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "multi-：多与多个前缀",
+        "focus": "multi-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：multi- 的核心是“多”，分别落在媒介与语言、倍数与相乘、文化三类词基上；multiple、multiply 经法语来自拉丁语，其余三个是较晚出现的组合词，历史路径在 teaching 中说明。",
+        "nodes": [
+          {
+            "word": "multimedia",
+            "label": "多媒体"
+          },
+          {
+            "word": "multilingual",
+            "label": "多语言的"
+          },
+          {
+            "word": "multiple",
+            "label": "多个的"
+          },
+          {
+            "word": "multiply",
+            "label": "成倍增加；相乘"
+          },
+          {
+            "word": "multicultural",
+            "label": "多元文化的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "multimedia": {
+            "memory": "multi-（多）+ media（媒介）：把文字、声音、图像等多种媒介合在一起。",
+            "caution": "multimedia 通常作不可数名词或定语，不说 multimedias；media 是 medium 的复数，不要把它当单数。",
+            "syllables": [
+              "mul",
+              "ti",
+              "me",
+              "di",
+              "a"
+            ],
+            "phonetic": ".mʌlti'mi:diә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "multi",
+                "kind": "prefix",
+                "meaning": "多"
+              },
+              {
+                "text": "media",
+                "kind": "base",
+                "meaning": "媒介；medium 的复数"
+              }
+            ],
+            "origin_note": "multimedia 由 multi-“多”加 media“媒介”构成，是随多种传播媒介和计算机技术发展出现的现代词；media 源自拉丁 medium。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/multimedia"
+            ]
+          },
+          "multilingual": {
+            "memory": "multi-（多）+ lingual（语言的）：能使用多种语言的。",
+            "caution": "multilingual 指使用多种语言的人、文本或环境；只涉及两种语言时用 bilingual。lingual 来自拉丁 lingua“舌头、语言”，在现代英语中很少单独使用。",
+            "syllables": [
+              "mul",
+              "ti",
+              "lin",
+              "gual"
+            ],
+            "phonetic": ".mʌlti'liŋgwәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "multi",
+                "kind": "prefix",
+                "meaning": "多"
+              },
+              {
+                "text": "lingual",
+                "kind": "base",
+                "meaning": "语言的；拉丁 lingua“舌头、语言”"
+              }
+            ],
+            "origin_note": "multilingual 由 multi-“多”加 lingual“语言的”构成；lingual 源自拉丁 lingua“舌头、语言”。这是现代构词，不是拉丁语原词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/multilingual"
+            ]
+          },
+          "multiple": {
+            "memory": "multi-（多）+ -ple（折，拉丁 -plex）：多重折在一起 → 多个的。",
+            "caution": "本课取形容词“多个的”；数学语境中 multiple 还可作名词“倍数”（如 common multiple 公倍数）。不要与动词 multiply 混淆。",
+            "syllables": [
+              "mul",
+              "ti",
+              "ple"
+            ],
+            "phonetic": "'mʌltipl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "multi",
+                "kind": "prefix",
+                "meaning": "多"
+              },
+              {
+                "text": "ple",
+                "kind": "base",
+                "meaning": "折；重（拉丁 -plex）"
+              }
+            ],
+            "origin_note": "multiple 经法语进入英语，来自晚期拉丁 multiplus，可追溯到拉丁 multiplex“多重的”：multi-“多”+ -plex“折”。现代英语的 -ple 不是能产后缀，只保留在一批借词里。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/multiple"
+            ]
+          },
+          "multiply": {
+            "memory": "multi-（多）+ ply（折；叠，拉丁 plicare）：层层叠多 → 成倍增加、相乘。",
+            "caution": "multiply 还常表示生物“繁殖、大量增加”（Bacteria multiply quickly），那是“数量变多”的引申；本课把“增加”与“相乘”放在同一核心义下。",
+            "syllables": [
+              "mul",
+              "ti",
+              "ply"
+            ],
+            "phonetic": "'mʌltiplai",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "multi",
+                "kind": "prefix",
+                "meaning": "多"
+              },
+              {
+                "text": "ply",
+                "kind": "root",
+                "meaning": "折；叠（拉丁 plicare）"
+              }
+            ],
+            "origin_note": "multiply 来自中古英语 multiplien，经古法语 multiplier 源自拉丁 multiplicare“使成倍增加”，由 multus“多”与 plicare“折、叠”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/multiply"
+            ]
+          },
+          "multicultural": {
+            "memory": "multi-（多）+ cultural（文化的）：包含多种文化的。",
+            "caution": "multicultural 形容社会、城市、教育等包含多种文化；它不是可数名词。cultural 源自拉丁 cultura“耕作、培养”，后来发展出“文化”义。",
+            "syllables": [
+              "mul",
+              "ti",
+              "cul",
+              "tur",
+              "al"
+            ],
+            "phonetic": ".mʌlti'kʌltʃәrәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "multi",
+                "kind": "prefix",
+                "meaning": "多"
+              },
+              {
+                "text": "cultural",
+                "kind": "base",
+                "meaning": "文化的"
+              }
+            ],
+            "origin_note": "multicultural 由 multi-“多”加 cultural“文化的”构成，是现代英语构词；cultural 来自拉丁 cultura。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/multicultural"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "multi-root",
+          "nodes": [
+            {
+              "id": "multi-root",
+              "kind": "root",
+              "title": "multi-",
+              "meaning": "多；多个 · 拉丁 multus"
+            },
+            {
+              "id": "media-rule",
+              "kind": "rule",
+              "title": "多种媒介与语言",
+              "meaning": "multi- + media / lingual：多种媒介、多种语言"
+            },
+            {
+              "id": "fold-rule",
+              "kind": "rule",
+              "title": "多倍与相乘",
+              "meaning": "multi- + 拉丁 -plex / plicare：多重折叠 → 倍数、成倍增加"
+            },
+            {
+              "id": "culture-rule",
+              "kind": "rule",
+              "title": "多种文化",
+              "meaning": "multi- + cultural：多种文化共存"
+            },
+            {
+              "id": "multimedia",
+              "kind": "word",
+              "word": "multimedia"
+            },
+            {
+              "id": "multilingual",
+              "kind": "word",
+              "word": "multilingual"
+            },
+            {
+              "id": "multiple",
+              "kind": "word",
+              "word": "multiple"
+            },
+            {
+              "id": "multiply",
+              "kind": "word",
+              "word": "multiply"
+            },
+            {
+              "id": "multicultural",
+              "kind": "word",
+              "word": "multicultural"
+            }
+          ],
+          "edges": [
+            {
+              "source": "multi-root",
+              "target": "media-rule",
+              "label": "多种媒介与语言",
+              "explanation": "把 multi- 的“多”用在媒介和语言上：同时使用多种媒介，或使用多种语言。",
+              "basis": "grouping"
+            },
+            {
+              "source": "multi-root",
+              "target": "fold-rule",
+              "label": "多倍 · 多重",
+              "explanation": "拉丁语以 multus“多”与 -plex“折”构成 multiplex“多重的”，英语 multiple、multiply 都从这条线发展。学习时可记作“多 + 折/叠”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "multi-root",
+              "target": "culture-rule",
+              "label": "多种文化",
+              "explanation": "把“多”用在文化上：一个社会包含多种文化背景的人与习俗。",
+              "basis": "grouping"
+            },
+            {
+              "source": "media-rule",
+              "target": "multimedia",
+              "label": "multi- + media",
+              "explanation": "multi-“多”+ media“媒介”，指文字、声音、图像、视频等多种媒介合用。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "media-rule",
+              "target": "multilingual",
+              "label": "multi- + lingual",
+              "explanation": "multi-“多”+ lingual“语言的”（拉丁 lingua“舌头、语言”），表示使用多种语言的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "fold-rule",
+              "target": "multiple",
+              "label": "multi- + -ple（拉丁 -plex）",
+              "explanation": "multiple 经法语来自晚期拉丁 multiplus / 拉丁 multiplex；现代可分析为 multi-“多”+ -ple“折”，表示“多个的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "fold-rule",
+              "target": "multiply",
+              "label": "multi- + -ply（拉丁 plicare）",
+              "explanation": "multiply 来自拉丁 multiplicare，由 multus“多”与 plicare“折、叠”构成，表示成倍增加、相乘。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "culture-rule",
+              "target": "multicultural",
+              "label": "multi- + cultural",
+              "explanation": "multi-“多”+ cultural“文化的”，表示包含或融合多种文化的。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "multi- 来自拉丁 multus“多”。拉丁语已有 multiplex“多重的”，英语 multiple、multiply 经法语从这一线进入；multimedia、multilingual、multicultural 则是较晚出现的 multi- 组合词。五个词共享前缀，但借入路径和词基来源不同，不能当成同一条历史派生链。",
+          "stages": [
+            {
+              "label": "拉丁 multus",
+              "meaning": "多；许多"
+            },
+            {
+              "label": "拉丁 multiplex / multiplicare",
+              "meaning": "多重的；使成倍增加"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "multiple、multiply 进入英语"
+            },
+            {
+              "label": "现代组合词",
+              "meaning": "multimedia、multilingual、multicultural 由 multi- 加词基构成"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/multi-",
+            "https://en.wiktionary.org/wiki/multiple",
+            "https://en.wiktionary.org/wiki/multiply",
+            "https://en.wiktionary.org/wiki/multimedia",
+            "https://en.wiktionary.org/wiki/multicultural"
+          ]
+        }
+      }
+    }
+  ]
+}

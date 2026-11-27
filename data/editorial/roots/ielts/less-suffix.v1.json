@@ -1,0 +1,403 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "less-suffix",
+      "version": 1,
+      "title": "-less：没有……的形容词后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -less：它源自古英语 -lēas“没有、缺少”，是英语本土的日耳曼语后缀，加在名词后构成形容词，表示“没有……的”。hope、care、use、home 表示本应拥有的事物或品质，加 -less 后得到“没有希望、不小心、没有用处、无家可归”等义；end 表示界限，加 -less 得到“没有尽头”。五个词基都是自由名词，拼写不变。注意独立单词 less“更少”与后缀 -less 来源不同，不要按“更少”理解。",
+      "senses": [
+        {
+          "word": "hopeless",
+          "pos": "adjective",
+          "definition_zh": "没有希望的；看来无法成功或改善的",
+          "definition_en": "Having no hope of success or improvement.",
+          "example_en": "Without new funding, the plan to reopen the library looked hopeless.",
+          "example_zh": "没有新的资金，重开图书馆的计划看起来毫无希望。",
+          "prompt": "Without new funding, the plan to reopen the library looked ___.",
+          "answer": [
+            "hopeless"
+          ],
+          "sense_key": "hopeless-less-suffix-network",
+          "domain": "less-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/hopeless"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "careless",
+          "pos": "adjective",
+          "definition_zh": "粗心的；因不够注意而容易出错的",
+          "definition_en": "Not taking enough care, so that mistakes are made.",
+          "example_en": "A careless error in the report changed the final figure.",
+          "example_zh": "报告里一个粗心的错误改变了最终数字。",
+          "prompt": "A ___ error in the report changed the final figure.",
+          "answer": [
+            "careless"
+          ],
+          "sense_key": "careless-less-suffix-network",
+          "domain": "less-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/careless"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "endless",
+          "pos": "adjective",
+          "definition_zh": "没完没了的；似乎没有尽头的",
+          "definition_en": "Seeming to continue forever, with no end.",
+          "example_en": "After an endless series of delays, the train finally arrived.",
+          "example_zh": "经过一连串没完没了的延误，火车终于到了。",
+          "prompt": "After an ___ series of delays, the train finally arrived.",
+          "answer": [
+            "endless"
+          ],
+          "sense_key": "endless-less-suffix-network",
+          "domain": "less-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/endless"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "useless",
+          "pos": "adjective",
+          "definition_zh": "无用的；不能达到目的的",
+          "definition_en": "Not useful or effective for a purpose.",
+          "example_en": "Without a signal, the map app was useless on the mountain trail.",
+          "example_zh": "没有信号时，地图应用在登山步道上毫无用处。",
+          "prompt": "Without a signal, the map app was ___ on the mountain trail.",
+          "answer": [
+            "useless"
+          ],
+          "sense_key": "useless-less-suffix-network",
+          "domain": "less-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/useless"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "homeless",
+          "pos": "adjective",
+          "definition_zh": "无家可归的；没有住所的",
+          "definition_en": "Having no home or place to live.",
+          "example_en": "The city opened a winter shelter for homeless families.",
+          "example_zh": "这座城市为无家可归的家庭开设了一处冬季收容所。",
+          "prompt": "The city opened a winter shelter for ___ families.",
+          "answer": [
+            "homeless"
+          ],
+          "sense_key": "homeless-less-suffix-network",
+          "domain": "less-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/homeless"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-less：没有……的形容词后缀",
+        "focus": "-less",
+        "note": "从左向右沿规则学习。箭头表示现代构词与学习分支：hope、care、use、home 加 -less 表示缺少本应拥有的事物或品质；end 加 -less 表示没有尽头。五个词基拼写都不变。less 是独立的比较词，与后缀 -less 来源不同，不并入本树的构词规则。",
+        "nodes": [
+          {
+            "word": "hopeless",
+            "label": "无希望的"
+          },
+          {
+            "word": "careless",
+            "label": "粗心的"
+          },
+          {
+            "word": "endless",
+            "label": "没完没了的"
+          },
+          {
+            "word": "useless",
+            "label": "无用的"
+          },
+          {
+            "word": "homeless",
+            "label": "无家可归的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "hopeless": {
+            "memory": "hope（希望）+ -less（没有……的）：没有希望的。",
+            "caution": "hopeless 可形容处境或结果“没有希望”；口语中 be hopeless at sth 表示“极不擅长”，如 hopeless at maths，本课取前义。",
+            "syllables": [
+              "hope",
+              "less"
+            ],
+            "phonetic": "'hәuplis",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "hope",
+                "kind": "base",
+                "meaning": "希望"
+              },
+              {
+                "text": "less",
+                "kind": "suffix",
+                "meaning": "没有……的"
+              }
+            ],
+            "origin_note": "由 hope 加 -less 构成；-less 源自古英语 -lēas，表示“没有、缺少”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/hopeless",
+              "https://en.wiktionary.org/wiki/-less"
+            ]
+          },
+          "careless": {
+            "memory": "care（小心；关心）+ -less（没有……的）：没有小心 → 粗心的。",
+            "caution": "careless 是“不小心的、粗心的”；carefree 是“无忧无虑的”，两者不要混用。",
+            "syllables": [
+              "care",
+              "less"
+            ],
+            "phonetic": "'kєәlis",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "care",
+                "kind": "base",
+                "meaning": "小心；关心"
+              },
+              {
+                "text": "less",
+                "kind": "suffix",
+                "meaning": "没有……的"
+              }
+            ],
+            "origin_note": "由 care 加 -less 构成；-less 源自古英语 -lēas，表示“没有、缺少”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/careless",
+              "https://en.wiktionary.org/wiki/-less"
+            ]
+          },
+          "endless": {
+            "memory": "end（尽头）+ -less（没有……的）：没有尽头 → 没完没了的。",
+            "caution": "endless 常带夸张语气，表示“似乎没完没了”，不一定是字面上的无限；本课取“没完没了”的常用义。",
+            "syllables": [
+              "end",
+              "less"
+            ],
+            "phonetic": "'endlis",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "end",
+                "kind": "base",
+                "meaning": "尽头"
+              },
+              {
+                "text": "less",
+                "kind": "suffix",
+                "meaning": "没有……的"
+              }
+            ],
+            "origin_note": "由 end 加 -less 构成；-less 源自古英语 -lēas，表示“没有、缺少”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/endless",
+              "https://en.wiktionary.org/wiki/-less"
+            ]
+          },
+          "useless": {
+            "memory": "use（用途）+ -less（没有……的）：没有用途的。",
+            "caution": "useless 是“没有用处、无效的”，反义词是 useful；拼写是 use + less，不要漏掉词基末尾的 e。",
+            "syllables": [
+              "use",
+              "less"
+            ],
+            "phonetic": "'ju:slis",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "use",
+                "kind": "base",
+                "meaning": "用途"
+              },
+              {
+                "text": "less",
+                "kind": "suffix",
+                "meaning": "没有……的"
+              }
+            ],
+            "origin_note": "由 use 加 -less 构成；-less 源自古英语 -lēas，表示“没有、缺少”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/useless",
+              "https://en.wiktionary.org/wiki/-less"
+            ]
+          },
+          "homeless": {
+            "memory": "home（家）+ -less（没有……的）：没有家的。",
+            "caution": "homeless 指“没有住所的”；homely 是“家常的、朴素的”（英式还可指“不好看的”），词形相近但意义不同。",
+            "syllables": [
+              "home",
+              "less"
+            ],
+            "phonetic": "'hәumlis",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "home",
+                "kind": "base",
+                "meaning": "家"
+              },
+              {
+                "text": "less",
+                "kind": "suffix",
+                "meaning": "没有……的"
+              }
+            ],
+            "origin_note": "由 home 加 -less 构成；-less 源自古英语 -lēas，表示“没有、缺少”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/homeless",
+              "https://en.wiktionary.org/wiki/-less"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "less-root",
+          "nodes": [
+            {
+              "id": "less-root",
+              "kind": "root",
+              "title": "-less",
+              "meaning": "没有……的 · 古英语 -lēas"
+            },
+            {
+              "id": "lacking-rule",
+              "kind": "rule",
+              "title": "缺少应有之物",
+              "meaning": "hope / care / use / home + -less：没有希望、小心、用途或家"
+            },
+            {
+              "id": "limit-rule",
+              "kind": "rule",
+              "title": "没有尽头",
+              "meaning": "end + -less：没有终点、没完没了"
+            },
+            {
+              "id": "hopeless",
+              "kind": "word",
+              "word": "hopeless"
+            },
+            {
+              "id": "careless",
+              "kind": "word",
+              "word": "careless"
+            },
+            {
+              "id": "useless",
+              "kind": "word",
+              "word": "useless"
+            },
+            {
+              "id": "homeless",
+              "kind": "word",
+              "word": "homeless"
+            },
+            {
+              "id": "endless",
+              "kind": "word",
+              "word": "endless"
+            }
+          ],
+          "edges": [
+            {
+              "source": "less-root",
+              "target": "lacking-rule",
+              "label": "缺少应有之物",
+              "explanation": "hope、care、use、home 都表示本应拥有的事物或品质；加 -less 后表示缺少它们，得到消极或失去某种保障的状态。",
+              "basis": "grouping"
+            },
+            {
+              "source": "less-root",
+              "target": "limit-rule",
+              "label": "没有尽头",
+              "explanation": "end 表示界限或终点；加 -less 后表示没有尽头，常用来形容似乎永远持续的事情。",
+              "basis": "grouping"
+            },
+            {
+              "source": "lacking-rule",
+              "target": "hopeless",
+              "label": "hope + -less",
+              "explanation": "hope“希望”加 -less“没有……的”，得到“没有希望的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "lacking-rule",
+              "target": "careless",
+              "label": "care + -less",
+              "explanation": "care“小心、关心”加 -less，得到“没有小心的、粗心的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "lacking-rule",
+              "target": "useless",
+              "label": "use + -less",
+              "explanation": "use“用途”加 -less，得到“没有用途的、无用的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "lacking-rule",
+              "target": "homeless",
+              "label": "home + -less",
+              "explanation": "home“家”加 -less，得到“没有家的、无家可归的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "limit-rule",
+              "target": "endless",
+              "label": "end + -less",
+              "explanation": "end“尽头”加 -less，得到“没有尽头的、没完没了的”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-less 源自古英语 -lēas，表示“没有、缺少”，是英语本土的日耳曼语后缀。它加在名词后构成形容词，表示缺少该名词所指的事物或性质。本课五词中，hope、care、use、home 都直接加 -less 且拼写不变；end 加 -less 表示“没有尽头”。独立单词 less“更少”与后缀 -less 来源不同，不应混为一谈。",
+          "stages": [
+            {
+              "label": "古英语 -lēas",
+              "meaning": "表示“没有、缺少”，加在名词后构成形容词"
+            },
+            {
+              "label": "中古英语 -les / -leas",
+              "meaning": "拼写简化，继续构成表示“缺少”的形容词"
+            },
+            {
+              "label": "现代英语 -less",
+              "meaning": "hope、care、end、use、home 等自由名词直接加 -less"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-less",
+            "https://en.wiktionary.org/wiki/hopeless",
+            "https://en.wiktionary.org/wiki/careless",
+            "https://en.wiktionary.org/wiki/endless",
+            "https://en.wiktionary.org/wiki/useless",
+            "https://en.wiktionary.org/wiki/homeless"
+          ]
+        }
+      }
+    }
+  ]
+}

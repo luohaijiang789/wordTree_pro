@@ -1,0 +1,439 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "nat-family",
+      "version": 1,
+      "title": "nat：出生与天生词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 nat：核心是拉丁 nasci“出生”，其分词词干 nāt- 发展出“天生、本性、族群、出生之前”几条线；native、nature、nation 经古法语进入英语，innate 经中古英语借自拉丁，prenatal 由现代构词形成，不能把所有同源词当成英语内部的自由拼接。",
+      "senses": [
+        {
+          "word": "native",
+          "pos": "adjective / noun",
+          "definition_zh": "在某地出生或天然生长的；本地出生的人",
+          "definition_en": "Born or naturally growing in a particular place; a person born in that place.",
+          "example_en": "These plants are native to the coastal wetlands.",
+          "example_zh": "这些植物原产于沿海湿地。",
+          "prompt": "These plants are ___ to the coastal wetlands.",
+          "answer": [
+            "native"
+          ],
+          "sense_key": "native-nat-network",
+          "domain": "nat-birth-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/native"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "nature",
+          "pos": "noun",
+          "definition_zh": "人类建造之外的山川、动植物与物理过程；大自然",
+          "definition_en": "The natural world of landscapes, plants, animals, and physical processes, as opposed to things made by people.",
+          "example_en": "The children spent the afternoon exploring nature in the nearby forest.",
+          "example_zh": "孩子们下午在附近的森林里探索大自然。",
+          "prompt": "The children spent the afternoon exploring ___ in the nearby forest.",
+          "answer": [
+            "nature"
+          ],
+          "sense_key": "nature-nat-network",
+          "domain": "nat-birth-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/nature"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "nation",
+          "pos": "noun",
+          "definition_zh": "共享领土、历史与认同的庞大人群或其政治共同体；国家、民族",
+          "definition_en": "A large group of people sharing a territory, history, and identity, or the country they form.",
+          "example_en": "The whole nation watched the final match on television.",
+          "example_zh": "全国人都在电视上观看了决赛。",
+          "prompt": "The whole ___ watched the final match on television.",
+          "answer": [
+            "nation"
+          ],
+          "sense_key": "nation-nat-network",
+          "domain": "nat-birth-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/nation"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "innate",
+          "pos": "adjective",
+          "definition_zh": "出生时就具有、并非后天学得的；天生的",
+          "definition_en": "Present from birth rather than learned or acquired later.",
+          "example_en": "She has an innate ability to remember faces.",
+          "example_zh": "她有记住面孔的天生能力。",
+          "prompt": "She has an ___ ability to remember faces.",
+          "answer": [
+            "innate"
+          ],
+          "sense_key": "innate-nat-network",
+          "domain": "nat-birth-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/innate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "prenatal",
+          "pos": "adjective",
+          "definition_zh": "发生在出生之前的；孕期的、产前的",
+          "definition_en": "Happening or existing before birth; relating to pregnancy.",
+          "example_en": "The clinic offers prenatal care to expectant mothers.",
+          "example_zh": "这家诊所为孕妇提供产前护理。",
+          "prompt": "The clinic offers ___ care to expectant mothers.",
+          "answer": [
+            "prenatal"
+          ],
+          "sense_key": "prenatal-nat-network",
+          "domain": "nat-birth-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/prenatal"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "nat：出生与天生词族",
+        "focus": "nat",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；native、nature、nation 经古法语借入，innate 经中古英语借自拉丁，prenatal 由现代构词加 natal 构成，不把同源词当成英语内部的自由拼接。",
+        "nodes": [
+          {
+            "word": "native",
+            "label": "本地的；本地人"
+          },
+          {
+            "word": "nature",
+            "label": "大自然"
+          },
+          {
+            "word": "nation",
+            "label": "国家；民族"
+          },
+          {
+            "word": "innate",
+            "label": "天生的"
+          },
+          {
+            "word": "prenatal",
+            "label": "出生前的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "native": {
+            "memory": "nat（出生）+ -ive：生来就属于某地 → 本地的、土生的。",
+            "caution": "native 可作形容词或名词，a native of 表示“本地出生的人”；不要与 nation“国家、民族”混用。",
+            "syllables": [
+              "na",
+              "tive"
+            ],
+            "phonetic": "'neitiv",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "nat",
+                "kind": "root",
+                "meaning": "出生"
+              },
+              {
+                "text": "ive",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ],
+            "origin_note": "经中古英语 natif、古法语 natif 进入英语，源自拉丁 nātīvus“天生的、出生地的”，其词根为 nātus“出生”（nasci 的分词）。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/native"
+            ]
+          },
+          "nature": {
+            "memory": "nat（出生）+ -ure：生来就有的性质 → 本性，再引申为大自然。",
+            "caution": "nature 还可指“本性、性质”，本课取“大自然”义；-ure 是名词词尾，不是现代英语可随意加在 nat 后的规则。",
+            "syllables": [
+              "na",
+              "ture"
+            ],
+            "phonetic": "'neitʃә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "nat",
+                "kind": "root",
+                "meaning": "出生"
+              },
+              {
+                "text": "ure",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "经古法语 nature 进入英语，源自拉丁 nātūra“出生、本性、自然秩序”，可追溯到 nātus“出生的”（nasci 的分词）。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/nature"
+            ]
+          },
+          "nation": {
+            "memory": "nat（出生）+ -ion：因出生而归属的人群 → 民族、国家。",
+            "caution": "nation 指国家或民族；national 是形容词但不在本课词单。不要把 nation 与 native 当作可互换的词。",
+            "syllables": [
+              "na",
+              "tion"
+            ],
+            "phonetic": "'neiʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "nat",
+                "kind": "root",
+                "meaning": "出生"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "经古法语 nation 进入英语，源自拉丁 nātiō“出生、族群、民族”（宾格 nātiōnem），与动词 nasci“出生”同源。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/nation"
+            ]
+          },
+          "innate": {
+            "memory": "in-（在内）+ nat（出生）：出生时就带在身上的 → 天生的。",
+            "caution": "innate 是形容词，常修饰能力、倾向；词尾 e 不是后缀，来自拉丁 innātus 的英语拼写。",
+            "syllables": [
+              "in",
+              "nate"
+            ],
+            "phonetic": "i'neit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "在内"
+              },
+              {
+                "text": "nat",
+                "kind": "root",
+                "meaning": "出生"
+              },
+              {
+                "text": "e",
+                "kind": "base",
+                "meaning": "拉丁词尾 -us 脱落后的英语拼写词尾"
+              }
+            ],
+            "origin_note": "经中古英语 innat(e) 借自拉丁 innātus“天生的”，由 in-“在内”加 nātus“出生的”（nasci 的分词）构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/innate"
+            ]
+          },
+          "prenatal": {
+            "memory": "pre-（之前）+ nat（出生）+ -al：出生之前的 → 产前的、孕期的。",
+            "caution": "prenatal 是形容词，常用于医疗语境；反义 postnatal 指出生之后。",
+            "syllables": [
+              "pre",
+              "na",
+              "tal"
+            ],
+            "phonetic": ".pri:'neitl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pre",
+                "kind": "prefix",
+                "meaning": "之前"
+              },
+              {
+                "text": "nat",
+                "kind": "root",
+                "meaning": "出生"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ],
+            "origin_note": "由 pre-“之前”加 natal 构成；natal 源自拉丁 nātālis“出生的”，可追溯到 nātus“出生的”（nasci 的分词）。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/prenatal",
+              "https://en.wiktionary.org/wiki/natal"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "nat-root",
+          "nodes": [
+            {
+              "id": "nat-root",
+              "kind": "root",
+              "title": "nat",
+              "meaning": "出生 · 拉丁 nasci / nātus"
+            },
+            {
+              "id": "born-rule",
+              "kind": "rule",
+              "title": "出生 · 天生",
+              "meaning": "nat + -ive；in- + nat"
+            },
+            {
+              "id": "nature-rule",
+              "kind": "rule",
+              "title": "出生带来的本性",
+              "meaning": "nat + -ure：本性 → 自然"
+            },
+            {
+              "id": "nation-rule",
+              "kind": "rule",
+              "title": "同出生的人群",
+              "meaning": "nat + -ion：民族、国家"
+            },
+            {
+              "id": "prenatal-rule",
+              "kind": "rule",
+              "title": "出生之前",
+              "meaning": "pre- + nat + -al"
+            },
+            {
+              "id": "native",
+              "kind": "word",
+              "word": "native"
+            },
+            {
+              "id": "nature",
+              "kind": "word",
+              "word": "nature"
+            },
+            {
+              "id": "nation",
+              "kind": "word",
+              "word": "nation"
+            },
+            {
+              "id": "innate",
+              "kind": "word",
+              "word": "innate"
+            },
+            {
+              "id": "prenatal",
+              "kind": "word",
+              "word": "prenatal"
+            }
+          ],
+          "edges": [
+            {
+              "source": "nat-root",
+              "target": "born-rule",
+              "label": "出生 · 天生",
+              "explanation": "nat 的核心是“出生”。拉丁 nātīvus“天生的、出生地的”与 innātus“天生的”都从这一意象发展。",
+              "basis": "grouping"
+            },
+            {
+              "source": "nat-root",
+              "target": "nature-rule",
+              "label": "出生带来的本性",
+              "explanation": "拉丁 nātūra 原指“出生、本性”，由此发展出“大自然”的现代义。",
+              "basis": "grouping"
+            },
+            {
+              "source": "nat-root",
+              "target": "nation-rule",
+              "label": "同出生的人群",
+              "explanation": "拉丁 nātiō 原指“出生、族群”，再由共同出身的人群引申为民族、国家。",
+              "basis": "grouping"
+            },
+            {
+              "source": "nat-root",
+              "target": "prenatal-rule",
+              "label": "出生之前",
+              "explanation": "pre- 加 nat 词干再加 -al，把时间定在出生之前。",
+              "basis": "grouping"
+            },
+            {
+              "source": "born-rule",
+              "target": "native",
+              "label": "nat + -ive",
+              "explanation": "拉丁 nātīvus 的 -īvus 对应英语 -ive；native 表示出生或天然生长于某地。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "born-rule",
+              "target": "innate",
+              "label": "in- + nat",
+              "explanation": "in-“在内”加 nātus“出生”，表示出生时已具有的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "nature-rule",
+              "target": "nature",
+              "label": "nat + -ure",
+              "explanation": "拉丁 nātūra 对应英语 nature，-ure 构成名词，表示出生带来的本性。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "nation-rule",
+              "target": "nation",
+              "label": "nat + -ion",
+              "explanation": "拉丁 nātiō 对应英语 nation，-ion 构成名词，表示共同出身的人群。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "prenatal-rule",
+              "target": "prenatal",
+              "label": "pre- + nat + -al",
+              "explanation": "pre-“之前”加 natal（源自 nātālis“出生的”），表示出生之前的。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "nat 词族的核心是拉丁 nasci“出生”，分词词干 nāt- 见于 nātīvus、nātūra、nātiō、nātālis 等派生词。native、nature、nation 经古法语进入英语，innate 经中古英语借自拉丁，prenatal 由 pre- 加 natal 构成；现代英语可借 nat“出生”理解，但各词是现代整词，不是英语里的自由拼接。",
+          "stages": [
+            {
+              "label": "拉丁 nasci / nātus",
+              "meaning": "出生；被生出"
+            },
+            {
+              "label": "拉丁派生词",
+              "meaning": "nātīvus“天生的”、nātūra“本性”、nātiō“族群”、nātālis“出生的”"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "native、nature、nation 经古法语；innate 经中古英语借自拉丁"
+            },
+            {
+              "label": "现代构词",
+              "meaning": "prenatal 由 pre- 加 natal 构成"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/native",
+            "https://en.wiktionary.org/wiki/nature",
+            "https://en.wiktionary.org/wiki/nation",
+            "https://en.wiktionary.org/wiki/innate",
+            "https://en.wiktionary.org/wiki/prenatal"
+          ]
+        }
+      }
+    }
+  ]
+}

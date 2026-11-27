@@ -1,0 +1,443 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "migr-family",
+      "version": 1,
+      "title": "migr：迁移词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 migr：核心是拉丁 migrāre“迁移、离开”，再分清迁入的 immigrant、迁出的 emigrate、迁移行为与动物迁徙的 migration，以及有迁徙习性的 migratory；im- 与 e-/ex- 的方向是关键，不能把五个词当成同一条现代派生链。",
+      "senses": [
+        {
+          "word": "migrate",
+          "pos": "verb",
+          "definition_zh": "（人或动物）从一地区迁往另一地区，尤指随季节或为谋生而迁移",
+          "definition_en": "To move from one region or country to another, especially regularly or at a particular time of year.",
+          "example_en": "Every autumn, thousands of birds migrate south along this coastline.",
+          "example_zh": "每年秋天，成千上万只鸟沿着这条海岸线向南迁徙。",
+          "prompt": "Every autumn, thousands of birds ___ south along this coastline.",
+          "answer": [
+            "migrate"
+          ],
+          "sense_key": "migrate-migr-network",
+          "domain": "migr-move-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/migrate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "immigrant",
+          "pos": "noun",
+          "definition_zh": "从外国迁入并在当地长期居住的人；移民（迁入者）",
+          "definition_en": "A person who comes to live permanently in a country that is not their own.",
+          "example_en": "Many immigrants in the city run small shops near the old market.",
+          "example_zh": "这座城市里的许多移民在老市场附近经营小店铺。",
+          "prompt": "Many ___ in the city run small shops near the old market.",
+          "answer": [
+            "immigrant"
+          ],
+          "sense_key": "immigrant-migr-network",
+          "domain": "migr-move-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/immigrant"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "emigrate",
+          "pos": "verb",
+          "definition_zh": "离开本国，移居到另一个国家长期生活",
+          "definition_en": "To leave your own country and go to live permanently in another one.",
+          "example_en": "Her grandparents emigrated from Ireland in the 1950s.",
+          "example_zh": "她的祖父母在二十世纪五十年代从爱尔兰移居国外。",
+          "prompt": "Her grandparents ___ from Ireland in the 1950s.",
+          "answer": [
+            "emigrate"
+          ],
+          "sense_key": "emigrate-migr-network",
+          "domain": "migr-move-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/emigrate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "migration",
+          "pos": "noun",
+          "definition_zh": "人口或动物从一个地区迁往另一地区的行为；迁徙、移居",
+          "definition_en": "The movement of people or animals from one region or country to another.",
+          "example_en": "The migration of whales brings tourists to this coast every winter.",
+          "example_zh": "每年冬天，鲸鱼的迁徙都会吸引游客来到这片海岸。",
+          "prompt": "The ___ of whales brings tourists to this coast every winter.",
+          "answer": [
+            "migration"
+          ],
+          "sense_key": "migration-migr-network",
+          "domain": "migr-move-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/migration"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "migratory",
+          "pos": "adjective",
+          "definition_zh": "（鸟兽）有迁徙习性的，随季节从一个地区迁移到另一地区的",
+          "definition_en": "Of an animal or bird, moving regularly from one region to another with the seasons.",
+          "example_en": "The wetland provides food for migratory birds during their long journey.",
+          "example_zh": "湿地在候鸟漫长的旅途中为它们提供食物。",
+          "prompt": "The wetland provides food for ___ birds during their long journey.",
+          "answer": [
+            "migratory"
+          ],
+          "sense_key": "migratory-migr-network",
+          "domain": "migr-move-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/migratory"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "migr：迁移词族",
+        "focus": "migr",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；im- 与 e-/ex- 的方向区别、migrate 到 migration/migratory 的词干变化都在边上说明。",
+        "nodes": [
+          {
+            "word": "migrate",
+            "label": "迁移；移居"
+          },
+          {
+            "word": "immigrant",
+            "label": "移民（迁入者）"
+          },
+          {
+            "word": "emigrate",
+            "label": "移居国外（迁出）"
+          },
+          {
+            "word": "migration",
+            "label": "迁移；迁徙"
+          },
+          {
+            "word": "migratory",
+            "label": "有迁徙习性的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "migrate": {
+            "memory": "migr（迁移）+ -ate（动词）：迁走、移居。",
+            "caution": "migrate 本身不标方向，方向由 from/to 或上下文决定；注意与 emigrate（迁出）、immigrant（迁入者）区分。",
+            "syllables": [
+              "mi",
+              "grate"
+            ],
+            "phonetic": "'maigreit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "migr",
+                "kind": "root",
+                "meaning": "迁移"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词形式"
+              }
+            ],
+            "origin_note": "英语 migrate 借自拉丁 migrātus，即 migrāre“迁移、离开”的过去分词，17 世纪进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/migrate"
+            ]
+          },
+          "immigrant": {
+            "memory": "im-（向内）+ migr（迁移）+ -ant（人）：迁入的人。",
+            "caution": "immigrant 强调“迁入的人”；emigrant 指“迁出的人”，方向相反。immigrant 也可作形容词，本课取名词义。",
+            "syllables": [
+              "im",
+              "mi",
+              "grant"
+            ],
+            "phonetic": "'imigrәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "im",
+                "kind": "prefix",
+                "meaning": "向内（in- 在 m 前的拼写变体）"
+              },
+              {
+                "text": "migr",
+                "kind": "root",
+                "meaning": "迁移"
+              },
+              {
+                "text": "ant",
+                "kind": "suffix",
+                "meaning": "人"
+              }
+            ],
+            "origin_note": "英语 immigrant 源自拉丁 immigrāns，即 immigrāre“迁入”的现在分词，由 in-“向内”+ migrāre“迁移”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/immigrant"
+            ]
+          },
+          "emigrate": {
+            "memory": "e-（向外）+ migr（迁移）+ -ate（动词）：迁出本国。",
+            "caution": "emigrate 强调“迁出”，常与 from 连用；immigrate 强调“迁入”，常与 to 连用。emigrate 通常不及物。",
+            "syllables": [
+              "em",
+              "i",
+              "grate"
+            ],
+            "phonetic": "'emigreit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "e",
+                "kind": "prefix",
+                "meaning": "向外（ex- 的拼写变体）"
+              },
+              {
+                "text": "migr",
+                "kind": "root",
+                "meaning": "迁移"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词形式"
+              }
+            ],
+            "origin_note": "英语 emigrate 源自拉丁 ēmigrātus，即 ēmigrāre“迁离”的过去分词，由 ex-“向外”+ migrāre“迁移”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/emigrate"
+            ]
+          },
+          "migration": {
+            "memory": "migr（迁移）+ -ation（名词）：迁移这件事。",
+            "caution": "migration 也可指数据或系统的迁移；本课取人与动物在地理上移动的义。",
+            "syllables": [
+              "mi",
+              "gra",
+              "tion"
+            ],
+            "phonetic": "mai'greiʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "migr",
+                "kind": "root",
+                "meaning": "迁移"
+              },
+              {
+                "text": "ation",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "英语 migration 经中古法语 migration 借入，源头是拉丁 migrātiō“迁移”，来自 migrāre 的分词词干。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/migration"
+            ]
+          },
+          "migratory": {
+            "memory": "migr（迁移）+ -at-（migrate 的词干变化）+ -ory（形容词）：有迁徙习性的。",
+            "caution": "migratory 常放在名词前修饰鸟类或动物，如 migratory birds；不要与 migrant“迁徙的人或动物”混淆。",
+            "syllables": [
+              "mi",
+              "gra",
+              "to",
+              "ry"
+            ],
+            "phonetic": "'maigrәtәri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "migr",
+                "kind": "root",
+                "meaning": "迁移"
+              },
+              {
+                "text": "at",
+                "kind": "base",
+                "meaning": "migrate 的词干变化：-ate 在 -ory 前作 -at-"
+              },
+              {
+                "text": "ory",
+                "kind": "suffix",
+                "meaning": "形容词后缀：……的"
+              }
+            ],
+            "origin_note": "英语 migratory 借自拉丁 migrātōrius“迁移的”，源于 migrāre“迁移”；现代英语也可分析为 migrate + -ory。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/migratory"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "migr-root",
+          "nodes": [
+            {
+              "id": "migr-root",
+              "kind": "root",
+              "title": "migr",
+              "meaning": "迁移 · migrāre"
+            },
+            {
+              "id": "basic-move",
+              "kind": "rule",
+              "title": "基本迁移",
+              "meaning": "migr + -ate / -ation"
+            },
+            {
+              "id": "move-in",
+              "kind": "rule",
+              "title": "迁入",
+              "meaning": "im- + migr + -ant"
+            },
+            {
+              "id": "move-out",
+              "kind": "rule",
+              "title": "迁出",
+              "meaning": "e-（ex-）+ migr + -ate"
+            },
+            {
+              "id": "migratory-rule",
+              "kind": "rule",
+              "title": "有迁徙习性",
+              "meaning": "migr + -at- + -ory"
+            },
+            {
+              "id": "migrate",
+              "kind": "word",
+              "word": "migrate"
+            },
+            {
+              "id": "immigrant",
+              "kind": "word",
+              "word": "immigrant"
+            },
+            {
+              "id": "emigrate",
+              "kind": "word",
+              "word": "emigrate"
+            },
+            {
+              "id": "migration",
+              "kind": "word",
+              "word": "migration"
+            },
+            {
+              "id": "migratory",
+              "kind": "word",
+              "word": "migratory"
+            }
+          ],
+          "edges": [
+            {
+              "source": "migr-root",
+              "target": "basic-move",
+              "label": "迁移动作 · 名词",
+              "explanation": "migr 表示“迁移”。先掌握不带方向前缀的动词 migrate 和同族名词 migration。",
+              "basis": "grouping"
+            },
+            {
+              "source": "migr-root",
+              "target": "move-in",
+              "label": "迁入 · 人",
+              "explanation": "im- 是 in- 在 m 前的拼写变体，表示“向内”；迁入并长期居住的人是 immigrant。",
+              "basis": "grouping"
+            },
+            {
+              "source": "migr-root",
+              "target": "move-out",
+              "label": "迁出 · 离开",
+              "explanation": "e- 是 ex- 在辅音前的拼写变体，表示“向外”；离开本国到外国定居是 emigrate。",
+              "basis": "grouping"
+            },
+            {
+              "source": "migr-root",
+              "target": "migratory-rule",
+              "label": "迁徙习性",
+              "explanation": "migratory 描述鸟兽随季节迁移的习性，是形容词分支。",
+              "basis": "grouping"
+            },
+            {
+              "source": "basic-move",
+              "target": "migrate",
+              "label": "migr + -ate",
+              "explanation": "migr“迁移”加动词后缀 -ate，构成表示“迁移、移居”的动词 migrate。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "migrate",
+              "target": "migration",
+              "label": "migrate + -ion",
+              "explanation": "migrate 加 -ion 构成名词 migration；拼写中词干作 migrat-，再加 -ion。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "move-in",
+              "target": "immigrant",
+              "label": "im- + migr + -ant",
+              "explanation": "im-“向内”+ migr“迁移”+ -ant“人”，构成迁入者 immigrant。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "move-out",
+              "target": "emigrate",
+              "label": "e- + migr + -ate",
+              "explanation": "e-（ex- 的变体）“向外”+ migr“迁移”+ -ate（动词），构成迁出、移居国外。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "migratory-rule",
+              "target": "migratory",
+              "label": "migr + -at- + -ory",
+              "explanation": "migrate 的词干在 -ory 前作 migrat-；加形容词后缀 -ory，表示有迁移习性的。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "migr 词族的核心是拉丁 migrāre“迁移、离开”。migrate、emigrate 由拉丁分词形式进入英语，migration 经中古法语上溯拉丁 migrātiō，migratory 借自拉丁 migrātōrius；immigrant 的 im- 表示“向内”，emigrate 的 e-/ex- 表示“向外”。方向前缀与实际例子的语义变化需要逐词核对。",
+          "stages": [
+            {
+              "label": "拉丁 migrāre",
+              "meaning": "迁移；离开"
+            },
+            {
+              "label": "拉丁派生形式",
+              "meaning": "migrātus、immigrāns、migrātiō、migrātōrius"
+            },
+            {
+              "label": "英语借入",
+              "meaning": "migrate、immigrant、emigrate、migration、migratory 形成现代词族"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/migrate",
+            "https://en.wiktionary.org/wiki/immigrant",
+            "https://en.wiktionary.org/wiki/emigrate",
+            "https://en.wiktionary.org/wiki/migration",
+            "https://en.wiktionary.org/wiki/migratory"
+          ]
+        }
+      }
+    }
+  ]
+}

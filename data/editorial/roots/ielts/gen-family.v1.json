@@ -1,0 +1,495 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "gen-family",
+      "version": 1,
+      "title": "gen：出生与种类词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 gen：核心是拉丁 genus / 希腊 genos“出生、种族、种类”；再分清 gener- 的“产生”（generate、generation）、gene 与 genetic 两条不同的学术来源、genus 的“分类属”，以及 indigen- 的“本地出生”。gene 与 genetic 不能简单解释为现代英语的派生关系。",
+      "senses": [
+        {
+          "word": "generate",
+          "pos": "verb",
+          "definition_zh": "产生；生成（使能量、想法、结果等出现）",
+          "definition_en": "To produce or create something such as energy, ideas, or results.",
+          "example_en": "The new wind farm can generate enough electricity for ten thousand homes.",
+          "example_zh": "这座新风电场能为一万户家庭提供足够的电力。",
+          "prompt": "The new wind farm can ___ enough electricity for ten thousand homes.",
+          "answer": [
+            "generate"
+          ],
+          "sense_key": "generate-gen-network",
+          "domain": "gen-birth-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/generate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "gene",
+          "pos": "noun",
+          "definition_zh": "基因；携带遗传信息、可从亲代传给后代的单位",
+          "definition_en": "A unit of hereditary information that is passed from parents to offspring.",
+          "example_en": "Scientists found a gene that helps some plants survive in dry soil.",
+          "example_zh": "科学家发现了一个能帮助某些植物在干燥土壤中存活的基因。",
+          "prompt": "Scientists found a ___ that helps some plants survive in dry soil.",
+          "answer": [
+            "gene"
+          ],
+          "sense_key": "gene-gen-network",
+          "domain": "gen-birth-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/gene"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "genetic",
+          "pos": "adjective",
+          "definition_zh": "遗传的；与基因或遗传有关的",
+          "definition_en": "Relating to genes or heredity.",
+          "example_en": "The researchers are studying the genetic causes of the disorder.",
+          "example_zh": "研究人员正在研究这种疾病的遗传成因。",
+          "prompt": "The researchers are studying the ___ causes of the disorder.",
+          "answer": [
+            "genetic"
+          ],
+          "sense_key": "genetic-gen-network",
+          "domain": "gen-birth-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/genetic"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "generation",
+          "pos": "noun",
+          "definition_zh": "一代人；同一时期出生、生活的人群",
+          "definition_en": "All the people born and living at about the same time.",
+          "example_en": "Each generation passes local stories to the next.",
+          "example_zh": "每一代人都把当地的故事传给下一代。",
+          "prompt": "Each ___ passes local stories to the next.",
+          "answer": [
+            "generation"
+          ],
+          "sense_key": "generation-gen-network",
+          "domain": "gen-birth-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/generation"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "genus",
+          "pos": "noun",
+          "definition_zh": "（生物分类中的）属，位于科之下、种之上",
+          "definition_en": "A group of related living things ranked below a family and above a species.",
+          "example_en": "The genus includes several species of desert lizards.",
+          "example_zh": "这个属包含几种沙漠蜥蜴。",
+          "prompt": "The ___ includes several species of desert lizards.",
+          "answer": [
+            "genus"
+          ],
+          "sense_key": "genus-gen-network",
+          "domain": "gen-birth-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/genus"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "indigenous",
+          "pos": "adjective",
+          "definition_zh": "本土的；原产于某地的",
+          "definition_en": "Originating or naturally living in a particular place.",
+          "example_en": "These trees are indigenous to the island and need little water.",
+          "example_zh": "这些树原产于该岛，几乎不需要浇水。",
+          "prompt": "These trees are ___ to the island and need little water.",
+          "answer": [
+            "indigenous"
+          ],
+          "sense_key": "indigenous-gen-network",
+          "domain": "gen-birth-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/indigenous"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "gen：出生与种类词族",
+        "focus": "gen",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；gene、genetic、genus 是不同时代的学术造词或借词，历史关系在边上注明，不把同形词都当成同一条现代派生链。",
+        "nodes": [
+          {
+            "word": "generate",
+            "label": "产生；生成"
+          },
+          {
+            "word": "gene",
+            "label": "基因"
+          },
+          {
+            "word": "genetic",
+            "label": "遗传的"
+          },
+          {
+            "word": "generation",
+            "label": "一代人"
+          },
+          {
+            "word": "genus",
+            "label": "（分类的）属"
+          },
+          {
+            "word": "indigenous",
+            "label": "本土的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "generate": {
+            "memory": "gener-（gen 的词干变体，表示“产生”）+ -ate（动词后缀）：使产生、生成。",
+            "caution": "gener- 比词根 gen 多一个 e，是拉丁动词词干形式；不要拆成 gen + er + ate。generate 是动词，generation 另有“一代人”义。",
+            "syllables": [
+              "gen",
+              "er",
+              "ate"
+            ],
+            "phonetic": "'dʒenәreit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "gener",
+                "kind": "root",
+                "meaning": "出生；产生（gen- 的词干变体）"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词后缀"
+              }
+            ],
+            "origin_note": "来自拉丁 generare“生育、产生”，源于 genus“出生、种类”；英语经拉丁语借入，现代可分析为 gener- + -ate。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/generate"
+            ]
+          },
+          "gene": {
+            "memory": "gen（出生、种类）→ gene：携带“出身信息”的遗传单位。",
+            "caution": "gene 是 20 世纪初据希腊语 genos 造出的术语，不是 generate 的截短；genetic 也不是由英语 gene 加 -tic 构成。",
+            "syllables": [
+              "gene"
+            ],
+            "phonetic": "dʒi:n",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "gene",
+                "kind": "base",
+                "meaning": "基因；由希腊 genos“种族、种类”缩合的科学术语"
+              }
+            ],
+            "origin_note": "20 世纪初据希腊语 genos“种族、种类、出生”造出的科学术语，核心是 gen-“出生、种类”；不是从英语 generate 截短。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/gene"
+            ]
+          },
+          "genetic": {
+            "memory": "genet-（希腊 genetikos，表示“生殖、产生”）+ -ic（形容词后缀）：与遗传有关。",
+            "caution": "genetic 不是现代英语 gene + -tic；它借自希腊语 genetikos，与 genesis“起源”同源。",
+            "syllables": [
+              "ge",
+              "net",
+              "ic"
+            ],
+            "phonetic": "dʒi'netik",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "genet",
+                "kind": "base",
+                "meaning": "希腊 genetikos 的词干，表示“生殖、产生”"
+              },
+              {
+                "text": "ic",
+                "kind": "suffix",
+                "meaning": "形容词后缀"
+              }
+            ],
+            "origin_note": "来自希腊语 genetikos“生殖的、产生的”，与 genesis“起源”同源；不是现代英语 gene 加 -tic。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/genetic"
+            ]
+          },
+          "generation": {
+            "memory": "gener-（产生）+ -ation（名词后缀）：产生出来的一批人 → 一代人。",
+            "caution": "generation 也可指“产生”（如发电），本课取“一代人”义；名词 generation 与动词 generate 词性不同。",
+            "syllables": [
+              "gen",
+              "er",
+              "a",
+              "tion"
+            ],
+            "phonetic": ".dʒenә'reiʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "gener",
+                "kind": "root",
+                "meaning": "出生；产生（gen- 的词干变体）"
+              },
+              {
+                "text": "ation",
+                "kind": "suffix",
+                "meaning": "名词后缀"
+              }
+            ],
+            "origin_note": "经古法语和拉丁语 generatio 进入英语，源于 generare“产生”；与 generate 同族。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/generation"
+            ]
+          },
+          "genus": {
+            "memory": "genus 整体就是“出生、种族、种类”：生物分类里的“属”。",
+            "caution": "genus 是拉丁语整体借入，不要硬拆成 gen + -us；生物学中复数常用 genera。",
+            "syllables": [
+              "ge",
+              "nus"
+            ],
+            "phonetic": "'dʒi:nәs",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "genus",
+                "kind": "base",
+                "meaning": "属；整体借自拉丁 genus“出生、种族、种类”"
+              }
+            ],
+            "origin_note": "直接借自拉丁 genus“出生、种族、种类”；生物学用它表示分类中的“属”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/genus"
+            ]
+          },
+          "indigenous": {
+            "memory": "indigen-（本地出生）+ -ous（形容词后缀）：生在此地 → 土生土长的。",
+            "caution": "indigenous 常与 to 搭配：be indigenous to a place。它不是现代英语 in + digenous 的自由组合。",
+            "syllables": [
+              "in",
+              "dig",
+              "e",
+              "nous"
+            ],
+            "phonetic": "in'didʒinәs",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "indigen",
+                "kind": "base",
+                "meaning": "本地出生的（拉丁 indigena）"
+              },
+              {
+                "text": "ous",
+                "kind": "suffix",
+                "meaning": "形容词后缀"
+              }
+            ],
+            "origin_note": "源自拉丁 indigena / indigenus“本地出生的”，与 in-“在内” + gignere“生育、产生”相关；现代拼写可分析为 indigen- + -ous。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/indigenous"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "gen-root",
+          "nodes": [
+            {
+              "id": "gen-root",
+              "kind": "root",
+              "title": "gen",
+              "meaning": "出生 · 种类 · 拉丁 genus / 希腊 genos"
+            },
+            {
+              "id": "birth-rule",
+              "kind": "rule",
+              "title": "出生 · 产生",
+              "meaning": "gener- + -ate / -ation"
+            },
+            {
+              "id": "gene-rule",
+              "kind": "rule",
+              "title": "基因 · 遗传",
+              "meaning": "gene / genet-：古典词根的学术造词"
+            },
+            {
+              "id": "kind-rule",
+              "kind": "rule",
+              "title": "种类 · 分类",
+              "meaning": "拉丁 genus：分类的属"
+            },
+            {
+              "id": "native-rule",
+              "kind": "rule",
+              "title": "本土出生",
+              "meaning": "indigen-：出生在此地"
+            },
+            {
+              "id": "generate",
+              "kind": "word",
+              "word": "generate"
+            },
+            {
+              "id": "generation",
+              "kind": "word",
+              "word": "generation"
+            },
+            {
+              "id": "gene",
+              "kind": "word",
+              "word": "gene"
+            },
+            {
+              "id": "genetic",
+              "kind": "word",
+              "word": "genetic"
+            },
+            {
+              "id": "genus",
+              "kind": "word",
+              "word": "genus"
+            },
+            {
+              "id": "indigenous",
+              "kind": "word",
+              "word": "indigenous"
+            }
+          ],
+          "edges": [
+            {
+              "source": "gen-root",
+              "target": "birth-rule",
+              "label": "出生 · 产生",
+              "explanation": "gen 的核心义是“出生、产生”。拉丁动词 generare 由此而来，英语 generate、generation 都与“产生、生育”有关。",
+              "basis": "grouping"
+            },
+            {
+              "source": "gen-root",
+              "target": "gene-rule",
+              "label": "基因 · 遗传",
+              "explanation": "gene 与 genetic 都围绕“出生、种族、遗传”的古典词根，但两者进入英语的路径不同。",
+              "basis": "grouping"
+            },
+            {
+              "source": "gen-root",
+              "target": "kind-rule",
+              "label": "种类 · 分类",
+              "explanation": "拉丁 genus 兼有“出生、种族、种类”义，现代生物学用它表示分类上的“属”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "gen-root",
+              "target": "native-rule",
+              "label": "本土出生",
+              "explanation": "indigen- 来自拉丁语“出生在此地”，与 gen- 的“出生”义相关。",
+              "basis": "grouping"
+            },
+            {
+              "source": "birth-rule",
+              "target": "generate",
+              "label": "gener- + -ate",
+              "explanation": "gener- 在这里是 gen- 的词干变体，加 -ate 构成动词，表示产生、生成。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "generate",
+              "target": "generation",
+              "label": "generat- + -ion",
+              "explanation": "generation 是 generate 的名词对应，可把词干 generat- 加 -ion 来记拼写。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "gene-rule",
+              "target": "gene",
+              "label": "gen- → gene（现代术语）",
+              "explanation": "gene 是 20 世纪初据希腊语 genos“种族、种类”造出的科学术语，取 gen-“出生、种类”的核心义；不是从 generate 截短而来。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/gene"
+              ]
+            },
+            {
+              "source": "gene-rule",
+              "target": "genetic",
+              "label": "希腊 genetikos 借入",
+              "explanation": "genetic 借自希腊语 genetikos“生殖的、产生的”，与 genesis 同源；它不是现代英语 gene + -tic 构成的。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/genetic"
+              ]
+            },
+            {
+              "source": "kind-rule",
+              "target": "genus",
+              "label": "拉丁语整体借入",
+              "explanation": "genus 直接借自拉丁 genus“出生、种族、种类”，现代生物学用它表示分类上的“属”；不要按现代英语规则硬拆成 gen + -us。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/genus"
+              ]
+            },
+            {
+              "source": "native-rule",
+              "target": "indigenous",
+              "label": "拉丁 indigena 借入",
+              "explanation": "indigenous 整体来自拉丁 indigena“本地出生的”，不是现代英语 in- + digenous 的自由组合；拼写可按 indigen- + -ous 辅助记忆。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/indigenous"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "gen 词族的核心是拉丁 genus / 希腊 genos“出生、种族、种类”。generate、generation 经拉丁 generare 进入英语；gene 是 20 世纪初据希腊 genos 造出的术语；genetic 来自希腊 genetikos；genus 直接借自拉丁语；indigenous 来自拉丁 indigena，与“在内出生”相关。",
+          "stages": [
+            {
+              "label": "拉丁/希腊词根",
+              "meaning": "gen-：出生、产生、种族、种类"
+            },
+            {
+              "label": "拉丁 generare",
+              "meaning": "generate、generation 的词源动词“产生”"
+            },
+            {
+              "label": "学术借词与造词",
+              "meaning": "gene（20 世纪初）、genetic（希腊语借入）、genus（拉丁语借入）"
+            },
+            {
+              "label": "现代学习词族",
+              "meaning": "indigenous 等词按“本地出生”与 gen 建立联系"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/generate",
+            "https://en.wiktionary.org/wiki/gene",
+            "https://en.wiktionary.org/wiki/genetic",
+            "https://en.wiktionary.org/wiki/genus",
+            "https://en.wiktionary.org/wiki/indigenous"
+          ]
+        }
+      }
+    }
+  ]
+}

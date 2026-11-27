@@ -1,0 +1,445 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "cent-family",
+      "version": 1,
+      "title": "cent：百与 centi- 词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 cent：核心是拉丁 centum“百”，再分清一百年的世纪与一百周年、按一百计算的百分比，以及 centi- 在“百足”和“百分之一米”中的两种用法；这些词多为历史借入或仿拉丁构词，不都能按现代前后缀自由拆分。",
+      "senses": [
+        {
+          "word": "century",
+          "pos": "noun",
+          "definition_zh": "一百年；世纪",
+          "definition_en": "A period of one hundred years.",
+          "example_en": "The bridge has stood at the edge of the town for more than a century.",
+          "example_zh": "这座桥矗立在镇边已有一个多世纪。",
+          "prompt": "The bridge has stood at the edge of the town for more than a ___.",
+          "answer": [
+            "century"
+          ],
+          "sense_key": "century-cent-network",
+          "domain": "cent-hundred-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/century"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "percent",
+          "pos": "noun",
+          "definition_zh": "百分比；每一百份中所占的份数（符号为 %）",
+          "definition_en": "A proportion expressed as a number of parts per hundred.",
+          "example_en": "Nearly sixty percent of the students commute by bicycle.",
+          "example_zh": "近百分之六十的学生骑自行车通勤。",
+          "prompt": "Nearly sixty ___ of the students commute by bicycle.",
+          "answer": [
+            "percent"
+          ],
+          "sense_key": "percent-cent-network",
+          "domain": "cent-hundred-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/percent"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "centipede",
+          "pos": "noun",
+          "definition_zh": "蜈蚣（身体分节、多数体节各有一对足的陆生节肢动物）",
+          "definition_en": "A long, many-segmented arthropod with a pair of legs on most segments.",
+          "example_en": "A centipede darted out from under the damp log.",
+          "example_zh": "一只蜈蚣从潮湿的木头下面蹿了出来。",
+          "prompt": "A ___ darted out from under the damp log.",
+          "answer": [
+            "centipede"
+          ],
+          "sense_key": "centipede-cent-network",
+          "domain": "cent-hundred-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/centipede"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "centennial",
+          "pos": "noun / adjective",
+          "definition_zh": "一百周年（的）；每百年一次的",
+          "definition_en": "Relating to a hundredth anniversary or to a period of one hundred years; a hundredth anniversary.",
+          "example_en": "The university will celebrate its centennial with a series of public lectures.",
+          "example_zh": "这所大学将举办一系列公开讲座来庆祝建校一百周年。",
+          "prompt": "The university will celebrate its ___ with a series of public lectures.",
+          "answer": [
+            "centennial"
+          ],
+          "sense_key": "centennial-cent-network",
+          "domain": "cent-hundred-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/centennial"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "centimeter",
+          "pos": "noun",
+          "definition_zh": "厘米；一米的百分之一",
+          "definition_en": "A unit of length equal to one hundredth of a metre.",
+          "example_en": "The seedling grew almost a centimeter in two days.",
+          "example_zh": "这株幼苗两天里长了将近一厘米。",
+          "prompt": "The seedling grew almost a ___ in two days.",
+          "answer": [
+            "centimeter"
+          ],
+          "sense_key": "centimeter-cent-network",
+          "domain": "cent-hundred-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/centimeter"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "cent：百与 centi- 词族",
+        "focus": "cent",
+        "note": "从左向右沿规则学习。箭头表示学习分支或历史来源；century、percent、centipede 的历史借入有来源标注，centimeter 的 centi- 是公制前缀“百分之一”，不表示“一百米”。",
+        "nodes": [
+          {
+            "word": "century",
+            "label": "世纪；一百年"
+          },
+          {
+            "word": "percent",
+            "label": "百分比"
+          },
+          {
+            "word": "centipede",
+            "label": "蜈蚣"
+          },
+          {
+            "word": "centennial",
+            "label": "一百周年（的）"
+          },
+          {
+            "word": "centimeter",
+            "label": "厘米"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "century": {
+            "memory": "cent（百）+ -ury（名词词尾）：一百年 → 世纪。",
+            "caution": "century 来自拉丁 centuria，不是现代英语中用 cent + -ury 自由造出的词；“一百年”义由 century of years 省略而来。",
+            "syllables": [
+              "cen",
+              "tu",
+              "ry"
+            ],
+            "phonetic": "'sentʃuri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "cent",
+                "kind": "root",
+                "meaning": "百"
+              },
+              {
+                "text": "ury",
+                "kind": "base",
+                "meaning": "名词词尾；源自拉丁 centuria"
+              }
+            ],
+            "origin_note": "century 经中古英语 centurie、古法语 centurie 进入英语，来自拉丁 centuria（百人一组或百人队）；现代常用的“一百年”义由 century of years 省略而来。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/century"
+            ]
+          },
+          "percent": {
+            "memory": "per（每、按）+ cent（百）：每一百份中占多少 → 百分比。",
+            "caution": "percent 是 per cent 的合写，per 在此是拉丁介词，不是可随意加在名词前的英语构词前缀；书面语中也可写成 per cent。",
+            "syllables": [
+              "per",
+              "cent"
+            ],
+            "phonetic": "pә'sent",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "per",
+                "kind": "base",
+                "meaning": "每；按（拉丁介词 per）"
+              },
+              {
+                "text": "cent",
+                "kind": "root",
+                "meaning": "百"
+              }
+            ],
+            "origin_note": "percent 源自新拉丁 per centum“按一百计”，由 per“每、按”与 centum“百”构成；英语中由 per cent 缩合、连写为 percent。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/percent"
+            ]
+          },
+          "centipede": {
+            "memory": "centi-（百）+ -pede（足）：有上百只脚的节肢动物 → 蜈蚣。",
+            "caution": "centipede 字面是“百足”，实际足数因种类而异，并不都是整整一百只；不要按词面去数足。",
+            "syllables": [
+              "cen",
+              "ti",
+              "pede"
+            ],
+            "phonetic": "'sentipi:d",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "centi",
+                "kind": "root",
+                "meaning": "百（centi- 结合形式）"
+              },
+              {
+                "text": "pede",
+                "kind": "base",
+                "meaning": "足（拉丁 pēs, ped-）"
+              }
+            ],
+            "origin_note": "centipede 经法语 centipède 借入英语，来自拉丁 centipeda/centipēs，由 centi-“百”与 pēs“足”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/centipede"
+            ]
+          },
+          "centennial": {
+            "memory": "cent（百）+ enn（年）+ -ial：一百年的 → 一百周年（的）。",
+            "caution": "centennial 可作形容词也可作名词；拼写是 cent + enn + ial，中间不是 ann，不要按现代英语 annus 硬拼。",
+            "syllables": [
+              "cen",
+              "ten",
+              "ni",
+              "al"
+            ],
+            "phonetic": "sen'tenjәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "cent",
+                "kind": "root",
+                "meaning": "百"
+              },
+              {
+                "text": "enn",
+                "kind": "base",
+                "meaning": "年（拉丁 annus 的词干变化）"
+              },
+              {
+                "text": "ial",
+                "kind": "suffix",
+                "meaning": "形容词/名词后缀"
+              }
+            ],
+            "origin_note": "centennial 由晚期拉丁 centennium“一百年”加英语 -al 构成，表示一百年的、一百周年；centennium 来自 centennis“一百年的”，其中的 -enn- 与拉丁 annus“年”有关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/centennial",
+              "https://en.wiktionary.org/wiki/annus"
+            ]
+          },
+          "centimeter": {
+            "memory": "centi-（百分之一）+ meter（米）：一米的百分之一 → 厘米。",
+            "caution": "centi- 在公制中表示“百分之一”，不是“一百”；centimeter 是一米的百分之一，不是“一百米”。英式拼写常作 centimetre。",
+            "syllables": [
+              "cen",
+              "ti",
+              "me",
+              "ter"
+            ],
+            "phonetic": "'sentimi:tә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "centi",
+                "kind": "prefix",
+                "meaning": "百分之一"
+              },
+              {
+                "text": "meter",
+                "kind": "base",
+                "meaning": "米"
+              }
+            ],
+            "origin_note": "centimeter 是 centimetre 的美式拼写，经法语 centimètre 进入英语，由 centi-“百分之一”与 mètre“米”构成；centi- 源自拉丁 centum“百”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/centimeter"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "cent-root",
+          "nodes": [
+            {
+              "id": "cent-root",
+              "kind": "root",
+              "title": "cent",
+              "meaning": "百 · centum"
+            },
+            {
+              "id": "years-rule",
+              "kind": "rule",
+              "title": "百年与周年",
+              "meaning": "century 的世纪；centennial 的一百周年"
+            },
+            {
+              "id": "percent-rule",
+              "kind": "rule",
+              "title": "按百计算",
+              "meaning": "per centum → percent"
+            },
+            {
+              "id": "centi-rule",
+              "kind": "rule",
+              "title": "centi-：百与百分之一",
+              "meaning": "centipede 的“百足”；centimeter 的“百分之一米”"
+            },
+            {
+              "id": "century",
+              "kind": "word",
+              "word": "century"
+            },
+            {
+              "id": "centennial",
+              "kind": "word",
+              "word": "centennial"
+            },
+            {
+              "id": "percent",
+              "kind": "word",
+              "word": "percent"
+            },
+            {
+              "id": "centipede",
+              "kind": "word",
+              "word": "centipede"
+            },
+            {
+              "id": "centimeter",
+              "kind": "word",
+              "word": "centimeter"
+            }
+          ],
+          "edges": [
+            {
+              "source": "cent-root",
+              "target": "years-rule",
+              "label": "一百年",
+              "explanation": "cent 的核心义是“百”。把一百年当作时间单位，形成世纪与百年纪念的表达。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cent-root",
+              "target": "percent-rule",
+              "label": "按每一百份计算",
+              "explanation": "把总量按每一百份来衡量，就是百分比的思路；per centum 字面是“按一百计”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cent-root",
+              "target": "centi-rule",
+              "label": "centi- 的两种用法",
+              "explanation": "centi- 来自拉丁 centum“百”：在 centipede 中表示“百”，在公制词 centimeter 中表示“百分之一”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "years-rule",
+              "target": "century",
+              "label": "centuria → century",
+              "explanation": "century 经古法语来自拉丁 centuria，原指百人一组或百人队；“一百年”义由 century of years 省略而来，不是现代 cent + -ury 的自由构词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/century"
+              ]
+            },
+            {
+              "source": "years-rule",
+              "target": "centennial",
+              "label": "centennium + -al",
+              "explanation": "centennial 由晚期拉丁 centennium“一百年”加 -al 构成，表示一百年的、一百周年。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/centennial"
+              ]
+            },
+            {
+              "source": "percent-rule",
+              "target": "percent",
+              "label": "per centum → percent",
+              "explanation": "percent 源自新拉丁 per centum“按一百计”，由 per“每、按”与 centum“百”缩合、连写而来。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/percent"
+              ]
+            },
+            {
+              "source": "centi-rule",
+              "target": "centipede",
+              "label": "centi- + pēs（百足）",
+              "explanation": "centipede 经法语借自拉丁 centipeda/centipēs，centi- 表示“百”，pēs/ped- 表示“足”；英语整体借入。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/centipede"
+              ]
+            },
+            {
+              "source": "centi-rule",
+              "target": "centimeter",
+              "label": "centi- + meter（百分之一米）",
+              "explanation": "centi- 在公制中表示“百分之一”，加 meter“米”构成厘米；词形经法语 centimètre 进入英语。",
+              "basis": "modern_form",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/centimetre"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "cent 词族的核心是拉丁 centum“百”。century 经古法语来自拉丁 centuria，原指百人一组；percent 来自新拉丁 per centum“按一百计”；centennial 由晚期拉丁 centennium“一百年”加 -al 构成；centipede 经法语借自拉丁 centipeda/centipēs（百足）；centimeter 经法语 centimètre，其中 centi- 表示“百分之一”。",
+          "stages": [
+            {
+              "label": "拉丁 centum",
+              "meaning": "百"
+            },
+            {
+              "label": "拉丁 centuria → 古法语 centurie",
+              "meaning": "百人一组；后表示一百年（century）"
+            },
+            {
+              "label": "新拉丁 per centum",
+              "meaning": "按一百计 → percent"
+            },
+            {
+              "label": "晚期拉丁 centennium",
+              "meaning": "一百年 → centennial"
+            },
+            {
+              "label": "法语 centi- + mètre",
+              "meaning": "百分之一米 → centimeter；centipede 的 centi- 仍表示“百”"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/century",
+            "https://en.wiktionary.org/wiki/percent",
+            "https://en.wiktionary.org/wiki/centipede",
+            "https://en.wiktionary.org/wiki/centennial",
+            "https://en.wiktionary.org/wiki/centimeter"
+          ]
+        }
+      }
+    }
+  ]
+}

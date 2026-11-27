@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "out-prefix",
+      "version": 1,
+      "title": "out-：向外与超过前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 out-：核心是古英语 ūt“向外”，贴在动词前又发展出“超过、胜过”的比较义。分清 outperform、outnumber、outlive 的“超过”用法与 outdoor、output 的“向外”用法，不把 out- 一律解释成“外”。",
+      "senses": [
+        {
+          "word": "outperform",
+          "pos": "verb",
+          "definition_zh": "表现得比……更好；胜过",
+          "definition_en": "To perform better than another person, team, or thing.",
+          "example_en": "Our new model outperforms the previous version on every test.",
+          "example_zh": "我们的新模型在每项测试中都胜过上一版本。",
+          "prompt": "Our new model ___ the previous version on every test.",
+          "answer": [
+            "outperform"
+          ],
+          "sense_key": "outperform-out-prefix-network",
+          "domain": "out-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/outperform"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "outnumber",
+          "pos": "verb",
+          "definition_zh": "在数量上超过；比……多",
+          "definition_en": "To be greater in number than another group.",
+          "example_en": "In the final vote, supporters outnumbered opponents by two to one.",
+          "example_zh": "在最终投票中，支持者的人数以二比一超过反对者。",
+          "prompt": "In the final vote, supporters ___ opponents by two to one.",
+          "answer": [
+            "outnumber"
+          ],
+          "sense_key": "outnumber-out-prefix-network",
+          "domain": "out-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/outnumber"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "outlive",
+          "pos": "verb",
+          "definition_zh": "活得比……长；比……持续得更久",
+          "definition_en": "To live or continue for longer than another person or thing.",
+          "example_en": "She outlived her husband by nearly twenty years.",
+          "example_zh": "她比丈夫多活了近二十年。",
+          "prompt": "She ___ her husband by nearly twenty years.",
+          "answer": [
+            "outlive"
+          ],
+          "sense_key": "outlive-out-prefix-network",
+          "domain": "out-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/outlive"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "outdoor",
+          "pos": "adjective",
+          "definition_zh": "户外的；室外的",
+          "definition_en": "Happening, used, or located outside a building.",
+          "example_en": "The school holds an outdoor concert every summer.",
+          "example_zh": "学校每年夏天举办一场户外音乐会。",
+          "prompt": "The school holds an ___ concert every summer.",
+          "answer": [
+            "outdoor"
+          ],
+          "sense_key": "outdoor-out-prefix-network",
+          "domain": "out-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/outdoor"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "output",
+          "pos": "noun / verb",
+          "definition_zh": "产量；产品；（计算机）输出",
+          "definition_en": "The amount of something produced; data or results produced by a computer.",
+          "example_en": "The factory increased its output by ten percent last year.",
+          "example_zh": "这家工厂去年的产量增加了百分之十。",
+          "prompt": "The factory increased its ___ by ten percent last year.",
+          "answer": [
+            "output"
+          ],
+          "sense_key": "output-out-prefix-network",
+          "domain": "out-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/output"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "out-：向外与超过前缀",
+        "focus": "out-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：out- 与动词组合可表示“超过”，与其他词组合保留“向外”的空间义；out- 的古英语来源是 ūt，不能把所有 out- 词都解释成同一条现代规则。",
+        "nodes": [
+          {
+            "word": "outperform",
+            "label": "胜过"
+          },
+          {
+            "word": "outnumber",
+            "label": "数量超过"
+          },
+          {
+            "word": "outlive",
+            "label": "活得比……长"
+          },
+          {
+            "word": "outdoor",
+            "label": "户外的"
+          },
+          {
+            "word": "output",
+            "label": "产量；输出"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "outperform": {
+            "memory": "out-（超过）+ perform（表现）：表现超出对方 → 胜过。",
+            "caution": "out- 在这里是“超过”，不是“向外”；outperform 是及物动词，后面直接接被比较的对象。",
+            "syllables": [
+              "out",
+              "per",
+              "form"
+            ],
+            "phonetic": ".autpә'fɔ:m",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "out",
+                "kind": "prefix",
+                "meaning": "超过"
+              },
+              {
+                "text": "perform",
+                "kind": "base",
+                "meaning": "表现；执行"
+              }
+            ],
+            "origin_note": "由 out-（超过）加 perform（表现、执行）构成的现代复合动词；out- 源自表示“向外”的古英语 ūt，比较义是后来的发展。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/outperform"
+            ]
+          },
+          "outnumber": {
+            "memory": "out-（超过）+ number（数目）：数目超过 → 比……多。",
+            "caution": "outnumber 表示数量上占优势，不表示“编号”；主语是数量更多的一方。",
+            "syllables": [
+              "out",
+              "num",
+              "ber"
+            ],
+            "phonetic": ".aut'nʌmbә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "out",
+                "kind": "prefix",
+                "meaning": "超过"
+              },
+              {
+                "text": "number",
+                "kind": "base",
+                "meaning": "数目"
+              }
+            ],
+            "origin_note": "由 out-（超过）加 number（数目）构成，表示在数量上超过另一方。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/outnumber"
+            ]
+          },
+          "outlive": {
+            "memory": "out-（超过）+ live（活）：活得比……长。",
+            "caution": "outlive 也可用于事物，表示“比……存在得更久”；过去式为 outlived。",
+            "syllables": [
+              "out",
+              "live"
+            ],
+            "phonetic": "aut'liv",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "out",
+                "kind": "prefix",
+                "meaning": "超过"
+              },
+              {
+                "text": "live",
+                "kind": "base",
+                "meaning": "活；生活"
+              }
+            ],
+            "origin_note": "由 out-（超过）加 live（活）构成，表示活得比……长或存在得更久。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/outlive"
+            ]
+          },
+          "outdoor": {
+            "memory": "out-（向外）+ door（门）：门外的 → 户外的。",
+            "caution": "outdoor 通常作定语形容词（outdoor activities）；表示“在户外”的副词常用 outdoors，注意词性区别。",
+            "syllables": [
+              "out",
+              "door"
+            ],
+            "phonetic": "'autdɒ:",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "out",
+                "kind": "prefix",
+                "meaning": "向外"
+              },
+              {
+                "text": "door",
+                "kind": "base",
+                "meaning": "门"
+              }
+            ],
+            "origin_note": "由 out（向外）与 door（门）组合而成，现代英语中主要作定语形容词，表示户外的。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/outdoor"
+            ]
+          },
+          "output": {
+            "memory": "out-（向外）+ put（放置）：放出来的东西 → 产量、输出。",
+            "caution": "output 可作名词也可作动词，过去式常用 output，也可用 outputted；计算机“输出”只是其中一个具体用法。",
+            "syllables": [
+              "out",
+              "put"
+            ],
+            "phonetic": "'autput",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "out",
+                "kind": "prefix",
+                "meaning": "向外"
+              },
+              {
+                "text": "put",
+                "kind": "base",
+                "meaning": "放置"
+              }
+            ],
+            "origin_note": "由 out-（向外）加 put（放置）构成，原指“放出来的东西”，现代义扩展为产量与输出。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/output"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "out-root",
+          "nodes": [
+            {
+              "id": "out-root",
+              "kind": "root",
+              "title": "out-",
+              "meaning": "向外；超过 · 古英语 ūt"
+            },
+            {
+              "id": "beyond-rule",
+              "kind": "rule",
+              "title": "超过 · 胜过",
+              "meaning": "out- + 动词：比……更……"
+            },
+            {
+              "id": "outward-rule",
+              "kind": "rule",
+              "title": "向外 · 户外与输出",
+              "meaning": "out- + door / put"
+            },
+            {
+              "id": "outperform",
+              "kind": "word",
+              "word": "outperform"
+            },
+            {
+              "id": "outnumber",
+              "kind": "word",
+              "word": "outnumber"
+            },
+            {
+              "id": "outlive",
+              "kind": "word",
+              "word": "outlive"
+            },
+            {
+              "id": "outdoor",
+              "kind": "word",
+              "word": "outdoor"
+            },
+            {
+              "id": "output",
+              "kind": "word",
+              "word": "output"
+            }
+          ],
+          "edges": [
+            {
+              "source": "out-root",
+              "target": "beyond-rule",
+              "label": "超过 · 比较",
+              "explanation": "out- 贴在动词前，表示“超出、胜过”，形成比较义。",
+              "basis": "grouping"
+            },
+            {
+              "source": "out-root",
+              "target": "outward-rule",
+              "label": "向外 · 户外与输出",
+              "explanation": "out- 保留古英语“向外”的空间义，构成户外与输出相关词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "beyond-rule",
+              "target": "outperform",
+              "label": "out- + perform",
+              "explanation": "out-“超过”加 perform“表现”，表示表现得比……更好。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "beyond-rule",
+              "target": "outnumber",
+              "label": "out- + number",
+              "explanation": "out-“超过”加 number“数目”，表示在数量上超过。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "beyond-rule",
+              "target": "outlive",
+              "label": "out- + live",
+              "explanation": "out-“超过”加 live“活”，表示活得比……长。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "outward-rule",
+              "target": "outdoor",
+              "label": "out + door",
+              "explanation": "out“向外”与 door“门”组合，表示门外的、户外的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "outward-rule",
+              "target": "output",
+              "label": "out- + put",
+              "explanation": "out-“向外”加 put“放置”，表示放出来的东西，即产量或输出。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "out- 来自古英语 ūt“向外、外面”。现代英语中它一方面保留空间义，构成 outdoor、output 等词；另一方面与动词组合表示“超过、胜过”，构成 outperform、outnumber、outlive。比较义与空间义是同一前缀的两条现代用法，学习时要按词判断，不能一律解释成“向外”。",
+          "stages": [
+            {
+              "label": "古英语 ūt",
+              "meaning": "向外；外面"
+            },
+            {
+              "label": "空间义复合",
+              "meaning": "outdoor、output 等保留“向外”的核心"
+            },
+            {
+              "label": "比较义发展",
+              "meaning": "outperform、outnumber、outlive 中的 out- 表示“超过”"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/out-",
+            "https://en.wiktionary.org/wiki/outperform",
+            "https://en.wiktionary.org/wiki/outdoor",
+            "https://en.wiktionary.org/wiki/output"
+          ]
+        }
+      }
+    }
+  ]
+}

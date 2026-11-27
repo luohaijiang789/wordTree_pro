@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "logy-suffix",
+      "version": 1,
+      "title": "-logy：学科与研究的后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -logy：它来自希腊语 -logia“研究、学问”，常接在表示研究对象的词根后构成学科名。biology、ecology 研究生命与自然环境，psychology、sociology 研究心理与社会；technology 历史上指关于技艺的系统论述，现代常用义是“技术、工艺”，不能一律译成“技术学”。本课每词只取一个现代常用义项。",
+      "senses": [
+        {
+          "word": "biology",
+          "pos": "noun",
+          "definition_zh": "研究生命体及其生命过程的学科；生物学",
+          "definition_en": "The scientific study of living things and life processes.",
+          "example_en": "She chose biology because she wanted to understand how living things work.",
+          "example_zh": "她选择生物学，因为她想理解生物是如何运作的。",
+          "prompt": "She chose ___ because she wanted to understand how living things work.",
+          "answer": [
+            "biology"
+          ],
+          "sense_key": "biology-logy-suffix-network",
+          "domain": "logy-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/biology"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "psychology",
+          "pos": "noun",
+          "definition_zh": "研究心理与行为的学科；心理学",
+          "definition_en": "The scientific study of the mind and behavior.",
+          "example_en": "He studied psychology to understand why people make risky decisions.",
+          "example_zh": "他学习心理学，以理解人们为何做出冒险的决定。",
+          "prompt": "He studied ___ to understand why people make risky decisions.",
+          "answer": [
+            "psychology"
+          ],
+          "sense_key": "psychology-logy-suffix-network",
+          "domain": "logy-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/psychology"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "sociology",
+          "pos": "noun",
+          "definition_zh": "研究社会关系、群体与制度的学科；社会学",
+          "definition_en": "The scientific study of society, social relationships, and institutions.",
+          "example_en": "Her research in sociology examines how neighbourhoods change over time.",
+          "example_zh": "她的社会学研究考察社区如何随时间变化。",
+          "prompt": "Her research in ___ examines how neighbourhoods change over time.",
+          "answer": [
+            "sociology"
+          ],
+          "sense_key": "sociology-logy-suffix-network",
+          "domain": "logy-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/sociology"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "technology",
+          "pos": "noun",
+          "definition_zh": "用于解决实际问题的工具、方法与知识；技术",
+          "definition_en": "Tools, methods, and knowledge developed to solve practical problems.",
+          "example_en": "Modern medical technology helps doctors detect diseases much earlier.",
+          "example_zh": "现代医疗技术帮助医生更早发现疾病。",
+          "prompt": "Modern medical ___ helps doctors detect diseases much earlier.",
+          "answer": [
+            "technology"
+          ],
+          "sense_key": "technology-logy-suffix-network",
+          "domain": "logy-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/technology"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "ecology",
+          "pos": "noun",
+          "definition_zh": "研究生物与环境相互关系的学科；生态学",
+          "definition_en": "The scientific study of the relationships between living things and their environment.",
+          "example_en": "She chose ecology because she wanted to protect threatened habitats.",
+          "example_zh": "她选择生态学，因为她想保护受威胁的栖息地。",
+          "prompt": "She chose ___ because she wanted to protect threatened habitats.",
+          "answer": [
+            "ecology"
+          ],
+          "sense_key": "ecology-logy-suffix-network",
+          "domain": "logy-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/ecology"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-logy：学科与研究的后缀",
+        "focus": "-logy",
+        "note": "从左向右沿规则学习。箭头表示现代构词分析：bio-、psycho-、socio-、techno-、eco- 等词根加 -logy 构成学科名。technology 的现代义是“技术、工艺”，与字面“技艺之学”不同；各词历史来源见 origin_note，不把学科名当成古代已有的词。",
+        "nodes": [
+          {
+            "word": "biology",
+            "label": "生物学"
+          },
+          {
+            "word": "ecology",
+            "label": "生态学"
+          },
+          {
+            "word": "psychology",
+            "label": "心理学"
+          },
+          {
+            "word": "sociology",
+            "label": "社会学"
+          },
+          {
+            "word": "technology",
+            "label": "技术"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "biology": {
+            "memory": "bio-（生命）+ -logy（学科；研究）：研究生命的学科。",
+            "caution": "biology 指学科时通常不可数；也可指生物学课程或教材，如 a biology class。不要把它当成可数名词的“生物”。",
+            "syllables": [
+              "bi",
+              "ol",
+              "o",
+              "gy"
+            ],
+            "phonetic": "bai'ɒlәdʒi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "bio",
+                "kind": "root",
+                "meaning": "生命 · 希腊 bios"
+              },
+              {
+                "text": "logy",
+                "kind": "suffix",
+                "meaning": "学科；研究 · 希腊 -logia"
+              }
+            ],
+            "origin_note": "biology 由希腊 bios“生命”和 -logia“研究、学问”构成，18 世纪末至 19 世纪初经新拉丁语进入英语，指研究生命体的学科。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/biology"
+            ]
+          },
+          "psychology": {
+            "memory": "psycho-（心灵；精神）+ -logy（学科；研究）：研究心理与行为的学科。",
+            "caution": "psychology 是学科名；日常说某人的“心理状态”可用 mental state，不要直接用 psychology 指心情。",
+            "syllables": [
+              "psy",
+              "chol",
+              "o",
+              "gy"
+            ],
+            "phonetic": "sai'kɒlәdʒi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "psycho",
+                "kind": "root",
+                "meaning": "心灵；精神 · 希腊 psychē"
+              },
+              {
+                "text": "logy",
+                "kind": "suffix",
+                "meaning": "学科；研究 · 希腊 -logia"
+              }
+            ],
+            "origin_note": "psychology 由希腊 psychē“心灵、精神”和 -logia“研究”构成，经拉丁语和法语进入英语，指研究心理与行为的学科。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/psychology"
+            ]
+          },
+          "sociology": {
+            "memory": "socio-（社会；同伴）+ -logy（学科；研究）：研究社会的学科。",
+            "caution": "sociology 研究社会结构、群体与制度，不等同于 social work“社会工作”；注意拼写是 socio-，不是 socia-。",
+            "syllables": [
+              "so",
+              "ci",
+              "ol",
+              "o",
+              "gy"
+            ],
+            "phonetic": ".sәusi'ɒlәdʒi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "socio",
+                "kind": "root",
+                "meaning": "社会；同伴 · 拉丁 socius"
+              },
+              {
+                "text": "logy",
+                "kind": "suffix",
+                "meaning": "学科；研究 · 希腊 -logia"
+              }
+            ],
+            "origin_note": "sociology 由拉丁 socius“同伴、社会”的构词形式 socio- 加 -logy 构成，19 世纪出现，用来命名研究社会的学科。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/sociology"
+            ]
+          },
+          "technology": {
+            "memory": "techno-（技艺）+ -logy（研究；学问）：原本指关于技艺的系统论述，现代常指技术、工艺。",
+            "caution": "technology 今天主要指“技术、工艺”，不是“技术学”；不要按 -logy 一律译成“学”。作可数名词时可指某种具体技术，如 clean technologies。",
+            "syllables": [
+              "tech",
+              "nol",
+              "o",
+              "gy"
+            ],
+            "phonetic": "tek'nɒlәdʒi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "techno",
+                "kind": "root",
+                "meaning": "技艺；技术 · 希腊 tekhnē"
+              },
+              {
+                "text": "logy",
+                "kind": "suffix",
+                "meaning": "研究；学问 · 希腊 -logia"
+              }
+            ],
+            "origin_note": "technology 来自希腊 tekhnē“技艺、手艺”+ -logia“研究、学问”，经拉丁语进入英语；早期指关于技艺的系统论述，现代常用义已转为技术、工艺。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/technology"
+            ]
+          },
+          "ecology": {
+            "memory": "eco-（家；栖息环境）+ -logy（学科；研究）：研究生物与栖息环境关系的学科。",
+            "caution": "ecology 是学科名；日常“环保的”常说 environmentally friendly，不要把所有 eco- 词都等同于 ecology。eco- 来自希腊 oikos“家”，不是先有现代前缀再拼出 ecology。",
+            "syllables": [
+              "e",
+              "col",
+              "o",
+              "gy"
+            ],
+            "phonetic": "i:'kɒlәdʒi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "eco",
+                "kind": "root",
+                "meaning": "家；栖息环境 · 希腊 oikos"
+              },
+              {
+                "text": "logy",
+                "kind": "suffix",
+                "meaning": "学科；研究 · 希腊 -logia"
+              }
+            ],
+            "origin_note": "ecology 由希腊 oikos“家、栖息地”和 -logia“研究”构成，19 世纪经德语 Ökologie 进入学术英语，指研究生物与环境关系的学科。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/ecology"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "logy-root",
+          "nodes": [
+            {
+              "id": "logy-root",
+              "kind": "root",
+              "title": "-logy",
+              "meaning": "学科；研究 · 希腊 -logia"
+            },
+            {
+              "id": "life-rule",
+              "kind": "rule",
+              "title": "生命与自然",
+              "meaning": "bio- 生命 / eco- 栖息环境 + -logy：研究生命与自然环境"
+            },
+            {
+              "id": "mind-rule",
+              "kind": "rule",
+              "title": "心智与社会",
+              "meaning": "psycho- 心灵 / socio- 社会 + -logy：研究心理与社会"
+            },
+            {
+              "id": "craft-rule",
+              "kind": "rule",
+              "title": "技艺与技术",
+              "meaning": "techno- 技艺 + -logy：研究技艺的学问；现代义为技术"
+            },
+            {
+              "id": "biology",
+              "kind": "word",
+              "word": "biology"
+            },
+            {
+              "id": "ecology",
+              "kind": "word",
+              "word": "ecology"
+            },
+            {
+              "id": "psychology",
+              "kind": "word",
+              "word": "psychology"
+            },
+            {
+              "id": "sociology",
+              "kind": "word",
+              "word": "sociology"
+            },
+            {
+              "id": "technology",
+              "kind": "word",
+              "word": "technology"
+            }
+          ],
+          "edges": [
+            {
+              "source": "logy-root",
+              "target": "life-rule",
+              "label": "生命 · 自然",
+              "explanation": "bio- 表示生命，eco- 表示家、栖息环境；加 -logy 表示对它们作系统研究。",
+              "basis": "grouping"
+            },
+            {
+              "source": "logy-root",
+              "target": "mind-rule",
+              "label": "心灵 · 社会",
+              "explanation": "psycho- 表示心灵，socio- 表示社会；-logy 把这些研究对象变成学科名。",
+              "basis": "grouping"
+            },
+            {
+              "source": "logy-root",
+              "target": "craft-rule",
+              "label": "技艺 · 技术",
+              "explanation": "techno- 表示技艺；technology 历史上指关于技艺的系统论述，现代主要表示技术、工艺。",
+              "basis": "grouping"
+            },
+            {
+              "source": "life-rule",
+              "target": "biology",
+              "label": "bio- + -logy",
+              "explanation": "bio-“生命”加 -logy“学科、研究”，得到研究生命体的生物学。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "life-rule",
+              "target": "ecology",
+              "label": "eco- + -logy",
+              "explanation": "eco- 来自希腊 oikos“家、栖息地”，加 -logy 得到研究生物与环境关系的生态学。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "mind-rule",
+              "target": "psychology",
+              "label": "psycho- + -logy",
+              "explanation": "psycho-“心灵、精神”加 -logy“学科、研究”，得到研究心理与行为的心理学。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "mind-rule",
+              "target": "sociology",
+              "label": "socio- + -logy",
+              "explanation": "socio-“社会、同伴”加 -logy“学科、研究”，得到研究社会关系与制度的社会学。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "craft-rule",
+              "target": "technology",
+              "label": "techno- + -logy",
+              "explanation": "techno-“技艺”加 -logy“研究、学问”，原指关于技艺的系统论述；现代常用义是技术、工艺。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-logy 来自希腊语 -logia“研究、学问”，经拉丁语和法语进入英语，常接在表示研究对象的希腊或拉丁词根后构成学科名。biology、psychology、sociology、technology、ecology 都是近代用古典语素构成的学术词；其中 technology 的现代常用义已从“技艺之学”转为“技术、工艺”。",
+          "stages": [
+            {
+              "label": "希腊 -logia",
+              "meaning": "研究、学问；与 logos“言说、理性”相关"
+            },
+            {
+              "label": "拉丁语与法语中介",
+              "meaning": "-logia 经拉丁语、法语 -logie 进入英语，形成后缀 -logy"
+            },
+            {
+              "label": "近代学科命名",
+              "meaning": "bio-、psycho-、socio-、techno-、eco- 等词根加 -logy 构成学科名"
+            },
+            {
+              "label": "现代语义分化",
+              "meaning": "technology 由“技艺之学”转为“技术、工艺”"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-logy",
+            "https://en.wiktionary.org/wiki/biology",
+            "https://en.wiktionary.org/wiki/psychology",
+            "https://en.wiktionary.org/wiki/technology",
+            "https://en.wiktionary.org/wiki/ecology"
+          ]
+        }
+      }
+    }
+  ]
+}

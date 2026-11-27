@@ -1,0 +1,423 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "micro-prefix",
+      "version": 1,
+      "title": "micro-：微小与微观前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 micro-：核心是希腊 mikros“小”。microscope、microphone 用 micro- 与希腊来源的组合形式构成观察与声音工具名称；microchip、microwave 是现代技术语境中用 micro- 表“微型、短波”的英语复合词；microbiology 由 micro- 加 biology 构成，指研究微生物的学科。五词共享同一个前缀，但不是同一条历史派生链；不要把 micro- 一律理解成“微型机器”。",
+      "senses": [
+        {
+          "word": "microscope",
+          "pos": "noun",
+          "definition_zh": "利用透镜把微小物体放大以便观察的仪器；显微镜",
+          "definition_en": "An instrument that uses lenses to make very small objects look larger so that they can be examined.",
+          "example_en": "The students put a drop of pond water under the microscope.",
+          "example_zh": "学生们把一滴池水放到显微镜下观察。",
+          "prompt": "The students put a drop of pond water under the ___.",
+          "answer": [
+            "microscope"
+          ],
+          "sense_key": "microscope-micro-prefix-network",
+          "domain": "micro-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/microscope"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "microphone",
+          "pos": "noun",
+          "definition_zh": "把声音转换成电信号以便放大、录制或传输的装置；麦克风、话筒",
+          "definition_en": "A device that converts sound waves into an electrical signal so that the sound can be amplified, recorded, or transmitted.",
+          "example_en": "She adjusted the microphone before she began her presentation.",
+          "example_zh": "她开始演讲前调整了一下麦克风。",
+          "prompt": "She adjusted the ___ before she began her presentation.",
+          "answer": [
+            "microphone"
+          ],
+          "sense_key": "microphone-micro-prefix-network",
+          "domain": "micro-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/microphone"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "microchip",
+          "pos": "noun",
+          "definition_zh": "集成了大量电子元件的小型硅片；微芯片、集成电路芯片",
+          "definition_en": "A very small piece of silicon carrying an integrated circuit, used in computers and other electronic equipment.",
+          "example_en": "A single microchip can hold millions of tiny electronic components.",
+          "example_zh": "一枚微芯片就能容纳数百万个微型电子元件。",
+          "prompt": "A single ___ can hold millions of tiny electronic components.",
+          "answer": [
+            "microchip"
+          ],
+          "sense_key": "microchip-micro-prefix-network",
+          "domain": "micro-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/microchip"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "microwave",
+          "pos": "noun",
+          "definition_zh": "波长很短的电磁波；也指用微波加热食物的微波炉",
+          "definition_en": "An electromagnetic wave with a very short wavelength, or an oven that uses such waves to cook food.",
+          "example_en": "He warmed his lunch in the microwave for two minutes.",
+          "example_zh": "他用微波炉把午饭加热了两分钟。",
+          "prompt": "He warmed his lunch in the ___ for two minutes.",
+          "answer": [
+            "microwave"
+          ],
+          "sense_key": "microwave-micro-prefix-network",
+          "domain": "micro-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/microwave"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "microbiology",
+          "pos": "noun",
+          "definition_zh": "研究微生物及其影响的生命科学分支；微生物学",
+          "definition_en": "The branch of biology that studies microorganisms and their effects.",
+          "example_en": "She studied microbiology and now works in a public health laboratory.",
+          "example_zh": "她学过微生物学，现在在一家公共卫生实验室工作。",
+          "prompt": "She studied ___ and now works in a public health laboratory.",
+          "answer": [
+            "microbiology"
+          ],
+          "sense_key": "microbiology-micro-prefix-network",
+          "domain": "micro-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/microbiology"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "micro-：微小与微观前缀",
+        "focus": "micro-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：micro- 的核心是希腊 mikros“小”；microscope、microphone 是科学术语中的希腊语素组合，microchip、microwave 是现代技术复合词，microbiology 是学科名称。历史来源写在 teaching 中，不把五个词当成同一条派生链。",
+        "nodes": [
+          {
+            "word": "microscope",
+            "label": "显微镜"
+          },
+          {
+            "word": "microphone",
+            "label": "麦克风；话筒"
+          },
+          {
+            "word": "microchip",
+            "label": "微芯片；集成电路"
+          },
+          {
+            "word": "microwave",
+            "label": "微波；微波炉"
+          },
+          {
+            "word": "microbiology",
+            "label": "微生物学"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "microscope": {
+            "memory": "micro-（小）+ -scope（观看工具）：用来观看微小物体的仪器。",
+            "caution": "microscope 是观察工具；被观察的微小生物是 microorganism，不要混用。",
+            "syllables": [
+              "mi",
+              "cro",
+              "scope"
+            ],
+            "phonetic": "'maikrәuskәup",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "micro",
+                "kind": "prefix",
+                "meaning": "小；微小"
+              },
+              {
+                "text": "scope",
+                "kind": "root",
+                "meaning": "观看工具 · 希腊 skopein 看"
+              }
+            ],
+            "origin_note": "microscope 经新拉丁语 microscopium 和意大利语 microscopio 进入英语，由希腊 mikros“小”与 skopein“看”构成；现代英语仍可按 micro- + -scope 识别。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/microscope",
+              "https://en.wiktionary.org/wiki/-scope"
+            ]
+          },
+          "microphone": {
+            "memory": "micro-（小）+ -phone（声音、发声装置）：把声音转换成电信号的装置。",
+            "caution": "microphone 的 -phone 表示声音或发声装置；不要把它拆成 micro- 加现代 phone“电话”来理解。",
+            "syllables": [
+              "mi",
+              "cro",
+              "phone"
+            ],
+            "phonetic": "'maikrәfәun",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "micro",
+                "kind": "prefix",
+                "meaning": "小；微小"
+              },
+              {
+                "text": "phone",
+                "kind": "root",
+                "meaning": "声音；发声装置 · 希腊 phōnē"
+              }
+            ],
+            "origin_note": "microphone 由 micro- 与 -phone 构成；-phone 可追溯到希腊 phōnē“声音、嗓音”。英语把 microphone 整体用作“话筒”名词，不是 micro- 加现代 phone“电话”的短语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/microphone",
+              "https://en.wiktionary.org/wiki/-phone"
+            ]
+          },
+          "microchip": {
+            "memory": "micro-（微小）+ chip（小片、芯片）：微型集成电路片。",
+            "caution": "microchip 指集成电路芯片；日常 chip 还可指薯条、碎片，本课取电子器件义。",
+            "syllables": [
+              "mi",
+              "cro",
+              "chip"
+            ],
+            "phonetic": "'maikrәjtʃip",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "micro",
+                "kind": "prefix",
+                "meaning": "微小"
+              },
+              {
+                "text": "chip",
+                "kind": "base",
+                "meaning": "小片；芯片"
+              }
+            ],
+            "origin_note": "microchip 由 micro-“微小”加 chip“小片、芯片”构成，是电子技术中的现代英语复合词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/microchip"
+            ]
+          },
+          "microwave": {
+            "memory": "micro-（微小、短）+ wave（波）：波长很短的电磁波；the microwave 也指微波炉。",
+            "caution": "microwave 的 micro- 指波长很短，不是“体积很小的波”；日常 the microwave 多指微波炉，而不是电磁波本身。",
+            "syllables": [
+              "mi",
+              "cro",
+              "wave"
+            ],
+            "phonetic": "'maikrәuweiv",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "micro",
+                "kind": "prefix",
+                "meaning": "微小；短"
+              },
+              {
+                "text": "wave",
+                "kind": "base",
+                "meaning": "波"
+              }
+            ],
+            "origin_note": "microwave 由 micro- 与 wave“波”构成；micro- 可追溯到希腊 mikros“小”，在这里指波长很短。日常的 the microwave 是 microwave oven 的缩略。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/microwave",
+              "https://en.wiktionary.org/wiki/micro-"
+            ]
+          },
+          "microbiology": {
+            "memory": "micro-（微小）+ biology（生物学）：研究微生物的学科。",
+            "caution": "microbiology 研究的是微生物；不要把它误解为“研究所有微小物体的学科”。",
+            "syllables": [
+              "mi",
+              "cro",
+              "bi",
+              "o",
+              "lo",
+              "gy"
+            ],
+            "phonetic": "maikrәjbai'ɔlәdʒi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "micro",
+                "kind": "prefix",
+                "meaning": "微小"
+              },
+              {
+                "text": "biology",
+                "kind": "base",
+                "meaning": "生物学"
+              }
+            ],
+            "origin_note": "microbiology 由 micro-“微小”加 biology“生物学”构成；micro- 可追溯到希腊 mikros“小”，biology 经新拉丁语 biologia 进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/microbiology",
+              "https://en.wiktionary.org/wiki/micro-"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "micro-root",
+          "nodes": [
+            {
+              "id": "micro-root",
+              "kind": "root",
+              "title": "micro-",
+              "meaning": "小；微观 · 希腊 mikros"
+            },
+            {
+              "id": "observe-sound-rule",
+              "kind": "rule",
+              "title": "观察与声音 · 科学工具",
+              "meaning": "micro- + -scope / -phone：观察微小物体、转换声音"
+            },
+            {
+              "id": "modern-tech-rule",
+              "kind": "rule",
+              "title": "现代技术 · 微型与短波",
+              "meaning": "micro- + chip / wave：微型芯片与短波"
+            },
+            {
+              "id": "micro-life-rule",
+              "kind": "rule",
+              "title": "微观生命 · 学科",
+              "meaning": "micro- + biology：研究微生物"
+            },
+            {
+              "id": "microscope",
+              "kind": "word",
+              "word": "microscope"
+            },
+            {
+              "id": "microphone",
+              "kind": "word",
+              "word": "microphone"
+            },
+            {
+              "id": "microchip",
+              "kind": "word",
+              "word": "microchip"
+            },
+            {
+              "id": "microwave",
+              "kind": "word",
+              "word": "microwave"
+            },
+            {
+              "id": "microbiology",
+              "kind": "word",
+              "word": "microbiology"
+            }
+          ],
+          "edges": [
+            {
+              "source": "micro-root",
+              "target": "observe-sound-rule",
+              "label": "观察与声音 · 科学工具",
+              "explanation": "micro- 表示“小”。这一支用它构成观察微小物体与处理声音的科学工具名称。",
+              "basis": "grouping"
+            },
+            {
+              "source": "micro-root",
+              "target": "modern-tech-rule",
+              "label": "微型与短波 · 现代技术",
+              "explanation": "现代技术里，micro- 可指微型器件（chip），也可指波长很短的波（wave）。",
+              "basis": "grouping"
+            },
+            {
+              "source": "micro-root",
+              "target": "micro-life-rule",
+              "label": "微观生命 · 学科",
+              "explanation": "把“微小”用于生命研究，形成研究微生物的学科。",
+              "basis": "grouping"
+            },
+            {
+              "source": "observe-sound-rule",
+              "target": "microscope",
+              "label": "micro- + -scope",
+              "explanation": "micro-“小”+ -scope“观看工具”，指观察微小物体的仪器；词形经新拉丁语 microscopium 进入英语，现代仍可按 micro- + -scope 识别。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "observe-sound-rule",
+              "target": "microphone",
+              "label": "micro- + -phone",
+              "explanation": "micro-“小”+ -phone“声音、发声装置”，指把声音转换成电信号的装置；-phone 可追溯到希腊 phōnē“声音”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "modern-tech-rule",
+              "target": "microchip",
+              "label": "micro- + chip",
+              "explanation": "micro-“微小”+ chip“小片、芯片”，指集成在微小硅片上的集成电路。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "modern-tech-rule",
+              "target": "microwave",
+              "label": "micro- + wave",
+              "explanation": "micro-“短”+ wave“波”，指波长很短的电磁波；日常 the microwave 常指微波炉。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "micro-life-rule",
+              "target": "microbiology",
+              "label": "micro- + biology",
+              "explanation": "micro-“微小”+ biology“生物学”，指研究微生物及其影响的生物学分支。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "micro- 的核心是希腊 mikros“小”。microscope、microphone 用 micro- 与希腊来源的组合形式 -scope、-phone 构成科学工具名称；microchip、microwave 是现代英语用 micro- 表“微型、短波”的技术复合词；microbiology 由 micro- 加 biology 构成，指研究微生物的学科。它们共享同一个前缀，但不是同一条历史派生链。",
+          "stages": [
+            {
+              "label": "希腊 mikros",
+              "meaning": "小；micro- 的词源起点"
+            },
+            {
+              "label": "科学术语构词",
+              "meaning": "microscope、microphone、microbiology 等用 micro- 构成工具与学科名称"
+            },
+            {
+              "label": "现代技术复合",
+              "meaning": "microchip、microwave 在现代技术语境中继续用 micro- 构词"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/micro-",
+            "https://en.wiktionary.org/wiki/microscope",
+            "https://en.wiktionary.org/wiki/microphone",
+            "https://en.wiktionary.org/wiki/microchip",
+            "https://en.wiktionary.org/wiki/microwave",
+            "https://en.wiktionary.org/wiki/microbiology"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "firm-family",
+      "version": 1,
+      "title": "firm：坚固词族与确认、虚弱分支",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 firm：核心是拉丁 firmus“坚固”和动词 firmare“使坚固”。firm 直接表示“坚固、坚定”；confirm、affirm 加加强语气的前缀，分别表示“证实、确认”和“断言、申明”；infirm 用否定前缀表示“不坚固→虚弱”；firmament 是从拉丁 firmamentum 整体借入的“苍穹”。名词 firm“公司”来自意大利语 firma“签名”，不属于这一支。",
+      "senses": [
+        {
+          "word": "firm",
+          "pos": "adjective",
+          "definition_zh": "坚固的；稳固的；坚定而不易动摇的",
+          "definition_en": "Solid and steady, and not likely to move, change, or give way.",
+          "example_en": "She remained firm in her decision to study abroad despite the criticism.",
+          "example_zh": "尽管受到批评，她出国留学的决定依然坚定。",
+          "prompt": "She remained ___ in her decision to study abroad despite the criticism.",
+          "answer": [
+            "firm"
+          ],
+          "sense_key": "firm-firm-network",
+          "domain": "firm-firmus-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/firm"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "confirm",
+          "pos": "verb",
+          "definition_zh": "证实；确认（某事属实或已安排）",
+          "definition_en": "To show or state that something is true, correct, or definitely arranged.",
+          "example_en": "The laboratory will confirm the results before the report is published.",
+          "example_zh": "实验室会在报告发布前确认结果。",
+          "prompt": "The laboratory will ___ the results before the report is published.",
+          "answer": [
+            "confirm"
+          ],
+          "sense_key": "confirm-firm-network",
+          "domain": "firm-firmus-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/confirm"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "affirm",
+          "pos": "verb",
+          "definition_zh": "断言；坚定地申明（某事为真）",
+          "definition_en": "To state firmly and publicly that something is true.",
+          "example_en": "The director affirmed her commitment to the project in front of the whole team.",
+          "example_zh": "主管在全体团队面前申明她对这个项目的承诺。",
+          "prompt": "The director ___ her commitment to the project in front of the whole team.",
+          "answer": [
+            "affirm"
+          ],
+          "sense_key": "affirm-firm-network",
+          "domain": "firm-firmus-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/affirm"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "infirm",
+          "pos": "adjective",
+          "definition_zh": "体弱多病的；虚弱的（尤指因年老）",
+          "definition_en": "Weak or ill, especially because of old age.",
+          "example_en": "Her infirm neighbour needs help carrying her shopping up the stairs.",
+          "example_zh": "她体弱多病的邻居需要人帮忙把买的东西搬上楼梯。",
+          "prompt": "Her ___ neighbour needs help carrying her shopping up the stairs.",
+          "answer": [
+            "infirm"
+          ],
+          "sense_key": "infirm-firm-network",
+          "domain": "firm-firmus-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/infirm"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "firmament",
+          "pos": "noun",
+          "definition_zh": "天空；苍穹（多用于文学或宗教语境）",
+          "definition_en": "The sky or heavens, especially as described in literature or religion.",
+          "example_en": "Stars filled the firmament above the desert.",
+          "example_zh": "星星布满了沙漠上方的苍穹。",
+          "prompt": "Stars filled the ___ above the desert.",
+          "answer": [
+            "firmament"
+          ],
+          "sense_key": "firmament-firm-network",
+          "domain": "firm-firmus-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/firmament"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "firm：坚固词族与确认、虚弱分支",
+        "focus": "firm",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；firmament 是整体借入，历史边附来源；名词 firm“公司”来自意大利语 firma，不在本课树中。",
+        "nodes": [
+          {
+            "word": "firm",
+            "label": "坚固的；坚定的"
+          },
+          {
+            "word": "confirm",
+            "label": "证实；确认"
+          },
+          {
+            "word": "affirm",
+            "label": "断言；申明"
+          },
+          {
+            "word": "infirm",
+            "label": "虚弱的；体弱的"
+          },
+          {
+            "word": "firmament",
+            "label": "苍穹；天空"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "firm": {
+            "memory": "firm 本身就是拉丁 firmus“坚固”的现代形式：物体稳固，立场也坚定。",
+            "caution": "firm 还可作名词“公司”，那一义经意大利语 firma“签名”发展而来；本课只取“坚固、坚定”，不要把“公司”硬拆成 firm“坚固”加词尾。",
+            "syllables": [
+              "firm"
+            ],
+            "phonetic": "fә:m",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "firm",
+                "kind": "root",
+                "meaning": "坚固"
+              }
+            ],
+            "origin_note": "firm 经古法语 ferme 进入英语，可回溯到拉丁 firmus“坚固、稳固”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/firm"
+            ]
+          },
+          "confirm": {
+            "memory": "con-（一起；加强）+ firm（坚固）：把事情彻底固定下来 → 证实、确认。",
+            "caution": "confirm 强调“证实、确认”，不是字面“使坚固”；affirm 更强调坚定地申明，两者语气和搭配不同。",
+            "syllables": [
+              "con",
+              "firm"
+            ],
+            "phonetic": "kәn'fә:m",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "con",
+                "kind": "prefix",
+                "meaning": "一起；加强"
+              },
+              {
+                "text": "firm",
+                "kind": "root",
+                "meaning": "坚固"
+              }
+            ],
+            "origin_note": "经古法语 confermer 来自拉丁 confirmare，由 con-“一起；加强”与 firmare“使坚固”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/confirm"
+            ]
+          },
+          "affirm": {
+            "memory": "af-（ad- 在 f 前的拼写变体，表示“向；加强”）+ firm（坚固）：把话说得坚定 → 断言、申明。",
+            "caution": "affirm 是坚定地申明自己的立场或事实，语气比 state 更强；不要与 confirm（证实、确认安排）完全等同。",
+            "syllables": [
+              "af",
+              "firm"
+            ],
+            "phonetic": "ә'fә:m",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "af",
+                "kind": "prefix",
+                "meaning": "ad- 在 f 前的变体：向；加强"
+              },
+              {
+                "text": "firm",
+                "kind": "root",
+                "meaning": "坚固"
+              }
+            ],
+            "origin_note": "经古法语 afermer / affermer 来自拉丁 affirmare（adfirmare），由 ad-“向”与 firmare“使坚固”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/affirm"
+            ]
+          },
+          "infirm": {
+            "memory": "in-（不）+ firm（坚固）：身体不再坚固 → 虚弱、体弱。",
+            "caution": "infirm 多形容因年老或疾病而体弱的人，不用于形容椅子等物体“不结实”；the infirm 是“体弱者”的集合说法。",
+            "syllables": [
+              "in",
+              "firm"
+            ],
+            "phonetic": "in'fә:m",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "不"
+              },
+              {
+                "text": "firm",
+                "kind": "root",
+                "meaning": "坚固"
+              }
+            ],
+            "origin_note": "来自拉丁 infirmus，in-“不”+ firmus“坚固”；中古英语形式为 infirme。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/infirm"
+            ]
+          },
+          "firmament": {
+            "memory": "firm（坚固）+ -ament（拉丁名词词尾）：古人把天空想象成坚固的穹顶 → 苍穹。",
+            "caution": "firmament 是从拉丁 firmamentum 整体借入的词，不是现代英语里 firm + -ament 的自由造词；今天主要用于文学或宗教语体，日常说 sky。",
+            "syllables": [
+              "fir",
+              "ma",
+              "ment"
+            ],
+            "phonetic": "'fә:mәmәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "firm",
+                "kind": "root",
+                "meaning": "坚固"
+              },
+              {
+                "text": "ament",
+                "kind": "base",
+                "meaning": "拉丁名词词尾 -mentum 的借入部分"
+              }
+            ],
+            "origin_note": "来自拉丁 firmamentum“支撑物、苍穹”，源于 firmare“使坚固”；拉丁语曾用它翻译希腊语中表示“坚固之物、苍穹”的词，英语整体借入后保留“天空”义。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/firmament"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "firm-root",
+          "nodes": [
+            {
+              "id": "firm-root",
+              "kind": "root",
+              "title": "firm",
+              "meaning": "坚固；使坚固 · 拉丁 firmus / firmare"
+            },
+            {
+              "id": "core-rule",
+              "kind": "rule",
+              "title": "坚固本身",
+              "meaning": "firmus：稳固、坚定 → firm"
+            },
+            {
+              "id": "strengthen-rule",
+              "kind": "rule",
+              "title": "使坚固 · 确认",
+              "meaning": "con- / af- + firmare：加固、断言"
+            },
+            {
+              "id": "negation-rule",
+              "kind": "rule",
+              "title": "不坚固 · 虚弱",
+              "meaning": "in- + firmus：身体不坚固"
+            },
+            {
+              "id": "borrowed-rule",
+              "kind": "rule",
+              "title": "历史借入 · 苍穹",
+              "meaning": "拉丁 firmamentum 整体借入"
+            },
+            {
+              "id": "firm",
+              "kind": "word",
+              "word": "firm"
+            },
+            {
+              "id": "confirm",
+              "kind": "word",
+              "word": "confirm"
+            },
+            {
+              "id": "affirm",
+              "kind": "word",
+              "word": "affirm"
+            },
+            {
+              "id": "infirm",
+              "kind": "word",
+              "word": "infirm"
+            },
+            {
+              "id": "firmament",
+              "kind": "word",
+              "word": "firmament"
+            }
+          ],
+          "edges": [
+            {
+              "source": "firm-root",
+              "target": "core-rule",
+              "label": "坚固本身",
+              "explanation": "拉丁 firmus 的核心义是“坚固、稳固、坚定”；现代英语 firm 直接继承这一义。",
+              "basis": "grouping"
+            },
+            {
+              "source": "firm-root",
+              "target": "strengthen-rule",
+              "label": "使坚固 · 加强",
+              "explanation": "拉丁动词 firmare 表示“使坚固、加固”。加 con- 或 ad-/af- 的加强语气后，发展出“确认、断言”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "firm-root",
+              "target": "negation-rule",
+              "label": "不坚固 · 虚弱",
+              "explanation": "in- 表示否定，infirmus 就是“不坚固”；用于人时表示身体虚弱、体弱。",
+              "basis": "grouping"
+            },
+            {
+              "source": "firm-root",
+              "target": "borrowed-rule",
+              "label": "历史形式 · 苍穹",
+              "explanation": "firmamentum 由 firmare 发展而来，英语把 firmament 整体借入，表示天空、苍穹。",
+              "basis": "grouping"
+            },
+            {
+              "source": "core-rule",
+              "target": "firm",
+              "label": "firmus → firm",
+              "explanation": "firm 经古法语 ferme 进入英语，保留“坚固、坚定”的核心义；这是历史借入，不按现代词缀拆分。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/firm"
+              ]
+            },
+            {
+              "source": "strengthen-rule",
+              "target": "confirm",
+              "label": "con- + firm",
+              "explanation": "con-（一起；加强）+ firm（坚固）→ 把事情确定下来，即证实、确认。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "strengthen-rule",
+              "target": "affirm",
+              "label": "af- + firm",
+              "explanation": "af- 是 ad- 在 f 前的拼写变体，表示“向；加强”；affirm 把话说得坚定，即断言、申明。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "negation-rule",
+              "target": "infirm",
+              "label": "in- + firm",
+              "explanation": "in- 表示“不”，infirm 就是“不坚固”，用于形容身体虚弱。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "borrowed-rule",
+              "target": "firmament",
+              "label": "拉丁 firmamentum 借入",
+              "explanation": "firmament 来自拉丁 firmamentum，英语整体借入；不能当作现代 firm + -ament 的自由组合。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/firmament"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "firm 词族的核心是拉丁 firmus“坚固”及其动词 firmare“使坚固”。firm 直接继承“坚固、坚定”；confirm、affirm 借加强语气的前缀表示“使确定、断言”；infirm 用否定前缀表示“不坚固→虚弱”；firmament 是 firmamentum 的整体借入，指苍穹。名词 firm“公司”来自意大利语 firma“签名”，不属于这一支。",
+          "stages": [
+            {
+              "label": "拉丁 firmus / firmare",
+              "meaning": "坚固；使坚固、加固"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "firm、confirm、affirm、infirm 经古法语或拉丁进入英语"
+            },
+            {
+              "label": "前缀分化",
+              "meaning": "con- / af- 表示加强、确认；in- 表示否定"
+            },
+            {
+              "label": "历史借入",
+              "meaning": "firmament 由 firmamentum 整体借入，指苍穹"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/firm",
+            "https://en.wiktionary.org/wiki/confirm",
+            "https://en.wiktionary.org/wiki/affirm",
+            "https://en.wiktionary.org/wiki/infirm",
+            "https://en.wiktionary.org/wiki/firmament"
+          ]
+        }
+      }
+    }
+  ]
+}

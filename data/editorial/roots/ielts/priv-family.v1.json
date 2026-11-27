@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "priv-family",
+      "version": 1,
+      "title": "priv：私与剥夺词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 priv：一条线从拉丁 privus“个人的”走向 private、privacy，并延伸到“为个人制定的法律”privilege；另一条线从拉丁 privare“使分离、剥夺”走向 deprive、privation。分清英语内部派生的 privacy 与整体借入的其他词，不把同根当成同义。",
+      "senses": [
+        {
+          "word": "private",
+          "pos": "adjective",
+          "definition_zh": "属于个人或少数人、不向公众开放的；私下的",
+          "definition_en": "Belonging to one person or group rather than to the public, and not meant to be shared openly.",
+          "example_en": "She keeps her private letters in a locked drawer.",
+          "example_zh": "她把私人信件锁在抽屉里。",
+          "prompt": "She keeps her ___ letters in a locked drawer.",
+          "answer": [
+            "private"
+          ],
+          "sense_key": "private-priv-network",
+          "domain": "priv-private-loss-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/private"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "privilege",
+          "pos": "noun",
+          "definition_zh": "只有某个人或群体享有的特殊权利或优势",
+          "definition_en": "A special right or advantage enjoyed by a particular person or group.",
+          "example_en": "Club members enjoy the privilege of using the pool before it opens to the public.",
+          "example_zh": "会员享有在泳池向公众开放前使用的特权。",
+          "prompt": "Club members enjoy the ___ of using the pool before it opens to the public.",
+          "answer": [
+            "privilege"
+          ],
+          "sense_key": "privilege-priv-network",
+          "domain": "priv-private-loss-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/privilege"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "deprive",
+          "pos": "verb",
+          "definition_zh": "夺走某人必需或应得的事物，使其无法拥有",
+          "definition_en": "To take something necessary or deserved away from someone, so that they cannot have it.",
+          "example_en": "The new policy could deprive thousands of families of affordable housing.",
+          "example_zh": "新政策可能使数千个家庭失去可负担住房。",
+          "prompt": "The new policy could ___ thousands of families of affordable housing.",
+          "answer": [
+            "deprive"
+          ],
+          "sense_key": "deprive-priv-network",
+          "domain": "priv-private-loss-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/deprive"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "privacy",
+          "pos": "noun",
+          "definition_zh": "个人生活不受公众注视、个人信息不被公开的状态",
+          "definition_en": "The state of being free from public attention and of keeping personal information secret.",
+          "example_en": "Online platforms must protect users' privacy.",
+          "example_zh": "网络平台必须保护用户的隐私。",
+          "prompt": "Online platforms must protect users' ___.",
+          "answer": [
+            "privacy"
+          ],
+          "sense_key": "privacy-priv-network",
+          "domain": "priv-private-loss-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/privacy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "privation",
+          "pos": "noun",
+          "definition_zh": "缺乏生活必需品所造成的困苦；贫乏",
+          "definition_en": "A state of lacking the basic things needed for a comfortable life.",
+          "example_en": "The memoir describes the privation the family endured during the war.",
+          "example_zh": "这本回忆录记述了这家人在战争期间忍受的匮乏。",
+          "prompt": "The memoir describes the ___ the family endured during the war.",
+          "answer": [
+            "privation"
+          ],
+          "sense_key": "privation-priv-network",
+          "domain": "priv-private-loss-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/privation"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "priv：私与剥夺词族",
+        "focus": "priv",
+        "note": "从左向右沿规则学习。priv 分为“个人的”与“剥夺”两条语义线，privilege 另从“个人 + 法律”的历史构词理解。private、privilege、deprive、privation 为整体借入，箭头标为 historical；只有 privacy 是英语内部由 private 加 -acy 派生。",
+        "nodes": [
+          {
+            "word": "private",
+            "label": "私人的"
+          },
+          {
+            "word": "privilege",
+            "label": "特权"
+          },
+          {
+            "word": "deprive",
+            "label": "剥夺"
+          },
+          {
+            "word": "privacy",
+            "label": "隐私"
+          },
+          {
+            "word": "privation",
+            "label": "匮乏"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "private": {
+            "memory": "priv（个人的）+ -ate：属于个人、不向公众开放的。",
+            "caution": "private 也可作名词，指军队里的“二等兵”；本课只取形容词“私人的”。词形是整体借入，不要按现代英语把 priv + -ate 当作自由构词模板。",
+            "syllables": [
+              "pri",
+              "vate"
+            ],
+            "phonetic": "'praivit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "priv",
+                "kind": "root",
+                "meaning": "个人的；私下的"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "形容词形式（拉丁 -atus）"
+              }
+            ],
+            "origin_note": "private 经古法语进入英语，来自拉丁 privatus“个人的、非公共的”，是 privare“使分离、剥夺”的过去分词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/private"
+            ]
+          },
+          "privilege": {
+            "memory": "privi-（个人的）+ lege（法律）：针对个人的法令 → 特权。",
+            "caution": "privilege 是整体借入词，privi- 不是现代英语可自由搭配的前缀；现代常用义是“特权、特殊待遇”，不要按字面讲成“私人的法律”。",
+            "syllables": [
+              "priv",
+              "i",
+              "lege"
+            ],
+            "phonetic": "'privilidʒ",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "privi",
+                "kind": "root",
+                "meaning": "个人的（拉丁 privus）"
+              },
+              {
+                "text": "lege",
+                "kind": "root",
+                "meaning": "法律（拉丁 lex/legis）"
+              }
+            ],
+            "origin_note": "privilege 经古法语 privilege 借自拉丁 privilegium，由 privus“个人的”与 lex/legis“法律”构成，原指针对个人的法令或特惠。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/privilege"
+            ]
+          },
+          "deprive": {
+            "memory": "de-（去除）+ prive（剥夺）：把某物拿走 → 使丧失。",
+            "caution": "固定搭配是 deprive somebody of something，介词用 of；不要写成 deprive somebody from something。",
+            "syllables": [
+              "de",
+              "prive"
+            ],
+            "phonetic": "di'praiv",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "de",
+                "kind": "prefix",
+                "meaning": "去除；离开"
+              },
+              {
+                "text": "prive",
+                "kind": "base",
+                "meaning": "剥夺（拉丁 privare）"
+              }
+            ],
+            "origin_note": "deprive 经古法语 depriver 来自拉丁 deprivare，由 de-“去除”与 privare“剥夺、使失去”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/deprive"
+            ]
+          },
+          "privacy": {
+            "memory": "private 的词干 priv- + -acy：属于个人的状态 → 隐私。",
+            "caution": "拼写是 priv + acy，不是 private + cy；private 的 -ate 在派生中脱落。privacy 通常不可数，不说 a privacy。",
+            "syllables": [
+              "pri",
+              "va",
+              "cy"
+            ],
+            "phonetic": "'praivәsi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "priv",
+                "kind": "root",
+                "meaning": "个人的；私下的"
+              },
+              {
+                "text": "acy",
+                "kind": "suffix",
+                "meaning": "名词：状态、性质"
+              }
+            ],
+            "origin_note": "privacy 由英语中的 private 加 -acy 构成，词干拼写由 private 变为 priv-；不是从拉丁语整体借入。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/privacy"
+            ]
+          },
+          "privation": {
+            "memory": "priv（剥夺）+ -ation：被夺走必需之物 → 匮乏、穷困。",
+            "caution": "privation 指缺乏生活必需品造成的困苦，不是“隐私”（privacy）；两词同出 priv-，但分属“剥夺”和“个人”两条语义线。",
+            "syllables": [
+              "pri",
+              "va",
+              "tion"
+            ],
+            "phonetic": "prai'veiʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "priv",
+                "kind": "root",
+                "meaning": "剥夺；使失去"
+              },
+              {
+                "text": "ation",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "privation 经古法语 privacion 借自拉丁 privatio“夺走、缺乏”，与 privare“剥夺”同源，英语整体借入。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/privation"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "priv-root",
+          "nodes": [
+            {
+              "id": "priv-root",
+              "kind": "root",
+              "title": "priv",
+              "meaning": "个人的；剥夺 · privus / privare"
+            },
+            {
+              "id": "own-rule",
+              "kind": "rule",
+              "title": "个人的 · 私下",
+              "meaning": "privus：属于个人、不在公共范围"
+            },
+            {
+              "id": "loss-rule",
+              "kind": "rule",
+              "title": "剥夺 · 使失去",
+              "meaning": "privare：拿走、使人丧失"
+            },
+            {
+              "id": "law-rule",
+              "kind": "rule",
+              "title": "个人 + 法律 · 特权",
+              "meaning": "privi-（个人）+ lege（法律）"
+            },
+            {
+              "id": "private",
+              "kind": "word",
+              "word": "private"
+            },
+            {
+              "id": "privacy",
+              "kind": "word",
+              "word": "privacy"
+            },
+            {
+              "id": "deprive",
+              "kind": "word",
+              "word": "deprive"
+            },
+            {
+              "id": "privation",
+              "kind": "word",
+              "word": "privation"
+            },
+            {
+              "id": "privilege",
+              "kind": "word",
+              "word": "privilege"
+            }
+          ],
+          "edges": [
+            {
+              "source": "priv-root",
+              "target": "own-rule",
+              "label": "个人的 · 不公开",
+              "explanation": "priv 的第一条线来自拉丁 privus“个人的、各自的”：属于个人而非公共范围，就是 private 和 privacy 的方向。",
+              "basis": "grouping"
+            },
+            {
+              "source": "priv-root",
+              "target": "loss-rule",
+              "label": "剥夺 · 使失去",
+              "explanation": "第二条线来自拉丁 privare“使分离、剥夺”：把某物拿走，就是 deprive 和 privation 的方向。",
+              "basis": "grouping"
+            },
+            {
+              "source": "priv-root",
+              "target": "law-rule",
+              "label": "个人 + 法律",
+              "explanation": "privilege 的 privi- 也来自 privus，但后面接了表示“法律”的 lege，构成“针对个人的法令”这一历史词义。",
+              "basis": "grouping"
+            },
+            {
+              "source": "own-rule",
+              "target": "private",
+              "label": "privatus → private",
+              "explanation": "private 经古法语进入英语，来自拉丁 privatus“个人的、非公共的”，是 privare 的过去分词；不是现代英语 priv + -ate 的自由造词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/private"
+              ]
+            },
+            {
+              "source": "private",
+              "target": "privacy",
+              "label": "private + -acy",
+              "explanation": "英语在 private 的词干 priv- 后加 -acy 构成 privacy；private 末尾的 -ate 在派生中脱落。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "loss-rule",
+              "target": "deprive",
+              "label": "de- + privare",
+              "explanation": "deprive 经古法语 depriver 来自拉丁 deprivare：de- 表“去除”，privare 表“剥夺、使失去”。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/deprive"
+              ]
+            },
+            {
+              "source": "loss-rule",
+              "target": "privation",
+              "label": "privatio → privation",
+              "explanation": "privation 经古法语 privacion 借自拉丁 privatio“夺走、缺乏”，与 privare“剥夺”同源；英语整体借入。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/privation"
+              ]
+            },
+            {
+              "source": "law-rule",
+              "target": "privilege",
+              "label": "privi- + lege",
+              "explanation": "privilege 整体借自拉丁 privilegium，由 privus“个人的”与 lex/legis“法律”构成，原指针对个人的法令；现代义是“特权”。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/privilege"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "priv 词族有两条同源语义线：拉丁 privus“个人的、各自的”发展出 private、privacy 和 privilege（“个人的法律”）；拉丁 privare“使分离、剥夺”发展出 deprive、privation。private、privilege、deprive、privation 都是整体借入，只有 privacy 是英语内部由 private 派生；同根不等于同义。",
+          "stages": [
+            {
+              "label": "拉丁 privus",
+              "meaning": "个人的、各自的；不属于公共范围"
+            },
+            {
+              "label": "拉丁 privare",
+              "meaning": "使分离、剥夺、使失去"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "private、privilege、deprive、privation 整体进入英语"
+            },
+            {
+              "label": "英语内部派生",
+              "meaning": "private + -acy → privacy"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/private",
+            "https://en.wiktionary.org/wiki/privilege",
+            "https://en.wiktionary.org/wiki/deprive",
+            "https://en.wiktionary.org/wiki/privation",
+            "https://en.wiktionary.org/wiki/privacy"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -126,11 +126,12 @@ def select_tasks(inventory, ecdict, limit):
     state = load_state()
     existing = existing_slugs()
     tasks = []
-    for entry in inventory['entries']:
-        if entry.get('status') != 'inventory':
-            continue
-        if entry.get('priority', 3) > 2:
-            continue
+    # Process the remaining inventory alphabetically, including priority 3.
+    entries = sorted(
+        (entry for entry in inventory['entries'] if entry.get('status') == 'inventory'),
+        key=lambda entry: (entry.get('planned_slug', ''), entry.get('form', '')),
+    )
+    for entry in entries:
         slug = entry['planned_slug']
         if slug in existing or slug in state['completed']:
             continue
@@ -163,7 +164,7 @@ PROMPT = """你是 WordTree 项目的词根词缀数据生产者。你只能在�
 要求：
 1. 每个任务生成一个 package：data/editorial/roots/ielts/<slug>.v1.json，顶层 schema_version=1、author=WordTree project、license=LicenseRef-WordTree-Original、review_status=draft，groups 只含一个 group。
 2. group 使用 collection_id=ielts；root/词根 kind=word_family，前缀/后缀 kind=affix；省略 layout；diagram.kind=branches；diagram.edges=[]；diagram.tree 用 root/rule/word 节点。
-3. 每课 6-8 个词，只能从任务给出的 words 中选；每词必须有完整 senses 与 teaching：词性、中英文原创释义、原创双语例句、英文填空 prompt（含 ___）、answer 含原词、rubric、HTTPS evidence、memory、caution、音标（用给出的 ECDICT 记音；没有就省略并说明）、可还原拼写的音节与 parts、origin_note 与 origin_evidence。不得编造历史来源；现代形式箭头用 basis=modern_form，历史关系才用 historical 且必须有 HTTPS evidence。
+3. 每课 5-8 个词，只能从任务给出的 words 中选（给出几个就用几个，不少于 5 个）；每词必须有完整 senses 与 teaching：词性、中英文原创释义、原创双语例句、英文填空 prompt（含 ___）、answer 含原词、rubric、HTTPS evidence、memory、caution、音标（用给出的 ECDICT 记音；没有就省略并说明）、可还原拼写的音节与 parts、origin_note 与 origin_evidence。不得编造历史来源；现代形式箭头用 basis=modern_form，历史关系才用 historical 且必须有 HTTPS evidence。
 4. 词根树：唯一根、每个非根一个父节点、节点数-1 条边、全部可达、每个 rule 节点通向至少一个真实单词。规则节点写 title/meaning；单词节点只写 word。
 5. teaching.parts 拼接后必须等于单词；syllables 拼接后也必须等于单词。词干发生拼写变化时用 base 说明，不要硬拆。
 6. 不要写机器审核回执，不要调用数据库或发布命令。写完只回复一段 JSON：{"files":["..."],"notes":"..."}。

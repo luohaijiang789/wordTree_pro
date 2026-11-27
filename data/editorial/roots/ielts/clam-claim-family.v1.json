@@ -1,0 +1,433 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "clam-claim-family",
+      "version": 1,
+      "title": "clam/claim：喊声与宣告词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 clam/claim：核心是拉丁 clamare“喊”，再分清情绪性呼喊（exclaim）、公开宣告（proclaim）、主张与索要（claim）、人群喧嚷（clamor）和公开赞誉（acclaim）；现代词义已经分化，不要逐个按字面“喊”直译。",
+      "senses": [
+        {
+          "word": "exclaim",
+          "pos": "verb",
+          "definition_zh": "因惊讶、愤怒或痛苦等情绪突然大声说出",
+          "definition_en": "To say something suddenly and loudly because of a strong emotion such as surprise, anger, or pain.",
+          "example_en": "She exclaimed in surprise when she saw the rainbow.",
+          "example_zh": "看到彩虹时，她惊讶地叫了出来。",
+          "prompt": "She will ___ in surprise when she sees the rainbow.",
+          "answer": [
+            "exclaim"
+          ],
+          "sense_key": "exclaim-voice-network",
+          "domain": "clam-claim-voice-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/exclaim"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "proclaim",
+          "pos": "verb",
+          "definition_zh": "正式或公开地宣布、声明",
+          "definition_en": "To announce something publicly or officially.",
+          "example_en": "The government proclaimed a national holiday to mark the victory.",
+          "example_zh": "政府宣布设立全国性假日来纪念这场胜利。",
+          "prompt": "The government will ___ a national holiday to mark the victory.",
+          "answer": [
+            "proclaim"
+          ],
+          "sense_key": "proclaim-voice-network",
+          "domain": "clam-claim-voice-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/proclaim"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "claim",
+          "pos": "verb / noun",
+          "definition_zh": "声称某事属实；依法或按权利索要、认领",
+          "definition_en": "To state that something is true, or to ask for something that you believe you have a right to.",
+          "example_en": "Many customers claim that the new battery lasts twice as long.",
+          "example_zh": "许多顾客声称这种新电池的续航时间是原来的两倍。",
+          "prompt": "Many customers ___ that the new battery lasts twice as long.",
+          "answer": [
+            "claim"
+          ],
+          "sense_key": "claim-voice-network",
+          "domain": "clam-claim-voice-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/claim"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "clamor",
+          "pos": "noun / verb",
+          "definition_zh": "人群持续而响亮的喧嚷；大声提出的要求或抗议",
+          "definition_en": "A loud, continuous noise made by many people, especially as a demand or protest.",
+          "example_en": "There was a clamor for change after the report was published.",
+          "example_zh": "报告发布后，公众强烈要求变革。",
+          "prompt": "There was a ___ for change after the report was published.",
+          "answer": [
+            "clamor"
+          ],
+          "sense_key": "clamor-voice-network",
+          "domain": "clam-claim-voice-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/clamor"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "acclaim",
+          "pos": "verb / noun",
+          "definition_zh": "公开而热烈地称赞；赞誉、喝彩",
+          "definition_en": "To praise someone or something publicly and enthusiastically; enthusiastic praise.",
+          "example_en": "The film won international acclaim for its honest portrayal of village life.",
+          "example_zh": "这部电影因真实刻画乡村生活而赢得国际赞誉。",
+          "prompt": "The film won international ___ for its honest portrayal of village life.",
+          "answer": [
+            "acclaim"
+          ],
+          "sense_key": "acclaim-voice-network",
+          "domain": "clam-claim-voice-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/acclaim"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "clam/claim：喊声与宣告词族",
+        "focus": "clam / claim",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；claim 是词根直接成词，clamor 是拉丁名词整体借入，不把所有同根词都当成英语内部的同一条派生链。",
+        "nodes": [
+          {
+            "word": "exclaim",
+            "label": "惊叫；呼喊"
+          },
+          {
+            "word": "proclaim",
+            "label": "公开宣布"
+          },
+          {
+            "word": "claim",
+            "label": "主张；索要"
+          },
+          {
+            "word": "clamor",
+            "label": "喧嚷；强烈要求"
+          },
+          {
+            "word": "acclaim",
+            "label": "喝彩；赞誉"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "exclaim": {
+            "memory": "ex-（向外）+ claim（喊）：把声音向外喊出来 → 惊叫、呼喊。",
+            "caution": "exclaim 多因惊讶、愤怒、痛苦等情绪突然出声，常带直接引语；不是发号施令的“命令”。",
+            "syllables": [
+              "ex",
+              "claim"
+            ],
+            "phonetic": "iks'kleim",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ex",
+                "kind": "prefix",
+                "meaning": "向外"
+              },
+              {
+                "text": "claim",
+                "kind": "root",
+                "meaning": "喊"
+              }
+            ],
+            "origin_note": "来自拉丁 exclamare，ex-“向外”+ clamare“喊”；经法语进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/exclaim"
+            ]
+          },
+          "proclaim": {
+            "memory": "pro-（向前、当众）+ claim（喊）：当着众人喊出 → 公开宣布。",
+            "caution": "proclaim 用于正式、公开的宣告；日常说话一般不用它。pro- 在这里不是“支持”。",
+            "syllables": [
+              "pro",
+              "claim"
+            ],
+            "phonetic": "prә'kleim",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pro",
+                "kind": "prefix",
+                "meaning": "向前；当众"
+              },
+              {
+                "text": "claim",
+                "kind": "root",
+                "meaning": "喊"
+              }
+            ],
+            "origin_note": "可回溯到拉丁 proclamare，pro-“向前、公开”+ clamare“喊”；经古法语进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/proclaim"
+            ]
+          },
+          "claim": {
+            "memory": "claim 就是词根本身：出声要求 → 主张、声称、索要。",
+            "caution": "claim 的现代核心是“主张/声称/索要”，不再表示“喊叫”；不要按字面理解成“喊”。",
+            "syllables": [
+              "claim"
+            ],
+            "phonetic": "kleim",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "claim",
+                "kind": "root",
+                "meaning": "喊；出声要求"
+              }
+            ],
+            "origin_note": "claim 经古法语 clamer/claimer 进入中古英语，可回溯到拉丁 clamare“喊、呼叫”；词义从“喊出”发展为“主张、索要”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/claim"
+            ]
+          },
+          "clamor": {
+            "memory": "clam（喊）+ -or（拉丁名词词尾）：人群持续喊出的声音 → 喧嚷、强烈要求。",
+            "caution": "英式拼写是 clamour；这里的 -or 是拉丁名词词尾，不是表示“做事的人”的 -or。现代常指人群的抗议或要求声。",
+            "syllables": [
+              "cla",
+              "mor"
+            ],
+            "phonetic": "'klæmә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "clam",
+                "kind": "root",
+                "meaning": "喊"
+              },
+              {
+                "text": "or",
+                "kind": "suffix",
+                "meaning": "拉丁名词词尾"
+              }
+            ],
+            "origin_note": "可回溯到拉丁 clamor“喊声”，源于 clamare“喊”；名词整体进入英语，后来也用作动词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/clamor"
+            ]
+          },
+          "acclaim": {
+            "memory": "ac-（ad- 在 c 前的拼写，表示“向”）+ claim（喊）：向某人喊出赞同 → 喝彩、称赞。",
+            "caution": "ac- 是 ad- 的拼写变体；acclaim 多用于公开赞誉，常见 win/receive acclaim 与 acclaimed。不要与 exclaim（因情绪大叫）混淆。",
+            "syllables": [
+              "ac",
+              "claim"
+            ],
+            "phonetic": "ә'kleim",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ac",
+                "kind": "prefix",
+                "meaning": "ad- 的拼写变体，表示向"
+              },
+              {
+                "text": "claim",
+                "kind": "root",
+                "meaning": "喊"
+              }
+            ],
+            "origin_note": "来自拉丁 acclamare，ad-“向”+ clamare“喊”，原指向某人欢呼。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/acclaim"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "clam-claim-root",
+          "nodes": [
+            {
+              "id": "clam-claim-root",
+              "kind": "root",
+              "title": "clam / claim",
+              "meaning": "喊 · 拉丁 clamare"
+            },
+            {
+              "id": "cry-out-rule",
+              "kind": "rule",
+              "title": "喊出声",
+              "meaning": "ex-（向外）+ claim（喊）"
+            },
+            {
+              "id": "announce-rule",
+              "kind": "rule",
+              "title": "当众宣告",
+              "meaning": "pro-（向前、当众）+ claim（喊）"
+            },
+            {
+              "id": "demand-rule",
+              "kind": "rule",
+              "title": "主张 · 索要",
+              "meaning": "claim 本身：出声要求"
+            },
+            {
+              "id": "noise-rule",
+              "kind": "rule",
+              "title": "喧嚷 · 叫嚷",
+              "meaning": "clamor：人群持续喊出的声音"
+            },
+            {
+              "id": "praise-rule",
+              "kind": "rule",
+              "title": "喝彩 · 称赞",
+              "meaning": "ac-（ad- 的变体，向）+ claim（喊）"
+            },
+            {
+              "id": "exclaim",
+              "kind": "word",
+              "word": "exclaim"
+            },
+            {
+              "id": "proclaim",
+              "kind": "word",
+              "word": "proclaim"
+            },
+            {
+              "id": "claim",
+              "kind": "word",
+              "word": "claim"
+            },
+            {
+              "id": "clamor",
+              "kind": "word",
+              "word": "clamor"
+            },
+            {
+              "id": "acclaim",
+              "kind": "word",
+              "word": "acclaim"
+            }
+          ],
+          "edges": [
+            {
+              "source": "clam-claim-root",
+              "target": "cry-out-rule",
+              "label": "喊出情绪",
+              "explanation": "ex- 表示“向外”。把声音向外喊出，就是因情绪突然出声。",
+              "basis": "grouping"
+            },
+            {
+              "source": "clam-claim-root",
+              "target": "announce-rule",
+              "label": "公开说出",
+              "explanation": "pro- 表示“向前、当众”。当众喊出消息，就是正式宣布。",
+              "basis": "grouping"
+            },
+            {
+              "source": "clam-claim-root",
+              "target": "demand-rule",
+              "label": "出声要求",
+              "explanation": "claim 就是词根本身；从“喊出”发展为“提出要求、主张权利”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "clam-claim-root",
+              "target": "noise-rule",
+              "label": "人群的喊声",
+              "explanation": "clamor 是拉丁名词“喊声”的直接借入，现代指人群的喧嚷或强烈要求。",
+              "basis": "grouping"
+            },
+            {
+              "source": "clam-claim-root",
+              "target": "praise-rule",
+              "label": "向人欢呼",
+              "explanation": "ac- 是 ad- 在 c 前的拼写变体，表示“向”。向某人喊出赞同，就是喝彩。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cry-out-rule",
+              "target": "exclaim",
+              "label": "ex- + claim",
+              "explanation": "ex-“向外”+ claim“喊”，得到因情绪而大叫、呼喊。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "announce-rule",
+              "target": "proclaim",
+              "label": "pro- + claim",
+              "explanation": "pro-“向前、当众”+ claim“喊”，得到公开、正式地宣布。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "demand-rule",
+              "target": "claim",
+              "label": "claim：词根直接成词",
+              "explanation": "claim 来自古法语、可回溯到拉丁 clamare；现代义是主张、声称、索要，不再指喊叫。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "noise-rule",
+              "target": "clamor",
+              "label": "拉丁名词借入",
+              "explanation": "clamor 是整体借入的名词，可回溯到拉丁 clamor“喊声”，不是现代英语新造词；英式拼写为 clamour。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/clamor"
+              ]
+            },
+            {
+              "source": "praise-rule",
+              "target": "acclaim",
+              "label": "ac- + claim",
+              "explanation": "ac- 是 ad- 的拼写变体，表示“向”；acclaim 原指向某人欢呼，现代指公开赞誉。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "clam/claim 词族的核心是拉丁 clamare“喊、呼喊”。exclaim、proclaim、acclaim 可按 ex-/pro-/ac- + claim 理解现代构词；claim 本身经古法语进入英语后意义转为“主张、索要”，clamor 是拉丁名词借入，现代义都围绕“出声”扩展。",
+          "stages": [
+            {
+              "label": "拉丁 clamare",
+              "meaning": "喊、呼喊"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "claim、clamor、exclaim、proclaim、acclaim 进入英语"
+            },
+            {
+              "label": "现代词义分化",
+              "meaning": "从“喊出”分化出宣布、主张、抗议、喝彩等意义"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/claim",
+            "https://en.wiktionary.org/wiki/exclaim",
+            "https://en.wiktionary.org/wiki/proclaim",
+            "https://en.wiktionary.org/wiki/clamor",
+            "https://en.wiktionary.org/wiki/acclaim"
+          ]
+        }
+      }
+    }
+  ]
+}

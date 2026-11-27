@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "memor-family",
+      "version": 1,
+      "title": "memor：记忆与纪念词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 memor：核心是拉丁 memor“记得的”与名词 memoria“记忆”，再分清记忆本身、纪念物、使记住的动作、共同纪念和值得记住；memorize 是英语由 memory 加 -ize 构成，commemorate 经拉丁 commemorāre 借入，不把所有词都当成同一条现代拼接链。",
+      "senses": [
+        {
+          "word": "memory",
+          "pos": "noun",
+          "definition_zh": "记住过去经历的能力；留在脑中的回忆",
+          "definition_en": "The ability to remember past experiences, or something that you remember from the past.",
+          "example_en": "The smell of fresh bread brought back a happy memory of childhood.",
+          "example_zh": "新鲜面包的气味唤起了她童年的一段快乐回忆。",
+          "prompt": "The smell of fresh bread brought back a happy ___ of childhood.",
+          "answer": [
+            "memory"
+          ],
+          "sense_key": "memory-memor-network",
+          "domain": "memor-memory-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/memory"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "memorial",
+          "pos": "noun",
+          "definition_zh": "为纪念某人或某事而建的碑、建筑或举行的活动",
+          "definition_en": "A structure, object, or ceremony created to remind people of a person or event.",
+          "example_en": "A stone memorial stands at the entrance to the village.",
+          "example_zh": "村口立着一座石制纪念碑。",
+          "prompt": "A stone ___ stands at the entrance to the village.",
+          "answer": [
+            "memorial"
+          ],
+          "sense_key": "memorial-memor-network",
+          "domain": "memor-memory-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/memorial"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "memorize",
+          "pos": "verb",
+          "definition_zh": "把信息牢牢记住；背熟",
+          "definition_en": "To learn something so well that you can remember it exactly.",
+          "example_en": "She memorized the first paragraph before the presentation.",
+          "example_zh": "演讲前，她背下了第一段。",
+          "prompt": "Actors often ___ their lines before a performance.",
+          "answer": [
+            "memorize"
+          ],
+          "sense_key": "memorize-memor-network",
+          "domain": "memor-memory-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/memorize"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "commemorate",
+          "pos": "verb",
+          "definition_zh": "通过仪式、建筑或活动公开纪念某人或某事",
+          "definition_en": "To honor the memory of a person or event, especially with a ceremony or monument.",
+          "example_en": "The town holds a concert every year to commemorate the flood victims.",
+          "example_zh": "小镇每年举办音乐会，纪念洪灾中的遇难者。",
+          "prompt": "The town holds a concert every year to ___ the flood victims.",
+          "answer": [
+            "commemorate"
+          ],
+          "sense_key": "commemorate-memor-network",
+          "domain": "memor-memory-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/commemorate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "memorable",
+          "pos": "adjective",
+          "definition_zh": "值得记住的；令人难忘的",
+          "definition_en": "Worth remembering because it is special or impressive.",
+          "example_en": "The trip was memorable because we saw the northern lights.",
+          "example_zh": "那次旅行令人难忘，因为我们看到了北极光。",
+          "prompt": "The trip was ___ because we saw the northern lights.",
+          "answer": [
+            "memorable"
+          ],
+          "sense_key": "memorable-memor-network",
+          "domain": "memor-memory-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/memorable"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "memor：记忆与纪念词族",
+        "focus": "memor",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；memor 是拉丁词根，memory、memorial、memorable 等经法语或拉丁进入英语，memorize 由 memory 加 -ize 构成，commemorate 经拉丁 commemorāre 借入，不把整词借入说成英语内部的自由造词。",
+        "nodes": [
+          {
+            "word": "memory",
+            "label": "记忆；记性"
+          },
+          {
+            "word": "memorial",
+            "label": "纪念碑；纪念物"
+          },
+          {
+            "word": "memorize",
+            "label": "记住；背熟"
+          },
+          {
+            "word": "commemorate",
+            "label": "纪念"
+          },
+          {
+            "word": "memorable",
+            "label": "难忘的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "memory": {
+            "memory": "memor（记忆）+ -y（名词）：记忆；记性。",
+            "caution": "memory 还可指计算机的“内存”；本课取人记住过去经历的义。拼写是 memor + y，不是 mem + ory。",
+            "syllables": [
+              "mem",
+              "o",
+              "ry"
+            ],
+            "phonetic": "'memәri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "memor",
+                "kind": "root",
+                "meaning": "记忆"
+              },
+              {
+                "text": "y",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "memory 经盎格鲁-诺曼语 memorie、古法语 memoire 进入英语，上溯拉丁 memoria“记忆、记忆力”，与 memor“记得的”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/memory"
+            ]
+          },
+          "memorial": {
+            "memory": "memor（记忆）+ -ial（名词/形容词后缀）：用来唤起记忆的纪念物。",
+            "caution": "memorial 也可作形容词“纪念的”（如 memorial service）；本课取名词“纪念物、纪念碑”义。",
+            "syllables": [
+              "me",
+              "mo",
+              "ri",
+              "al"
+            ],
+            "phonetic": "mi'mɒ:riәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "memor",
+                "kind": "root",
+                "meaning": "记忆"
+              },
+              {
+                "text": "ial",
+                "kind": "suffix",
+                "meaning": "名词/形容词后缀"
+              }
+            ],
+            "origin_note": "memorial 经晚期拉丁 memoriale（memorialis 的中性形式）进入英语，源自拉丁 memorialis“与记忆有关的”，词根为 memoria。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/memorial"
+            ]
+          },
+          "memorize": {
+            "memory": "memory 去 -y 加 -ize：把东西记进记忆里。",
+            "caution": "拼写不是 memory + ize 直接相加；memory 的 -y 在加 -ize 时脱落，呈现为 memor + ize。英式英语也拼作 memorise。",
+            "syllables": [
+              "mem",
+              "o",
+              "rize"
+            ],
+            "phonetic": "'memәraiz",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "memor",
+                "kind": "root",
+                "meaning": "记忆"
+              },
+              {
+                "text": "ize",
+                "kind": "suffix",
+                "meaning": "动词后缀，使……化"
+              }
+            ],
+            "origin_note": "memorize 于 16 世纪末由英语 memory 加 -ize 构成，加后缀时 memory 的 -y 脱落；词根可上溯拉丁 memoria“记忆”。",
+            "origin_evidence": [
+              "https://www.dictionary.com/browse/memorize",
+              "https://en.wiktionary.org/wiki/memory"
+            ]
+          },
+          "commemorate": {
+            "memory": "com-（共同）+ memor（记忆）+ -ate（动词）：大家一起记住 → 纪念。",
+            "caution": "commemorate 是动词，名词是 commemoration；注意拼写是 com + memor + ate，中间有两个 m。不要与 memorize“背熟”混淆，commemorate 强调公开纪念。",
+            "syllables": [
+              "com",
+              "mem",
+              "o",
+              "rate"
+            ],
+            "phonetic": "kә'memәreit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "com",
+                "kind": "prefix",
+                "meaning": "共同；一起"
+              },
+              {
+                "text": "memor",
+                "kind": "root",
+                "meaning": "记忆"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词后缀"
+              }
+            ],
+            "origin_note": "commemorate 经拉丁 commemorāre 进入英语；该拉丁动词由 com-“共同”加 memorō“记得、提及”构成，memorō 又源于 memor“记得的”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/commemorate",
+              "https://en.wiktionary.org/wiki/commemoro"
+            ]
+          },
+          "memorable": {
+            "memory": "memor（记忆）+ -able（能……的）：能被记住的 → 难忘的。",
+            "caution": "memorable 是“值得记住的、难忘的”，不表示“记性好的”；说人记性好用 have a good memory，不用 memorable。",
+            "syllables": [
+              "mem",
+              "o",
+              "ra",
+              "ble"
+            ],
+            "phonetic": "'memәrәbl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "memor",
+                "kind": "root",
+                "meaning": "记忆"
+              },
+              {
+                "text": "able",
+                "kind": "suffix",
+                "meaning": "能……的"
+              }
+            ],
+            "origin_note": "memorable 经中古英语 memorable 进入英语，上溯拉丁 memorābilis，源于 memorō“使想起”和 memor“记得的”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/memorable"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "memor-root",
+          "nodes": [
+            {
+              "id": "memor-root",
+              "kind": "root",
+              "title": "memor",
+              "meaning": "记忆 · memoria"
+            },
+            {
+              "id": "memory-rule",
+              "kind": "rule",
+              "title": "记忆 · 纪念物",
+              "meaning": "memor + -y / -ial"
+            },
+            {
+              "id": "act-rule",
+              "kind": "rule",
+              "title": "记住 · 共同纪念",
+              "meaning": "memory + -ize；com- + memor + -ate"
+            },
+            {
+              "id": "worth-rule",
+              "kind": "rule",
+              "title": "值得记住",
+              "meaning": "memor + -able"
+            },
+            {
+              "id": "memory",
+              "kind": "word",
+              "word": "memory"
+            },
+            {
+              "id": "memorial",
+              "kind": "word",
+              "word": "memorial"
+            },
+            {
+              "id": "memorize",
+              "kind": "word",
+              "word": "memorize"
+            },
+            {
+              "id": "commemorate",
+              "kind": "word",
+              "word": "commemorate"
+            },
+            {
+              "id": "memorable",
+              "kind": "word",
+              "word": "memorable"
+            }
+          ],
+          "edges": [
+            {
+              "source": "memor-root",
+              "target": "memory-rule",
+              "label": "记忆本身",
+              "explanation": "memor 表示“记忆”。先看表示记忆、记性的名词，以及用来唤起记忆的纪念物。",
+              "basis": "grouping"
+            },
+            {
+              "source": "memor-root",
+              "target": "act-rule",
+              "label": "记住与纪念",
+              "explanation": "把“记忆”变成动作：memorize 是使记住，commemorate 是共同纪念。",
+              "basis": "grouping"
+            },
+            {
+              "source": "memor-root",
+              "target": "worth-rule",
+              "label": "值得记住",
+              "explanation": "memor 加 -able 表示“能被记住的”，引申为难忘的。",
+              "basis": "grouping"
+            },
+            {
+              "source": "memory-rule",
+              "target": "memory",
+              "label": "memor + -y",
+              "explanation": "memor“记忆”加名词后缀 -y，构成 memory“记忆、记性”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "memory-rule",
+              "target": "memorial",
+              "label": "memor + -ial",
+              "explanation": "memor 加 -ial 构成 memorial，指用来唤起记忆的纪念物或纪念碑。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "act-rule",
+              "target": "memorize",
+              "label": "memory → -ize",
+              "explanation": "memory 去 -y 加 -ize，得到“使记住、背熟”的动词 memorize。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "act-rule",
+              "target": "commemorate",
+              "label": "com- + memor + -ate",
+              "explanation": "com- 表示“共同”，memor 表示“记忆”，-ate 构成动词；commemorate 是共同纪念、公开纪念。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "worth-rule",
+              "target": "memorable",
+              "label": "memor + -able",
+              "explanation": "memor 加 -able“能……的”，得到“能被记住的、难忘的”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "memor 词族的核心是拉丁 memor“记得的、留心的”及其名词 memoria“记忆”。memory、memorial、memorable 经法语或拉丁进入英语，memorize 于 16 世纪末由英语 memory 加 -ize 构成，commemorate 经拉丁 commemorāre 借入，com- 表示“共同”。",
+          "stages": [
+            {
+              "label": "拉丁 memor / memoria",
+              "meaning": "记得的、留心的；记忆、记忆力"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "memory、memorial、memorable 等进入英语"
+            },
+            {
+              "label": "英语派生",
+              "meaning": "16 世纪末 memory 加 -ize 构成 memorize"
+            },
+            {
+              "label": "com- 复合借入",
+              "meaning": "commemorate 经拉丁 commemorāre，com- 表示共同"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/memory",
+            "https://en.wiktionary.org/wiki/memorial",
+            "https://www.dictionary.com/browse/memorize",
+            "https://en.wiktionary.org/wiki/commemorate",
+            "https://en.wiktionary.org/wiki/memorable"
+          ]
+        }
+      }
+    }
+  ]
+}

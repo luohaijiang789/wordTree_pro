@@ -1,0 +1,438 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "nom-family",
+      "version": 1,
+      "title": "nom / -onym：名字的两条构词路线",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解“名字”的两条构词路线：nominate 走拉丁 nōmen/nōmin-，可分析为 nomin- + -ate；synonym、antonym、anonymous、pseudonym 走希腊 onyma，在英语中统一为 -onym。两条路线意义相通但不是同一个现代词根，不能把 synonym 拆成 syn + nom。",
+      "senses": [
+        {
+          "word": "nominate",
+          "pos": "verb",
+          "definition_zh": "正式提名某人参选、获奖或担任某职",
+          "definition_en": "To formally suggest someone for a position, prize, or duty.",
+          "example_en": "Each department may nominate one candidate for the teaching award.",
+          "example_zh": "每个院系可以提名一名候选人参评教学奖。",
+          "prompt": "Each department may ___ one candidate for the teaching award.",
+          "answer": [
+            "nominate"
+          ],
+          "sense_key": "nominate-nom-name-network",
+          "domain": "nom-name-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/nominate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "synonym",
+          "pos": "noun",
+          "definition_zh": "与另一个词意义相同或相近的词",
+          "definition_en": "A word that has the same or nearly the same meaning as another word.",
+          "example_en": "The word \"big\" is a common synonym for \"large\".",
+          "example_zh": "“big”是“large”的常见同义词。",
+          "prompt": "The word \"big\" is a common ___ for \"large\".",
+          "answer": [
+            "synonym"
+          ],
+          "sense_key": "synonym-nom-name-network",
+          "domain": "nom-name-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/synonym"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "antonym",
+          "pos": "noun",
+          "definition_zh": "与另一个词意义相反的词",
+          "definition_en": "A word that has the opposite meaning to another word.",
+          "example_en": "The word \"hot\" is the antonym of \"cold\".",
+          "example_zh": "“hot”是“cold”的反义词。",
+          "prompt": "The word \"hot\" is the ___ of \"cold\".",
+          "answer": [
+            "antonym"
+          ],
+          "sense_key": "antonym-nom-name-network",
+          "domain": "nom-name-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/antonym"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "anonymous",
+          "pos": "adjective",
+          "definition_zh": "姓名不详的；匿名的",
+          "definition_en": "Having a name that is not known or not made public.",
+          "example_en": "The donation was made by an anonymous supporter.",
+          "example_zh": "这笔捐款由一位匿名支持者提供。",
+          "prompt": "The donation was made by an ___ supporter.",
+          "answer": [
+            "anonymous"
+          ],
+          "sense_key": "anonymous-nom-name-network",
+          "domain": "nom-name-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/anonymous"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "pseudonym",
+          "pos": "noun",
+          "definition_zh": "假名；尤指作家使用的笔名",
+          "definition_en": "A false name, especially one used by a writer.",
+          "example_en": "The novelist published her early stories under a pseudonym.",
+          "example_zh": "这位小说家以笔名发表早期短篇小说。",
+          "prompt": "The novelist published her early stories under a ___.",
+          "answer": [
+            "pseudonym"
+          ],
+          "sense_key": "pseudonym-nom-name-network",
+          "domain": "nom-name-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/pseudonym"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "nom / -onym：名字的两条构词路线",
+        "focus": "nom / -onym",
+        "note": "从左向右沿规则学习。nom 与 -onym 都表示“名字”，但 nominate 属拉丁 nōmin- 路线，其余四词属希腊 -onym 路线；箭头只表示现代构词分析或学习分组，不把两条路线混成一条历史派生链。",
+        "nodes": [
+          {
+            "word": "nominate",
+            "label": "提名"
+          },
+          {
+            "word": "synonym",
+            "label": "同义词"
+          },
+          {
+            "word": "antonym",
+            "label": "反义词"
+          },
+          {
+            "word": "anonymous",
+            "label": "匿名的"
+          },
+          {
+            "word": "pseudonym",
+            "label": "假名；笔名"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "nominate": {
+            "memory": "nomin（名字，拉丁 nōmen 的词干）+ -ate（动词词尾）：把某人的名字报上去 → 提名。",
+            "caution": "本课取“提名”义；nominate 也可指“任命、指定”，是相邻但不同的用法。拼写上 nomin- 含词干元音 i，不能拆成 nom + in + ate 后随意解释每一段。",
+            "syllables": [
+              "nom",
+              "i",
+              "nate"
+            ],
+            "phonetic": "'nɒmineit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "nomin",
+                "kind": "root",
+                "meaning": "名字（拉丁 nōmen 的词干）"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词词尾"
+              }
+            ],
+            "origin_note": "经中古英语 nominat(e) 上溯拉丁 nōminātus（nōmināre“命名”的过去分词），词干 nōmin- 来自 nōmen“名字”；英语整体借入，现代可分析为 nomin- + -ate。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/nominate",
+              "https://en.wiktionary.org/wiki/nomen"
+            ]
+          },
+          "synonym": {
+            "memory": "syn-（共同）+ onym（名字）：共同指向同一意义的名字 → 同义词。",
+            "caution": "synonym 的“同义”是词义关系，不是拼写相同；-onym 是希腊来源的“名字”，不要把它当作拉丁 nom- 的变体。",
+            "syllables": [
+              "syn",
+              "o",
+              "nym"
+            ],
+            "phonetic": "'sinәnim",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "syn",
+                "kind": "prefix",
+                "meaning": "共同"
+              },
+              {
+                "text": "onym",
+                "kind": "root",
+                "meaning": "名字（希腊 onyma）"
+              }
+            ],
+            "origin_note": "经中古英语 sinonyme、拉丁 synōnymum 上溯希腊 synōnymon，syn-“共同”+ onyma“名字”；英语里 -onym 是希腊来源的构词成分。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/synonym",
+              "https://en.wiktionary.org/wiki/onym"
+            ]
+          },
+          "antonym": {
+            "memory": "ant-（相反）+ onym（名字）：意义相反的名字 → 反义词。",
+            "caution": "ant- 是希腊 anti- 在元音前的缩短形式，不是英语名词 ant（蚂蚁）；反义关系也不等于否定前缀 an-。",
+            "syllables": [
+              "an",
+              "to",
+              "nym"
+            ],
+            "phonetic": "'æntәunim",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ant",
+                "kind": "prefix",
+                "meaning": "相反（希腊 anti- 的缩短形式）"
+              },
+              {
+                "text": "onym",
+                "kind": "root",
+                "meaning": "名字（希腊 onyma）"
+              }
+            ],
+            "origin_note": "借自法语 antonyme（19 世纪），其构词以希腊 anti-“相反”+ onyma“名字”为基础；英语形式可分析为 ant- + -onym。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/antonym",
+              "https://en.wiktionary.org/wiki/onym"
+            ]
+          },
+          "anonymous": {
+            "memory": "an-（无）+ onym（名字）+ -ous（形容词）：没有名字的 → 匿名的。",
+            "caution": "an- 是希腊语“无”，不是英语冠词 an；不要拆成 a + nonymous。anonymous 也可指“没有特色的”，本课取姓名不详/匿名义。",
+            "syllables": [
+              "a",
+              "non",
+              "y",
+              "mous"
+            ],
+            "phonetic": "ә'nɒnimәs",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "an",
+                "kind": "prefix",
+                "meaning": "无（希腊否定前缀）"
+              },
+              {
+                "text": "onym",
+                "kind": "root",
+                "meaning": "名字（希腊 onyma）"
+              },
+              {
+                "text": "ous",
+                "kind": "suffix",
+                "meaning": "形容词词尾"
+              }
+            ],
+            "origin_note": "约 1600 年经晚期拉丁语 anonymus 借自希腊 anōnymos，an-“无”+ onyma“名字”+ 形容词词尾 -os；核心是“没有名字”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/anonymous",
+              "https://en.wiktionary.org/wiki/onym"
+            ]
+          },
+          "pseudonym": {
+            "memory": "pseud-（假）+ onym（名字）：假名字 → 笔名、假名。",
+            "caution": "pseud- 的 p 不发音；pseudo- 是更完整的形式，但 pseudonym 用 pseud- 接 -onym，不要改写成 pseudo + nym 的自由拼接。",
+            "syllables": [
+              "pseu",
+              "do",
+              "nym"
+            ],
+            "phonetic": "'sju:dәnim",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pseud",
+                "kind": "prefix",
+                "meaning": "假的（希腊 pseudēs）"
+              },
+              {
+                "text": "onym",
+                "kind": "root",
+                "meaning": "名字（希腊 onyma）"
+              }
+            ],
+            "origin_note": "英语 pseudonym 由 pseudonymous 逆构，或经法语 pseudonyme 借入；成分来自希腊 pseudēs“假的”+ onyma“名字”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/pseudonym",
+              "https://en.wiktionary.org/wiki/onym"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "nom-root",
+          "nodes": [
+            {
+              "id": "nom-root",
+              "kind": "root",
+              "title": "nom / -onym",
+              "meaning": "名字 · 拉丁 nōmen / 希腊 onyma"
+            },
+            {
+              "id": "latin-rule",
+              "kind": "rule",
+              "title": "拉丁 nom-：命名",
+              "meaning": "nōmin- + -ate；nominate"
+            },
+            {
+              "id": "greek-rule",
+              "kind": "rule",
+              "title": "希腊 -onym：名字",
+              "meaning": "syn- / ant- / an- / pseud- + onym"
+            },
+            {
+              "id": "relation-rule",
+              "kind": "rule",
+              "title": "同义与反义",
+              "meaning": "syn- 共同；ant- 相反"
+            },
+            {
+              "id": "hidden-rule",
+              "kind": "rule",
+              "title": "无名与假名",
+              "meaning": "an- 无；pseud- 假"
+            },
+            {
+              "id": "nominate",
+              "kind": "word",
+              "word": "nominate"
+            },
+            {
+              "id": "synonym",
+              "kind": "word",
+              "word": "synonym"
+            },
+            {
+              "id": "antonym",
+              "kind": "word",
+              "word": "antonym"
+            },
+            {
+              "id": "anonymous",
+              "kind": "word",
+              "word": "anonymous"
+            },
+            {
+              "id": "pseudonym",
+              "kind": "word",
+              "word": "pseudonym"
+            }
+          ],
+          "edges": [
+            {
+              "source": "nom-root",
+              "target": "latin-rule",
+              "label": "拉丁路线",
+              "explanation": "拉丁 nōmen“名字”的词干 nōmin- 出现在 nōmināre“命名”中；本课把这条路线单独列出，nominate 是其中进入英语的词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "nom-root",
+              "target": "greek-rule",
+              "label": "希腊路线",
+              "explanation": "希腊 onyma“名字”在英语中作构词成分 -onym；synonym、antonym、anonymous、pseudonym 都走这条路线。它与拉丁 nom- 意义相通，但不是同一个现代词根。",
+              "basis": "grouping"
+            },
+            {
+              "source": "greek-rule",
+              "target": "relation-rule",
+              "label": "同义 · 反义",
+              "explanation": "syn- 表示“共同”，ant- 表示“相反”；两词都用 -onym 指“名字”，形成同义词和反义词这两个词义关系名称。",
+              "basis": "grouping"
+            },
+            {
+              "source": "greek-rule",
+              "target": "hidden-rule",
+              "label": "无名 · 假名",
+              "explanation": "an- 表示“无”，pseud- 表示“假”；两者都通过 -onym 说明名字的缺失或替换。",
+              "basis": "grouping"
+            },
+            {
+              "source": "latin-rule",
+              "target": "nominate",
+              "label": "nomin + -ate",
+              "explanation": "拉丁词干 nōmin-“名字”加动词词尾 -ate，形成“提名、命名”的动词；现代拼写可还原为 nomin + ate。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "relation-rule",
+              "target": "synonym",
+              "label": "syn- + onym",
+              "explanation": "syn-“共同”+ onym“名字”，得到意义相同或相近的词。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "relation-rule",
+              "target": "antonym",
+              "label": "ant- + onym",
+              "explanation": "ant- 是 anti-“相反”在元音前的缩短形式，加 onym“名字”，得到意义相反的词。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "hidden-rule",
+              "target": "anonymous",
+              "label": "an- + onym + -ous",
+              "explanation": "an-“无”+ onym“名字”+ -ous 形容词词尾，得到“没有名字的、匿名的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "hidden-rule",
+              "target": "pseudonym",
+              "label": "pseud- + onym",
+              "explanation": "pseud-“假的”+ onym“名字”，得到假名，尤其指作家的笔名。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "本课把“名字”分成两条构词路线：拉丁 nōmen（词干 nōmin-）经 nōmināre“命名”进入英语，形成 nominate；希腊 onyma“名字”在英语中作构词成分 -onym，见于 synonym、antonym、anonymous、pseudonym（各词分别经拉丁或法语进入英语）。两组词意义相通，但现代构词成分不同，不能互相替换。",
+          "stages": [
+            {
+              "label": "拉丁 nōmen",
+              "meaning": "名字；词干 nōmin- 见于 nōmināre“命名”"
+            },
+            {
+              "label": "希腊 onyma",
+              "meaning": "名字；英语中作构词成分 -onym"
+            },
+            {
+              "label": "现代英语词形",
+              "meaning": "nominate 取拉丁路线；四个 -onym 词取希腊路线"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/nomen",
+            "https://en.wiktionary.org/wiki/onym",
+            "https://en.wiktionary.org/wiki/nominate",
+            "https://en.wiktionary.org/wiki/synonym"
+          ]
+        }
+      }
+    }
+  ]
+}

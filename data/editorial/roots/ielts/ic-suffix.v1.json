@@ -1,0 +1,426 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ic-suffix",
+      "version": 1,
+      "title": "-ic：与……有关的形容词后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -ic：它源自希腊 -ikos、经拉丁 -icus 构成表示“与……有关的”形容词。historic、economic、dramatic 是词干加 -ic；basic 是 base 去 e 加 -ic；scientific 的结尾是拉丁 -ificus 的 -ific，作为历史融合单独分支，不按现代 scient + -ic 硬拆。",
+      "senses": [
+        {
+          "word": "basic",
+          "pos": "adjective",
+          "definition_zh": "最基本的；构成某事物基础或必要部分的",
+          "definition_en": "Forming the simplest and most necessary part of something.",
+          "example_en": "The course teaches the basic skills needed for academic writing.",
+          "example_zh": "这门课程讲授学术写作所需的基本技能。",
+          "prompt": "The course teaches the ___ skills needed for academic writing.",
+          "answer": [
+            "basic"
+          ],
+          "sense_key": "basic-ic-suffix-network",
+          "domain": "ic-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/basic"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "historic",
+          "pos": "adjective",
+          "definition_zh": "历史上重要的；有历史意义的",
+          "definition_en": "Important in history or likely to be remembered as historically significant.",
+          "example_en": "The two countries signed a historic agreement on climate research.",
+          "example_zh": "两国签署了一项具有历史意义的气候研究协议。",
+          "prompt": "The two countries signed a ___ agreement on climate research.",
+          "answer": [
+            "historic"
+          ],
+          "sense_key": "historic-ic-suffix-network",
+          "domain": "ic-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/historic"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "economic",
+          "pos": "adjective",
+          "definition_zh": "经济（上）的；与经济活动有关的",
+          "definition_en": "Relating to the economy, especially money, trade, and industry.",
+          "example_en": "Tourism has become an important part of the island's economic life.",
+          "example_zh": "旅游业已成为该岛经济生活的重要组成部分。",
+          "prompt": "Tourism has become an important part of the island's ___ life.",
+          "answer": [
+            "economic"
+          ],
+          "sense_key": "economic-ic-suffix-network",
+          "domain": "ic-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/economic"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "scientific",
+          "pos": "adjective",
+          "definition_zh": "科学的；以系统观察、实验和研究为基础的",
+          "definition_en": "Based on systematic observation, experiment, and study of the natural world.",
+          "example_en": "The team used scientific methods to test the new treatment.",
+          "example_zh": "团队用科学方法检验这种新疗法。",
+          "prompt": "The team used ___ methods to test the new treatment.",
+          "answer": [
+            "scientific"
+          ],
+          "sense_key": "scientific-ic-suffix-network",
+          "domain": "ic-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/scientific"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "dramatic",
+          "pos": "adjective",
+          "definition_zh": "戏剧性的；突然而显著的",
+          "definition_en": "Sudden and very noticeable, like a change in a play.",
+          "example_en": "The new policy led to a dramatic fall in traffic accidents.",
+          "example_zh": "新政策使交通事故大幅减少。",
+          "prompt": "The new policy led to a ___ fall in traffic accidents.",
+          "answer": [
+            "dramatic"
+          ],
+          "sense_key": "dramatic-ic-suffix-network",
+          "domain": "ic-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/dramatic"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-ic：与……有关的形容词后缀",
+        "focus": "-ic",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：historic、economic、dramatic 是词干加 -ic，basic 是 base 去 e 加 -ic；scientific 的 -ific 来自拉丁 -ificus，单独标为历史融合，不按现代 scient + -ic 硬拆。",
+        "nodes": [
+          {
+            "word": "basic",
+            "label": "基本的"
+          },
+          {
+            "word": "historic",
+            "label": "有历史意义的"
+          },
+          {
+            "word": "economic",
+            "label": "经济的"
+          },
+          {
+            "word": "scientific",
+            "label": "科学的"
+          },
+          {
+            "word": "dramatic",
+            "label": "戏剧性的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "basic": {
+            "memory": "base（基础）+ -ic（与……有关的）：与基础有关的 → 基本的。",
+            "caution": "base 加 -ic 时去掉词尾 e，拼成 bas- + -ic，不是 baseic；basic 也可作名词（常以 basics 出现，指基础要点），本课取形容词义。",
+            "syllables": [
+              "ba",
+              "sic"
+            ],
+            "phonetic": "'beisik",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "bas",
+                "kind": "base",
+                "meaning": "base 去 e 后的词干"
+              },
+              {
+                "text": "ic",
+                "kind": "suffix",
+                "meaning": "与……有关的"
+              }
+            ],
+            "origin_note": "basic 由 base 加 -ic 在英语内部构成；base 经古法语和拉丁语可回溯到希腊 basis“基础、底座”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/basic",
+              "https://en.wiktionary.org/wiki/-ic"
+            ]
+          },
+          "historic": {
+            "memory": "histor-（history 的词干）+ -ic（与……有关的）：与历史有关的、载入史册的。",
+            "caution": "historic 指“有历史意义的”，historical 指“与历史有关的、史学的”；两者都是形容词但用法不同。拼写是 histor- + -ic，不要保留 history 的 y。",
+            "syllables": [
+              "his",
+              "tor",
+              "ic"
+            ],
+            "phonetic": "hi'stɒrik",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "histor",
+                "kind": "base",
+                "meaning": "history 的词干（省略 y）"
+              },
+              {
+                "text": "ic",
+                "kind": "suffix",
+                "meaning": "与……有关的"
+              }
+            ],
+            "origin_note": "historic 来自拉丁 historicus、希腊 historikos，与 historia“探究、历史”相关；经法语 historique 进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/historic",
+              "https://en.wiktionary.org/wiki/-ic"
+            ]
+          },
+          "economic": {
+            "memory": "econom-（economy 的词干）+ -ic（与……有关的）：与经济有关的。",
+            "caution": "economic 是“经济的”，economical 是“节约的、划算的”；拼写是 econom- + -ic，不要与 economy 的完整形式混在一起。",
+            "syllables": [
+              "e",
+              "co",
+              "nom",
+              "ic"
+            ],
+            "phonetic": ".i:kә'nɒmik",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "econom",
+                "kind": "base",
+                "meaning": "economy 的词干"
+              },
+              {
+                "text": "ic",
+                "kind": "suffix",
+                "meaning": "与……有关的"
+              }
+            ],
+            "origin_note": "economic 经法语 économique 或拉丁 oeconomicus 进入英语，源头是希腊 oikonomikos，与 oikonomia“家计、管理”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/economic",
+              "https://en.wiktionary.org/wiki/-ic"
+            ]
+          },
+          "scientific": {
+            "memory": "scient-（知识，来自拉丁 scientia）+ -ific（使成为……的）：产生知识的 → 科学的。",
+            "caution": "scientific 的结尾是 -ific，不是简单的 -ic：它来自拉丁 -ificus。可以记 scient- + -ific，但不要把 -ic 当成现代英语直接加上的后缀。",
+            "syllables": [
+              "sci",
+              "en",
+              "tif",
+              "ic"
+            ],
+            "phonetic": ".saiәn'tifik",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "scient",
+                "kind": "base",
+                "meaning": "知识（拉丁 scientia）"
+              },
+              {
+                "text": "ific",
+                "kind": "suffix",
+                "meaning": "产生……的（拉丁 -ificus）"
+              }
+            ],
+            "origin_note": "scientific 借自拉丁 scientificus；scientia 意为“知识”，-ficus 与 facere“做、使”相关，-ific 是整体后缀。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/scientific",
+              "https://en.wiktionary.org/wiki/-ific"
+            ]
+          },
+          "dramatic": {
+            "memory": "drama（戏剧）的词干 dramat- + -ic（与……有关的）：像戏剧一样的 → 戏剧性的。",
+            "caution": "拼写是 dramat- + -ic，不是 drama + ic；drama 加 -ic 时词干扩展为 dramat-。dramatic 也可表示“戏剧的”，本课取“戏剧性、显著”义。",
+            "syllables": [
+              "dra",
+              "mat",
+              "ic"
+            ],
+            "phonetic": "drә'mætik",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dramat",
+                "kind": "base",
+                "meaning": "drama 的词干扩展"
+              },
+              {
+                "text": "ic",
+                "kind": "suffix",
+                "meaning": "与……有关的"
+              }
+            ],
+            "origin_note": "dramatic 来自希腊 dramatikos，经拉丁 dramaticus 进入英语，与 drama“戏剧”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/dramatic",
+              "https://en.wiktionary.org/wiki/-ic"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ic-root",
+          "nodes": [
+            {
+              "id": "ic-root",
+              "kind": "root",
+              "title": "-ic",
+              "meaning": "与……有关的 · 希腊 -ikos / 拉丁 -icus"
+            },
+            {
+              "id": "stem-rule",
+              "kind": "rule",
+              "title": "词干 + -ic",
+              "meaning": "histor- / econom- / dramat- + -ic"
+            },
+            {
+              "id": "drop-e-rule",
+              "kind": "rule",
+              "title": "去 e 加 -ic",
+              "meaning": "base → bas- + -ic"
+            },
+            {
+              "id": "ific-rule",
+              "kind": "rule",
+              "title": "历史融合 -ific",
+              "meaning": "拉丁 -ificus：scient- + -ific"
+            },
+            {
+              "id": "basic",
+              "kind": "word",
+              "word": "basic"
+            },
+            {
+              "id": "historic",
+              "kind": "word",
+              "word": "historic"
+            },
+            {
+              "id": "economic",
+              "kind": "word",
+              "word": "economic"
+            },
+            {
+              "id": "scientific",
+              "kind": "word",
+              "word": "scientific"
+            },
+            {
+              "id": "dramatic",
+              "kind": "word",
+              "word": "dramatic"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ic-root",
+              "target": "stem-rule",
+              "label": "词干 + -ic",
+              "explanation": "history、economy、drama 去掉词尾后得到 histor-、econom-、dramat-，再加 -ic 构成表示“与……有关的”形容词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ic-root",
+              "target": "drop-e-rule",
+              "label": "去 e 加 -ic",
+              "explanation": "base 以 e 结尾，加 -ic 时去掉 e，用 bas- + -ic 构成 basic。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ic-root",
+              "target": "ific-rule",
+              "label": "历史融合形式",
+              "explanation": "scientific 的结尾来自拉丁 -ificus，不是现代英语直接加 -ic；单独放在历史分支，避免把词尾硬拆成 scient + ic。",
+              "basis": "grouping"
+            },
+            {
+              "source": "stem-rule",
+              "target": "historic",
+              "label": "histor- + -ic",
+              "explanation": "histor- 是 history 的词干，加 -ic 得到“有历史意义的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "stem-rule",
+              "target": "economic",
+              "label": "econom- + -ic",
+              "explanation": "econom- 是 economy 的词干，加 -ic 得到“经济的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "stem-rule",
+              "target": "dramatic",
+              "label": "dramat- + -ic",
+              "explanation": "drama 的词干扩展为 dramat-，加 -ic 得到“戏剧性的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "drop-e-rule",
+              "target": "basic",
+              "label": "bas- + -ic（去 e）",
+              "explanation": "base 去掉词尾 e 得 bas-，再加 -ic 得到“基本的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "ific-rule",
+              "target": "scientific",
+              "label": "scient- + -ific",
+              "explanation": "scientific 借自拉丁 scientificus，现代可记为 scient- + -ific；-ific 是整体后缀，其中 -ic 不是独立加上的现代后缀。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/scientific",
+                "https://en.wiktionary.org/wiki/-ific"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-ic 源自希腊 -ikos、经拉丁 -icus 进入英语，构成表示“与……有关的”形容词。本课五词中，historic、economic、dramatic 是词干加 -ic；basic 是 base 去 e 加 -ic；scientific 的 -ific 来自拉丁 -ificus，属于历史融合，不宜按现代 scient + -ic 硬拆。",
+          "stages": [
+            {
+              "label": "希腊 -ikos / 拉丁 -icus",
+              "meaning": "构成“与……有关的”形容词的后缀"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "historic、economic、dramatic、scientific 等词进入英语"
+            },
+            {
+              "label": "现代英语构词",
+              "meaning": "basic 由 base 加 -ic 构成"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-ic",
+            "https://en.wiktionary.org/wiki/basic",
+            "https://en.wiktionary.org/wiki/historic",
+            "https://en.wiktionary.org/wiki/economic",
+            "https://en.wiktionary.org/wiki/scientific",
+            "https://en.wiktionary.org/wiki/dramatic"
+          ]
+        }
+      }
+    }
+  ]
+}

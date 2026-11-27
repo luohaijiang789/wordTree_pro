@@ -1,0 +1,497 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "fac-fect-family",
+      "version": 1,
+      "title": "fac/fect：做与造词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 fac/fect：核心是拉丁 facere“做、造”。fact 取了它的过去分词 factum“已做成的事”；affect、effect、perfect 由 ad-、ex-、per- 与 facere 复合，fect 是复合动词的过去分词词干；factory 与 manufacture 围绕“制造”发展。重点分清 affect（动词，影响）与 effect（名词，结果）的拼写和词性。",
+      "senses": [
+        {
+          "word": "fact",
+          "pos": "noun",
+          "definition_zh": "事实；客观存在或确实发生的情况",
+          "definition_en": "A piece of information that is known to be true or that actually happened.",
+          "example_en": "The fact that the soil is dry explains why the crops failed.",
+          "example_zh": "土壤干燥这一事实解释了庄稼歉收的原因。",
+          "prompt": "The ___ that the soil is dry explains why the crops failed.",
+          "answer": [
+            "fact"
+          ],
+          "sense_key": "fact-fac-network",
+          "domain": "fac-make-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/fact"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "affect",
+          "pos": "verb",
+          "definition_zh": "对某人或某事物产生影响；作用于",
+          "definition_en": "To produce a change in someone or something.",
+          "example_en": "Lack of sleep can affect how well you remember new words.",
+          "example_zh": "睡眠不足会影响你记住新单词的效果。",
+          "prompt": "Lack of sleep can ___ how well you remember new words.",
+          "answer": [
+            "affect"
+          ],
+          "sense_key": "affect-fac-network",
+          "domain": "fac-make-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/affect"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "effect",
+          "pos": "noun",
+          "definition_zh": "由某个原因造成的结果或影响；效果",
+          "definition_en": "A change or result that is caused by something else.",
+          "example_en": "The new tax had an immediate effect on small businesses.",
+          "example_zh": "新税对小企业产生了立竿见影的影响。",
+          "prompt": "The new tax had an immediate ___ on small businesses.",
+          "answer": [
+            "effect"
+          ],
+          "sense_key": "effect-fac-network",
+          "domain": "fac-make-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/effect"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "perfect",
+          "pos": "adjective",
+          "definition_zh": "完整无缺、达到理想状态的；完美的",
+          "definition_en": "So good or complete that nothing is missing or wrong.",
+          "example_en": "The weather was perfect for a long walk along the coast.",
+          "example_zh": "天气非常适合沿着海岸长时间散步。",
+          "prompt": "The weather was ___ for a long walk along the coast.",
+          "answer": [
+            "perfect"
+          ],
+          "sense_key": "perfect-fac-network",
+          "domain": "fac-make-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/perfect"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "factory",
+          "pos": "noun",
+          "definition_zh": "成批生产商品的大型场所或建筑；工厂",
+          "definition_en": "A building or place where goods are made, usually in large quantities.",
+          "example_en": "The old factory by the river now produces electric bicycles.",
+          "example_zh": "河边的那家旧工厂现在生产电动自行车。",
+          "prompt": "The old ___ by the river now produces electric bicycles.",
+          "answer": [
+            "factory"
+          ],
+          "sense_key": "factory-fac-network",
+          "domain": "fac-make-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/factory"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "manufacture",
+          "pos": "verb",
+          "definition_zh": "用机器或工艺成批制造产品；制造",
+          "definition_en": "To make goods in large quantities, especially using machines.",
+          "example_en": "Many companies manufacture parts for wind turbines in this region.",
+          "example_zh": "这个地区的许多公司制造风力涡轮机的零件。",
+          "prompt": "Many companies ___ parts for wind turbines in this region.",
+          "answer": [
+            "manufacture"
+          ],
+          "sense_key": "manufacture-fac-network",
+          "domain": "fac-make-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/manufacture"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "fac/fect：做与造词族",
+        "focus": "fac/fect",
+        "note": "从左向右沿规则学习。箭头表示学习上的构词关系；fact 是词根本形的独立词，factory 历史上来自 factor + -y，边上的说明区分助记拆分与真实词源。",
+        "nodes": [
+          {
+            "word": "fact",
+            "label": "事实"
+          },
+          {
+            "word": "affect",
+            "label": "影响"
+          },
+          {
+            "word": "effect",
+            "label": "效果；结果"
+          },
+          {
+            "word": "perfect",
+            "label": "完美的"
+          },
+          {
+            "word": "factory",
+            "label": "工厂"
+          },
+          {
+            "word": "manufacture",
+            "label": "制造"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "fact": {
+            "memory": "fact 就是词根 fact- 的独立词形：拉丁 facere“做”的过去分词 factum，原指“已做成的事”。",
+            "caution": "现代英语 fact 是整体词，不再拆前缀或后缀；“事实”义由“已发生、已做成的事”引申而来。",
+            "syllables": [
+              "fact"
+            ],
+            "phonetic": "fækt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "fact",
+                "kind": "root",
+                "meaning": "做；造（facere 的过去分词 factum）"
+              }
+            ],
+            "origin_note": "fact 借自拉丁 factum“已做成的事、事件”，是 facere“做”的过去分词中性形式的名词化。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/fact"
+            ]
+          },
+          "affect": {
+            "memory": "af-（ad- 在 f 前的同化形式，表示“向”）+ fect（做）：对某物施加作用 → 影响。",
+            "caution": "af- 不是独立前缀，而是 ad- 的拼写同化；本课取动词“影响”，名词“情感”（读 /ˈæfekt/）是另一用法。注意与 effect 的拼写区别。",
+            "syllables": [
+              "af",
+              "fect"
+            ],
+            "phonetic": "ә'fekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "af",
+                "kind": "prefix",
+                "meaning": "ad- 在 f 前的同化形式，表示“向”"
+              },
+              {
+                "text": "fect",
+                "kind": "root",
+                "meaning": "做；造"
+              }
+            ],
+            "origin_note": "affect 来自拉丁 afficere“对……做、作用于”的过去分词 affectus，由 ad-“向”+ facere“做”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/affect"
+            ]
+          },
+          "effect": {
+            "memory": "ef-（ex- 在 f 前的拼写变体，表示“出”）+ fect（做）：做出来的东西 → 结果、效果。",
+            "caution": "effect 常作名词，affect 常作动词；ef- 是 ex- 的同化形式，不要写成 affect。effect 作动词“实现”较正式，本课不取。",
+            "syllables": [
+              "ef",
+              "fect"
+            ],
+            "phonetic": "i'fekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ef",
+                "kind": "prefix",
+                "meaning": "ex- 在 f 前的拼写变体，表示“出”"
+              },
+              {
+                "text": "fect",
+                "kind": "root",
+                "meaning": "做；造"
+              }
+            ],
+            "origin_note": "effect 来自拉丁 effectus“结果、完成”，源于 efficere“做出、完成”，由 ex-“出”+ facere“做”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/effect"
+            ]
+          },
+          "perfect": {
+            "memory": "per-（彻底、完全）+ fect（做）：彻底做成 → 完美的。",
+            "caution": "形容词读 /ˈpɜːfɪkt/，动词“使完善”常读 /pəˈfekt/；本课取形容词义。per- 在这里表示“彻底”，不是“穿过”。",
+            "syllables": [
+              "per",
+              "fect"
+            ],
+            "phonetic": "'pә:fikt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "per",
+                "kind": "prefix",
+                "meaning": "彻底；完全"
+              },
+              {
+                "text": "fect",
+                "kind": "root",
+                "meaning": "做；造"
+              }
+            ],
+            "origin_note": "perfect 来自拉丁 perfectus“完成的”，是 perficere“彻底做成”的过去分词，由 per-“彻底”+ facere“做”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/perfect"
+            ]
+          },
+          "factory": {
+            "memory": "fact（做、造）+ -ory（场所）：制造东西的地方 → 工厂。",
+            "caution": "历史上 factory 来自 factor“制造者、代理人”+ -y，不是现代直接由 fact + -ory 构成；这里的拆分只作拼写助记。早期 factory 还指代理人驻地或代理处。",
+            "syllables": [
+              "fac",
+              "to",
+              "ry"
+            ],
+            "phonetic": "'fæktәri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "fact",
+                "kind": "root",
+                "meaning": "做；造"
+              },
+              {
+                "text": "ory",
+                "kind": "suffix",
+                "meaning": "场所（此处为助记拆分）"
+              }
+            ],
+            "origin_note": "factory 来自 factor“制造者、代理人”加 -y，factor 源于拉丁 facere“做、造”；早期指代理人驻地或代理处，后来发展出“制造场所、工厂”义。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/factory"
+            ]
+          },
+          "manufacture": {
+            "memory": "manu（手）+ fact（做）+ -ure（名词）：用手做 → 制造。",
+            "caution": "manu- 来自拉丁 manus“手”，不是英语 man；现代 manufacture 多指机器批量生产，不再限于手工。名词重音常在第一音节，动词重音常在第三音节。",
+            "syllables": [
+              "man",
+              "u",
+              "fac",
+              "ture"
+            ],
+            "phonetic": ".mænju'fæktʃә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "manu",
+                "kind": "base",
+                "meaning": "手（拉丁 manus）"
+              },
+              {
+                "text": "fact",
+                "kind": "root",
+                "meaning": "做；造"
+              },
+              {
+                "text": "ure",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "manufacture 由拉丁 manu“用手”（manus 的夺格）+ factura“制作”构成，factura 源于 facere“做”；经法语进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/manufacture"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "fac-fect-root",
+          "nodes": [
+            {
+              "id": "fac-fect-root",
+              "kind": "root",
+              "title": "fac / fect",
+              "meaning": "做；造 · facere"
+            },
+            {
+              "id": "made-thing-rule",
+              "kind": "rule",
+              "title": "做成的事 → 事实",
+              "meaning": "fact：facere 的过去分词 factum"
+            },
+            {
+              "id": "act-result-rule",
+              "kind": "rule",
+              "title": "作用与结果",
+              "meaning": "af-/ef- + fect：对……做、做出来"
+            },
+            {
+              "id": "making-rule",
+              "kind": "rule",
+              "title": "制造",
+              "meaning": "fact + -ory / manu + fact + -ure"
+            },
+            {
+              "id": "thorough-rule",
+              "kind": "rule",
+              "title": "彻底做成",
+              "meaning": "per- + fect"
+            },
+            {
+              "id": "fact",
+              "kind": "word",
+              "word": "fact"
+            },
+            {
+              "id": "affect",
+              "kind": "word",
+              "word": "affect"
+            },
+            {
+              "id": "effect",
+              "kind": "word",
+              "word": "effect"
+            },
+            {
+              "id": "perfect",
+              "kind": "word",
+              "word": "perfect"
+            },
+            {
+              "id": "factory",
+              "kind": "word",
+              "word": "factory"
+            },
+            {
+              "id": "manufacture",
+              "kind": "word",
+              "word": "manufacture"
+            }
+          ],
+          "edges": [
+            {
+              "source": "fac-fect-root",
+              "target": "made-thing-rule",
+              "label": "做成的事 · 事实",
+              "explanation": "fact 是拉丁 facere“做”的过去分词 factum 名词化后的形式，原指“已做成的事”，再引申为“事实”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "fac-fect-root",
+              "target": "act-result-rule",
+              "label": "作用于 · 做出结果",
+              "explanation": "ad- 表示“向”，ex- 表示“出”；与 facere 复合后，分别发展出“施加影响”和“做出来的结果”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "fac-fect-root",
+              "target": "making-rule",
+              "label": "制造",
+              "explanation": "把“做、造”具体到生产物品：factory 指制造场所，manufacture 指制造行为或产品。",
+              "basis": "grouping"
+            },
+            {
+              "source": "fac-fect-root",
+              "target": "thorough-rule",
+              "label": "彻底做成",
+              "explanation": "per- 表示“彻底、完全”；彻底做成就是“完成的、完美的”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "made-thing-rule",
+              "target": "fact",
+              "label": "factum → fact",
+              "explanation": "fact 直接继承拉丁 factum“已做成的事、事件”，现代义为“事实”。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/fact"
+              ]
+            },
+            {
+              "source": "act-result-rule",
+              "target": "affect",
+              "label": "af- + fect",
+              "explanation": "af- 是 ad- 在 f 前的同化形式，表示“向”；affect 原指“对……做、作用于”，现代常用义为“影响”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "act-result-rule",
+              "target": "effect",
+              "label": "ef- + fect",
+              "explanation": "ef- 是 ex- 在 f 前的拼写变体，表示“出”；effect 原指“做出来的结果”，现代义为“效果、影响、结果”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "making-rule",
+              "target": "factory",
+              "label": "factor → factory",
+              "explanation": "factory 历史上来自 factor“制造者、代理人”+ -y，最终可追溯到 facere；现代拼写可拆成 fact + -ory 帮助记忆，但不是直接的现代构词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/factory"
+              ]
+            },
+            {
+              "source": "making-rule",
+              "target": "manufacture",
+              "label": "manu + fact + -ure",
+              "explanation": "manu- 来自拉丁 manus“手”，fact- 来自 facere“做”，-ure 构成名词；manufacture 原指手工制作，现代指制造。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "thorough-rule",
+              "target": "perfect",
+              "label": "per- + fect",
+              "explanation": "per-“彻底”+ fect“做”，彻底做成即“完成的、完美的”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "fac/fect 词族的核心是拉丁 facere“做、造”。fact 来自其过去分词名词 factum“已做成的事”；affect、effect、perfect 来自 ad-、ex-、per- 与 facere 构成的复合动词，fect 是这些复合词的过去分词词干；factory 与 manufacture 则从“制造者、手工制作”发展出“工厂、制造”义。箭头表示学习上的构词关系，现代英语中的词多为整体继承。",
+          "stages": [
+            {
+              "label": "拉丁 facere",
+              "meaning": "做；造；制作"
+            },
+            {
+              "label": "分词与复合",
+              "meaning": "factum 以及 affectus、effectus、perfectus 等形式"
+            },
+            {
+              "label": "英语借入",
+              "meaning": "fact、affect、effect、perfect 等进入英语"
+            },
+            {
+              "label": "制造词族",
+              "meaning": "factory、manufacture 发展出“工厂、制造”义"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/fact",
+            "https://en.wiktionary.org/wiki/affect",
+            "https://en.wiktionary.org/wiki/effect",
+            "https://en.wiktionary.org/wiki/perfect",
+            "https://en.wiktionary.org/wiki/factory",
+            "https://en.wiktionary.org/wiki/manufacture"
+          ]
+        }
+      }
+    }
+  ]
+}

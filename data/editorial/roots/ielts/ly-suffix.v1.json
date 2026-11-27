@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ly-suffix",
+      "version": 1,
+      "title": "-ly：副词后缀与形容词后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -ly 的两种用法：加在形容词后构成副词，表示“以……方式”（quickly、carefully）；加在名词或形容词后构成形容词，表示“像……的、具有……性质的”（friendly、daily、likely）。两类 -ly 分别对应古英语副词后缀 -līċe 与形容词后缀 -līċ；看到 -ly 要先判断词性，不能一律当副词。",
+      "senses": [
+        {
+          "word": "quickly",
+          "pos": "adverb",
+          "definition_zh": "快速地；迅速地",
+          "definition_en": "At a fast speed; rapidly.",
+          "example_en": "She quickly packed her bag and ran to the station.",
+          "example_zh": "她迅速收拾好包，跑向车站。",
+          "prompt": "She ___ packed her bag and ran to the station.",
+          "answer": [
+            "quickly"
+          ],
+          "sense_key": "quickly-ly-suffix-network",
+          "domain": "ly-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/quickly"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "carefully",
+          "pos": "adverb",
+          "definition_zh": "小心地；谨慎地",
+          "definition_en": "With care and attention, so as to avoid mistakes or danger.",
+          "example_en": "He carefully checked each answer before handing in the paper.",
+          "example_zh": "交卷前，他仔细检查了每一道答案。",
+          "prompt": "He ___ checked each answer before handing in the paper.",
+          "answer": [
+            "carefully"
+          ],
+          "sense_key": "carefully-ly-suffix-network",
+          "domain": "ly-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/carefully"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "friendly",
+          "pos": "adjective",
+          "definition_zh": "友好的；亲切的",
+          "definition_en": "Behaving in a kind and pleasant way towards other people.",
+          "example_en": "The new neighbours were friendly and invited us for tea.",
+          "example_zh": "新邻居很友好，还请我们喝茶。",
+          "prompt": "The new neighbours were ___ and invited us for tea.",
+          "answer": [
+            "friendly"
+          ],
+          "sense_key": "friendly-ly-suffix-network",
+          "domain": "ly-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/friendly"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "daily",
+          "pos": "adjective",
+          "definition_zh": "每日的；日常的",
+          "definition_en": "Happening or done every day.",
+          "example_en": "Walking the dog is part of her daily routine.",
+          "example_zh": "遛狗是她日常安排的一部分。",
+          "prompt": "Walking the dog is part of her ___ routine.",
+          "answer": [
+            "daily"
+          ],
+          "sense_key": "daily-ly-suffix-network",
+          "domain": "ly-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/daily"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "likely",
+          "pos": "adjective",
+          "definition_zh": "很可能的；有可能发生的",
+          "definition_en": "Expected to happen or be true; probable.",
+          "example_en": "It is likely that the match will be postponed because of the rain.",
+          "example_zh": "由于下雨，比赛很可能会推迟。",
+          "prompt": "It is ___ that the match will be postponed because of the rain.",
+          "answer": [
+            "likely"
+          ],
+          "sense_key": "likely-ly-suffix-network",
+          "domain": "ly-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/likely"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-ly：副词后缀与形容词后缀",
+        "focus": "-ly",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：第一支的 -ly 接在形容词后构成副词，第二支的 -ly 构成形容词。两类 -ly 都可追溯到古英语，但副词 -līċe 与形容词 -līċ 是相关而不同的后缀；friendly 通常只作形容词，daily、likely 本课取形容词义。",
+        "nodes": [
+          {
+            "word": "quickly",
+            "label": "快速地"
+          },
+          {
+            "word": "carefully",
+            "label": "小心地"
+          },
+          {
+            "word": "friendly",
+            "label": "友好的"
+          },
+          {
+            "word": "daily",
+            "label": "每日的"
+          },
+          {
+            "word": "likely",
+            "label": "很可能的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "quickly": {
+            "memory": "quick（快的）+ -ly（以……方式）：以快的方式 → 快速地。",
+            "caution": "quickly 是副词，修饰动作；形容词是 quick。fast 本身可以作副词，不要再加 -ly 写成 *fastly。",
+            "syllables": [
+              "quick",
+              "ly"
+            ],
+            "phonetic": "'kwikli",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "quick",
+                "kind": "base",
+                "meaning": "快的"
+              },
+              {
+                "text": "ly",
+                "kind": "suffix",
+                "meaning": "以……方式"
+              }
+            ],
+            "origin_note": "由 quick 加 -ly 构成；-ly 的副词用法源自古英语 -līċe。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/quickly",
+              "https://en.wiktionary.org/wiki/-ly"
+            ]
+          },
+          "carefully": {
+            "memory": "care（小心；关心）+ -ful（充满……的）→ careful 小心的；再加 -ly（以……方式）→ 小心地。",
+            "caution": "carefully 是副词，形容词是 careful（care + -ful）；不要缩成 *carely。",
+            "syllables": [
+              "care",
+              "ful",
+              "ly"
+            ],
+            "phonetic": "'kєәfuli",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "care",
+                "kind": "base",
+                "meaning": "小心；关心"
+              },
+              {
+                "text": "ful",
+                "kind": "suffix",
+                "meaning": "充满……的"
+              },
+              {
+                "text": "ly",
+                "kind": "suffix",
+                "meaning": "以……方式"
+              }
+            ],
+            "origin_note": "由 careful 加 -ly 构成；careful 本身是 care + -ful，-ly 的副词用法源自古英语 -līċe。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/carefully",
+              "https://en.wiktionary.org/wiki/-ly"
+            ]
+          },
+          "friendly": {
+            "memory": "friend（朋友）+ -ly（像……的）：像朋友一样的 → 友好的。这里的 -ly 构成形容词，不是副词后缀。",
+            "caution": "friendly 通常是形容词，不是副词；不要说 *He smiled friendly，副词通常用 in a friendly way。",
+            "syllables": [
+              "friend",
+              "ly"
+            ],
+            "phonetic": "'frendli",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "friend",
+                "kind": "base",
+                "meaning": "朋友"
+              },
+              {
+                "text": "ly",
+                "kind": "suffix",
+                "meaning": "像……的；具有……性质的"
+              }
+            ],
+            "origin_note": "源自古英语 frēondlīċ，由 frēond“朋友”+ -līċ（形容词后缀）构成；-līċ 与副词后缀 -līċe 相关，但不是同一条用法。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/friendly",
+              "https://en.wiktionary.org/wiki/-ly"
+            ]
+          },
+          "daily": {
+            "memory": "day（日）+ -ly（每……的）：每日的；拼写中 day 的 y 变 i，写作 daily。",
+            "caution": "daily 除形容词外还可作副词（exercise daily）和名词（a daily）；本课取形容词“每日的”。",
+            "syllables": [
+              "dai",
+              "ly"
+            ],
+            "phonetic": "'deili",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dai",
+                "kind": "base",
+                "meaning": "day 的词干变化：y → i"
+              },
+              {
+                "text": "ly",
+                "kind": "suffix",
+                "meaning": "每……的"
+              }
+            ],
+            "origin_note": "源自古英语 dæġlīċ“每日的”，由 dæġ“日”+ -līċ 构成；现代拼写中 day 的 y 变 i 再加 -ly。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/daily",
+              "https://en.wiktionary.org/wiki/-ly"
+            ]
+          },
+          "likely": {
+            "memory": "like（相像的）+ -ly（像……的）：看起来像会发生 → 很可能的；这里的 -ly 构成形容词。",
+            "caution": "likely 是形容词，也可作副词“很可能”；它不是像 quickly 那样由形容词加副词 -ly 构成的副词。不要与 like（喜欢；像）混淆。",
+            "syllables": [
+              "like",
+              "ly"
+            ],
+            "phonetic": "'laikli",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "like",
+                "kind": "base",
+                "meaning": "相像的；类似的"
+              },
+              {
+                "text": "ly",
+                "kind": "suffix",
+                "meaning": "像……的；具有……性质的"
+              }
+            ],
+            "origin_note": "经中古英语 likly 来自古诺尔斯语 líkligr，由 líkr“相像的”+ -ligr（对应英语 -ly）构成；英语借入后作形容词，后来也兼作副词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/likely",
+              "https://en.wiktionary.org/wiki/-ly"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ly-root",
+          "nodes": [
+            {
+              "id": "ly-root",
+              "kind": "root",
+              "title": "-ly",
+              "meaning": "以……方式；像……的 · 古英语 -līċ / -līċe"
+            },
+            {
+              "id": "adverb-rule",
+              "kind": "rule",
+              "title": "形容词 + -ly → 副词",
+              "meaning": "以……方式：quickly / carefully"
+            },
+            {
+              "id": "adjective-rule",
+              "kind": "rule",
+              "title": "名词/形容词 + -ly → 形容词",
+              "meaning": "像……的；具有……性质的：friendly / daily / likely"
+            },
+            {
+              "id": "quickly",
+              "kind": "word",
+              "word": "quickly"
+            },
+            {
+              "id": "carefully",
+              "kind": "word",
+              "word": "carefully"
+            },
+            {
+              "id": "friendly",
+              "kind": "word",
+              "word": "friendly"
+            },
+            {
+              "id": "daily",
+              "kind": "word",
+              "word": "daily"
+            },
+            {
+              "id": "likely",
+              "kind": "word",
+              "word": "likely"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ly-root",
+              "target": "adverb-rule",
+              "label": "构成副词",
+              "explanation": "加在形容词后，-ly 表示“以……方式”，把形容词变成副词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ly-root",
+              "target": "adjective-rule",
+              "label": "构成形容词",
+              "explanation": "有些 -ly 词本身就是形容词：-ly 表示“像……的、具有……性质的”，不是动作方式。",
+              "basis": "grouping"
+            },
+            {
+              "source": "adverb-rule",
+              "target": "quickly",
+              "label": "quick + -ly",
+              "explanation": "quick“快的”加 -ly，表示“以快速的方式”，得到副词 quickly。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "adverb-rule",
+              "target": "carefully",
+              "label": "careful + -ly",
+              "explanation": "careful“小心的”加 -ly，表示“以小心的方式”；careful 本身是 care + -ful。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "adjective-rule",
+              "target": "friendly",
+              "label": "friend + -ly",
+              "explanation": "friend“朋友”加形容词后缀 -ly，表示“像朋友一样的、友好的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "adjective-rule",
+              "target": "daily",
+              "label": "day + -ly（y → i）",
+              "explanation": "day“日”加 -ly 时 y 变 i，写作 daily，表示“每日的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "adjective-rule",
+              "target": "likely",
+              "label": "like + -ly",
+              "explanation": "likely 可按 like + -ly 理解，但它是经古诺尔斯语 líkligr 进入英语的形容词，不是现代英语新造的副词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/likely"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "本课五个 -ly 词分两类：quickly、carefully 由形容词加副词后缀 -ly 构成，表示“以……方式”；friendly、daily、likely 的 -ly 构成形容词，表示“像……的、具有……性质的”。两类后缀都可追溯到古英语：副词 -līċe 与形容词 -līċ，二者相关但不是同一条现代构词规则。friendly 通常是形容词；daily、likely 也可作副词，但本课取形容词义。",
+          "stages": [
+            {
+              "label": "古英语 -līċ / -līċe",
+              "meaning": "形容词后缀 -līċ 与副词后缀 -līċe，与“形体、样子”义相关"
+            },
+            {
+              "label": "中古英语 -ly",
+              "meaning": "两种后缀的拼写逐渐合并为 -ly，形容词与副词用法并存"
+            },
+            {
+              "label": "现代英语",
+              "meaning": "形容词加 -ly 多构成副词；friendly、daily、likely 等 -ly 词本身是形容词"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-ly",
+            "https://en.wiktionary.org/wiki/quickly",
+            "https://en.wiktionary.org/wiki/friendly",
+            "https://en.wiktionary.org/wiki/likely"
+          ]
+        }
+      }
+    }
+  ]
+}

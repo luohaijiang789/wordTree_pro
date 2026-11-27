@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ary-suffix",
+      "version": 1,
+      "title": "-ary：与……有关与场所的后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -ary：它主要来自拉丁形容词后缀 -arius/-aris（与……有关的）和名词后缀 -arium（场所、集合）。military、necessary、contrary 走形容词分支；library、dictionary 走场所/集合分支。这些词都是经法语或拉丁语整体借入英语，本课按词源分支组织，不把它们当成现代英语里可随意拆分新造的模板。",
+      "senses": [
+        {
+          "word": "library",
+          "pos": "noun",
+          "definition_zh": "图书馆；收藏图书供人阅读或借阅的场所",
+          "definition_en": "A place where books are kept for people to read or borrow.",
+          "example_en": "She spent the afternoon studying in the university library.",
+          "example_zh": "她下午在大学图书馆学习。",
+          "prompt": "She spent the afternoon studying in the university ___.",
+          "answer": [
+            "library"
+          ],
+          "sense_key": "library-ary-suffix-network",
+          "domain": "ary-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/library"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "dictionary",
+          "pos": "noun",
+          "definition_zh": "词典；按一定顺序收录词语并解释其意义的工具书或数字资源",
+          "definition_en": "A book or digital resource that lists words and explains their meanings.",
+          "example_en": "He looked up the unfamiliar word in an online dictionary.",
+          "example_zh": "他在在线词典里查了这个不熟悉的词。",
+          "prompt": "He looked up the unfamiliar word in an online ___.",
+          "answer": [
+            "dictionary"
+          ],
+          "sense_key": "dictionary-ary-suffix-network",
+          "domain": "ary-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/dictionary"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "military",
+          "pos": "adjective / noun",
+          "definition_zh": "军事的；与军队或战争有关的（也可作名词，指军队）",
+          "definition_en": "Relating to soldiers, armed forces, or war.",
+          "example_en": "The country increased its military spending last year.",
+          "example_zh": "该国去年增加了军事开支。",
+          "prompt": "The country increased its ___ spending last year.",
+          "answer": [
+            "military"
+          ],
+          "sense_key": "military-ary-suffix-network",
+          "domain": "ary-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/military"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "necessary",
+          "pos": "adjective",
+          "definition_zh": "必要的；实现某事所不可缺少的",
+          "definition_en": "Needed in order to achieve something or for something to happen.",
+          "example_en": "A valid passport is necessary for international travel.",
+          "example_zh": "有效护照是国际旅行所必需的。",
+          "prompt": "A valid passport is ___ for international travel.",
+          "answer": [
+            "necessary"
+          ],
+          "sense_key": "necessary-ary-suffix-network",
+          "domain": "ary-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/necessary"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "contrary",
+          "pos": "adjective / noun",
+          "definition_zh": "相反的；与某事物相对立的（也可作名词，指相反的一面）",
+          "definition_en": "Opposite in nature or direction; opposed to something.",
+          "example_en": "The results were contrary to what the researchers had expected.",
+          "example_zh": "结果与研究人员的预期相反。",
+          "prompt": "The results were ___ to what the researchers had expected.",
+          "answer": [
+            "contrary"
+          ],
+          "sense_key": "contrary-ary-suffix-network",
+          "domain": "ary-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/contrary"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-ary：与……有关与场所的后缀",
+        "focus": "-ary",
+        "note": "从左向右沿规则学习。箭头表示词源分支：military、necessary、contrary 是拉丁形容词后缀 -arius/-aris 的历史借入，library、dictionary 是拉丁名词后缀 -arium 的历史借入；本课不把词尾 -ary 讲成现代英语中可随意套用的自由构词规则。",
+        "nodes": [
+          {
+            "word": "library",
+            "label": "图书馆"
+          },
+          {
+            "word": "dictionary",
+            "label": "词典"
+          },
+          {
+            "word": "military",
+            "label": "军事的"
+          },
+          {
+            "word": "necessary",
+            "label": "必要的"
+          },
+          {
+            "word": "contrary",
+            "label": "相反的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "library": {
+            "memory": "libr-（书）+ -ary（场所）：放书的地方 → 图书馆。",
+            "caution": "library 是整体借入的词，libr- 在现代英语里不是自由词根；不要把它当成能随意套用的现代构词模板。",
+            "syllables": [
+              "li",
+              "brar",
+              "y"
+            ],
+            "phonetic": "'laibrәri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "libr",
+                "kind": "root",
+                "meaning": "书（拉丁 liber）"
+              },
+              {
+                "text": "ary",
+                "kind": "suffix",
+                "meaning": "场所；存放……之处"
+              }
+            ],
+            "origin_note": "library 经古法语 librairie 来自拉丁 librarium“藏书处”，源于 liber“书”（原指树的内皮）。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/library"
+            ]
+          },
+          "dictionary": {
+            "memory": "diction（措辞、词语）+ -ary（集合/场所）：收录词语的地方 → 词典。",
+            "caution": "dictionary 是从中世纪拉丁语整体借入的词，不是现代英语 diction + -ary 新造；diction 本身也是后来借入的。",
+            "syllables": [
+              "dic",
+              "tion",
+              "ar",
+              "y"
+            ],
+            "phonetic": "'dikʃәnәri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "diction",
+                "kind": "base",
+                "meaning": "措辞；说出的词语"
+              },
+              {
+                "text": "ary",
+                "kind": "suffix",
+                "meaning": "集合；场所"
+              }
+            ],
+            "origin_note": "dictionary 来自中世纪拉丁 dictionarium“词语汇编”，源于 dictio“说出的词”，与 dicere“说”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/dictionary"
+            ]
+          },
+          "military": {
+            "memory": "milit-（士兵）+ -ary（与……有关的）：与士兵、军队有关的 → 军事的。",
+            "caution": "military 也可作名词，集合地指“军队”；milit- 不是现代英语里的独立单词，不要把词尾拆成可自由套用的规则。",
+            "syllables": [
+              "mil",
+              "i",
+              "tar",
+              "y"
+            ],
+            "phonetic": "'militәri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "milit",
+                "kind": "root",
+                "meaning": "士兵；战争（拉丁 miles/milit-）"
+              },
+              {
+                "text": "ary",
+                "kind": "suffix",
+                "meaning": "与……有关的"
+              }
+            ],
+            "origin_note": "来自拉丁 militaris“士兵的、战争的”，源于 miles（属格 militis）“士兵”，经古法语 militaire 进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/military"
+            ]
+          },
+          "necessary": {
+            "memory": "necess-（不可避免）+ -ary（与……有关的）：不可避免、不可缺少的 → 必要的。",
+            "caution": "necessary 是整体借入的形容词，词尾是 -ary 而不是 -ery；注意拼写 necess + ary，不要写成 necessery。",
+            "syllables": [
+              "ne",
+              "ces",
+              "sa",
+              "ry"
+            ],
+            "phonetic": "'nesisәri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "necess",
+                "kind": "base",
+                "meaning": "必要；不可避免（拉丁 necesse）"
+              },
+              {
+                "text": "ary",
+                "kind": "suffix",
+                "meaning": "与……有关的"
+              }
+            ],
+            "origin_note": "来自拉丁 necessarius“不可避免的、必需的”，源于 necesse“不可避免”，经古法语 necessaire 进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/necessary"
+            ]
+          },
+          "contrary": {
+            "memory": "contr-（相对、相反）+ -ary（与……有关的）：与……相反的。",
+            "caution": "contrary 常与 to 搭配（contrary to expectations）；不要与 contrast（对比）混淆。",
+            "syllables": [
+              "con",
+              "tra",
+              "ry"
+            ],
+            "phonetic": "'kɒntrәri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "contr",
+                "kind": "root",
+                "meaning": "相反；相对（拉丁 contra）"
+              },
+              {
+                "text": "ary",
+                "kind": "suffix",
+                "meaning": "与……有关的"
+              }
+            ],
+            "origin_note": "来自拉丁 contrarius“相反的”，源于 contra“相反、对抗”，经古法语 contraire 进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/contrary"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ary-root",
+          "nodes": [
+            {
+              "id": "ary-root",
+              "kind": "root",
+              "title": "-ary",
+              "meaning": "与……有关的；场所 · 拉丁 -arius / -arium"
+            },
+            {
+              "id": "adj-rule",
+              "kind": "rule",
+              "title": "形容词后缀",
+              "meaning": "-ary：与……有关的（拉丁 -arius/-aris）"
+            },
+            {
+              "id": "place-rule",
+              "kind": "rule",
+              "title": "名词后缀",
+              "meaning": "-ary：场所、集合（拉丁 -arium）"
+            },
+            {
+              "id": "library",
+              "kind": "word",
+              "word": "library"
+            },
+            {
+              "id": "dictionary",
+              "kind": "word",
+              "word": "dictionary"
+            },
+            {
+              "id": "military",
+              "kind": "word",
+              "word": "military"
+            },
+            {
+              "id": "necessary",
+              "kind": "word",
+              "word": "necessary"
+            },
+            {
+              "id": "contrary",
+              "kind": "word",
+              "word": "contrary"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ary-root",
+              "target": "adj-rule",
+              "label": "与……有关的",
+              "explanation": "拉丁形容词后缀 -arius/-aris 表示“与……有关的”；英语中的 military、necessary、contrary 都带这个后缀的痕迹。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ary-root",
+              "target": "place-rule",
+              "label": "场所 · 集合",
+              "explanation": "拉丁名词后缀 -arium 表示“存放……的场所”或“……的集合”；library、dictionary 都由此而来。",
+              "basis": "grouping"
+            },
+            {
+              "source": "adj-rule",
+              "target": "military",
+              "label": "milit- + -ary（士兵的）",
+              "explanation": "military 经古法语 militaire 来自拉丁 militaris，由 miles/milit-“士兵”加形容词后缀 -aris 构成；英语整词借入。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/military"
+              ]
+            },
+            {
+              "source": "adj-rule",
+              "target": "necessary",
+              "label": "necess- + -ary（不可避免的）",
+              "explanation": "necessary 经古法语 necessaire 来自拉丁 necessarius“不可避免的”，源于 necesse“不可避免”加 -arius；英语整词借入。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/necessary"
+              ]
+            },
+            {
+              "source": "adj-rule",
+              "target": "contrary",
+              "label": "contr- + -ary（相反的）",
+              "explanation": "contrary 经古法语 contraire 来自拉丁 contrarius，由 contra“相反”加 -arius 构成；英语整词借入。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/contrary"
+              ]
+            },
+            {
+              "source": "place-rule",
+              "target": "library",
+              "label": "libr- + -ary（藏书处）",
+              "explanation": "library 经古法语 librairie 来自拉丁 librarium“藏书处”，由 liber“书”加 -arium“场所”构成；英语整词借入。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/library"
+              ]
+            },
+            {
+              "source": "place-rule",
+              "target": "dictionary",
+              "label": "diction- + -ary（词语汇编）",
+              "explanation": "dictionary 来自中世纪拉丁 dictionarium“词语汇编”，由 dictio“说出的词”加 -arium“集合/场所”构成；英语整词借入。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/dictionary"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "本课形容词分支来自拉丁 -arius/-aris（与……有关的）；library、dictionary 的名词词尾可追溯到拉丁 -arium（场所、集合）。英语的 -ary 名词用法是不可产的借词词尾，military、necessary、contrary、library、dictionary 都是经法语或拉丁语整体借入的词，不应当作现代英语里可自由拼接的构词模板。",
+          "stages": [
+            {
+              "label": "拉丁后缀",
+              "meaning": "-arius/-aris“与……有关的”；-arium“场所、集合”"
+            },
+            {
+              "label": "经法语、拉丁语借入",
+              "meaning": "military、necessary、contrary、library、dictionary 作为整词进入英语"
+            },
+            {
+              "label": "现代英语词族",
+              "meaning": "-ary 词尾可按形容词与场所名词两类理解"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-ary",
+            "https://en.wiktionary.org/wiki/library",
+            "https://en.wiktionary.org/wiki/military",
+            "https://en.wiktionary.org/wiki/necessary"
+          ]
+        }
+      }
+    }
+  ]
+}

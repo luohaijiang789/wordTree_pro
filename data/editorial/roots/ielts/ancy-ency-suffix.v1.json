@@ -1,0 +1,403 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ancy-ency-suffix",
+      "version": 1,
+      "title": "-ancy/-ency：状态与性质名词后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -ancy/-ency：两者都构成表示状态、性质或职能的名词，常与 -ant/-ent 形容词配对；vacancy、agency 取 -ancy 拼写，frequency、efficiency、emergency 取 -ency 拼写。a/e 的选择需要按词记忆，不能只凭读音推断。",
+      "senses": [
+        {
+          "word": "frequency",
+          "pos": "noun",
+          "definition_zh": "频率；某事在单位时间内重复发生的次数",
+          "definition_en": "The rate at which something happens or is repeated over a period of time.",
+          "example_en": "The frequency of extreme storms has increased in recent decades.",
+          "example_zh": "近几十年来，极端风暴的发生频率有所增加。",
+          "prompt": "The ___ of extreme storms has increased in recent decades.",
+          "answer": [
+            "frequency"
+          ],
+          "sense_key": "frequency-ancy-ency-suffix-network",
+          "domain": "ancy-ency-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/frequency"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "efficiency",
+          "pos": "noun",
+          "definition_zh": "效率；以较少的时间、精力或资源完成某事的程度",
+          "definition_en": "The quality of doing something well without wasting time, energy, or resources.",
+          "example_en": "The new lighting system improved the building's energy efficiency.",
+          "example_zh": "新的照明系统提高了这栋建筑的能效。",
+          "prompt": "The new lighting system improved the building's energy ___.",
+          "answer": [
+            "efficiency"
+          ],
+          "sense_key": "efficiency-ancy-ency-suffix-network",
+          "domain": "ancy-ency-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/efficiency"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "vacancy",
+          "pos": "noun",
+          "definition_zh": "职位空缺；尚未有人担任的工作岗位",
+          "definition_en": "A job or position that is available and has not yet been filled.",
+          "example_en": "The company posted a vacancy for a data analyst on its website.",
+          "example_zh": "公司在网站上发布了一个数据分析师的职位空缺。",
+          "prompt": "The company posted a ___ for a data analyst on its website.",
+          "answer": [
+            "vacancy"
+          ],
+          "sense_key": "vacancy-ancy-ency-suffix-network",
+          "domain": "ancy-ency-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/vacancy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "agency",
+          "pos": "noun",
+          "definition_zh": "代理机构；代表他人提供服务的商业机构",
+          "definition_en": "A business or organization that provides a service on behalf of other people or companies.",
+          "example_en": "She hired a travel agency to plan the whole trip.",
+          "example_zh": "她委托一家旅行社规划整个行程。",
+          "prompt": "She hired a travel ___ to plan the whole trip.",
+          "answer": [
+            "agency"
+          ],
+          "sense_key": "agency-ancy-ency-suffix-network",
+          "domain": "ancy-ency-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/agency"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "emergency",
+          "pos": "noun",
+          "definition_zh": "紧急情况；需要立即处理的突发危险事件",
+          "definition_en": "A sudden serious situation that requires immediate attention or action.",
+          "example_en": "Call this number if there is an emergency during the night.",
+          "example_zh": "夜间如果遇到紧急情况，请拨打这个号码。",
+          "prompt": "Call this number if there is an ___ during the night.",
+          "answer": [
+            "emergency"
+          ],
+          "sense_key": "emergency-ancy-ency-suffix-network",
+          "domain": "ancy-ency-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/emergency"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-ancy/-ency：状态与性质名词后缀",
+        "focus": "-ancy/-ency",
+        "note": "从左向右沿规则学习。根节点是表示“状态、性质”的 -ancy/-ency 后缀；先按拼写分成 -ancy 与 -ency 两支，再看每个词基如何加后缀。a/e 的选择属于词形记忆，不是可推导的语义规则；图中箭头只表示现代构词与学习分支，这些词在历史上多为整词借入。",
+        "nodes": [
+          {
+            "word": "frequency",
+            "label": "频率"
+          },
+          {
+            "word": "efficiency",
+            "label": "效率"
+          },
+          {
+            "word": "vacancy",
+            "label": "职位空缺"
+          },
+          {
+            "word": "agency",
+            "label": "代理机构"
+          },
+          {
+            "word": "emergency",
+            "label": "紧急情况"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "frequency": {
+            "memory": "frequent（频繁的）+ -cy（状态）：频繁发生的程度 → 频率。",
+            "caution": "拼写不是 frequent 直接接 -cy：词尾 t 不保留，写作 frequen- + -cy。frequency 是名词；形容词是 frequent。",
+            "syllables": [
+              "fre",
+              "quen",
+              "cy"
+            ],
+            "phonetic": "'fri:kwәnsi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "frequen",
+                "kind": "base",
+                "meaning": "frequent 的词干变化（-cy 前不保留 t）"
+              },
+              {
+                "text": "cy",
+                "kind": "suffix",
+                "meaning": "状态；性质"
+              }
+            ],
+            "origin_note": "frequency 借自拉丁 frequentia，源自 frequens“频繁的、拥挤的”；英语中与形容词 frequent 同族。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/frequency"
+            ]
+          },
+          "efficiency": {
+            "memory": "efficient（高效的）+ -cy（状态）：高效运作的性质 → 效率。",
+            "caution": "拼写是 efficien- + -cy，词尾 t 不保留；不要写成 efficientcy。efficiency 是名词，形容词是 efficient。",
+            "syllables": [
+              "ef",
+              "fi",
+              "cien",
+              "cy"
+            ],
+            "phonetic": "i'fiʃәnsi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "efficien",
+                "kind": "base",
+                "meaning": "efficient 的词干变化（-cy 前不保留 t）"
+              },
+              {
+                "text": "cy",
+                "kind": "suffix",
+                "meaning": "状态；性质"
+              }
+            ],
+            "origin_note": "efficiency 来自拉丁 efficientia，与 efficiens“做出、完成”相关；英语中与形容词 efficient 同族。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/efficiency"
+            ]
+          },
+          "vacancy": {
+            "memory": "vacant（空缺的）+ -cy（状态）：职位空着的状态 → 空缺。",
+            "caution": "拼写是 vacan- + -cy，词尾 t 不保留。vacancy 还可指酒店空房；本课取职位空缺义。",
+            "syllables": [
+              "va",
+              "can",
+              "cy"
+            ],
+            "phonetic": "'veikәnsi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "vacan",
+                "kind": "base",
+                "meaning": "vacant 的词干变化（-cy 前不保留 t）"
+              },
+              {
+                "text": "cy",
+                "kind": "suffix",
+                "meaning": "状态；性质"
+              }
+            ],
+            "origin_note": "vacancy 来自晚期拉丁 vacantia，源自 vacare“空着”；英语中与形容词 vacant 同族。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/vacancy"
+            ]
+          },
+          "agency": {
+            "memory": "agent（代理人）+ -cy（状态、职能）：代理人行使职能的机构 → 代理机构。",
+            "caution": "拼写是 agen- + -cy，词尾 t 不保留。agency 的拉丁原义与“行动、作用的状态”相关，现代常用义是代理机构；不要按现代“行动”义硬套整词。",
+            "syllables": [
+              "a",
+              "gen",
+              "cy"
+            ],
+            "phonetic": "'eidʒәnsi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "agen",
+                "kind": "base",
+                "meaning": "agent 的词干变化（-cy 前不保留 t）"
+              },
+              {
+                "text": "cy",
+                "kind": "suffix",
+                "meaning": "状态；性质"
+              }
+            ],
+            "origin_note": "agency 经中世纪拉丁 agentia 进入英语，源于拉丁 agere“行动、做”，与 agent 同族。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/agency"
+            ]
+          },
+          "emergency": {
+            "memory": "emergent（浮现的、突发的）+ -cy（状态）：突然出现、需要处理的状态 → 紧急情况。",
+            "caution": "拼写是 emergen- + -cy，词尾 t 不保留；也可理解为 emerge 去 e 加 -ency。emergency 是名词，形容词是 emergent。",
+            "syllables": [
+              "e",
+              "mer",
+              "gen",
+              "cy"
+            ],
+            "phonetic": "i'mә:dʒәnsi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "emergen",
+                "kind": "base",
+                "meaning": "emergent 的词干变化（-cy 前不保留 t）"
+              },
+              {
+                "text": "cy",
+                "kind": "suffix",
+                "meaning": "状态；性质"
+              }
+            ],
+            "origin_note": "emergency 借自中世纪拉丁 emergentia，源自 emergere“浮现、出现”；与 emerge、emergent 同族。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/emergency"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ancy-ency-root",
+          "nodes": [
+            {
+              "id": "ancy-ency-root",
+              "kind": "root",
+              "title": "-ancy / -ency",
+              "meaning": "状态；性质 · 拉丁 -antia / -entia"
+            },
+            {
+              "id": "ancy-rule",
+              "kind": "rule",
+              "title": "-ancy 拼写",
+              "meaning": "词基 + -ancy：vacancy、agency"
+            },
+            {
+              "id": "ency-rule",
+              "kind": "rule",
+              "title": "-ency 拼写",
+              "meaning": "词基 + -ency：frequency、efficiency、emergency"
+            },
+            {
+              "id": "frequency",
+              "kind": "word",
+              "word": "frequency"
+            },
+            {
+              "id": "efficiency",
+              "kind": "word",
+              "word": "efficiency"
+            },
+            {
+              "id": "vacancy",
+              "kind": "word",
+              "word": "vacancy"
+            },
+            {
+              "id": "agency",
+              "kind": "word",
+              "word": "agency"
+            },
+            {
+              "id": "emergency",
+              "kind": "word",
+              "word": "emergency"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ancy-ency-root",
+              "target": "ancy-rule",
+              "label": "-ancy 拼写",
+              "explanation": "-ancy 来自拉丁 -antia，构成表示状态、性质或职能的名词；本支收纳以 -ancy 结尾的词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ancy-ency-root",
+              "target": "ency-rule",
+              "label": "-ency 拼写",
+              "explanation": "-ency 来自拉丁 -entia，功能与 -ancy 相近，构成表示状态、性质的抽象名词；本支收纳以 -ency 结尾的词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ancy-rule",
+              "target": "vacancy",
+              "label": "vacant → vacancy",
+              "explanation": "vacant“空缺的”与 vacancy 同族；拼写为 vacan- + -cy，词尾 t 不保留，得到“空缺的职位”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "ancy-rule",
+              "target": "agency",
+              "label": "agent → agency",
+              "explanation": "agent“代理人”与 agency 同族；拼写为 agen- + -cy，词尾 t 不保留，表示代理机构。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "ency-rule",
+              "target": "frequency",
+              "label": "frequent → frequency",
+              "explanation": "frequent“频繁的”与 frequency 同族；拼写为 frequen- + -cy，词尾 t 不保留，得到“频率”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "ency-rule",
+              "target": "efficiency",
+              "label": "efficient → efficiency",
+              "explanation": "efficient“高效的”与 efficiency 同族；拼写为 efficien- + -cy，词尾 t 不保留，得到“效率”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "ency-rule",
+              "target": "emergency",
+              "label": "emergent → emergency",
+              "explanation": "emergent“突发的”与 emergency 同族；拼写为 emergen- + -cy，词尾 t 不保留，得到“紧急情况”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-ancy/-ency 源自拉丁 -antia/-entia，构成表示状态、性质或职能的抽象名词；英语中这些词多经拉丁语或法语整体借入。vacancy、agency 取 -ancy 拼写，frequency、efficiency、emergency 取 -ency 拼写。a/e 的选择按词记忆，不能只凭读音推导。",
+          "stages": [
+            {
+              "label": "拉丁 -antia / -entia",
+              "meaning": "构成状态、性质名词的后缀"
+            },
+            {
+              "label": "拉丁与法语借入",
+              "meaning": "agency、vacancy、emergency 等以整词进入英语"
+            },
+            {
+              "label": "现代词基配对",
+              "meaning": "形容词 -ant/-ent 与名词 -ancy/-ency 成对记忆"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-ancy",
+            "https://en.wiktionary.org/wiki/-ency",
+            "https://en.wiktionary.org/wiki/frequency",
+            "https://en.wiktionary.org/wiki/agency"
+          ]
+        }
+      }
+    }
+  ]
+}

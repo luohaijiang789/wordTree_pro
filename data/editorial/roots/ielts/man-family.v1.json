@@ -1,0 +1,486 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "man-family",
+      "version": 1,
+      "title": "man：手与手工词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 man/manu：核心是拉丁 manus“手”，先分清直接可辨的 manu- 构词（manual、manufacture、manuscript），再看经法语或意大利语借入、仍与“手”相关的 manage、manipulate；manifest 与手的联系只是词源假说，现代不硬拆。",
+      "senses": [
+        {
+          "word": "manual",
+          "pos": "adjective / noun",
+          "definition_zh": "用手操作的、手工的；手册，使用指南",
+          "definition_en": "Operated or done with the hands rather than automatically; a book that explains how to use something.",
+          "example_en": "The technician followed the manual before starting the machine.",
+          "example_zh": "技术员在启动机器前先看了手册。",
+          "prompt": "The technician followed the ___ before starting the machine.",
+          "answer": [
+            "manual"
+          ],
+          "sense_key": "manual-man-network",
+          "domain": "man-hand-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/manual"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "manage",
+          "pos": "verb",
+          "definition_zh": "管理、经营；设法完成、应付",
+          "definition_en": "To be in charge of a team or business; to succeed in dealing with a difficult situation.",
+          "example_en": "She can manage a team of ten and still find time to coach new staff.",
+          "example_zh": "她能管理十人团队，还能抽出时间指导新员工。",
+          "prompt": "She can ___ a team of ten and still find time to coach new staff.",
+          "answer": [
+            "manage"
+          ],
+          "sense_key": "manage-man-network",
+          "domain": "man-hand-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/manage"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "manufacture",
+          "pos": "verb / noun",
+          "definition_zh": "（用机器）大量制造、生产；制造，制造业",
+          "definition_en": "To make goods in large quantities, especially in a factory; the production of goods in this way.",
+          "example_en": "The factory will manufacture batteries for electric buses next year.",
+          "example_zh": "这家工厂明年将为电动公交车生产电池。",
+          "prompt": "The factory will ___ batteries for electric buses next year.",
+          "answer": [
+            "manufacture"
+          ],
+          "sense_key": "manufacture-man-network",
+          "domain": "man-hand-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/manufacture"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "manuscript",
+          "pos": "noun",
+          "definition_zh": "手稿；尚未出版的作品原稿",
+          "definition_en": "A handwritten document or an author's text before it is published.",
+          "example_en": "The editor read the manuscript twice before making an offer.",
+          "example_zh": "编辑把这份书稿读了两遍才决定约稿。",
+          "prompt": "The editor read the ___ twice before making an offer.",
+          "answer": [
+            "manuscript"
+          ],
+          "sense_key": "manuscript-man-network",
+          "domain": "man-hand-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/manuscript"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "manipulate",
+          "pos": "verb",
+          "definition_zh": "熟练地操作、处理；操纵（人或局势）",
+          "definition_en": "To handle or control something skillfully; to influence people or situations in a hidden or unfair way.",
+          "example_en": "The program lets users manipulate the image without losing quality.",
+          "example_zh": "这个程序让用户在不损失画质的情况下处理图像。",
+          "prompt": "The program lets users ___ the image without losing quality.",
+          "answer": [
+            "manipulate"
+          ],
+          "sense_key": "manipulate-man-network",
+          "domain": "man-hand-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/manipulate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "manifest",
+          "pos": "adjective / verb",
+          "definition_zh": "明显的、显而易见的；显示、表明",
+          "definition_en": "Clear and obvious; to show something clearly through signs or actions.",
+          "example_en": "The illness may not manifest itself for several days.",
+          "example_zh": "这种疾病可能几天后才会显现症状。",
+          "prompt": "The illness may not ___ itself for several days.",
+          "answer": [
+            "manifest"
+          ],
+          "sense_key": "manifest-man-network",
+          "domain": "man-hand-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/manifest"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "man：手与手工词族",
+        "focus": "man",
+        "note": "从左向右沿规则学习。manu- 的直拼分支与整体借入分支分开；箭头表示现代构词分析或历史来源，manifest 的第二成分不确定，不当作现代可拆规则。",
+        "nodes": [
+          {
+            "word": "manual",
+            "label": "手动的；手册"
+          },
+          {
+            "word": "manage",
+            "label": "管理；设法应付"
+          },
+          {
+            "word": "manufacture",
+            "label": "制造"
+          },
+          {
+            "word": "manuscript",
+            "label": "手稿"
+          },
+          {
+            "word": "manipulate",
+            "label": "操作；操纵"
+          },
+          {
+            "word": "manifest",
+            "label": "明显的；显示"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "manual": {
+            "memory": "manu-（手）+ -al：与手有关的；手册就是随时拿在手里的说明。",
+            "caution": "manual 作形容词表示“手动的、手工的”，作名词表示“手册”；不要与 menu“菜单”混淆。",
+            "syllables": [
+              "man",
+              "u",
+              "al"
+            ],
+            "phonetic": "'mænjuәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "manu",
+                "kind": "root",
+                "meaning": "手（拉丁 manus 的词干）"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "形容词或名词形式"
+              }
+            ],
+            "origin_note": "manual 的名词义经古法语 manuel 来自晚期拉丁 manuāle“手册”，形容词义来自拉丁 manuālis，核心都是 manus“手”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/manual"
+            ]
+          },
+          "manage": {
+            "memory": "manage 经法语、意大利语借入，与拉丁 manus“手”相关：用手驾驭、掌控 → 管理。",
+            "caution": "现代英语不要把 manage 硬拆成 man + age；它整词借入。“manage to do”表示“设法做成”，不是“管理”。",
+            "syllables": [
+              "man",
+              "age"
+            ],
+            "phonetic": "'mænidʒ",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "manage",
+                "kind": "base",
+                "meaning": "manage 整体词基（词源与拉丁 manus 手相关）"
+              }
+            ],
+            "origin_note": "manage 经中古英语、古法语 manege 借入，可能来自古意大利语 maneggiare“用手处理、驾驭”，最终与拉丁 manus“手”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/manage"
+            ]
+          },
+          "manufacture": {
+            "memory": "manu-（手）+ fact（做）+ -ure：原本“用手做” → 制造。",
+            "caution": "manufacture 现代多指工厂批量生产，不再强调手工；名词义是“制造、产品”，不要与 manuscript“手稿”混淆。",
+            "syllables": [
+              "man",
+              "u",
+              "fac",
+              "ture"
+            ],
+            "phonetic": ".mænju'fæktʃә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "manu",
+                "kind": "root",
+                "meaning": "手（拉丁 manus 的词干）"
+              },
+              {
+                "text": "fact",
+                "kind": "root",
+                "meaning": "做（拉丁 facere）"
+              },
+              {
+                "text": "ure",
+                "kind": "suffix",
+                "meaning": "名词或动词形式"
+              }
+            ],
+            "origin_note": "manufacture 经中古法语来自中世纪拉丁 manūfactūra，源于 manū factus“用手做成”，即 manus“手”+ facere“做”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/manufacture"
+            ]
+          },
+          "manuscript": {
+            "memory": "manu-（手）+ script（写）：用手写成的稿子 → 手稿、原稿。",
+            "caution": "现代 manuscript 也可指作者交来的打印稿或电子稿，不一定真的手写；构词仍是 manu + script。",
+            "syllables": [
+              "man",
+              "u",
+              "script"
+            ],
+            "phonetic": "'mænjuskript",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "manu",
+                "kind": "root",
+                "meaning": "手（拉丁 manus 的词干）"
+              },
+              {
+                "text": "script",
+                "kind": "root",
+                "meaning": "写（拉丁 scribere 的词干）"
+              }
+            ],
+            "origin_note": "manuscript 来自中世纪拉丁 manūscriptum“手写的东西”，由 manū（manus“手”的夺格）+ scriptum（scribere“写”的过去分词）构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/manuscript"
+            ]
+          },
+          "manipulate": {
+            "memory": "manipul- 来自拉丁 manipulus“一把”，与 manus“手”相关；用手摆弄 → 操作、操纵。",
+            "caution": "manipulate 是 manipulation 的逆构词，-ipul- 不是现代后缀；manipul- 作为整体词干记。负面语境常指“操纵”。",
+            "syllables": [
+              "ma",
+              "nip",
+              "u",
+              "late"
+            ],
+            "phonetic": "mә'nipjuleit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "manipul",
+                "kind": "root",
+                "meaning": "一把（拉丁 manipulus，与 manus 手相关）"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词形式"
+              }
+            ],
+            "origin_note": "manipulate 是 manipulation 的逆构词；manipulation 经法语来自拉丁 manipulus“一把、束”，manipulus 由 manus“手”与 plere“填满”的词根构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/manipulate",
+              "https://en.wiktionary.org/wiki/manipulation",
+              "https://en.wiktionary.org/wiki/manipulus"
+            ]
+          },
+          "manifest": {
+            "memory": "manifestus 常被分析为 manus“手”+ 不确定成分，原义“可触摸到的、明显的”；现代整体记“明显、显示”。",
+            "caution": "manifest 与手的关系是词源假说，第二成分未定；不要硬拆成 man + i + fest。作名词还可指“载货单”，本课不取。",
+            "syllables": [
+              "man",
+              "i",
+              "fest"
+            ],
+            "phonetic": "'mænifest",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "manifest",
+                "kind": "base",
+                "meaning": "manifest 整体词基（词源第二成分不确定）"
+              }
+            ],
+            "origin_note": "manifest 经中古英语、古法语来自拉丁 manifestus/manufestus“可触摸到的、明显的”；通常分析为 manus“手”+ 一个不确定的第二成分。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/manifest"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "man-root",
+          "nodes": [
+            {
+              "id": "man-root",
+              "kind": "root",
+              "title": "man",
+              "meaning": "手 · manus（拉丁语）"
+            },
+            {
+              "id": "use-rule",
+              "kind": "rule",
+              "title": "用手操作",
+              "meaning": "manu- / manipul-：手动、管理、操纵"
+            },
+            {
+              "id": "make-rule",
+              "kind": "rule",
+              "title": "手做 · 手写",
+              "meaning": "manu- + fact / script：制造、手稿"
+            },
+            {
+              "id": "borrowed-rule",
+              "kind": "rule",
+              "title": "整体借入 · 词源存疑",
+              "meaning": "manifest 不按现代词缀拆分"
+            },
+            {
+              "id": "manual",
+              "kind": "word",
+              "word": "manual"
+            },
+            {
+              "id": "manage",
+              "kind": "word",
+              "word": "manage"
+            },
+            {
+              "id": "manufacture",
+              "kind": "word",
+              "word": "manufacture"
+            },
+            {
+              "id": "manuscript",
+              "kind": "word",
+              "word": "manuscript"
+            },
+            {
+              "id": "manipulate",
+              "kind": "word",
+              "word": "manipulate"
+            },
+            {
+              "id": "manifest",
+              "kind": "word",
+              "word": "manifest"
+            }
+          ],
+          "edges": [
+            {
+              "source": "man-root",
+              "target": "use-rule",
+              "label": "用手操作 · 处理",
+              "explanation": "manus“手”的核心意象是用手操作：可以是手动使用、管理事务或熟练操纵。",
+              "basis": "grouping"
+            },
+            {
+              "source": "man-root",
+              "target": "make-rule",
+              "label": "手做 · 手写",
+              "explanation": "manu- 与“做、写”结合，表示用手制作或手写而成的成果。",
+              "basis": "grouping"
+            },
+            {
+              "source": "man-root",
+              "target": "borrowed-rule",
+              "label": "整体借入 · 辨析",
+              "explanation": "有些词整体借入英语，与“手”的词源关系不确定，单独作为辨析分支。",
+              "basis": "grouping"
+            },
+            {
+              "source": "use-rule",
+              "target": "manual",
+              "label": "manu + -al",
+              "explanation": "manu“手”+ -al，表示与手有关的、手动的；名词义引申为手册。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "use-rule",
+              "target": "manage",
+              "label": "maneggiare → manage",
+              "explanation": "manage 经古法语、意大利语借入，与拉丁 manus“手”相关；现代英语按整体词记忆，不拆成 man + age。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/manage"
+              ]
+            },
+            {
+              "source": "use-rule",
+              "target": "manipulate",
+              "label": "manipul-（一把）→ manipulate",
+              "explanation": "manipulate 由 manipulation 逆构而来；manipul- 可回溯拉丁 manipulus“一把”，与 manus“手”相关。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/manipulate",
+                "https://en.wiktionary.org/wiki/manipulus"
+              ]
+            },
+            {
+              "source": "make-rule",
+              "target": "manufacture",
+              "label": "manu + fact + -ure",
+              "explanation": "manu“手”+ fact“做”+ -ure；原指用手做成，现代指批量制造。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "make-rule",
+              "target": "manuscript",
+              "label": "manu + script",
+              "explanation": "manu“手”+ script“写”，指手写或作者提交的文稿。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "borrowed-rule",
+              "target": "manifest",
+              "label": "整体借入 · 词源存疑",
+              "explanation": "manifest 来自拉丁 manifestus“可触摸到的、明显的”，通常分析为 manus“手”+ 不确定成分；现代不硬拆。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/manifest"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "man/manu 词族的核心是拉丁 manus“手”。manual、manufacture、manuscript 的 manu- 成分在现代拼写中仍可辨；manage、manipulate 经法语或意大利语借入，词源仍与 manus 相关；manifest 的第二成分不确定，只作历史备注。",
+          "stages": [
+            {
+              "label": "拉丁 manus",
+              "meaning": "手"
+            },
+            {
+              "label": "法语与意大利语借入",
+              "meaning": "manage、manipulate 等进入英语"
+            },
+            {
+              "label": "现代拼写分析",
+              "meaning": "manual、manufacture、manuscript 的 manu- 组合"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/manual",
+            "https://en.wiktionary.org/wiki/manage",
+            "https://en.wiktionary.org/wiki/manufacture",
+            "https://en.wiktionary.org/wiki/manuscript",
+            "https://en.wiktionary.org/wiki/manipulate",
+            "https://en.wiktionary.org/wiki/manifest"
+          ]
+        }
+      }
+    }
+  ]
+}

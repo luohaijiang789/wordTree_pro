@@ -1,0 +1,486 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "pend-pens-family",
+      "version": 1,
+      "title": "pend/pens：悬挂与称量词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 pend/pens：核心是拉丁 pendēre“悬挂”与 pendere“称量、支付”，pens- 是“称量、支付”义的过去分词词干。先看 de-/sus- 给“悬挂”加方向，得到 depend 与 suspend；再看 pendant 经法语借入，指悬挂之物；最后沿“称量、支付”理解 pension、expense、compensate。不要把两个词根义混成同一条现代构词规则，也不要把借词说成英语内部自由造词。",
+      "senses": [
+        {
+          "word": "depend",
+          "pos": "verb",
+          "definition_zh": "依靠；取决于（某人或某事物）",
+          "definition_en": "To rely on someone or something, or to be decided by them.",
+          "example_en": "Children depend on their parents for food and shelter.",
+          "example_zh": "孩子们依靠父母获得食物和住所。",
+          "prompt": "Children ___ on their parents for food and shelter.",
+          "answer": [
+            "depend"
+          ],
+          "sense_key": "depend-pend-pens-network",
+          "domain": "pend-pens-hang-weigh-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/depend"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "pendant",
+          "pos": "noun",
+          "definition_zh": "垂饰；挂在项链或链子上的装饰物",
+          "definition_en": "A piece of jewelry or decoration that hangs from a chain or necklace.",
+          "example_en": "She wore a silver pendant around her neck.",
+          "example_zh": "她脖子上戴着一条银质吊坠。",
+          "prompt": "She wore a silver ___ around her neck.",
+          "answer": [
+            "pendant"
+          ],
+          "sense_key": "pendant-pend-pens-network",
+          "domain": "pend-pens-hang-weigh-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/pendant"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "suspend",
+          "pos": "verb",
+          "definition_zh": "暂停；中止（使暂时不进行）",
+          "definition_en": "To stop something temporarily or delay it.",
+          "example_en": "The airline suspended flights during the storm.",
+          "example_zh": "暴风雨期间，航空公司暂停了航班。",
+          "prompt": "The airline ___ flights during the storm.",
+          "answer": [
+            "suspend"
+          ],
+          "sense_key": "suspend-pend-pens-network",
+          "domain": "pend-pens-hang-weigh-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/suspend"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "pension",
+          "pos": "noun",
+          "definition_zh": "养老金；退休金",
+          "definition_en": "A regular payment made to someone who has retired from work.",
+          "example_en": "After forty years of service, he lives on a modest pension.",
+          "example_zh": "工作四十年后，他靠一份不多的养老金生活。",
+          "prompt": "After forty years of service, he lives on a modest ___.",
+          "answer": [
+            "pension"
+          ],
+          "sense_key": "pension-pend-pens-network",
+          "domain": "pend-pens-hang-weigh-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/pension"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "expense",
+          "pos": "noun",
+          "definition_zh": "费用；开支",
+          "definition_en": "Money spent on something, or the cost of something.",
+          "example_en": "Buying a car is a major expense for many families.",
+          "example_zh": "对许多家庭来说，买车是一笔很大的开支。",
+          "prompt": "Buying a car is a major ___ for many families.",
+          "answer": [
+            "expense"
+          ],
+          "sense_key": "expense-pend-pens-network",
+          "domain": "pend-pens-hang-weigh-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/expense"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "compensate",
+          "pos": "verb",
+          "definition_zh": "补偿；赔偿（损失或付出）",
+          "definition_en": "To pay someone money or give something in return for loss, damage, or effort.",
+          "example_en": "The insurance company will compensate you for the stolen items.",
+          "example_zh": "保险公司会赔偿你被盗的物品。",
+          "prompt": "The insurance company will ___ you for the stolen items.",
+          "answer": [
+            "compensate"
+          ],
+          "sense_key": "compensate-pend-pens-network",
+          "domain": "pend-pens-hang-weigh-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/compensate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "pend/pens：悬挂与称量词族",
+        "focus": "pend/pens",
+        "note": "从左向右沿规则学习。箭头表示现代可辨认的构词分析或历史借入关系：depend、suspend、pension、expense、compensate 的内部结构仍可按词根与词缀还原，pendant 则是经古法语借入的现在分词形式，单独按历史关系标注。词根兼有“悬挂”与“称量”两义，不把两者混成同一条现代规则。",
+        "nodes": [
+          {
+            "word": "depend",
+            "label": "依靠；取决于"
+          },
+          {
+            "word": "pendant",
+            "label": "垂饰"
+          },
+          {
+            "word": "suspend",
+            "label": "暂停"
+          },
+          {
+            "word": "pension",
+            "label": "养老金"
+          },
+          {
+            "word": "expense",
+            "label": "开支"
+          },
+          {
+            "word": "compensate",
+            "label": "补偿"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "depend": {
+            "memory": "de-（向下）+ pend（悬挂）：挂在某物下面 → 依靠、取决于。",
+            "caution": "depend 是不及物动词，常接 on/upon；不要按汉语语序写成 depend something。depend 与 dependent、dependence 词性不同，注意区分。",
+            "syllables": [
+              "de",
+              "pend"
+            ],
+            "phonetic": "di'pend",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "de",
+                "kind": "prefix",
+                "meaning": "向下；从"
+              },
+              {
+                "text": "pend",
+                "kind": "root",
+                "meaning": "悬挂"
+              }
+            ],
+            "origin_note": "来自拉丁 dependēre，de-“向下、从”+ pendēre“悬挂”，原意是“挂在……下面”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/depend"
+            ]
+          },
+          "pendant": {
+            "memory": "pend（悬挂）+ -ant：悬挂在链子上的东西 → 垂饰。",
+            "caution": "pendant 经古法语 pendant 整体借入，-ant 来自法语现在分词词尾，不是现代英语可随意套用的规则。它还可作形容词，表示“下垂的、悬而未决的”；本课取名词“垂饰”义。",
+            "syllables": [
+              "pen",
+              "dant"
+            ],
+            "phonetic": "'pendәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pend",
+                "kind": "root",
+                "meaning": "悬挂"
+              },
+              {
+                "text": "ant",
+                "kind": "suffix",
+                "meaning": "名词/形容词词尾（源自法语现在分词）"
+              }
+            ],
+            "origin_note": "经古法语 pendant（pendre“悬挂”的现在分词）进入英语，可追溯到拉丁 pendēre“悬挂”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/pendant"
+            ]
+          },
+          "suspend": {
+            "memory": "sus-（sub- 的变体，在下）+ pend（悬挂）：从下面挂起来 → 悬挂；引申为暂停。",
+            "caution": "本课取“暂停、中止”的引申义；suspend 也有“悬挂、使悬浮”的具体义，更贴近词根。注意拼写是 suspend，不是 suspand。",
+            "syllables": [
+              "sus",
+              "pend"
+            ],
+            "phonetic": "sә'spend",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sus",
+                "kind": "prefix",
+                "meaning": "sub- 的拼写变体，表示在下"
+              },
+              {
+                "text": "pend",
+                "kind": "root",
+                "meaning": "悬挂"
+              }
+            ],
+            "origin_note": "来自拉丁 suspendere，sus-（sub- 的变体）“在下”+ pendēre“悬挂”，原意是“挂起来”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/suspend"
+            ]
+          },
+          "pension": {
+            "memory": "pens（称量 → 支付）+ -ion：按约定定期支付的钱 → 养老金。",
+            "caution": "pension 还可作动词“发给养老金”；英式英语里还可指小旅馆、寄宿公寓，本课取退休金义。",
+            "syllables": [
+              "pen",
+              "sion"
+            ],
+            "phonetic": "'penʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pens",
+                "kind": "root",
+                "meaning": "称量；支付"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 pensio“支付、称量出的款项”，源于 pendere“称量、支付”，经古法语进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/pension"
+            ]
+          },
+          "expense": {
+            "memory": "ex-（向外）+ pens（称量 → 支付）：把钱称出去 → 开支、费用。",
+            "caution": "expense 是名词，动词是 expend；注意拼写是 expense，不是 expence。短语 at the expense of 表示“以……为代价”。",
+            "syllables": [
+              "ex",
+              "pense"
+            ],
+            "phonetic": "ik'spens",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ex",
+                "kind": "prefix",
+                "meaning": "向外"
+              },
+              {
+                "text": "pens",
+                "kind": "root",
+                "meaning": "称量；支付"
+              },
+              {
+                "text": "e",
+                "kind": "base",
+                "meaning": "英语拼写词尾，不单独表义"
+              }
+            ],
+            "origin_note": "经古法语 espense（盎格鲁-诺曼语 expense）来自晚期拉丁 expensa，源于 expendere“称量出、支付”：ex-“向外”+ pendere“称量”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/expense"
+            ]
+          },
+          "compensate": {
+            "memory": "com-（一起）+ pens（称量）+ -ate：把得失放在一起称量，使两边相当 → 补偿。",
+            "caution": "compensate 常搭配 compensate sb for sth；表示“弥补某事”时也可用 compensate for sth。名词是 compensation，注意 -sation 的拼写。",
+            "syllables": [
+              "com",
+              "pen",
+              "sate"
+            ],
+            "phonetic": "'kɒmpenseit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "com",
+                "kind": "prefix",
+                "meaning": "一起"
+              },
+              {
+                "text": "pens",
+                "kind": "root",
+                "meaning": "称量；支付"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 compensare“放在一起称量”，由 com-“一起”+ pensare“称量”（pendere 的反复形式）构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/compensate"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "pend-pens-root",
+          "nodes": [
+            {
+              "id": "pend-pens-root",
+              "kind": "root",
+              "title": "pend/pens",
+              "meaning": "悬挂；称量 · pendēre / pendere"
+            },
+            {
+              "id": "hang-rule",
+              "kind": "rule",
+              "title": "悬挂 · 依附",
+              "meaning": "de- / sus- + pend：向下挂、挂起来"
+            },
+            {
+              "id": "hanging-rule",
+              "kind": "rule",
+              "title": "悬挂之物",
+              "meaning": "pend + -ant：经法语借入的名词"
+            },
+            {
+              "id": "weigh-rule",
+              "kind": "rule",
+              "title": "称量 · 支付与补偿",
+              "meaning": "pens + -ion / ex- / com- + -ate"
+            },
+            {
+              "id": "depend",
+              "kind": "word",
+              "word": "depend"
+            },
+            {
+              "id": "pendant",
+              "kind": "word",
+              "word": "pendant"
+            },
+            {
+              "id": "suspend",
+              "kind": "word",
+              "word": "suspend"
+            },
+            {
+              "id": "pension",
+              "kind": "word",
+              "word": "pension"
+            },
+            {
+              "id": "expense",
+              "kind": "word",
+              "word": "expense"
+            },
+            {
+              "id": "compensate",
+              "kind": "word",
+              "word": "compensate"
+            }
+          ],
+          "edges": [
+            {
+              "source": "pend-pens-root",
+              "target": "hang-rule",
+              "label": "向下挂 · 挂起来",
+              "explanation": "de- 表示“向下、从”，sus- 是 sub- 的拼写变体，表示“在下”。两者都给“悬挂”加上方向，引申出依附与暂停。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pend-pens-root",
+              "target": "hanging-rule",
+              "label": "悬挂之物",
+              "explanation": "pend 加 -ant 构成表示悬挂之物的名词；这条词形经古法语进入英语，单独作为历史借入处理。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pend-pens-root",
+              "target": "weigh-rule",
+              "label": "称量 · 支付",
+              "explanation": "拉丁 pendere 兼有“悬挂”和“称量、支付”之义。称量出来的钱发展为费用、养老金；把得失放在一起称量就是补偿。",
+              "basis": "grouping"
+            },
+            {
+              "source": "hang-rule",
+              "target": "depend",
+              "label": "de- + pend",
+              "explanation": "de-“向下”+ pend“悬挂”，原意是挂在某物下面，引申为依靠、取决于。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "hang-rule",
+              "target": "suspend",
+              "label": "sus- + pend",
+              "explanation": "sus- 是 sub- 的拼写变体，“在下”+ pend“悬挂”，原意是挂起来；本课取引申义“暂停、中止”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "hanging-rule",
+              "target": "pendant",
+              "label": "pend + -ant（法语借入）",
+              "explanation": "pendant 经古法语 pendant 进入英语，-ant 是法语现在分词词尾，不是现代英语可随意套用的名词后缀；现代词形仍可按 pend + -ant 还原拼写。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/pendant"
+              ]
+            },
+            {
+              "source": "weigh-rule",
+              "target": "pension",
+              "label": "pens + -ion",
+              "explanation": "pens“称量、支付”+ -ion 名词形式，原指称量出的款项、支付，现代指养老金、退休金。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "weigh-rule",
+              "target": "expense",
+              "label": "ex- + pens + -e",
+              "explanation": "ex-“向外”+ pens“称量、支付”，原意是把钱称出去，现代指费用、开支。词尾 e 不单独表义。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "weigh-rule",
+              "target": "compensate",
+              "label": "com- + pens + -ate",
+              "explanation": "com-“一起”+ pens“称量”+ -ate 动词形式，原意是把两边放在一起称量，引申为补偿、赔偿。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "pend/pens 词族的核心是拉丁 pendēre“悬挂”与 pendere“称量、支付”；两义相关，pens- 是“称量、支付”义的过去分词词干。depend、suspend 从“悬挂”发展出依附与暂停；pendant 经古法语借入，指悬挂之物；pension、expense、compensate 沿“称量、支付”发展出养老金、开支与补偿。多数词经法语或拉丁语进入英语，箭头表示可辨认的构词或词源关系，不代表英语内部自由造词。",
+          "stages": [
+            {
+              "label": "拉丁 pendēre / pendere",
+              "meaning": "悬挂；称量、支付，两义相关"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "depend、pendant、pension、expense 等进入英语"
+            },
+            {
+              "label": "现代词族",
+              "meaning": "suspend、compensate 等按“悬挂/称量”理解"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/depend",
+            "https://en.wiktionary.org/wiki/pendant",
+            "https://en.wiktionary.org/wiki/suspend",
+            "https://en.wiktionary.org/wiki/pension",
+            "https://en.wiktionary.org/wiki/expense",
+            "https://en.wiktionary.org/wiki/compensate"
+          ]
+        }
+      }
+    }
+  ]
+}

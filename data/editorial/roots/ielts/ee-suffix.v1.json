@@ -1,0 +1,417 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ee-suffix",
+      "version": 1,
+      "title": "-ee：被……的人（受动者名词后缀）",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -ee：它源自法语 -é/-ée（更早可追溯到拉丁过去分词词尾 -ātus），加在动词或词干后，表示动作的承受者或被影响的人。employee、trainee、interviewee 直接加在完整动词后，nominee 取 nominate 的词干 nomin-，refugee 则是法语 réfugié 的整体借入；不要把所有含 -ee 的词都套成同一条现代构词规则。",
+      "senses": [
+        {
+          "word": "employee",
+          "pos": "noun",
+          "definition_zh": "受雇于公司或组织、以工作换取报酬的人；雇员、员工",
+          "definition_en": "A person who is paid to work for a company or organization.",
+          "example_en": "Every new employee receives a security badge on the first day.",
+          "example_zh": "每位新员工第一天都会领到一张安全通行证。",
+          "prompt": "Every new ___ receives a security badge on the first day.",
+          "answer": [
+            "employee"
+          ],
+          "sense_key": "employee-ee-suffix-network",
+          "domain": "ee-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/employee"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "interviewee",
+          "pos": "noun",
+          "definition_zh": "接受面试、采访或正式接见的人；受访者",
+          "definition_en": "A person who is being interviewed, especially in a job interview or a news interview.",
+          "example_en": "The interviewee gave clear answers to every question.",
+          "example_zh": "受访者对所有问题都给出了清晰的回答。",
+          "prompt": "The ___ gave clear answers to every question.",
+          "answer": [
+            "interviewee"
+          ],
+          "sense_key": "interviewee-ee-suffix-network",
+          "domain": "ee-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/interviewee"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "trainee",
+          "pos": "noun",
+          "definition_zh": "正在接受职业培训的人；受训者、实习生",
+          "definition_en": "A person who is being trained for a job or profession.",
+          "example_en": "The trainee practised the safety checks with an experienced technician.",
+          "example_zh": "这名受训者在一位经验丰富的技术员指导下练习安全检查。",
+          "prompt": "The ___ practised the safety checks with an experienced technician.",
+          "answer": [
+            "trainee"
+          ],
+          "sense_key": "trainee-ee-suffix-network",
+          "domain": "ee-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/trainee"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "refugee",
+          "pos": "noun",
+          "definition_zh": "因战争、迫害或灾害被迫离开家园、到别处寻求安全的人；难民",
+          "definition_en": "A person who has been forced to leave their home because of war, persecution, or disaster and is seeking safety elsewhere.",
+          "example_en": "The refugee family was offered temporary housing by the local council.",
+          "example_zh": "当地议会为难民家庭提供了临时住所。",
+          "prompt": "The ___ family was offered temporary housing by the local council.",
+          "answer": [
+            "refugee"
+          ],
+          "sense_key": "refugee-ee-suffix-network",
+          "domain": "ee-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/refugee"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "nominee",
+          "pos": "noun",
+          "definition_zh": "被正式提名担任某职务、获得某奖项或成为候选人的人；被提名者",
+          "definition_en": "A person who has been formally nominated for a position, award, or election.",
+          "example_en": "Each nominee gave a short speech before the award ceremony.",
+          "example_zh": "每位被提名者在颁奖典礼前都做了简短发言。",
+          "prompt": "Each ___ gave a short speech before the award ceremony.",
+          "answer": [
+            "nominee"
+          ],
+          "sense_key": "nominee-ee-suffix-network",
+          "domain": "ee-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/nominee"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-ee：被……的人（受动者名词后缀）",
+        "focus": "-ee",
+        "note": "从左向右沿规则学习。根节点是表示“被……的人”的 -ee 后缀；先看直接加在完整动词后的词，再看 nominate 的词干变化，最后看经法语整体借入的 refugee。箭头表示现代构词或学习分支；refugee 的历史借入单独标注，不把同形词都当成同一条现代派生规则。",
+        "nodes": [
+          {
+            "word": "employee",
+            "label": "雇员"
+          },
+          {
+            "word": "interviewee",
+            "label": "受访者"
+          },
+          {
+            "word": "trainee",
+            "label": "受训者；实习生"
+          },
+          {
+            "word": "refugee",
+            "label": "难民"
+          },
+          {
+            "word": "nominee",
+            "label": "被提名者"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "employee": {
+            "memory": "employ（雇用）+ -ee（被……的人）：被雇用的人 → 雇员。",
+            "caution": "employee 是雇员，employer 是雇主；-ee 通常指动作的承受者，-er 指动作的发出者。拼写是 employ + ee，不要漏掉 y。",
+            "syllables": [
+              "em",
+              "ploy",
+              "ee"
+            ],
+            "phonetic": ".emplɒi'i:",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "employ",
+                "kind": "base",
+                "meaning": "雇用"
+              },
+              {
+                "text": "ee",
+                "kind": "suffix",
+                "meaning": "被……的人"
+              }
+            ],
+            "origin_note": "employee 由 employ 加 -ee 构成，19 世纪初开始使用，可能受法语 employé（employer 的过去分词）影响。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/employee"
+            ]
+          },
+          "interviewee": {
+            "memory": "interview（面试；采访）+ -ee（被……的人）：接受面试或采访的人。",
+            "caution": "interviewee 是受访者，interviewer 是面试官或采访者；两个词只差 -ee / -er，方向相反，不要写反。",
+            "syllables": [
+              "in",
+              "ter",
+              "view",
+              "ee"
+            ],
+            "phonetic": ".intәvju:'i:",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "interview",
+                "kind": "base",
+                "meaning": "面试；采访"
+              },
+              {
+                "text": "ee",
+                "kind": "suffix",
+                "meaning": "被……的人"
+              }
+            ],
+            "origin_note": "interviewee 由 interview 加 -ee 构成，表示接受面试或采访的一方；interview 经中古法语 entrevue 进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/interviewee"
+            ]
+          },
+          "trainee": {
+            "memory": "train（训练）+ -ee（被……的人）：接受训练的人。",
+            "caution": "trainee 是受训者，trainer 是培训者；英式英语里 trainee 也常用来指“实习生”，但核心仍是正在接受培训的人。",
+            "syllables": [
+              "train",
+              "ee"
+            ],
+            "phonetic": "trei'ni:",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "train",
+                "kind": "base",
+                "meaning": "训练"
+              },
+              {
+                "text": "ee",
+                "kind": "suffix",
+                "meaning": "被……的人"
+              }
+            ],
+            "origin_note": "trainee 由动词 train 加 -ee 构成，表示正在接受训练的人。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/trainee"
+            ]
+          },
+          "refugee": {
+            "memory": "refug-（来自 refuge“避难”）+ -ee：寻求庇护的人 → 难民。",
+            "caution": "refugee 经法语 réfugié 整体借入，-ee 在这里是法语过去分词词尾的遗留；不要把它当作现代英语里可随意套用的构词模板。拼写按 refug- + -ee 还原，不能写成 refuge 直接加 -ee。现代英语的 -ee 也不能一律理解为被动，少数词可指动作发出者，需要按词记忆。",
+            "syllables": [
+              "ref",
+              "u",
+              "gee"
+            ],
+            "phonetic": ".refju'dʒi:",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "refug",
+                "kind": "base",
+                "meaning": "避难；庇护（refuge 去尾 e 的词干）"
+              },
+              {
+                "text": "ee",
+                "kind": "suffix",
+                "meaning": "被……的人（源自法语过去分词词尾 -é）"
+              }
+            ],
+            "origin_note": "refugee 借自法语 réfugié，即 réfugier“避难”的过去分词；17 世纪起用来指逃离宗教迫害的胡格诺派难民，后来泛指因战争、迫害或灾害而流离失所的人。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/refugee"
+            ]
+          },
+          "nominee": {
+            "memory": "nomin-（nominate“提名”的词干）+ -ee（被……的人）：被提名的人。",
+            "caution": "nominee 是被提名者，nominator 是提名者；拼写要先去掉 nominate 的 -ate，用 nomin- 再加 -ee，不要写成 nominatee。",
+            "syllables": [
+              "nom",
+              "i",
+              "nee"
+            ],
+            "phonetic": ".nɒmi'ni:",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "nomin",
+                "kind": "base",
+                "meaning": "提名（nominate 的词干）"
+              },
+              {
+                "text": "ee",
+                "kind": "suffix",
+                "meaning": "被……的人"
+              }
+            ],
+            "origin_note": "nominee 由 nominate 的词干 nomin- 加 -ee 构成，表示被提名或获推荐的人。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/nominee"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ee-root",
+          "nodes": [
+            {
+              "id": "ee-root",
+              "kind": "root",
+              "title": "-ee",
+              "meaning": "被……的人 · 法语 -é（源自拉丁 -ātus）"
+            },
+            {
+              "id": "verb-ee-rule",
+              "kind": "rule",
+              "title": "完整动词 + -ee",
+              "meaning": "employ / train / interview + -ee：直接加后缀"
+            },
+            {
+              "id": "stem-ee-rule",
+              "kind": "rule",
+              "title": "词干 + -ee",
+              "meaning": "nomin-（nominate 的词干）+ -ee：去 -ate"
+            },
+            {
+              "id": "loan-ee-rule",
+              "kind": "rule",
+              "title": "历史借入",
+              "meaning": "法语 réfugié 整体借入：refugee"
+            },
+            {
+              "id": "employee",
+              "kind": "word",
+              "word": "employee"
+            },
+            {
+              "id": "trainee",
+              "kind": "word",
+              "word": "trainee"
+            },
+            {
+              "id": "interviewee",
+              "kind": "word",
+              "word": "interviewee"
+            },
+            {
+              "id": "nominee",
+              "kind": "word",
+              "word": "nominee"
+            },
+            {
+              "id": "refugee",
+              "kind": "word",
+              "word": "refugee"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ee-root",
+              "target": "verb-ee-rule",
+              "label": "动词 + -ee",
+              "explanation": "-ee 主要加在及物动词后，表示动作的承受者：被雇用、被训练、被访问的人。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ee-root",
+              "target": "stem-ee-rule",
+              "label": "词干 + -ee",
+              "explanation": "有些动词以 -ate 结尾，加 -ee 前要取词干：nominate → nomin- + -ee。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ee-root",
+              "target": "loan-ee-rule",
+              "label": "法语借入",
+              "explanation": "refugee 是法语 réfugié 的整体借入，不是现代英语内部新造的 -ee 派生词，因此单独放在历史分支。",
+              "basis": "grouping"
+            },
+            {
+              "source": "verb-ee-rule",
+              "target": "employee",
+              "label": "employ + -ee",
+              "explanation": "employ“雇用”加 -ee“被……的人”，得到“雇员”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "verb-ee-rule",
+              "target": "trainee",
+              "label": "train + -ee",
+              "explanation": "train“训练”加 -ee“被……的人”，得到“受训者、实习生”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "verb-ee-rule",
+              "target": "interviewee",
+              "label": "interview + -ee",
+              "explanation": "interview“面试；采访”加 -ee“被……的人”，得到“受访者”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "stem-ee-rule",
+              "target": "nominee",
+              "label": "nomin- + -ee",
+              "explanation": "nominate“提名”去掉 -ate 取词干 nomin-，加 -ee“被……的人”，得到“被提名者”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "loan-ee-rule",
+              "target": "refugee",
+              "label": "法语 réfugié 借入",
+              "explanation": "refugee 借自法语 réfugié（réfugier 的过去分词）；英语把整词借入，本课按历史借入处理。现代拼写可按 refug- + -ee 辅助记忆，但这不是英语内部的现代派生。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/refugee"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-ee 源自法语 -é/-ée，其更早形式是拉丁过去分词词尾 -ātus；加在及物动词后，通常表示动作的承受者或被影响的人。employee、trainee、interviewee 直接加在完整动词后，nominee 取 nominate 的词干 nomin-；refugee 则是法语 réfugié 的整体借入，历史路径不同。",
+          "stages": [
+            {
+              "label": "拉丁 -ātus",
+              "meaning": "过去分词词尾，经法语演变为 -é / -ée"
+            },
+            {
+              "label": "法语 -é / -ée",
+              "meaning": "构成表示受动者的名词，如 employé、réfugié"
+            },
+            {
+              "label": "英语 -ee",
+              "meaning": "成为能产后缀，构成 employee、trainee、interviewee、nominee 等"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-ee",
+            "https://en.wiktionary.org/wiki/employee",
+            "https://en.wiktionary.org/wiki/refugee",
+            "https://en.wiktionary.org/wiki/nominee"
+          ]
+        }
+      }
+    }
+  ]
+}

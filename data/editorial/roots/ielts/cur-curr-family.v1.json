@@ -1,0 +1,496 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "cur-curr-family",
+      "version": 1,
+      "title": "cur/curr：奔跑词族与方向分支",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 cur/curr：核心是拉丁 currere“跑”，再分清正在跑动与流动的“当前”、跑到面前的“发生”、跑回来的“重现”、跑出去的“远足”、奔跑者“光标”和跑道“课程”；这些词多为整体借入，箭头用于学习构词，不等同于英语内部的实时派生。",
+      "senses": [
+        {
+          "word": "current",
+          "pos": "adjective",
+          "definition_zh": "现在正在发生或生效的；当前的",
+          "definition_en": "Existing or happening now; in use at the present time.",
+          "example_en": "The current timetable will stay in use until December.",
+          "example_zh": "现行时刻表将一直使用到十二月。",
+          "prompt": "The ___ timetable will stay in use until December.",
+          "answer": [
+            "current"
+          ],
+          "sense_key": "current-cur-network",
+          "domain": "cur-run-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/current"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "occur",
+          "pos": "verb",
+          "definition_zh": "（事情，尤指意外地）发生",
+          "definition_en": "To happen, especially without being planned or expected.",
+          "example_en": "Power cuts occur more often during winter storms.",
+          "example_zh": "冬季暴风雨期间停电更常发生。",
+          "prompt": "Power cuts ___ more often during winter storms.",
+          "answer": [
+            "occur"
+          ],
+          "sense_key": "occur-cur-network",
+          "domain": "cur-run-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/occur"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "recur",
+          "pos": "verb",
+          "definition_zh": "（问题、症状等）隔一段时间后再次发生；重现",
+          "definition_en": "To happen again after a period of time.",
+          "example_en": "The same error may recur if the settings are not changed.",
+          "example_zh": "如果不更改设置，同样的错误可能再次出现。",
+          "prompt": "The same error may ___ if the settings are not changed.",
+          "answer": [
+            "recur"
+          ],
+          "sense_key": "recur-cur-network",
+          "domain": "cur-run-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/recur"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "excursion",
+          "pos": "noun",
+          "definition_zh": "为游玩或学习而进行的短途出行，通常当天返回；远足",
+          "definition_en": "A short trip made for pleasure or study, usually returning the same day.",
+          "example_en": "The class took a one-day excursion to the coastal museum.",
+          "example_zh": "全班到海滨博物馆进行了一天的短途参观。",
+          "prompt": "The class took a one-day ___ to the coastal museum.",
+          "answer": [
+            "excursion"
+          ],
+          "sense_key": "excursion-cur-network",
+          "domain": "cur-run-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/excursion"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "cursor",
+          "pos": "noun",
+          "definition_zh": "电脑屏幕上标示当前位置、可移动的标记；光标",
+          "definition_en": "A movable mark on a screen that shows where text will appear or which item is selected.",
+          "example_en": "Move the cursor to the end of the line before you type.",
+          "example_zh": "打字前先把光标移到这一行的末尾。",
+          "prompt": "Move the ___ to the end of the line before you type.",
+          "answer": [
+            "cursor"
+          ],
+          "sense_key": "cursor-cur-network",
+          "domain": "cur-run-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/cursor"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "curriculum",
+          "pos": "noun",
+          "definition_zh": "学校或教学项目设置的全部课程与学习内容；课程体系",
+          "definition_en": "The full set of courses and learning content taught in a school or program.",
+          "example_en": "The school added coding to its curriculum this year.",
+          "example_zh": "这所学校今年把编程加入了课程体系。",
+          "prompt": "The school added coding to its ___ this year.",
+          "answer": [
+            "curriculum"
+          ],
+          "sense_key": "curriculum-cur-network",
+          "domain": "cur-run-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/curriculum"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "cur/curr：奔跑词族与方向分支",
+        "focus": "cur/curr",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；curriculum 是整体借入，单独标为历史关系，不把同族词都当成英语内部的直接派生。",
+        "nodes": [
+          {
+            "word": "current",
+            "label": "当前的"
+          },
+          {
+            "word": "occur",
+            "label": "发生"
+          },
+          {
+            "word": "recur",
+            "label": "再次发生"
+          },
+          {
+            "word": "excursion",
+            "label": "短途出行"
+          },
+          {
+            "word": "cursor",
+            "label": "光标"
+          },
+          {
+            "word": "curriculum",
+            "label": "课程体系"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "current": {
+            "memory": "curr（跑）+ -ent（……的）：正在跑动的 → 正在流动、正在发生的。",
+            "caution": "本课取形容词“当前的”；current 也可作名词，指水流、气流或电流，仍保留“流动”的意象。",
+            "syllables": [
+              "cur",
+              "rent"
+            ],
+            "phonetic": "'kʌrәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "curr",
+                "kind": "root",
+                "meaning": "跑"
+              },
+              {
+                "text": "ent",
+                "kind": "suffix",
+                "meaning": "形容词/名词形式"
+              }
+            ],
+            "origin_note": "current 经古法语 corant 进入英语，源于拉丁 currere“跑”的现在分词，原意是“正在跑的、流动的”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/current"
+            ]
+          },
+          "occur": {
+            "memory": "oc-（ob- 在 c 前的变体，朝向）+ cur（跑）：跑到面前 → 发生。",
+            "caution": "oc- 是 ob- 的拼写变体，不是独立的现代前缀；occur 的过去式和现在分词要双写 r：occurred、occurring。",
+            "syllables": [
+              "oc",
+              "cur"
+            ],
+            "phonetic": "ә'kә:",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "oc",
+                "kind": "prefix",
+                "meaning": "ob- 在 c 前的拼写变体，表示朝向"
+              },
+              {
+                "text": "cur",
+                "kind": "root",
+                "meaning": "跑"
+              }
+            ],
+            "origin_note": "来自拉丁 occurrere，ob-“朝向”+ currere“跑”，原意是“跑到面前、迎面而来”，引申为发生、被想到。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/occur"
+            ]
+          },
+          "recur": {
+            "memory": "re-（回）+ cur（跑）：跑回来 → 再次发生。",
+            "caution": "re- 在词源上是“回”，现代常理解为“再次”；recur 的过去式 recurred、现在分词 recurring 要双写 r。不要与 occur（发生一次）混淆。",
+            "syllables": [
+              "re",
+              "cur"
+            ],
+            "phonetic": "ri'kә:",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "回；再次"
+              },
+              {
+                "text": "cur",
+                "kind": "root",
+                "meaning": "跑"
+              }
+            ],
+            "origin_note": "来自拉丁 recurrere，re-“回”+ currere“跑”，原意是“跑回来”，引申为再次发生、重现。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/recur"
+            ]
+          },
+          "excursion": {
+            "memory": "ex-（向外）+ curs（跑）+ -ion（名词）：跑出去的一趟 → 短途出行。",
+            "caution": "excursion 常指当天往返的游玩或学习行程；更长期、更艰苦的考察用 expedition，不要混用。",
+            "syllables": [
+              "ex",
+              "cur",
+              "sion"
+            ],
+            "phonetic": "ik'skә:ʒәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ex",
+                "kind": "prefix",
+                "meaning": "向外"
+              },
+              {
+                "text": "curs",
+                "kind": "root",
+                "meaning": "跑（currere 的词干变体）"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 excursio，源于 excurrere“跑出去”，ex-“向外”+ currere“跑”；原指外出行动。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/excursion"
+            ]
+          },
+          "cursor": {
+            "memory": "curs（跑）+ -or（人/物）：会跑动的指示物 → 光标。",
+            "caution": "本课取计算机“光标”义；cursor 借自拉丁语“奔跑者”，不要把它当作现代英语里随意造词的模板。",
+            "syllables": [
+              "cur",
+              "sor"
+            ],
+            "phonetic": "'kә:sә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "curs",
+                "kind": "root",
+                "meaning": "跑"
+              },
+              {
+                "text": "or",
+                "kind": "suffix",
+                "meaning": "做事的人或物"
+              }
+            ],
+            "origin_note": "cursor 借自拉丁 cursor“奔跑者”，源于 currere“跑”；计算机术语用它指屏幕上可移动的指示标记。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/cursor"
+            ]
+          },
+          "curriculum": {
+            "memory": "curr（跑）+ -iculum（拉丁名词后缀）：跑道 → 要跑完的课程。",
+            "caution": "curriculum 是单数，复数是 curricula，英式英语也接受 curriculums；它整体借自拉丁语，不要按现代英语随意拆分组词。",
+            "syllables": [
+              "cur",
+              "ric",
+              "u",
+              "lum"
+            ],
+            "phonetic": "kә'rikjulәm",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "curr",
+                "kind": "root",
+                "meaning": "跑"
+              },
+              {
+                "text": "iculum",
+                "kind": "suffix",
+                "meaning": "拉丁名词后缀（-culum 的扩展）"
+              }
+            ],
+            "origin_note": "借自拉丁 curriculum，原意是“跑道、跑的过程”，由 currere“跑”加名词后缀构成；现代义为课程体系。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/curriculum"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "cur-root",
+          "nodes": [
+            {
+              "id": "cur-root",
+              "kind": "root",
+              "title": "cur / curr",
+              "meaning": "跑 · currere"
+            },
+            {
+              "id": "run-flow",
+              "kind": "rule",
+              "title": "跑动与流动",
+              "meaning": "curr + -ent：正在跑的、流动的"
+            },
+            {
+              "id": "direction",
+              "kind": "rule",
+              "title": "跑的方向",
+              "meaning": "ob- / re- / ex- + cur(r)：向、回、出"
+            },
+            {
+              "id": "runner",
+              "kind": "rule",
+              "title": "奔跑者与指示物",
+              "meaning": "curs + -or：奔跑的人或物"
+            },
+            {
+              "id": "course",
+              "kind": "rule",
+              "title": "跑道 · 课程",
+              "meaning": "curr + -iculum：跑完的路程"
+            },
+            {
+              "id": "current",
+              "kind": "word",
+              "word": "current"
+            },
+            {
+              "id": "occur",
+              "kind": "word",
+              "word": "occur"
+            },
+            {
+              "id": "recur",
+              "kind": "word",
+              "word": "recur"
+            },
+            {
+              "id": "excursion",
+              "kind": "word",
+              "word": "excursion"
+            },
+            {
+              "id": "cursor",
+              "kind": "word",
+              "word": "cursor"
+            },
+            {
+              "id": "curriculum",
+              "kind": "word",
+              "word": "curriculum"
+            }
+          ],
+          "edges": [
+            {
+              "source": "cur-root",
+              "target": "run-flow",
+              "label": "跑动 · 流动",
+              "explanation": "currere 的核心是“跑”。正在跑动的状态可以表示流动、现行，形成 current 的“当前的”义。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cur-root",
+              "target": "direction",
+              "label": "方向变化",
+              "explanation": "加上表示朝向、回、向外的前缀，分别得到“跑到面前”“跑回来”“跑出去”等方向。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cur-root",
+              "target": "runner",
+              "label": "奔跑者",
+              "explanation": "curs- 加表示人或物的后缀，指奔跑的人，也可指会移动的指示物。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cur-root",
+              "target": "course",
+              "label": "跑道 · 课程",
+              "explanation": "跑道是供人跑完的路线；curriculum 由这个意象引申为课程体系。",
+              "basis": "grouping"
+            },
+            {
+              "source": "run-flow",
+              "target": "current",
+              "label": "curr + -ent",
+              "explanation": "curr“跑”加 -ent“……的”，正在跑动、流动的，引申为当前的、现行的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "direction",
+              "target": "occur",
+              "label": "oc- + cur（向）",
+              "explanation": "oc- 是 ob- 在 c 前的拼写变体，表示“朝向”；跑到面前 → 发生、被想到。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "direction",
+              "target": "recur",
+              "label": "re- + cur（回）",
+              "explanation": "re- 表示“回”；跑回来 → 再次发生、重现。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "direction",
+              "target": "excursion",
+              "label": "ex- + curs + -ion",
+              "explanation": "ex- 表示“向外”；跑出去 → 外出、短途旅行。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "runner",
+              "target": "cursor",
+              "label": "curs + -or",
+              "explanation": "curs“跑”加 -or“做事的人或物”，原指奔跑者，现代指光标。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "course",
+              "target": "curriculum",
+              "label": "拉丁 curriculum 整体借入",
+              "explanation": "curriculum 借自拉丁语，原意是“跑道、跑的过程”，由 currere“跑”加名词后缀构成；英语整体借入后指课程体系。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/curriculum"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "cur/curr 词族的核心是拉丁 currere“跑”。current 来自“正在跑动、流动”的分词；occur、recur、excursion 用方向前缀表示“跑到面前”“跑回来”“跑出去”；cursor 原指奔跑者，现代指光标；curriculum 原指跑道，引申为课程体系。这些词多为整体借入，箭头用于学习构词，不等同于英语内部的实时派生。",
+          "stages": [
+            {
+              "label": "拉丁 currere",
+              "meaning": "跑；奔跑"
+            },
+            {
+              "label": "方向与前缀组合",
+              "meaning": "ob-、re-、ex- 等与 currere 结合，形成不同方向的“跑”"
+            },
+            {
+              "label": "现代英语借入",
+              "meaning": "current、occur、recur、excursion、cursor、curriculum 形成现代词族"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/current",
+            "https://en.wiktionary.org/wiki/occur",
+            "https://en.wiktionary.org/wiki/recur",
+            "https://en.wiktionary.org/wiki/excursion",
+            "https://en.wiktionary.org/wiki/cursor",
+            "https://en.wiktionary.org/wiki/curriculum"
+          ]
+        }
+      }
+    }
+  ]
+}

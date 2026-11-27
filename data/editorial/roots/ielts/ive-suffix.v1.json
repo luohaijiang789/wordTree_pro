@@ -1,0 +1,424 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ive-suffix",
+      "version": 1,
+      "title": "-ive：具有……性质的形容词后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -ive：它来自拉丁形容词后缀 -ivus，表示“具有……性质的”。active、effective 是词干直接加 -ive；creative、expensive 是词干去 e 再加 -ive；sensitive 的 -itive 来自拉丁 -itivus，作为历史融合单独分支，不按现代 sens + -ive 硬拆。",
+      "senses": [
+        {
+          "word": "active",
+          "pos": "adjective",
+          "definition_zh": "经常行动、积极参与活动的",
+          "definition_en": "Taking part in activities regularly and with energy.",
+          "example_en": "My grandfather stays active by walking to the market every morning.",
+          "example_zh": "我祖父每天早上步行去市场，保持活跃。",
+          "prompt": "My grandfather stays ___ by walking to the market every morning.",
+          "answer": [
+            "active"
+          ],
+          "sense_key": "active-ive-suffix-network",
+          "domain": "ive-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/active"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "creative",
+          "pos": "adjective",
+          "definition_zh": "善于产生新想法或新作品的",
+          "definition_en": "Good at producing original ideas or things.",
+          "example_en": "The workshop encourages children to find creative solutions to everyday problems.",
+          "example_zh": "这个工作坊鼓励孩子们为日常问题寻找有创意的解决办法。",
+          "prompt": "The workshop encourages children to find ___ solutions to everyday problems.",
+          "answer": [
+            "creative"
+          ],
+          "sense_key": "creative-ive-suffix-network",
+          "domain": "ive-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/creative"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "effective",
+          "pos": "adjective",
+          "definition_zh": "能达到预期效果的",
+          "definition_en": "Producing the result that was intended.",
+          "example_en": "The new timetable proved effective at reducing delays.",
+          "example_zh": "新时刻表被证明能有效减少延误。",
+          "prompt": "The new timetable proved ___ at reducing delays.",
+          "answer": [
+            "effective"
+          ],
+          "sense_key": "effective-ive-suffix-network",
+          "domain": "ive-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/effective"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "expensive",
+          "pos": "adjective",
+          "definition_zh": "价格高、花费大的",
+          "definition_en": "Costing a lot of money.",
+          "example_en": "Housing in the city centre is too expensive for many young families.",
+          "example_zh": "市中心的住房对许多年轻家庭来说太贵了。",
+          "prompt": "Housing in the city centre is too ___ for many young families.",
+          "answer": [
+            "expensive"
+          ],
+          "sense_key": "expensive-ive-suffix-network",
+          "domain": "ive-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/expensive"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "sensitive",
+          "pos": "adjective",
+          "definition_zh": "能感知细微变化或刺激的；灵敏的",
+          "definition_en": "Able to notice or react to very small changes or stimuli.",
+          "example_en": "The microphone is sensitive enough to pick up a whisper across the room.",
+          "example_zh": "这个麦克风足够灵敏，能收听到房间另一头的低语。",
+          "prompt": "The microphone is ___ enough to pick up a whisper across the room.",
+          "answer": [
+            "sensitive"
+          ],
+          "sense_key": "sensitive-ive-suffix-network",
+          "domain": "ive-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/sensitive"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-ive：具有……性质的形容词后缀",
+        "focus": "-ive",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：active、effective 是词干直接加 -ive，creative、expensive 是去 e 加 -ive；sensitive 的 -itive 来自拉丁 -itivus，单独标为历史融合，不按现代 sens + -ive 硬拆。",
+        "nodes": [
+          {
+            "word": "active",
+            "label": "活跃的；积极的"
+          },
+          {
+            "word": "creative",
+            "label": "有创造力的"
+          },
+          {
+            "word": "effective",
+            "label": "有效的"
+          },
+          {
+            "word": "expensive",
+            "label": "昂贵的"
+          },
+          {
+            "word": "sensitive",
+            "label": "敏感的；灵敏的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "active": {
+            "memory": "act（行动）+ -ive（具有……性质的）：愿意行动、经常活动的 → 活跃的。",
+            "caution": "active 还可指“主动的、活性的、现役的”等；本课取“积极参与、经常活动”的常用义。",
+            "syllables": [
+              "ac",
+              "tive"
+            ],
+            "phonetic": "'æktiv",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "act",
+                "kind": "base",
+                "meaning": "做；行动（拉丁 agere 的词干）"
+              },
+              {
+                "text": "ive",
+                "kind": "suffix",
+                "meaning": "具有……性质的"
+              }
+            ],
+            "origin_note": "active 经古法语 actif 来自拉丁 activus，源于 agere“做、驱动”的过去分词词干 act-。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/active",
+              "https://en.wiktionary.org/wiki/-ive"
+            ]
+          },
+          "creative": {
+            "memory": "creat-（create 的词干：创造）+ -ive（具有……性质的）：具有创造能力的。",
+            "caution": "拼写是 creat- + -ive：create 末尾的 e 在加 -ive 时去掉，不是 createive。creative 也可作名词指创意行业或创意人员，本课取形容词义。",
+            "syllables": [
+              "cre",
+              "a",
+              "tive"
+            ],
+            "phonetic": "kri:'eitiv",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "creat",
+                "kind": "base",
+                "meaning": "create 去 e 后的词干：创造"
+              },
+              {
+                "text": "ive",
+                "kind": "suffix",
+                "meaning": "具有……性质的"
+              }
+            ],
+            "origin_note": "creative 由 create 加 -ive 构成；create 来自拉丁 creare“产生、创造”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/creative",
+              "https://en.wiktionary.org/wiki/-ive"
+            ]
+          },
+          "effective": {
+            "memory": "effect（效果、实施）+ -ive（具有……性质的）：能产生效果的 → 有效的。",
+            "caution": "effective 强调达到预期效果，efficient 强调以较少时间或资源高效完成，两者不要混用。拼写是 effect + -ive。",
+            "syllables": [
+              "ef",
+              "fec",
+              "tive"
+            ],
+            "phonetic": "i'fektiv",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "effect",
+                "kind": "base",
+                "meaning": "效果；实施（拉丁 efficere）"
+              },
+              {
+                "text": "ive",
+                "kind": "suffix",
+                "meaning": "具有……性质的"
+              }
+            ],
+            "origin_note": "effective 经法语 effectif 来自拉丁 effectivus，源于 efficere（ex- + facere“做”）“完成、产生”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/effective",
+              "https://en.wiktionary.org/wiki/-ive"
+            ]
+          },
+          "expensive": {
+            "memory": "expens-（expense 的词干：花费）+ -ive（具有……性质的）：花费大的 → 昂贵的。",
+            "caution": "拼写是 expens- + -ive：expense 末尾的 e 在加 -ive 时去掉，不是 expenseive。expensive 形容花费高；注意与 expansive“广阔的、扩张的”区分。",
+            "syllables": [
+              "ex",
+              "pen",
+              "sive"
+            ],
+            "phonetic": "ik'spensiv",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "expens",
+                "kind": "base",
+                "meaning": "expense 去 e 后的词干：花费"
+              },
+              {
+                "text": "ive",
+                "kind": "suffix",
+                "meaning": "具有……性质的"
+              }
+            ],
+            "origin_note": "expensive 由 expense 加 -ive 构成，可追溯到拉丁 expensa，与 expendere“称量、支付”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/expensive",
+              "https://en.wiktionary.org/wiki/-ive"
+            ]
+          },
+          "sensitive": {
+            "memory": "sens-（感觉，来自拉丁 sentire）+ -itive（具有……性质的）：能感知细微变化的 → 敏感的。",
+            "caution": "sensitive 的结尾是 -itive，是拉丁 -itivus 的融合形式，不宜按现代 sens + -ive 硬拆。sensitive 还可指“敏感的话题或信息”，本课取“对细微刺激能感知”的义。",
+            "syllables": [
+              "sen",
+              "si",
+              "tive"
+            ],
+            "phonetic": "'sensitiv",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sens",
+                "kind": "base",
+                "meaning": "感觉（拉丁 sentire）"
+              },
+              {
+                "text": "itive",
+                "kind": "suffix",
+                "meaning": "具有……性质的（拉丁 -itivus 融合形式）"
+              }
+            ],
+            "origin_note": "sensitive 经中古法语 sensitif 来自中世纪拉丁 sensitivus，源于拉丁 sentire“感觉”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/sensitive",
+              "https://en.wiktionary.org/wiki/-ive"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ive-root",
+          "nodes": [
+            {
+              "id": "ive-root",
+              "kind": "root",
+              "title": "-ive",
+              "meaning": "具有……性质的 · 拉丁 -ivus"
+            },
+            {
+              "id": "stem-rule",
+              "kind": "rule",
+              "title": "词干 + -ive",
+              "meaning": "act / effect + -ive"
+            },
+            {
+              "id": "drop-e-rule",
+              "kind": "rule",
+              "title": "去 e 加 -ive",
+              "meaning": "create / expense 去 e + -ive"
+            },
+            {
+              "id": "itive-rule",
+              "kind": "rule",
+              "title": "历史融合 -itive",
+              "meaning": "拉丁 -itivus：sens- + -itive"
+            },
+            {
+              "id": "active",
+              "kind": "word",
+              "word": "active"
+            },
+            {
+              "id": "creative",
+              "kind": "word",
+              "word": "creative"
+            },
+            {
+              "id": "effective",
+              "kind": "word",
+              "word": "effective"
+            },
+            {
+              "id": "expensive",
+              "kind": "word",
+              "word": "expensive"
+            },
+            {
+              "id": "sensitive",
+              "kind": "word",
+              "word": "sensitive"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ive-root",
+              "target": "stem-rule",
+              "label": "词干直接加 -ive",
+              "explanation": "act、effect 等词干直接接 -ive，构成表示“具有某种性质”的形容词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ive-root",
+              "target": "drop-e-rule",
+              "label": "去 e 加 -ive",
+              "explanation": "create、expense 以 e 结尾，加 -ive 时去掉 e，用 creat-、expens- 再接后缀。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ive-root",
+              "target": "itive-rule",
+              "label": "融合后缀分支",
+              "explanation": "把 -itive 这一融合形式单独列为历史分支，避免把 sensitive 误讲成现代 sens + -ive 的自由组合。",
+              "basis": "grouping"
+            },
+            {
+              "source": "stem-rule",
+              "target": "active",
+              "label": "act + -ive",
+              "explanation": "act 是拉丁 agere“做、驱动”的词干，加 -ive 表示“具有行动性质的”，即活跃的、积极的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "stem-rule",
+              "target": "effective",
+              "label": "effect + -ive",
+              "explanation": "effect 表示“效果、实施”，加 -ive 表示“能产生效果的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "drop-e-rule",
+              "target": "creative",
+              "label": "creat- + -ive（去 e）",
+              "explanation": "create 去 e 得 creat-，加 -ive 表示“具有创造性质的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "drop-e-rule",
+              "target": "expensive",
+              "label": "expens- + -ive（去 e）",
+              "explanation": "expense 去 e 得 expens-，加 -ive 表示“具有高花费性质的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "itive-rule",
+              "target": "sensitive",
+              "label": "sens- + -itive",
+              "explanation": "sensitive 经中古法语 sensitif 来自中世纪拉丁 sensitivus；-itive 是整体借入的融合后缀，不按现代 sens + -ive 硬拆。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/sensitive",
+                "https://en.wiktionary.org/wiki/-ive"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-ive 源自拉丁形容词后缀 -ivus（经法语 -if/-ive 进入英语），表示“具有……性质的”。本课五词中，active、effective 可按词干直接加 -ive 理解，creative、expensive 是去 e 加 -ive；sensitive 的 -itive 是拉丁 -itivus 的历史融合形式。",
+          "stages": [
+            {
+              "label": "拉丁 -ivus",
+              "meaning": "构成“具有……性质的”形容词"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "active、effective、sensitive 等经法语进入英语"
+            },
+            {
+              "label": "现代英语构词",
+              "meaning": "creative、expensive 等按 -ive 模式构成或分析"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-ive",
+            "https://en.wiktionary.org/wiki/active",
+            "https://en.wiktionary.org/wiki/creative",
+            "https://en.wiktionary.org/wiki/effective",
+            "https://en.wiktionary.org/wiki/expensive",
+            "https://en.wiktionary.org/wiki/sensitive"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "fin-family",
+      "version": 1,
+      "title": "fin：结束与界限词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 fin：核心是拉丁 finis“结束、界限”，再分清“走到终点”“划定边界”“否定边界”和“经法语借入的财务义”；finance 与 fin 是历史联系，不按现代自由构词理解。",
+      "senses": [
+        {
+          "word": "final",
+          "pos": "adjective",
+          "definition_zh": "最后的；最终的",
+          "definition_en": "Coming at the end; last in a series or process.",
+          "example_en": "The final decision will be announced on Friday.",
+          "example_zh": "最终决定将于周五公布。",
+          "prompt": "The ___ decision will be announced on Friday.",
+          "answer": [
+            "final"
+          ],
+          "sense_key": "final-fin-network",
+          "domain": "fin-end-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/final"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "finish",
+          "pos": "verb",
+          "definition_zh": "完成；结束（某事）",
+          "definition_en": "To bring a task or activity to an end; to complete it.",
+          "example_en": "Please finish your homework before dinner.",
+          "example_zh": "请在晚饭前完成作业。",
+          "prompt": "Please ___ your homework before dinner.",
+          "answer": [
+            "finish"
+          ],
+          "sense_key": "finish-fin-network",
+          "domain": "fin-end-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/finish"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "define",
+          "pos": "verb",
+          "definition_zh": "给……下定义；明确界定",
+          "definition_en": "To state the exact meaning of a word or idea; to make something clear and definite.",
+          "example_en": "Can you define this term in one sentence?",
+          "example_zh": "你能用一句话给这个术语下定义吗？",
+          "prompt": "Can you ___ this term in one sentence?",
+          "answer": [
+            "define"
+          ],
+          "sense_key": "define-fin-network",
+          "domain": "fin-end-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/define"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "confine",
+          "pos": "verb",
+          "definition_zh": "把……限制在（某范围内）；禁闭",
+          "definition_en": "To keep someone or something within limits.",
+          "example_en": "The new rules confine visitors to the marked paths.",
+          "example_zh": "新规定把游客限制在标记好的步道上。",
+          "prompt": "The new rules ___ visitors to the marked paths.",
+          "answer": [
+            "confine"
+          ],
+          "sense_key": "confine-fin-network",
+          "domain": "fin-end-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/confine"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "infinite",
+          "pos": "adjective",
+          "definition_zh": "无限的；无穷的",
+          "definition_en": "Without limits or end; endless.",
+          "example_en": "The universe may be infinite, but our observations are limited.",
+          "example_zh": "宇宙也许是无限的，但我们的观测是有限的。",
+          "prompt": "The universe may be ___, but our observations are limited.",
+          "answer": [
+            "infinite"
+          ],
+          "sense_key": "infinite-fin-network",
+          "domain": "fin-end-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/infinite"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "finance",
+          "pos": "noun",
+          "definition_zh": "财政；金融；资金管理",
+          "definition_en": "The management of money, especially by companies or governments.",
+          "example_en": "She works in finance and manages investment accounts.",
+          "example_zh": "她从事金融工作，管理投资账户。",
+          "prompt": "She works in ___ and manages investment accounts.",
+          "answer": [
+            "finance"
+          ],
+          "sense_key": "finance-fin-network",
+          "domain": "fin-end-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/finance"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "fin：结束与界限词族",
+        "focus": "fin",
+        "note": "从左向右沿规则学习。箭头表示现代构词或历史关联；finish 与 finance 经法语借入，按历史关系标注，不把它们当成现代英语里 fin 的自由拼接。",
+        "nodes": [
+          {
+            "word": "final",
+            "label": "最后的"
+          },
+          {
+            "word": "finish",
+            "label": "完成"
+          },
+          {
+            "word": "define",
+            "label": "下定义"
+          },
+          {
+            "word": "confine",
+            "label": "限制"
+          },
+          {
+            "word": "infinite",
+            "label": "无限的"
+          },
+          {
+            "word": "finance",
+            "label": "财政；金融"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "final": {
+            "memory": "fin（结束）+ -al（形容词后缀）：走到终点的 → 最后的、最终的。",
+            "caution": "final 也可作名词，指决赛或期末考试（常用复数 finals）；本课取形容词义。",
+            "syllables": [
+              "fi",
+              "nal"
+            ],
+            "phonetic": "'fainl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "fin",
+                "kind": "root",
+                "meaning": "结束"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "形容词后缀"
+              }
+            ],
+            "origin_note": "final 经古法语 final 进入英语，可回溯到拉丁 finalis，源于 finis“结束、界限”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/final"
+            ]
+          },
+          "finish": {
+            "memory": "fin（结束）+ ish（法语词尾残留）：把事情做到终点 → 完成。",
+            "caution": "finish 的 -ish 不是现代英语后缀，不能按“fin + 形容词后缀 -ish”理解；它来自古法语 finir 的词干 finiss-。finish 也可作名词，指结尾或表面涂层。",
+            "syllables": [
+              "fin",
+              "ish"
+            ],
+            "phonetic": "'finiʃ",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "fin",
+                "kind": "root",
+                "meaning": "结束"
+              },
+              {
+                "text": "ish",
+                "kind": "base",
+                "meaning": "古法语 finiss- 词干的英语残留"
+              }
+            ],
+            "origin_note": "finish 经古法语 finir（词干 finiss-）进入英语，源于拉丁 finire“结束、限定”，核心是 finis“结束”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/finish"
+            ]
+          },
+          "define": {
+            "memory": "de-（彻底、划定）+ fine（界限，来自 finis）：把界限定清楚 → 定义。",
+            "caution": "define 里的 fine 不是形容词 fine“好的”，而来自拉丁 finis“界限”；名词形式是 definition，词干变为 defin-。",
+            "syllables": [
+              "de",
+              "fine"
+            ],
+            "phonetic": "di'fain",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "de",
+                "kind": "prefix",
+                "meaning": "彻底；划定"
+              },
+              {
+                "text": "fine",
+                "kind": "base",
+                "meaning": "界限（拉丁 finis 的英语词干）"
+              }
+            ],
+            "origin_note": "define 经古法语 definer 来自拉丁 definire，de- 起加强作用，finire 表示“划定界限”，核心是 finis。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/define"
+            ]
+          },
+          "confine": {
+            "memory": "con-（共同）+ fine（边界）：共享边界 → 接界；引申为限制在范围内。",
+            "caution": "confine 常与 to 搭配；名词常用复数 confines“范围、边界”。这里的 fine 不是形容词 fine“好的”。",
+            "syllables": [
+              "con",
+              "fine"
+            ],
+            "phonetic": "kәn'fain",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "con",
+                "kind": "prefix",
+                "meaning": "共同；一起"
+              },
+              {
+                "text": "fine",
+                "kind": "base",
+                "meaning": "边界（拉丁 finis 的英语词干）"
+              }
+            ],
+            "origin_note": "confine 经法语 confiner 来自拉丁 confinis“共享边界的”，con-“共同”+ finis“边界”；由“接界”引申为“限制在范围内”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/confine"
+            ]
+          },
+          "infinite": {
+            "memory": "in-（不）+ finite（有限的）：没有边界 → 无限的。",
+            "caution": "infinite 是 in-“不”加 finite“有限的”；不要把它拆成 in + fin + 现代后缀 -ite。反义词是 finite。",
+            "syllables": [
+              "in",
+              "fi",
+              "nite"
+            ],
+            "phonetic": "'infinit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "不；否定"
+              },
+              {
+                "text": "finite",
+                "kind": "base",
+                "meaning": "有限的；有界的"
+              }
+            ],
+            "origin_note": "infinite 来自拉丁 infinitus，in-“不”+ finitus“有界的”，后者源于 finire/finis“结束、界限”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/infinite"
+            ]
+          },
+          "finance": {
+            "memory": "finance 原指“了结债务”，由“结算”发展为“财政、金融”；记住 fin“结束”这层历史联系。",
+            "caution": "finance 的 fin 联系是历史性的：原义与“了结、清偿”有关，不是现代英语 fin（结束）+ -ance 的自由构词。作动词时表示“为……提供资金”。",
+            "syllables": [
+              "fi",
+              "nance"
+            ],
+            "phonetic": "fai'næns",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "fin",
+                "kind": "root",
+                "meaning": "结束；结算"
+              },
+              {
+                "text": "ance",
+                "kind": "suffix",
+                "meaning": "名词形式（经法语 -ance）"
+              }
+            ],
+            "origin_note": "finance 经古法语 finance 进入英语，原指“了结、清偿债务”，来自 finer“了结”，可回溯到 fin“结束”< 拉丁 finis；现代“财政、金融”义是后来的扩展。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/finance"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "fin-root",
+          "nodes": [
+            {
+              "id": "fin-root",
+              "kind": "root",
+              "title": "fin",
+              "meaning": "结束；界限 · finis"
+            },
+            {
+              "id": "end-rule",
+              "kind": "rule",
+              "title": "终结 · 完成",
+              "meaning": "fin（结束）+ -al / 法语词尾"
+            },
+            {
+              "id": "bound-rule",
+              "kind": "rule",
+              "title": "界限 · 定义与限制",
+              "meaning": "de- / con- + fin（边界）"
+            },
+            {
+              "id": "neg-rule",
+              "kind": "rule",
+              "title": "否定 · 无界",
+              "meaning": "in-（不）+ finite"
+            },
+            {
+              "id": "finance-rule",
+              "kind": "rule",
+              "title": "财务 · 历史引申",
+              "meaning": "法语 finance：了结债务"
+            },
+            {
+              "id": "final",
+              "kind": "word",
+              "word": "final"
+            },
+            {
+              "id": "finish",
+              "kind": "word",
+              "word": "finish"
+            },
+            {
+              "id": "define",
+              "kind": "word",
+              "word": "define"
+            },
+            {
+              "id": "confine",
+              "kind": "word",
+              "word": "confine"
+            },
+            {
+              "id": "infinite",
+              "kind": "word",
+              "word": "infinite"
+            },
+            {
+              "id": "finance",
+              "kind": "word",
+              "word": "finance"
+            }
+          ],
+          "edges": [
+            {
+              "source": "fin-root",
+              "target": "end-rule",
+              "label": "结束 · 完成",
+              "explanation": "fin 的核心义是“结束、终点”；先把事情带到终点的词放在这一支。",
+              "basis": "grouping"
+            },
+            {
+              "source": "fin-root",
+              "target": "bound-rule",
+              "label": "界限 · 划定范围",
+              "explanation": "finis 也有“边界”义：define 划定意义的边界，confine 把人或事物限制在边界内。",
+              "basis": "grouping"
+            },
+            {
+              "source": "fin-root",
+              "target": "neg-rule",
+              "label": "否定 · 没有边界",
+              "explanation": "in- 表示“不”，与“界限”结合就是“没有边界、无限”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "fin-root",
+              "target": "finance-rule",
+              "label": "结算 · 财务（历史）",
+              "explanation": "finance 经法语借入，原义与“了结、清偿债务”有关；单独放在历史分支，避免误当成现代构词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "end-rule",
+              "target": "final",
+              "label": "fin + -al",
+              "explanation": "fin“结束”加形容词后缀 -al，表示“最后的、最终的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "end-rule",
+              "target": "finish",
+              "label": "fin + -ish（法语词尾）",
+              "explanation": "finish 经古法语 finir（词干 finiss-）进入英语；-ish 不是现代英语能产后缀，词根仍可回溯到 finis“结束”，因此按历史借入理解。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/finish"
+              ]
+            },
+            {
+              "source": "bound-rule",
+              "target": "define",
+              "label": "de- + fine（界限）",
+              "explanation": "de- 有“彻底、划定”的加强意味，fine 来自 finis“界限”；把边界定清楚就是“定义”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "bound-rule",
+              "target": "confine",
+              "label": "con- + fine（边界）",
+              "explanation": "con- 表示“共同”，原义是“共享边界、接界”；引申为把人或事物限制在范围内。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "neg-rule",
+              "target": "infinite",
+              "label": "in- + finite",
+              "explanation": "in- 表示“不”，finite 表示“有限的”；没有界限就是“无限的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "finance-rule",
+              "target": "finance",
+              "label": "法语 finance（了结债务）",
+              "explanation": "finance 借自古法语 finance“了结、清偿”，来自 finer“了结”，可回溯到拉丁 finis“结束”；不是现代英语 fin + -ance 的自由构词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/finance"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "fin 词族的核心是拉丁 finis“结束、界限”。final、finish 围绕“到达终点”；define、confine、infinite 围绕“划定、共享或取消边界”；finance 经法语“了结债务”的历史义进入英语，现代“财政、金融”义是后来的扩展。",
+          "stages": [
+            {
+              "label": "拉丁 finis",
+              "meaning": "结束；边界、界限"
+            },
+            {
+              "label": "拉丁 finire / finalis",
+              "meaning": "结束、限定；finalis 表示“最终的”"
+            },
+            {
+              "label": "法语借入",
+              "meaning": "finish、define、confine、finance 等经法语进入英语"
+            },
+            {
+              "label": "现代词族",
+              "meaning": "final、infinite、finance 等形成现代学习关联"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/final",
+            "https://en.wiktionary.org/wiki/finish",
+            "https://en.wiktionary.org/wiki/define",
+            "https://en.wiktionary.org/wiki/confine",
+            "https://en.wiktionary.org/wiki/infinite",
+            "https://en.wiktionary.org/wiki/finance"
+          ]
+        }
+      }
+    }
+  ]
+}

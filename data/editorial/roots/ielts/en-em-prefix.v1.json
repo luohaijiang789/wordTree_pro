@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "en-em-prefix",
+      "version": 1,
+      "title": "en-/em-：使成为与放入前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 en-/em-：它经古法语来自拉丁 in-“在内、进入”，既能加在形容词或名词前表示“使成为、使拥有”（enable、enrich、enlarge、empower），也能表示“放入、进入”（embed、embrace）。em- 只是 en- 在 b、p 前的拼写变体；embrace 属整体借入，brace 的历史义是“手臂”，不能按现代英语自由拆分。",
+      "senses": [
+        {
+          "word": "enable",
+          "pos": "verb",
+          "definition_zh": "使某人能够做某事；使某事成为可能",
+          "definition_en": "To make someone able to do something, or to make something possible.",
+          "example_en": "The new grant will enable the team to continue its research for another year.",
+          "example_zh": "这笔新资助将使团队能够再继续研究一年。",
+          "prompt": "The new grant will ___ the team to continue its research for another year.",
+          "answer": [
+            "enable"
+          ],
+          "sense_key": "enable-en-prefix-network",
+          "domain": "en-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/enable"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "enrich",
+          "pos": "verb",
+          "definition_zh": "使更富有；使内容、营养等更丰富",
+          "definition_en": "To make someone or something richer, or to improve something by adding to it.",
+          "example_en": "The museum's new wing will enrich the city's cultural life.",
+          "example_zh": "博物馆的新展区将丰富这座城市的文化生活。",
+          "prompt": "The museum's new wing will ___ the city's cultural life.",
+          "answer": [
+            "enrich"
+          ],
+          "sense_key": "enrich-en-prefix-network",
+          "domain": "en-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/enrich"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "enlarge",
+          "pos": "verb",
+          "definition_zh": "使变大；扩大",
+          "definition_en": "To make something larger, or to become larger.",
+          "example_en": "They plan to enlarge the photograph and hang it in the hall.",
+          "example_zh": "他们打算把这张照片放大后挂在大厅里。",
+          "prompt": "They plan to ___ the photograph and hang it in the hall.",
+          "answer": [
+            "enlarge"
+          ],
+          "sense_key": "enlarge-en-prefix-network",
+          "domain": "en-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/enlarge"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "empower",
+          "pos": "verb",
+          "definition_zh": "授予某人权力或法律权利去做某事",
+          "definition_en": "To give someone the power or legal right to do something.",
+          "example_en": "New rules empower local councils to set their own housing targets.",
+          "example_zh": "新规定授权地方议会自行设定住房目标。",
+          "prompt": "New rules ___ local councils to set their own housing targets.",
+          "answer": [
+            "empower"
+          ],
+          "sense_key": "empower-en-prefix-network",
+          "domain": "en-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/empower"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "embed",
+          "pos": "verb",
+          "definition_zh": "把某物牢牢埋入或嵌入周围物体中",
+          "definition_en": "To fix something firmly inside a surrounding mass or surface.",
+          "example_en": "Engineers embed sensors in the concrete to monitor the bridge.",
+          "example_zh": "工程师把传感器嵌入混凝土中，用来监测桥梁。",
+          "prompt": "Engineers ___ sensors in the concrete to monitor the bridge.",
+          "answer": [
+            "embed"
+          ],
+          "sense_key": "embed-en-prefix-network",
+          "domain": "en-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/embed"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "embrace",
+          "pos": "verb / noun",
+          "definition_zh": "拥抱；把某人搂在怀里（也可作名词指拥抱这一动作）",
+          "definition_en": "To hold someone closely in your arms; (as a noun) the act of holding someone closely.",
+          "example_en": "She embraces her brother warmly whenever they meet at the airport.",
+          "example_zh": "每次在机场见面，她都会热情地拥抱弟弟。",
+          "prompt": "She ___ her brother warmly whenever they meet at the airport.",
+          "answer": [
+            "embrace"
+          ],
+          "sense_key": "embrace-en-prefix-network",
+          "domain": "en-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/embrace"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "en-/em-：使成为与放入前缀",
+        "focus": "en-/em-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或历史借入：en-/em- 加形容词或名词表示“使成为”，加处所或身体部位表示“放入”；em- 是 en- 在 b、p 前的拼写变体。embrace 经古法语整体借入，brace 的历史义是“手臂”，不按现代英语自由组合理解。",
+        "nodes": [
+          {
+            "word": "enable",
+            "label": "使能够"
+          },
+          {
+            "word": "enrich",
+            "label": "使丰富"
+          },
+          {
+            "word": "enlarge",
+            "label": "扩大"
+          },
+          {
+            "word": "empower",
+            "label": "授权；赋能"
+          },
+          {
+            "word": "embed",
+            "label": "嵌入"
+          },
+          {
+            "word": "embrace",
+            "label": "拥抱"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "enable": {
+            "memory": "en-（使成为）+ able（能够的）：使能够 → 让某事成为可能。",
+            "caution": "enable 常搭配 enable somebody to do something，to 不能省略；计算机语境里的“启用某项功能”是同一“使能”思路。",
+            "syllables": [
+              "en",
+              "a",
+              "ble"
+            ],
+            "phonetic": "i'neibl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "en",
+                "kind": "prefix",
+                "meaning": "使……；使成为"
+              },
+              {
+                "text": "able",
+                "kind": "base",
+                "meaning": "能够的"
+              }
+            ],
+            "origin_note": "中古英语 enablen，由 en- 加 able 构成；en- 经古法语 en- 上溯拉丁 in-“在内、进入”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/enable"
+            ]
+          },
+          "enrich": {
+            "memory": "en-（使成为）+ rich（富有的）：使变富 → 使丰富。",
+            "caution": "enrich 不只指钱财变多，也常指内容、土壤或食物营养变得更丰富；阅读时按宾语判断具体含义。",
+            "syllables": [
+              "en",
+              "rich"
+            ],
+            "phonetic": "in'ritʃ",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "en",
+                "kind": "prefix",
+                "meaning": "使……；使成为"
+              },
+              {
+                "text": "rich",
+                "kind": "base",
+                "meaning": "富有的"
+              }
+            ],
+            "origin_note": "中古英语 enrichen，借自古法语 enrichier（盎格鲁-诺曼语 enrichir）；表层可分析为 en- + rich。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/enrich"
+            ]
+          },
+          "enlarge": {
+            "memory": "en-（使成为）+ large（大的）：使变大 → 扩大。",
+            "caution": "enlarge 可作及物或不及物动词；enlarge on/upon something 表示“详述”，与本课的“扩大”义不同。",
+            "syllables": [
+              "en",
+              "large"
+            ],
+            "phonetic": "in'lɑ:dʒ",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "en",
+                "kind": "prefix",
+                "meaning": "使……；使成为"
+              },
+              {
+                "text": "large",
+                "kind": "base",
+                "meaning": "大的"
+              }
+            ],
+            "origin_note": "中古英语 enlargen，借自古法语 enlargier / enlargir；表层可分析为 en- + large。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/enlarge"
+            ]
+          },
+          "empower": {
+            "memory": "em-（en- 在 p 前的拼写变体，使成为）+ power（权力）：使拥有权力 → 授权。",
+            "caution": "empower 还常指“增强某人的信心与掌控感”，如 empower women；em- 只是 en- 在 p 前的拼写变化，不是另一个前缀。",
+            "syllables": [
+              "em",
+              "pow",
+              "er"
+            ],
+            "phonetic": "im'pauә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "em",
+                "kind": "prefix",
+                "meaning": "en- 在 p 前的拼写变体，使成为"
+              },
+              {
+                "text": "power",
+                "kind": "base",
+                "meaning": "权力；能力"
+              }
+            ],
+            "origin_note": "由 em- + power 构成；em- 是 en- 在 p 前的拼写变体，en- 经古法语 en- 上溯拉丁 in-。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/empower"
+            ]
+          },
+          "embed": {
+            "memory": "em-（en- 在 b 前的拼写变体，放入）+ bed（床；底层）：放进底层里 → 嵌入。",
+            "caution": "embed 的过去式和过去分词通常双写 d：embedded、embedding；计算机语境中把内容“嵌入”文档或网页，仍是“放入”的延伸。",
+            "syllables": [
+              "em",
+              "bed"
+            ],
+            "phonetic": "im'bed",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "em",
+                "kind": "prefix",
+                "meaning": "en- 在 b 前的拼写变体，放入"
+              },
+              {
+                "text": "bed",
+                "kind": "base",
+                "meaning": "床；基底"
+              }
+            ],
+            "origin_note": "由 em- + bed 构成；em- 是 en- 在 b 前的拼写变体，en- 经古法语 en- 上溯拉丁 in-。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/embed"
+            ]
+          },
+          "embrace": {
+            "memory": "em-（放入）+ brace（手臂，源自拉丁 bracchium）：把对方放进双臂 → 拥抱。",
+            "caution": "embrace 常引申为“欣然接受”（embrace change）和“包含”；本课只取本义“拥抱”。这里的 brace 指“手臂”，不是现代常见的“支架”。",
+            "syllables": [
+              "em",
+              "brace"
+            ],
+            "phonetic": "im'breis",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "em",
+                "kind": "prefix",
+                "meaning": "放入；在……之中"
+              },
+              {
+                "text": "brace",
+                "kind": "base",
+                "meaning": "手臂（拉丁 bracchium）"
+              }
+            ],
+            "origin_note": "中古英语 embracen 借自古法语 embracer / embracier，进一步来自晚期拉丁 *imbracchiāre，由 in-“在内”与 bracchium“手臂”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/embrace"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "en-root",
+          "nodes": [
+            {
+              "id": "en-root",
+              "kind": "root",
+              "title": "en-/em-",
+              "meaning": "使成为；放入 · 拉丁 in- / 古法语 en-"
+            },
+            {
+              "id": "make-rule",
+              "kind": "rule",
+              "title": "使成为",
+              "meaning": "en-/em- + 形容词/名词：使变得……"
+            },
+            {
+              "id": "put-rule",
+              "kind": "rule",
+              "title": "放入",
+              "meaning": "en-/em- + 处所/部位：放进其中"
+            },
+            {
+              "id": "enable",
+              "kind": "word",
+              "word": "enable"
+            },
+            {
+              "id": "enrich",
+              "kind": "word",
+              "word": "enrich"
+            },
+            {
+              "id": "enlarge",
+              "kind": "word",
+              "word": "enlarge"
+            },
+            {
+              "id": "empower",
+              "kind": "word",
+              "word": "empower"
+            },
+            {
+              "id": "embed",
+              "kind": "word",
+              "word": "embed"
+            },
+            {
+              "id": "embrace",
+              "kind": "word",
+              "word": "embrace"
+            }
+          ],
+          "edges": [
+            {
+              "source": "en-root",
+              "target": "make-rule",
+              "label": "使成为 · 使拥有",
+              "explanation": "en-/em- 加在形容词或名词前，构成表示“使变得……、使拥有……”的动词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "en-root",
+              "target": "put-rule",
+              "label": "放入 · 进入",
+              "explanation": "en-/em- 也可以表示“放入、进入其中”，构成 embed、embrace 这类词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "make-rule",
+              "target": "enable",
+              "label": "en- + able",
+              "explanation": "en-“使成为”+ able“能够的”，表示使能够、使成为可能。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "make-rule",
+              "target": "enrich",
+              "label": "en- + rich",
+              "explanation": "en-“使成为”+ rich“富有的”，表示使变富、使丰富；该词经古法语 enrichier 进入英语，现代仍可按 en- + rich 理解。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "make-rule",
+              "target": "enlarge",
+              "label": "en- + large",
+              "explanation": "en-“使成为”+ large“大的”，表示使变大；该词经古法语 enlargier 进入英语，现代仍可按 en- + large 理解。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "make-rule",
+              "target": "empower",
+              "label": "em- + power",
+              "explanation": "em- 是 en- 在 p 前的拼写变体，加 power“权力”，表示授予权力、使拥有力量。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "put-rule",
+              "target": "embed",
+              "label": "em- + bed",
+              "explanation": "em- 是 en- 在 b 前的拼写变体，加 bed“床、基底”，表示把东西放进底层、嵌入。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "put-rule",
+              "target": "embrace",
+              "label": "古法语 em- + brace（手臂）",
+              "explanation": "embrace 经古法语 embracer 整体借入，进一步来自晚期拉丁 in- + bracchium“手臂”；现代英语的 brace 已不表示手臂，因此按历史借入标注。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/embrace"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "en-/em- 源自拉丁 in-“在内、进入”，经古法语 en- 进入英语。它可以把形容词或名词变成表示“使……、使拥有……”的动词，也可以表示“放入”。em- 只是 en- 在 b、p 前的拼写变体。enable、empower、embed 在现代英语中仍可按前缀加词基分析；enrich、enlarge 经古法语借入但结构透明；embrace 整体借入，brace 的历史义为“手臂”。",
+          "stages": [
+            {
+              "label": "拉丁 in-",
+              "meaning": "在内；进入"
+            },
+            {
+              "label": "古法语 en-",
+              "meaning": "en- 进入英语；在 b、p 前写作 em-"
+            },
+            {
+              "label": "中古英语借入与构词",
+              "meaning": "enable、enrich、enlarge、embrace 等进入英语"
+            },
+            {
+              "label": "近代构词",
+              "meaning": "empower、embed 按 em- + power/bed 构成"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/en-",
+            "https://en.wiktionary.org/wiki/enable",
+            "https://en.wiktionary.org/wiki/embrace",
+            "https://en.wiktionary.org/wiki/embed"
+          ]
+        }
+      }
+    }
+  ]
+}

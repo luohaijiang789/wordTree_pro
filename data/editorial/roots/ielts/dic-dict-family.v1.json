@@ -1,0 +1,487 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "dic-dict-family",
+      "version": 1,
+      "title": "dic/dict：说与宣告词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 dic/dict：核心是拉丁 dicere“说、告诉”，再分清预先说、反着说、口述与裁定；dictionary、verdict、addict 是历史借入或语义延伸，不硬套成现代自由构词。",
+      "senses": [
+        {
+          "word": "predict",
+          "pos": "verb",
+          "definition_zh": "根据已有信息判断并说出将来可能发生的事",
+          "definition_en": "To say what will happen in the future, based on evidence or knowledge.",
+          "example_en": "Scientists predict that sea levels will continue to rise.",
+          "example_zh": "科学家预测海平面将继续上升。",
+          "prompt": "Scientists ___ that sea levels will continue to rise.",
+          "answer": [
+            "predict"
+          ],
+          "sense_key": "predict-dic-dict-network",
+          "domain": "dic-dict-say-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/predict"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "contradict",
+          "pos": "verb",
+          "definition_zh": "说出与某说法相反的内容；与……相矛盾",
+          "definition_en": "To say that a statement is wrong, or to be opposite to it.",
+          "example_en": "The new evidence contradicts the earlier report.",
+          "example_zh": "新证据与早先的报告相矛盾。",
+          "prompt": "These findings ___ the earlier report.",
+          "answer": [
+            "contradict"
+          ],
+          "sense_key": "contradict-dic-dict-network",
+          "domain": "dic-dict-say-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/contradict"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "dictate",
+          "pos": "verb",
+          "definition_zh": "口述让人记录；也指以权威方式规定或命令",
+          "definition_en": "To say words for someone to write down, or to order something in an authoritative way.",
+          "example_en": "The manager will dictate a short letter to her assistant.",
+          "example_zh": "经理将向助理口述一封短信。",
+          "prompt": "The manager will ___ a short letter to her assistant.",
+          "answer": [
+            "dictate"
+          ],
+          "sense_key": "dictate-dic-dict-network",
+          "domain": "dic-dict-say-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/dictate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "verdict",
+          "pos": "noun",
+          "definition_zh": "陪审团或权威机构作出的正式裁决；经过判断得出的结论",
+          "definition_en": "An official decision made by a jury or authority, or a considered judgment about something.",
+          "example_en": "The jury returned a verdict of not guilty.",
+          "example_zh": "陪审团作出了无罪裁决。",
+          "prompt": "The jury returned a ___ of not guilty.",
+          "answer": [
+            "verdict"
+          ],
+          "sense_key": "verdict-dic-dict-network",
+          "domain": "dic-dict-say-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/verdict"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "dictionary",
+          "pos": "noun",
+          "definition_zh": "按词条编排、供人查检词语形、音、义的参考书或电子工具",
+          "definition_en": "A reference book or digital tool that lists words and explains their forms, pronunciations, and meanings.",
+          "example_en": "She looked up the unfamiliar term in an online dictionary.",
+          "example_zh": "她在在线词典里查了这个陌生术语。",
+          "prompt": "She looked up the unfamiliar term in an online ___.",
+          "answer": [
+            "dictionary"
+          ],
+          "sense_key": "dictionary-dic-dict-network",
+          "domain": "dic-dict-say-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/dictionary"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "addict",
+          "pos": "verb",
+          "definition_zh": "使（人）对药物或某种行为产生依赖、难以停止",
+          "definition_en": "To make someone unable to stop using a drug or doing something.",
+          "example_en": "Gambling can addict people who believe they are just playing for fun.",
+          "example_zh": "赌博可能使那些自以为只是玩玩的人上瘾。",
+          "prompt": "Gambling can ___ people who believe they are just playing for fun.",
+          "answer": [
+            "addict"
+          ],
+          "sense_key": "addict-dic-dict-network",
+          "domain": "dic-dict-say-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/addict"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "dic/dict：说与宣告词族",
+        "focus": "dic/dict",
+        "note": "从左向右沿规则学习。箭头表示现代构词学习分支或历史借入关系；historical 边附来源。dict- 是拉丁 dicere 的分词词干；dictionary、verdict、addict 不宜当作现代英语的自由拼造。",
+        "nodes": [
+          {
+            "word": "predict",
+            "label": "预测"
+          },
+          {
+            "word": "contradict",
+            "label": "反驳；相矛盾"
+          },
+          {
+            "word": "dictate",
+            "label": "口述；命令"
+          },
+          {
+            "word": "verdict",
+            "label": "裁决"
+          },
+          {
+            "word": "dictionary",
+            "label": "词典"
+          },
+          {
+            "word": "addict",
+            "label": "使上瘾"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "predict": {
+            "memory": "pre-（在前）+ dict（说）：提前说出 → 预测。",
+            "caution": "predict 是根据证据或知识作判断，不等同于随意猜测；名词形式是 prediction，注意词性变化。",
+            "syllables": [
+              "pre",
+              "dict"
+            ],
+            "phonetic": "pri'dikt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pre",
+                "kind": "prefix",
+                "meaning": "在前"
+              },
+              {
+                "text": "dict",
+                "kind": "root",
+                "meaning": "说"
+              }
+            ],
+            "origin_note": "predict 来自拉丁 praedicere，prae-“在前”+ dicere“说”，原义为“预先说出、预言”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/predict"
+            ]
+          },
+          "contradict": {
+            "memory": "contra-（相反）+ dict（说）：说出相反的话 → 反驳、相矛盾。",
+            "caution": "contradict 是动词；名词是 contradiction，形容词是 contradictory。contra- 表示“相反”，不要写成 counter-。",
+            "syllables": [
+              "con",
+              "tra",
+              "dict"
+            ],
+            "phonetic": ".kɒntrә'dikt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "contra",
+                "kind": "prefix",
+                "meaning": "相反"
+              },
+              {
+                "text": "dict",
+                "kind": "root",
+                "meaning": "说"
+              }
+            ],
+            "origin_note": "contradict 来自拉丁 contradicere，contra-“相反”+ dicere“说”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/contradict"
+            ]
+          },
+          "dictate": {
+            "memory": "dict（说）+ -ate（动词形式）：说给别人记下或照做 → 口述、命令。",
+            "caution": "dictate 作名词时常用复数 dictates“命令、规定”；不要与 dedicate“奉献”混淆。本课取动词义。",
+            "syllables": [
+              "dic",
+              "tate"
+            ],
+            "phonetic": "'dikteit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dict",
+                "kind": "root",
+                "meaning": "说"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词形式"
+              }
+            ],
+            "origin_note": "dictate 来自拉丁 dictare，是 dicere“说”的反复动词形式，原义为“反复说、口述”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/dictate"
+            ]
+          },
+          "verdict": {
+            "memory": "ver（真实）+ dict（说）：把真实情况正式说出来 → 裁决。",
+            "caution": "verdict 是法律或正式判断用语；ver- 来自拉丁 verus“真实”，不是现代英语能产前缀，不要据此自由造新词。",
+            "syllables": [
+              "ver",
+              "dict"
+            ],
+            "phonetic": "'vә:dikt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ver",
+                "kind": "base",
+                "meaning": "真实（拉丁 verus）"
+              },
+              {
+                "text": "dict",
+                "kind": "root",
+                "meaning": "说"
+              }
+            ],
+            "origin_note": "verdict 经盎格鲁-诺曼和古法语进入英语，可追溯到拉丁 verus“真实”+ dictum“说出的话”，原义是“真实的陈述”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/verdict"
+            ]
+          },
+          "dictionary": {
+            "memory": "dict（说）+ -ion（说出的词）+ -ary（汇集）：把词语收在一起 → 词典。",
+            "caution": "dictionary 是从中世纪拉丁语整体借入的词，不能当作现代英语里 dict + -ion + -ary 的自由组合；拆分只用于帮助记忆。",
+            "syllables": [
+              "dic",
+              "tion",
+              "ar",
+              "y"
+            ],
+            "phonetic": "'dikʃәnәri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dict",
+                "kind": "root",
+                "meaning": "说"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "名词：说出的词"
+              },
+              {
+                "text": "ary",
+                "kind": "suffix",
+                "meaning": "汇集之物"
+              }
+            ],
+            "origin_note": "dictionary 是中世纪拉丁语 dictionarium 的学术借入，源于拉丁 dictio“说出的词、词语”，与 dicere“说”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/dictionary"
+            ]
+          },
+          "addict": {
+            "memory": "ad-（向）+ dict（说、宣告）：古代“宣告把某人交给某物”→ 被某物牢牢拴住 → 使上瘾。",
+            "caution": "addict 也可作名词“上瘾者”，名词重音在首音节；本课取动词义，记音对应动词读音。“上瘾”是现代发展出的义项，不能直接从“说”推出。",
+            "syllables": [
+              "ad",
+              "dict"
+            ],
+            "phonetic": "ә'dikt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；本课取动词义，记音对应动词读音，教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ad",
+                "kind": "prefix",
+                "meaning": "向"
+              },
+              {
+                "text": "dict",
+                "kind": "root",
+                "meaning": "说、宣告"
+              }
+            ],
+            "origin_note": "addict 来自拉丁 addictus（addicere 的过去分词），ad-“向”+ dicere“说、宣告”，原义与“判定归属、交出”有关；“使上瘾”是后来发展的义项。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/addict"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "dic-dict-root",
+          "nodes": [
+            {
+              "id": "dic-dict-root",
+              "kind": "root",
+              "title": "dic/dict",
+              "meaning": "说 · dicere"
+            },
+            {
+              "id": "direction-rule",
+              "kind": "rule",
+              "title": "先说 · 反说",
+              "meaning": "pre- / contra- + dict"
+            },
+            {
+              "id": "speech-rule",
+              "kind": "rule",
+              "title": "口述 · 裁定",
+              "meaning": "dict + -ate；ver + dict"
+            },
+            {
+              "id": "extension-rule",
+              "kind": "rule",
+              "title": "词语 · 归属",
+              "meaning": "dictio / addicere 的语义延伸"
+            },
+            {
+              "id": "predict",
+              "kind": "word",
+              "word": "predict"
+            },
+            {
+              "id": "contradict",
+              "kind": "word",
+              "word": "contradict"
+            },
+            {
+              "id": "dictate",
+              "kind": "word",
+              "word": "dictate"
+            },
+            {
+              "id": "verdict",
+              "kind": "word",
+              "word": "verdict"
+            },
+            {
+              "id": "dictionary",
+              "kind": "word",
+              "word": "dictionary"
+            },
+            {
+              "id": "addict",
+              "kind": "word",
+              "word": "addict"
+            }
+          ],
+          "edges": [
+            {
+              "source": "dic-dict-root",
+              "target": "direction-rule",
+              "label": "先说 · 反说",
+              "explanation": "pre- 表示“在前”，contra- 表示“相反”；两者都改变“说”的方向，形成预测与反驳。",
+              "basis": "grouping"
+            },
+            {
+              "source": "dic-dict-root",
+              "target": "speech-rule",
+              "label": "口述 · 裁定",
+              "explanation": "dict 直接表示“说”：dictate 是把话口述出来让人记录，verdict 是正式说出的判断。",
+              "basis": "grouping"
+            },
+            {
+              "source": "dic-dict-root",
+              "target": "extension-rule",
+              "label": "词语 · 归属",
+              "explanation": "dict 也出现在“说出的词”（dictio）和“宣告归属”（addicere）中；这两条是历史语义延伸，不是现代英语的自由构词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "direction-rule",
+              "target": "predict",
+              "label": "pre- + dict",
+              "explanation": "pre-“在前”+ dict“说”，提前说出将来会发生的事。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "direction-rule",
+              "target": "contradict",
+              "label": "contra- + dict",
+              "explanation": "contra-“相反”+ dict“说”，说出相反的话，即反驳或与……相矛盾。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "speech-rule",
+              "target": "dictate",
+              "label": "dict + -ate",
+              "explanation": "dict“说”加动词后缀 -ate，表示口述让人记录，也指发号施令。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "speech-rule",
+              "target": "verdict",
+              "label": "ver + dict（真实地说）",
+              "explanation": "verdict 经古法语整体借入，可追溯到拉丁 verus“真实”+ dictum“说出的话”；现代英语不按 ver + dict 自由造词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/verdict"
+              ]
+            },
+            {
+              "source": "extension-rule",
+              "target": "dictionary",
+              "label": "dictio + -arium（词语的汇集）",
+              "explanation": "dictionary 借自中世纪拉丁 dictionarium，源于 dictio“说出的词”；不是现代英语 dict + -ion + -ary 的自由组合。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/dictionary"
+              ]
+            },
+            {
+              "source": "extension-rule",
+              "target": "addict",
+              "label": "ad- + dict（宣告归属）",
+              "explanation": "addict 来自拉丁 addictus，ad-“向”+ dicere“说、宣告”，原义与判定归属有关；“使上瘾”是后来的语义发展。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/addict"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "dic/dict 词族的核心是拉丁 dicere“说、告诉”，dict- 是其分词词干；dictare“反复说、口述”又发展出 dictate。predict、contradict 可按方向前缀理解；dictionary、verdict、addict 则是历史借入或语义延伸，不能全部当成现代英语内部的自由派生。",
+          "stages": [
+            {
+              "label": "拉丁 dicere",
+              "meaning": "说、告诉；分词词干 dict-"
+            },
+            {
+              "label": "拉丁 dictare",
+              "meaning": "反复说、口述，进入英语为 dictate"
+            },
+            {
+              "label": "借入与语义延伸",
+              "meaning": "dictionary、verdict、addict 经拉丁或法语整体借入，各有发展"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/predict",
+            "https://en.wiktionary.org/wiki/dictionary",
+            "https://en.wiktionary.org/wiki/verdict",
+            "https://en.wiktionary.org/wiki/addict"
+          ]
+        }
+      }
+    }
+  ]
+}

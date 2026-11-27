@@ -1,0 +1,407 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ate-suffix",
+      "version": 1,
+      "title": "-ate：动词与形容词后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -ate：它既能把词干变成动词，表示“使……、做……”（activate、calculate、separate、graduate），也能构成形容词，表示“具有……的”（fortunate）。activate 是 active 加 -ate 的英语构词；其余词多经拉丁语整体借入，词干与后缀只能帮助理解，不等于现代英语里可以随意替换拼接。",
+      "senses": [
+        {
+          "word": "activate",
+          "pos": "verb",
+          "definition_zh": "使设备、系统或过程开始运作；激活",
+          "definition_en": "To make a device, system, or process start working.",
+          "example_en": "These sensors activate the lights when someone enters the room.",
+          "example_zh": "有人进入房间时，这些传感器会激活灯光。",
+          "prompt": "These sensors ___ the lights when someone enters the room.",
+          "answer": [
+            "activate"
+          ],
+          "sense_key": "activate-ate-suffix-network",
+          "domain": "ate-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/activate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "calculate",
+          "pos": "verb",
+          "definition_zh": "用数字算出数量或结果；计算、推算",
+          "definition_en": "To work out an amount or result using numbers.",
+          "example_en": "Engineers calculate the load before choosing the bridge materials.",
+          "example_zh": "工程师在选择桥梁材料前会计算荷载。",
+          "prompt": "Engineers ___ the load before choosing the bridge materials.",
+          "answer": [
+            "calculate"
+          ],
+          "sense_key": "calculate-ate-suffix-network",
+          "domain": "ate-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/calculate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "separate",
+          "pos": "verb",
+          "definition_zh": "把原本在一起的人或物分开；使分离",
+          "definition_en": "To divide people or things that were together; to keep them apart.",
+          "example_en": "We need to separate the recyclable waste from the general rubbish.",
+          "example_zh": "我们需要把可回收垃圾与一般垃圾分开。",
+          "prompt": "We need to ___ the recyclable waste from the general rubbish.",
+          "answer": [
+            "separate"
+          ],
+          "sense_key": "separate-ate-suffix-network",
+          "domain": "ate-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/separate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "fortunate",
+          "pos": "adjective",
+          "definition_zh": "得到好运眷顾的；幸运的",
+          "definition_en": "Lucky, especially because something good has happened.",
+          "example_en": "She was fortunate to find a scholarship that covered her tuition.",
+          "example_zh": "她很幸运，找到了一项覆盖学费的奖学金。",
+          "prompt": "She was ___ to find a scholarship that covered her tuition.",
+          "answer": [
+            "fortunate"
+          ],
+          "sense_key": "fortunate-ate-suffix-network",
+          "domain": "ate-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/fortunate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "graduate",
+          "pos": "verb",
+          "definition_zh": "完成学业并获得学位；毕业",
+          "definition_en": "To complete a course of study and receive a degree.",
+          "example_en": "He plans to graduate from university next summer.",
+          "example_zh": "他计划明年夏天大学毕业。",
+          "prompt": "He plans to ___ from university next summer.",
+          "answer": [
+            "graduate"
+          ],
+          "sense_key": "graduate-ate-suffix-network",
+          "domain": "ate-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/graduate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-ate：动词与形容词后缀",
+        "focus": "-ate",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：动词 -ate 表示“使……、做……”，形容词 -ate 表示“具有……的”；activate 由 active 加 -ate 构成，calculate、separate、graduate 等是拉丁借入，边上说明真实来源，不把同形后缀当成一条万能规则。",
+        "nodes": [
+          {
+            "word": "activate",
+            "label": "激活；使开始运作"
+          },
+          {
+            "word": "calculate",
+            "label": "计算"
+          },
+          {
+            "word": "separate",
+            "label": "分开"
+          },
+          {
+            "word": "fortunate",
+            "label": "幸运的"
+          },
+          {
+            "word": "graduate",
+            "label": "毕业"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "activate": {
+            "memory": "active（活跃的）+ -ate（使……）：使变得活跃、开始运作。",
+            "caution": "activate 是动词，名词形式是 activation；active 是形容词，不要混用。拼写为 activ- + -ate。",
+            "syllables": [
+              "ac",
+              "ti",
+              "vate"
+            ],
+            "phonetic": "'æktiveit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "activ",
+                "kind": "base",
+                "meaning": "active 的词干：活跃的"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "使……；动词后缀"
+              }
+            ],
+            "origin_note": "activate 由 active 加 -ate 构成，是英语内部构词；active 可追溯到拉丁 activus“活跃的”，-ate 与拉丁动词后缀 -ātus 同源。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/activate"
+            ]
+          },
+          "calculate": {
+            "memory": "calcul-（小石子，古人用来计数）+ -ate（做……）：用石子数数 → 计算。",
+            "caution": "calcul- 来自拉丁 calculus“小石子”，本义与计数工具相关；现代义已扩展为计算、推算。不要把词干硬拆成 cal + culate。",
+            "syllables": [
+              "cal",
+              "cu",
+              "late"
+            ],
+            "phonetic": "'kælkjuleit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "calcul",
+                "kind": "root",
+                "meaning": "小石子；计算"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "做……；动词后缀"
+              }
+            ],
+            "origin_note": "来自拉丁 calculare“计算”，源于 calculus“小石子”，古人用石子计数；-ate 是拉丁动词后缀。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/calculate"
+            ]
+          },
+          "separate": {
+            "memory": "se-（分开）+ par-（安排、准备）+ -ate：把放在一起的东西分开安排。",
+            "caution": "本课取动词“使分开”；separate 也可作形容词“分开的”，词尾读音较弱。ECDICT 只记了一个读音，这里不另造音标。",
+            "syllables": [
+              "sep",
+              "a",
+              "rate"
+            ],
+            "phonetic": "'sepәreit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "se",
+                "kind": "prefix",
+                "meaning": "分开"
+              },
+              {
+                "text": "par",
+                "kind": "root",
+                "meaning": "安排；准备"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "使……；动词后缀"
+              }
+            ],
+            "origin_note": "来自拉丁 separatus，是 separare 的过去分词：se-“分开”+ parare“安排、准备”；英语整体借入，不是现代英语里临时拼接的新词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/separate"
+            ]
+          },
+          "fortunate": {
+            "memory": "fortun-（运气，来自 fortune）+ -ate（具有……的）：有好运的。",
+            "caution": "fortune 加 -ate 时词尾 e 脱落，写作 fortun- + -ate。fortunate 是形容词，名词是 fortune，副词是 fortunately。",
+            "syllables": [
+              "for",
+              "tu",
+              "nate"
+            ],
+            "phonetic": "'fɒ:tʃәnit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "fortun",
+                "kind": "base",
+                "meaning": "fortune 的词干：运气"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "具有……的"
+              }
+            ],
+            "origin_note": "英语 fortunate 可追溯到拉丁 fortunatus“幸运的”，由 fortuna“运气”加 -atus 构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/fortunate"
+            ]
+          },
+          "graduate": {
+            "memory": "gradu-（步、等级，来自拉丁 gradus）+ -ate：一步步走完学业 → 毕业。",
+            "caution": "本课取动词“毕业、获得学位”；graduate 也可作名词“毕业生”、形容词“研究生的”，词尾读音不同。ECDICT 只记了一个读音，这里不另造音标。",
+            "syllables": [
+              "grad",
+              "u",
+              "ate"
+            ],
+            "phonetic": "'grædʒueit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "gradu",
+                "kind": "base",
+                "meaning": "gradus 的词干：步；等级"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "使……；动词后缀"
+              }
+            ],
+            "origin_note": "来自拉丁 graduatus，与 gradus“步、等级”相关，原指取得学位；-ate 为拉丁动词/分词后缀。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/graduate"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ate-root",
+          "nodes": [
+            {
+              "id": "ate-root",
+              "kind": "root",
+              "title": "-ate",
+              "meaning": "使……；具有……的 · 拉丁 -ātus"
+            },
+            {
+              "id": "verb-rule",
+              "kind": "rule",
+              "title": "使…… · 做……",
+              "meaning": "加在词干后构成动词，表示使……或做……"
+            },
+            {
+              "id": "adj-rule",
+              "kind": "rule",
+              "title": "具有……的",
+              "meaning": "加在名词词干后构成形容词，表示具有某种性质"
+            },
+            {
+              "id": "activate",
+              "kind": "word",
+              "word": "activate"
+            },
+            {
+              "id": "calculate",
+              "kind": "word",
+              "word": "calculate"
+            },
+            {
+              "id": "separate",
+              "kind": "word",
+              "word": "separate"
+            },
+            {
+              "id": "fortunate",
+              "kind": "word",
+              "word": "fortunate"
+            },
+            {
+              "id": "graduate",
+              "kind": "word",
+              "word": "graduate"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ate-root",
+              "target": "verb-rule",
+              "label": "动词：使…… · 做……",
+              "explanation": "本课多数词走动词一支：-ate 加在词干后，表示“使……、做……”。这条分支帮助理解词性与词义，不代表所有词都在英语内部临时拼接。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ate-root",
+              "target": "adj-rule",
+              "label": "形容词：具有……的",
+              "explanation": "同一词形的 -ate 也可构成形容词，表示“具有……的”。本课 fortunate 走这一支。",
+              "basis": "grouping"
+            },
+            {
+              "source": "verb-rule",
+              "target": "activate",
+              "label": "activ- + -ate",
+              "explanation": "active“活跃的”加 -ate“使……”，得到“使开始运作、激活”；这是英语内部构词。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "verb-rule",
+              "target": "calculate",
+              "label": "calcul- + -ate",
+              "explanation": "calcul-（小石子、计数）加 -ate，得到“计算、推算”；词源见该词的 origin 说明。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "verb-rule",
+              "target": "separate",
+              "label": "se- + par- + -ate",
+              "explanation": "拉丁 se-“分开”+ parare“安排”+ -ate，得到“使分开”；英语是整体借入，这里按拉丁构词辅助记忆。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "verb-rule",
+              "target": "graduate",
+              "label": "gradu- + -ate",
+              "explanation": "gradu-（步、等级）加 -ate，原指取得学位，现代常说“毕业”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "adj-rule",
+              "target": "fortunate",
+              "label": "fortun- + -ate",
+              "explanation": "fortune“运气”的词干 fortun- 加 -ate“具有……的”，得到“幸运的”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-ate 来自拉丁动词/形容词后缀 -ātus/-āre 一系。本课 activate 是 active 加 -ate 的英语构词；calculate、separate、graduate 经拉丁语整体借入，词干 calcul-、separ-、gradu- 与 -ate 的关系帮助理解拼写与词义；fortunate 走形容词“具有……的”一支。",
+          "stages": [
+            {
+              "label": "拉丁 -ātus / -āre",
+              "meaning": "动词与形容词后缀，表示使……、具有……"
+            },
+            {
+              "label": "拉丁借入",
+              "meaning": "calculate、separate、fortunate、graduate 等整体进入英语"
+            },
+            {
+              "label": "英语内部构词",
+              "meaning": "activate 由 active + -ate 构成"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/activate",
+            "https://en.wiktionary.org/wiki/calculate",
+            "https://en.wiktionary.org/wiki/separate",
+            "https://en.wiktionary.org/wiki/fortunate",
+            "https://en.wiktionary.org/wiki/graduate"
+          ]
+        }
+      }
+    }
+  ]
+}

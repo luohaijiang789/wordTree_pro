@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "nov-family",
+      "version": 1,
+      "title": "nov：新与更新词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 nov：核心是拉丁 novus“新”及其动词 novare“使新”。novel 表示“新奇的”，经法语和拉丁借入；novelty 表示“新奇、新鲜事物”，可与 novel 对照记忆；innovate 是 in- + nov + -ate，表示“创新”；renovate 是 re- + nov + -ate，表示“翻新”；novice 指刚进入某领域的新手。历史借入与现代构词要在边上分清，不把每个含 nov 的词都当成英语内部派生。",
+      "senses": [
+        {
+          "word": "novel",
+          "pos": "adjective",
+          "definition_zh": "新颖的；新奇的；前所未见的",
+          "definition_en": "New, original, and unlike anything seen or known before.",
+          "example_en": "The research team proposed a novel way to cool data centres with seawater.",
+          "example_zh": "研究团队提出了一种利用海水为数据中心降温的新颖方法。",
+          "prompt": "The research team proposed a ___ way to cool data centres with seawater.",
+          "answer": [
+            "novel"
+          ],
+          "sense_key": "novel-nov-network",
+          "domain": "nov-new-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/novel"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "innovate",
+          "pos": "verb",
+          "definition_zh": "创新；引入新想法、新方法或新产品",
+          "definition_en": "To introduce new ideas, methods, or products.",
+          "example_en": "Companies that innovate continuously tend to survive economic downturns.",
+          "example_zh": "持续创新的公司往往能在经济低迷中生存下来。",
+          "prompt": "Companies that ___ continuously tend to survive economic downturns.",
+          "answer": [
+            "innovate"
+          ],
+          "sense_key": "innovate-nov-network",
+          "domain": "nov-new-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/innovate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "renovate",
+          "pos": "verb",
+          "definition_zh": "翻新；整修（旧建筑或房间）",
+          "definition_en": "To repair and modernize an old building or room so that it is in good condition again.",
+          "example_en": "The city will renovate the old railway station into a community centre.",
+          "example_zh": "这座城市将把旧火车站翻新成社区中心。",
+          "prompt": "The city will ___ the old railway station into a community centre.",
+          "answer": [
+            "renovate"
+          ],
+          "sense_key": "renovate-nov-network",
+          "domain": "nov-new-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/renovate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "novice",
+          "pos": "noun",
+          "definition_zh": "新手；初学者",
+          "definition_en": "A person who is new to an activity and has little experience in it.",
+          "example_en": "As a complete novice, he asked the instructor for help with the camera.",
+          "example_zh": "作为完全的新手，他向导师请教相机的用法。",
+          "prompt": "As a complete ___, he asked the instructor for help with the camera.",
+          "answer": [
+            "novice"
+          ],
+          "sense_key": "novice-nov-network",
+          "domain": "nov-new-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/novice"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "novelty",
+          "pos": "noun",
+          "definition_zh": "新奇；新鲜感；新奇的事物",
+          "definition_en": "The quality of being new or unusual; something that is new and unusual.",
+          "example_en": "The novelty of the new game faded after a week.",
+          "example_zh": "这款新游戏的新鲜感一周后就消退了。",
+          "prompt": "The ___ of the new game faded after a week.",
+          "answer": [
+            "novelty"
+          ],
+          "sense_key": "novelty-nov-network",
+          "domain": "nov-new-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/novelty"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "nov：新与更新词族",
+        "focus": "nov",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；novel 与 novice 是历史借入，novelty 按 novel + -ty 对照记忆。历史边附来源，不把含 nov 的词都当成英语内部派生。",
+        "nodes": [
+          {
+            "word": "novel",
+            "label": "新颖的"
+          },
+          {
+            "word": "innovate",
+            "label": "创新"
+          },
+          {
+            "word": "renovate",
+            "label": "翻新"
+          },
+          {
+            "word": "novice",
+            "label": "新手"
+          },
+          {
+            "word": "novelty",
+            "label": "新奇；新鲜事物"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "novel": {
+            "memory": "nov（新）+ -el（拉丁指小后缀残留）：带有“新”的特点 → 新颖的。",
+            "caution": "本课取形容词“新颖的”义。novel 也可作名词“小说”，那个义项经意大利语 novella 进入英语，指虚构故事，不是形容词义的直接名词化。现代英语里 -el 不是能产后缀，novel 应作为整体词记忆。",
+            "syllables": [
+              "nov",
+              "el"
+            ],
+            "phonetic": "'nɒvl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "nov",
+                "kind": "root",
+                "meaning": "新"
+              },
+              {
+                "text": "el",
+                "kind": "suffix",
+                "meaning": "拉丁指小后缀 -ellus 的残留（非能产）"
+              }
+            ],
+            "origin_note": "novel 经古法语 novel 进入英语，来自拉丁 novellus，是 novus“新”的指小形式；英语把整词借入，现代英语的 -el 不是能产后缀。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/novel"
+            ]
+          },
+          "innovate": {
+            "memory": "in-（进入）+ nov（新）+ -ate（动词后缀）：把新东西带进来 → 创新。",
+            "caution": "innovate 强调引入并应用新想法或新方法；invent 强调首次发明某物，不要混用。ECDICT 标注为不及物动词，但实际也可作及物动词，如 innovate a process。",
+            "syllables": [
+              "in",
+              "no",
+              "vate"
+            ],
+            "phonetic": "'inәuveit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "进入；使"
+              },
+              {
+                "text": "nov",
+                "kind": "root",
+                "meaning": "新"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 innovare“更新、改变”，由 in- 加 novare“使新”构成，novare 源于 novus“新”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/innovate"
+            ]
+          },
+          "renovate": {
+            "memory": "re-（再次）+ nov（新）+ -ate（动词后缀）：使旧事物重新变新 → 翻新。",
+            "caution": "renovate 现代常指翻修建筑、房间，使其恢复良好状态，不是“发明新东西”；与 innovate“创新”区分。",
+            "syllables": [
+              "ren",
+              "o",
+              "vate"
+            ],
+            "phonetic": "'renәuveit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "再次"
+              },
+              {
+                "text": "nov",
+                "kind": "root",
+                "meaning": "新"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 renovare“使重新变新”，由 re-“再次”加 novare“使新”构成，novare 源于 novus“新”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/renovate"
+            ]
+          },
+          "novice": {
+            "memory": "nov（新）+ -ice（名词后缀）：新来的人 → 新手。",
+            "caution": "novice 指人，不是形容词；-ice 不是现代英语能产后缀，拼写与词义应整体记忆。不要与 novel（新颖的/小说）混淆。",
+            "syllables": [
+              "nov",
+              "ice"
+            ],
+            "phonetic": "'nɒvis",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "nov",
+                "kind": "root",
+                "meaning": "新"
+              },
+              {
+                "text": "ice",
+                "kind": "suffix",
+                "meaning": "名词后缀（源自拉丁 -icius，非能产）"
+              }
+            ],
+            "origin_note": "经古法语 novice 进入英语，来自拉丁 novicius“新来的、缺乏经验的”，与 novus“新”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/novice"
+            ]
+          },
+          "novelty": {
+            "memory": "novel（新奇的）+ -ty（名词后缀，-ity 的变体）：新奇的性质 → 新奇感、新鲜事物。",
+            "caution": "novelty 可作不可数名词表示“新奇感”，也可作可数名词表示“新奇的事物”；不要与 innovation“创新（行为或成果）”混同。",
+            "syllables": [
+              "nov",
+              "el",
+              "ty"
+            ],
+            "phonetic": "'nɒvәlti",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "novel",
+                "kind": "base",
+                "meaning": "新奇的（形容词 novel）"
+              },
+              {
+                "text": "ty",
+                "kind": "suffix",
+                "meaning": "名词后缀（-ity 的变体）"
+              }
+            ],
+            "origin_note": "经古法语 novelté 进入英语，来自拉丁 novellitas，源于 novellus（novus“新”的指小形式）。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/novelty"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "nov-root",
+          "nodes": [
+            {
+              "id": "nov-root",
+              "kind": "root",
+              "title": "nov",
+              "meaning": "新 · novus"
+            },
+            {
+              "id": "new-rule",
+              "kind": "rule",
+              "title": "新的 · 新奇的",
+              "meaning": "nov + -el：novel；novel + -ty：novelty"
+            },
+            {
+              "id": "make-new-rule",
+              "kind": "rule",
+              "title": "使新 · 创新与翻新",
+              "meaning": "in- / re- + nov + -ate"
+            },
+            {
+              "id": "newcomer-rule",
+              "kind": "rule",
+              "title": "新来的人 · 新手",
+              "meaning": "nov + -ice：novice"
+            },
+            {
+              "id": "novel",
+              "kind": "word",
+              "word": "novel"
+            },
+            {
+              "id": "novelty",
+              "kind": "word",
+              "word": "novelty"
+            },
+            {
+              "id": "innovate",
+              "kind": "word",
+              "word": "innovate"
+            },
+            {
+              "id": "renovate",
+              "kind": "word",
+              "word": "renovate"
+            },
+            {
+              "id": "novice",
+              "kind": "word",
+              "word": "novice"
+            }
+          ],
+          "edges": [
+            {
+              "source": "nov-root",
+              "target": "new-rule",
+              "label": "新的性质",
+              "explanation": "nov 直接表示“新”。从“新的、新奇的”这一性质出发，可以理解 novel 和由它对照记忆的 novelty。",
+              "basis": "grouping"
+            },
+            {
+              "source": "nov-root",
+              "target": "make-new-rule",
+              "label": "使新 · 更新",
+              "explanation": "拉丁 novare 表示“使新”；加上 in- 或 re-，分别得到“创新”和“翻新”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "nov-root",
+              "target": "newcomer-rule",
+              "label": "新来的人",
+              "explanation": "把“新”用在人身上，指刚进入某项活动、缺乏经验的人。",
+              "basis": "grouping"
+            },
+            {
+              "source": "new-rule",
+              "target": "novel",
+              "label": "nov + -el（历史借入）",
+              "explanation": "novel 经古法语 novel 借自拉丁 novellus（novus 的指小形式），不是现代英语用 nov + -el 新造的词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/novel"
+              ]
+            },
+            {
+              "source": "novel",
+              "target": "novelty",
+              "label": "novel + -ty",
+              "explanation": "novel 加名词后缀 -ty（-ity 的变体），构成 novelty；历史上该词经古法语 novelté 借入，此箭头表示现代词形对应，便于对照记忆。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "make-new-rule",
+              "target": "innovate",
+              "label": "in- + nov + -ate",
+              "explanation": "in-“进入”+ nov“新”+ -ate 动词后缀：把新东西带进来 → 创新。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "make-new-rule",
+              "target": "renovate",
+              "label": "re- + nov + -ate",
+              "explanation": "re-“再次”+ nov“新”+ -ate 动词后缀：使旧事物重新变新 → 翻新。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "newcomer-rule",
+              "target": "novice",
+              "label": "nov + -ice（历史借入）",
+              "explanation": "novice 经古法语 novice 借自拉丁 novicius“新来的、缺乏经验的”，不是现代英语用 nov + -ice 新造的词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/novice"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "nov 词族的核心是拉丁 novus“新”及其动词 novare“使新”。novel 经古法语 novel 借自拉丁 novellus（novus 的指小形式）；novelty 经古法语 novelté 来自拉丁 novellitas；innovate 与 renovate 分别来自拉丁 innovare 和 renovare，都以 novare“使新”为核心；novice 经古法语 novice 借自拉丁 novicius“新来的、缺乏经验的”。这些词大多是整体借入，现代拆分只作为学习记忆的辅助。",
+          "stages": [
+            {
+              "label": "拉丁 novus",
+              "meaning": "新的"
+            },
+            {
+              "label": "拉丁 novare / novellus",
+              "meaning": "使新；新的（指小形式）"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "novel、novelty、novice、innovate、renovate 进入英语"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/novel",
+            "https://en.wiktionary.org/wiki/innovate",
+            "https://en.wiktionary.org/wiki/renovate",
+            "https://en.wiktionary.org/wiki/novice",
+            "https://en.wiktionary.org/wiki/novelty"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "let-suffix",
+      "version": 1,
+      "title": "-let：小……（指小后缀）",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -let：它是表示“小……”的指小后缀，经中古英语来自古法语指小构词成分 -elet；booklet、droplet、piglet、leaflet 可按“名词 + -let”理解，bracelet 则是法语 bracelet 的整体借入，不能按现代 brace + -let 拆解。",
+      "senses": [
+        {
+          "word": "booklet",
+          "pos": "noun",
+          "definition_zh": "篇幅短小、装订成册的印刷品；小册子",
+          "definition_en": "A small, thin book with a paper cover, usually giving information about something.",
+          "example_en": "The clinic offers a free booklet about healthy eating.",
+          "example_zh": "这家诊所免费提供一本关于健康饮食的小册子。",
+          "prompt": "The clinic offers a free ___ about healthy eating.",
+          "answer": [
+            "booklet"
+          ],
+          "sense_key": "booklet-let-suffix-network",
+          "domain": "let-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/booklet"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "droplet",
+          "pos": "noun",
+          "definition_zh": "液体形成的极小一滴；小滴",
+          "definition_en": "A very small drop of liquid.",
+          "example_en": "A droplet of water slid down the window.",
+          "example_zh": "一滴水珠顺着窗户滑落。",
+          "prompt": "A ___ of water slid down the window.",
+          "answer": [
+            "droplet"
+          ],
+          "sense_key": "droplet-let-suffix-network",
+          "domain": "let-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/droplet"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "piglet",
+          "pos": "noun",
+          "definition_zh": "幼小的猪；猪仔",
+          "definition_en": "A young pig.",
+          "example_en": "The piglet stayed close to its mother in the pen.",
+          "example_zh": "小猪在围栏里紧紧跟着母猪。",
+          "prompt": "The ___ stayed close to its mother in the pen.",
+          "answer": [
+            "piglet"
+          ],
+          "sense_key": "piglet-let-suffix-network",
+          "domain": "let-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/piglet"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "leaflet",
+          "pos": "noun",
+          "definition_zh": "单页或折页的印刷宣传品；传单",
+          "definition_en": "A small printed sheet of paper, often folded, that gives information or advertises something.",
+          "example_en": "A volunteer handed out a leaflet about the recycling scheme.",
+          "example_zh": "一名志愿者分发了一张介绍回收计划的传单。",
+          "prompt": "A volunteer handed out a ___ about the recycling scheme.",
+          "answer": [
+            "leaflet"
+          ],
+          "sense_key": "leaflet-let-suffix-network",
+          "domain": "let-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/leaflet"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "bracelet",
+          "pos": "noun",
+          "definition_zh": "戴在手腕上的饰物；手镯",
+          "definition_en": "A piece of jewelry worn around the wrist.",
+          "example_en": "She wore a silver bracelet on her left wrist.",
+          "example_zh": "她左手腕上戴着一只银手镯。",
+          "prompt": "She wore a silver ___ on her left wrist.",
+          "answer": [
+            "bracelet"
+          ],
+          "sense_key": "bracelet-let-suffix-network",
+          "domain": "let-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/bracelet"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-let：小……（指小后缀）",
+        "focus": "-let",
+        "note": "从左向右沿规则学习。根节点是表示“小……”的指小后缀 -let；先看英语中“名词 + -let”的现代构词，再看经法语整体借入的 bracelet。箭头表示现代构词或学习分支，历史借入单独标注，不把拼写相同当成同一条派生规则。",
+        "nodes": [
+          {
+            "word": "booklet",
+            "label": "小册子"
+          },
+          {
+            "word": "droplet",
+            "label": "小滴"
+          },
+          {
+            "word": "piglet",
+            "label": "小猪"
+          },
+          {
+            "word": "leaflet",
+            "label": "传单"
+          },
+          {
+            "word": "bracelet",
+            "label": "手镯"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "booklet": {
+            "memory": "book（书）+ -let（小）：小书 → 小册子。",
+            "caution": "booklet 是装订成册的薄册子；leaflet 多指单页或折页的印刷宣传品，两者印刷形态不同。",
+            "syllables": [
+              "book",
+              "let"
+            ],
+            "phonetic": "'buklit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "book",
+                "kind": "base",
+                "meaning": "书"
+              },
+              {
+                "text": "let",
+                "kind": "suffix",
+                "meaning": "小……"
+              }
+            ],
+            "origin_note": "booklet 由 book 加指小后缀 -let 构成；-let 经中古英语来自古法语指小构词成分 -elet。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/booklet",
+              "https://en.wiktionary.org/wiki/-let"
+            ]
+          },
+          "droplet": {
+            "memory": "drop（滴）+ -let（小）：小滴。",
+            "caution": "droplet 是可数名词，常与 of 连用：a droplet of water；日常口语里 a drop of water 更常见。",
+            "syllables": [
+              "drop",
+              "let"
+            ],
+            "phonetic": "'drɒplit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "drop",
+                "kind": "base",
+                "meaning": "滴"
+              },
+              {
+                "text": "let",
+                "kind": "suffix",
+                "meaning": "小……"
+              }
+            ],
+            "origin_note": "droplet 由 drop 加 -let 构成，表示小滴。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/droplet"
+            ]
+          },
+          "piglet": {
+            "memory": "pig（猪）+ -let（小）：小猪。",
+            "caution": "piglet 指幼猪；-let 在这里既表示“小”，也带“年幼”的意味。",
+            "syllables": [
+              "pig",
+              "let"
+            ],
+            "phonetic": "'pi^lit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考；快照用 ^ 记 /ɡ/，此处原样保留，可读作 /ˈpɪɡlɪt/。教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pig",
+                "kind": "base",
+                "meaning": "猪"
+              },
+              {
+                "text": "let",
+                "kind": "suffix",
+                "meaning": "小……"
+              }
+            ],
+            "origin_note": "piglet 由 pig 加 -let 构成，指幼猪。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/piglet"
+            ]
+          },
+          "leaflet": {
+            "memory": "leaf（叶；纸页）+ -let（小）：小页 → 传单；也可指小叶。",
+            "caution": "leaflet 有两个常见义：印刷传单与植物的小叶；本课取传单义，两个义项都由 leaf + -let 构成。",
+            "syllables": [
+              "leaf",
+              "let"
+            ],
+            "phonetic": "'li:flit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "leaf",
+                "kind": "base",
+                "meaning": "叶；纸页"
+              },
+              {
+                "text": "let",
+                "kind": "suffix",
+                "meaning": "小……"
+              }
+            ],
+            "origin_note": "leaflet 由 leaf 加 -let 构成，可指小叶，也指小张印刷品、传单。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/leaflet"
+            ]
+          },
+          "bracelet": {
+            "memory": "bracelet 与“手臂”有关：法语 bras（手臂）+ 指小后缀 -elet → 戴在腕上的饰物。",
+            "caution": "不要按现代英语拆成 brace + -let：bracelet 是借自古法语的整词，brace 也不是它的现代词基。",
+            "syllables": [
+              "brace",
+              "let"
+            ],
+            "phonetic": "'breislit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "bracelet",
+                "kind": "base",
+                "meaning": "法语整体借入词"
+              }
+            ],
+            "origin_note": "bracelet 借自古法语 bracelet，由 bras“手臂”加指小后缀 -elet 构成；英语把整词借入。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/bracelet"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "let-root",
+          "nodes": [
+            {
+              "id": "let-root",
+              "kind": "root",
+              "title": "-let",
+              "meaning": "小…… · 指小后缀（古法语 -elet）"
+            },
+            {
+              "id": "modern-let-rule",
+              "kind": "rule",
+              "title": "名词 + -let",
+              "meaning": "book / drop / pig / leaf + -let：小的同类物"
+            },
+            {
+              "id": "loan-let-rule",
+              "kind": "rule",
+              "title": "法语整体借入",
+              "meaning": "bracelet 整词借入，不按 brace + -let 拆"
+            },
+            {
+              "id": "booklet",
+              "kind": "word",
+              "word": "booklet"
+            },
+            {
+              "id": "droplet",
+              "kind": "word",
+              "word": "droplet"
+            },
+            {
+              "id": "piglet",
+              "kind": "word",
+              "word": "piglet"
+            },
+            {
+              "id": "leaflet",
+              "kind": "word",
+              "word": "leaflet"
+            },
+            {
+              "id": "bracelet",
+              "kind": "word",
+              "word": "bracelet"
+            }
+          ],
+          "edges": [
+            {
+              "source": "let-root",
+              "target": "modern-let-rule",
+              "label": "名词 + -let",
+              "explanation": "-let 加在名词后，表示同类事物中较小者：book → booklet，drop → droplet，pig → piglet，leaf → leaflet。",
+              "basis": "grouping"
+            },
+            {
+              "source": "let-root",
+              "target": "loan-let-rule",
+              "label": "法语借入",
+              "explanation": "bracelet 的拼写虽以 -let 结尾，但它是法语 bracelet 的整体借入，不属于现代英语“名词 + -let”的构词规则，因此单独分支。",
+              "basis": "grouping"
+            },
+            {
+              "source": "modern-let-rule",
+              "target": "booklet",
+              "label": "book + -let",
+              "explanation": "book“书”加 -let“小”，得到小册子。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "modern-let-rule",
+              "target": "droplet",
+              "label": "drop + -let",
+              "explanation": "drop“滴”加 -let“小”，得到小滴。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "modern-let-rule",
+              "target": "piglet",
+              "label": "pig + -let",
+              "explanation": "pig“猪”加 -let“小”，得到小猪。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "modern-let-rule",
+              "target": "leaflet",
+              "label": "leaf + -let",
+              "explanation": "leaf“叶；纸页”加 -let“小”，得到小叶，也指小张印刷品、传单。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "loan-let-rule",
+              "target": "bracelet",
+              "label": "法语 bracelet 借入",
+              "explanation": "bracelet 借自古法语 bracelet，由 bras“手臂”加指小后缀 -elet 构成；英语整体借入，不能拆成现代英语的 brace + -let。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/bracelet"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-let 是表示“小……”的指小后缀，经中古英语来自古法语指小构词成分 -elet。现代英语中 booklet、droplet、piglet、leaflet 可按“名词 + -let”理解；bracelet 则是法语 bracelet 的整体借入，历史路径不同。",
+          "stages": [
+            {
+              "label": "古法语 -elet",
+              "meaning": "表示“小……”的指小构词成分"
+            },
+            {
+              "label": "中古英语 -let",
+              "meaning": "进入英语，成为可产的指小后缀"
+            },
+            {
+              "label": "现代英语",
+              "meaning": "booklet、droplet、piglet、leaflet 按名词 + -let 构成；bracelet 为法语整词借入"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-let",
+            "https://en.wiktionary.org/wiki/booklet",
+            "https://en.wiktionary.org/wiki/droplet",
+            "https://en.wiktionary.org/wiki/piglet",
+            "https://en.wiktionary.org/wiki/leaflet",
+            "https://en.wiktionary.org/wiki/bracelet"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "prob-family",
+      "version": 1,
+      "title": "prob：检验与证明词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 prob：核心是拉丁 probare“检验、证明、判定”，再分清直接探查、可证明而很可能、试用考察，以及判定为好或不好的 approve 与 reprobate；不把所有含 prob 的词硬套成同一条现代构词规则。",
+      "senses": [
+        {
+          "word": "probable",
+          "pos": "adjective",
+          "definition_zh": "有较大可能发生或属实的；很可能的",
+          "definition_en": "Likely to happen or be true, based on the available evidence.",
+          "example_en": "It is probable that the flight will be delayed by the storm.",
+          "example_zh": "受暴风雨影响，航班很可能会延误。",
+          "prompt": "It is ___ that the flight will be delayed by the storm.",
+          "answer": [
+            "probable"
+          ],
+          "sense_key": "probable-prob-network",
+          "domain": "prob-test-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/probable"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "probe",
+          "pos": "verb / noun",
+          "definition_zh": "用工具或提问深入检查、探查；深入调查",
+          "definition_en": "To examine something closely, especially with a tool or by asking detailed questions; a close examination of this kind.",
+          "example_en": "Engineers probed the damaged pipe with a small camera.",
+          "example_zh": "工程师用小型摄像头探查了受损的管道。",
+          "prompt": "Engineers will ___ the damaged pipe with a small camera.",
+          "answer": [
+            "probe"
+          ],
+          "sense_key": "probe-prob-network",
+          "domain": "prob-test-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/probe"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "probation",
+          "pos": "noun",
+          "definition_zh": "新员工或新成员接受考察的试用期；见习期",
+          "definition_en": "A period in which a new employee or member is tested and observed before being accepted permanently.",
+          "example_en": "New staff remain on probation for the first three months.",
+          "example_zh": "新员工前三个月处于试用期。",
+          "prompt": "New staff remain on ___ for the first three months.",
+          "answer": [
+            "probation"
+          ],
+          "sense_key": "probation-prob-network",
+          "domain": "prob-test-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/probation"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "approve",
+          "pos": "verb",
+          "definition_zh": "认为某事可以接受而赞同；正式批准",
+          "definition_en": "To think that something is good or acceptable, or to officially agree to it.",
+          "example_en": "The board approved the plan after a long discussion.",
+          "example_zh": "董事会经过长时间讨论后批准了该计划。",
+          "prompt": "The board will ___ the plan after a long discussion.",
+          "answer": [
+            "approve"
+          ],
+          "sense_key": "approve-prob-network",
+          "domain": "prob-test-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/approve"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "reprobate",
+          "pos": "noun",
+          "definition_zh": "行为不端、道德败坏的人；恶棍",
+          "definition_en": "A person of bad moral character who behaves dishonestly or immorally.",
+          "example_en": "The novel follows a charming reprobate who cheats everyone he meets.",
+          "example_zh": "这部小说讲述一个逢人便骗、却颇有魅力的恶棍。",
+          "prompt": "The novel follows a charming ___ who cheats everyone he meets.",
+          "answer": [
+            "reprobate"
+          ],
+          "sense_key": "reprobate-prob-network",
+          "domain": "prob-test-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/reprobate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "prob：检验与证明词族",
+        "focus": "prob",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；probe 是整体借入，单独用历史箭头并附来源，不把所有含 prob 的词都当成同一条现代派生链。",
+        "nodes": [
+          {
+            "word": "probable",
+            "label": "很可能的"
+          },
+          {
+            "word": "probe",
+            "label": "探查；调查"
+          },
+          {
+            "word": "probation",
+            "label": "试用期"
+          },
+          {
+            "word": "approve",
+            "label": "赞同；批准"
+          },
+          {
+            "word": "reprobate",
+            "label": "堕落的人"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "probable": {
+            "memory": "prob（检验、证明）+ -able（能……的）：经得起证明的 → 很可能的。",
+            "caution": "probable 是形容词，表示“可能的”；“概率”通常用名词 probability，不要用 probable 直接代替。",
+            "syllables": [
+              "prob",
+              "a",
+              "ble"
+            ],
+            "phonetic": "'prɒbәbl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "prob",
+                "kind": "root",
+                "meaning": "检验；证明"
+              },
+              {
+                "text": "able",
+                "kind": "suffix",
+                "meaning": "能……的"
+              }
+            ],
+            "origin_note": "probable 经中古英语和古法语进入英语，来自拉丁 probabilis“可证明的、可信的”，源于 probare“检验、证明”；现代“很可能的”义由“可证明、可信”发展而来。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/probable"
+            ]
+          },
+          "probe": {
+            "memory": "prob 是“检验”；probe 保留“探查”义，像用探针伸进去查看。",
+            "caution": "probe 可作动词或名词；作名词可指探针、探测器，也可指调查。现代英语不宜再拆成 prob + e。",
+            "syllables": [
+              "probe"
+            ],
+            "phonetic": "prәub",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "probe",
+                "kind": "base",
+                "meaning": "整体词：探查；检验（源自拉丁 proba/probare）"
+              }
+            ],
+            "origin_note": "probe 的动词义借自拉丁 probare“检验、证明”，名词义来自晚期拉丁语 proba“检验、证明”；英语中先指探查工具，后扩展为深入调查。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/probe"
+            ]
+          },
+          "probation": {
+            "memory": "prob（检验）+ -ation（名词）：接受检验的一段时间 → 试用期。",
+            "caution": "probation 的常用义是“试用期、察看期”；法律语境还可指“缓刑”，本课取试用、考察义。",
+            "syllables": [
+              "pro",
+              "ba",
+              "tion"
+            ],
+            "phonetic": "prәu'beiʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "prob",
+                "kind": "root",
+                "meaning": "检验；证明"
+              },
+              {
+                "text": "ation",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "probation 经中古英语、古法语和拉丁语 probatio“检验、察看”进入英语，源于 probare“检验”；由“检验、察看”发展出试用期与缓刑义。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/probation"
+            ]
+          },
+          "approve": {
+            "memory": "ap-（ad- 的同化形式，朝向）+ prove（检验、证明）：判定为好的 → 赞同、批准。",
+            "caution": "approve 的 ap- 是 ad- 在 p 前的同化形式，不是“离开”；approve of 常表示“赞成某事”，approve 作及物动词常表示“批准”。",
+            "syllables": [
+              "ap",
+              "prove"
+            ],
+            "phonetic": "ә'pru:v",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ap",
+                "kind": "prefix",
+                "meaning": "ad- 的同化形式，表示朝向"
+              },
+              {
+                "text": "prove",
+                "kind": "base",
+                "meaning": "prob 的拼写变体：检验、证明"
+              }
+            ],
+            "origin_note": "approve 经中古英语和古法语 aprover 来自拉丁 approbare，由 ad-“朝向”与 probare“检验、判定”构成，原意是判定为好的、认可。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/approve"
+            ]
+          },
+          "reprobate": {
+            "memory": "re-（相反、否定）+ prob（检验、判定）+ -ate：被判定为不好、被拒绝的 → 堕落的人。",
+            "caution": "reprobate 是较正式、带文学色彩的贬义词；它还可作形容词“堕落的”和动词“斥责”，本课取名词义。",
+            "syllables": [
+              "rep",
+              "ro",
+              "bate"
+            ],
+            "phonetic": "'reprәubeit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "相反；否定"
+              },
+              {
+                "text": "prob",
+                "kind": "root",
+                "meaning": "检验；判定"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "拉丁分词词尾；构成名词或形容词"
+              }
+            ],
+            "origin_note": "reprobate 来自拉丁 reprobatus，是 reprobare“否定、拒绝、谴责”的过去分词；re- 表示相反或否定，probare 表示检验、判定。原意是被判定为不好、被拒绝的，后指道德败坏的人。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/reprobate"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "prob-root",
+          "nodes": [
+            {
+              "id": "prob-root",
+              "kind": "root",
+              "title": "prob",
+              "meaning": "检验 · 证明 · probare"
+            },
+            {
+              "id": "probe-rule",
+              "kind": "rule",
+              "title": "直接查验",
+              "meaning": "prob：探查、检验"
+            },
+            {
+              "id": "likely-rule",
+              "kind": "rule",
+              "title": "经得起检验",
+              "meaning": "prob + -able：可证明 → 很可能"
+            },
+            {
+              "id": "trial-rule",
+              "kind": "rule",
+              "title": "试用 · 考察",
+              "meaning": "prob + -ation：接受检验的时期"
+            },
+            {
+              "id": "judge-rule",
+              "kind": "rule",
+              "title": "判定 · 认可与否定",
+              "meaning": "ad- / re- + prob：判定为好或不好"
+            },
+            {
+              "id": "probable",
+              "kind": "word",
+              "word": "probable"
+            },
+            {
+              "id": "probe",
+              "kind": "word",
+              "word": "probe"
+            },
+            {
+              "id": "probation",
+              "kind": "word",
+              "word": "probation"
+            },
+            {
+              "id": "approve",
+              "kind": "word",
+              "word": "approve"
+            },
+            {
+              "id": "reprobate",
+              "kind": "word",
+              "word": "reprobate"
+            }
+          ],
+          "edges": [
+            {
+              "source": "prob-root",
+              "target": "probe-rule",
+              "label": "查验 · 探查",
+              "explanation": "prob 的核心是检验、试验；probe 直接保留“探查”义。",
+              "basis": "grouping"
+            },
+            {
+              "source": "prob-root",
+              "target": "likely-rule",
+              "label": "可证明 · 很可能",
+              "explanation": "能被证明、经得起检验的事情，就有较大可能发生。",
+              "basis": "grouping"
+            },
+            {
+              "source": "prob-root",
+              "target": "trial-rule",
+              "label": "试验 · 考察",
+              "explanation": "接受检验的一段时间，就是试用期或察看期。",
+              "basis": "grouping"
+            },
+            {
+              "source": "prob-root",
+              "target": "judge-rule",
+              "label": "判定好与不好",
+              "explanation": "probare 也指判定、认为好；加不同前缀形成赞同与否定。",
+              "basis": "grouping"
+            },
+            {
+              "source": "probe-rule",
+              "target": "probe",
+              "label": "整体借入：probe",
+              "explanation": "probe 经拉丁 proba/probare 进入英语，现代英语作为整体词使用，不按 prob + e 拆分。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/probe"
+              ]
+            },
+            {
+              "source": "likely-rule",
+              "target": "probable",
+              "label": "prob + -able",
+              "explanation": "prob“检验、证明”加 -able“能……的”，字面是“能被证明的”，现代常用义为“很可能的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "trial-rule",
+              "target": "probation",
+              "label": "prob + -ation",
+              "explanation": "prob“检验”加 -ation 构成名词，表示试验、察看期，现代常指试用期或缓刑。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "judge-rule",
+              "target": "approve",
+              "label": "ap- (ad-) + prove",
+              "explanation": "ap- 是 ad- 在 p 前的同化形式，表示“朝向”；approve 原意是判定为好的、认可。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "judge-rule",
+              "target": "reprobate",
+              "label": "re- + prob + -ate",
+              "explanation": "re- 表示相反、否定；reprobate 原意是被判定为不好、被拒绝的，后指堕落的人。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "prob 词族的核心是拉丁 probare“检验、证明、判定”，源自 probus“良好、正直”。probe 保留“探查”义；probable 由“可证明、可信”发展出“很可能”；probation 从“检验、察看”发展出试用期；approve 与 reprobate 分别表示判定为好与判定为不好。",
+          "stages": [
+            {
+              "label": "拉丁 probare",
+              "meaning": "检验、证明、判定（源自 probus“良好”）"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "probable、probation、approve、reprobate 等进入英语"
+            },
+            {
+              "label": "现代词义分化",
+              "meaning": "probe 探查；probable 很可能；probation 试用期；approve 赞同；reprobate 堕落的人"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/probable",
+            "https://en.wiktionary.org/wiki/probe",
+            "https://en.wiktionary.org/wiki/probation",
+            "https://en.wiktionary.org/wiki/approve",
+            "https://en.wiktionary.org/wiki/reprobate"
+          ]
+        }
+      }
+    }
+  ]
+}

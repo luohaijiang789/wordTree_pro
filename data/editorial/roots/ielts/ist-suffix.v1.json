@@ -1,0 +1,423 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ist-suffix",
+      "version": 1,
+      "title": "-ist：做……的人（人称后缀）",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -ist：它可追溯到希腊语施事后缀 -istēs，核心义是“做……的人”，可指从业者、研究者，也可指参与某项活动的人。先按词基所指的领域分成艺术与传播、研究与分析、旅行观光三条分支，再注意 artist 的历史借入身份、scientist 的 1834 年新造背景，以及 tourist 不是职业称谓；同一个后缀不能脱离词基随意套用。",
+      "senses": [
+        {
+          "word": "artist",
+          "pos": "noun",
+          "definition_zh": "从事绘画、雕塑等美术创作的人；艺术家",
+          "definition_en": "A person who creates art, especially paintings, drawings, or sculptures.",
+          "example_en": "The artist spent the morning sketching the harbour before the rain arrived.",
+          "example_zh": "这位艺术家上午一直在画港口速写，直到下雨才停下。",
+          "prompt": "The ___ spent the morning sketching the harbour before the rain arrived.",
+          "answer": [
+            "artist"
+          ],
+          "sense_key": "artist-ist-suffix-network",
+          "domain": "ist-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/artist"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "scientist",
+          "pos": "noun",
+          "definition_zh": "以系统观察和实验研究自然规律的人；科学家",
+          "definition_en": "A person who studies the natural world through systematic observation and experiment.",
+          "example_en": "The scientist repeated the experiment to make sure the result was reliable.",
+          "example_zh": "这位科学家重复了实验，以确保结果可靠。",
+          "prompt": "The ___ repeated the experiment to make sure the result was reliable.",
+          "answer": [
+            "scientist"
+          ],
+          "sense_key": "scientist-ist-suffix-network",
+          "domain": "ist-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/scientist"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "journalist",
+          "pos": "noun",
+          "definition_zh": "采集、撰写并报道新闻的人；新闻记者",
+          "definition_en": "A person who gathers, writes, and reports news for newspapers, magazines, or broadcast media.",
+          "example_en": "The journalist recorded the interview and checked every quotation before writing.",
+          "example_zh": "记者录下了采访，并在写作前核对了每一处引语。",
+          "prompt": "The ___ recorded the interview and checked every quotation before writing.",
+          "answer": [
+            "journalist"
+          ],
+          "sense_key": "journalist-ist-suffix-network",
+          "domain": "ist-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/journalist"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "tourist",
+          "pos": "noun / adjective",
+          "definition_zh": "到外地或外国观光旅行的人；也可作定语，表示与旅游有关的",
+          "definition_en": "A person who travels to a place for pleasure; also used before a noun to mean relating to such travel.",
+          "example_en": "A tourist asked us for directions to the old market.",
+          "example_zh": "一位游客向我们问去老市场的路。",
+          "prompt": "A ___ asked us for directions to the old market.",
+          "answer": [
+            "tourist"
+          ],
+          "sense_key": "tourist-ist-suffix-network",
+          "domain": "ist-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/tourist"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "economist",
+          "pos": "noun",
+          "definition_zh": "研究经济体系、经济政策或经济数据的人；经济学家",
+          "definition_en": "A person who studies economies, economic policy, or economic data.",
+          "example_en": "The economist warned that rising food prices could slow the recovery.",
+          "example_zh": "这位经济学家警告说，食品价格上涨可能拖慢复苏。",
+          "prompt": "The ___ warned that rising food prices could slow the recovery.",
+          "answer": [
+            "economist"
+          ],
+          "sense_key": "economist-ist-suffix-network",
+          "domain": "ist-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/economist"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-ist：做……的人（人称后缀）",
+        "focus": "-ist",
+        "note": "从左向右沿规则学习。根节点是表示“做……的人”的后缀 -ist；三条分支按词基所指的领域分组：艺术与传播、研究与分析、旅行观光。箭头表示现代可理解的构词分解，不把所有含 -ist 的词都当成同一条英语内部派生链；artist、economist 的历史借入身份在词条与来源注记中单独说明。",
+        "nodes": [
+          {
+            "word": "artist",
+            "label": "艺术家"
+          },
+          {
+            "word": "scientist",
+            "label": "科学家"
+          },
+          {
+            "word": "journalist",
+            "label": "新闻记者"
+          },
+          {
+            "word": "tourist",
+            "label": "游客"
+          },
+          {
+            "word": "economist",
+            "label": "经济学家"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "artist": {
+            "memory": "art（艺术）+ -ist（做……的人）：从事艺术创作的人 → 艺术家。",
+            "caution": "artist 主要指美术创作者（画家、雕塑家等）；演员、音乐演奏者通常用 actor、musician 等，不能一概用 artist。现代英语可按 art + -ist 理解，但 artist 是经法语 artiste 整体借入的词，不是英语内部新造。",
+            "syllables": [
+              "ar",
+              "tist"
+            ],
+            "phonetic": "'ɑ:tist",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "art",
+                "kind": "base",
+                "meaning": "艺术"
+              },
+              {
+                "text": "ist",
+                "kind": "suffix",
+                "meaning": "做……的人"
+              }
+            ],
+            "origin_note": "artist 经法语 artiste 来自晚期拉丁语 artista，根源是拉丁语 ars/art-“艺术”；现代英语把它分析为 art + -ist。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/artist",
+              "https://en.wiktionary.org/wiki/-ist"
+            ]
+          },
+          "scientist": {
+            "memory": "science 的词干 scient-（知识）+ -ist（做……的人）：研究知识的人 → 科学家。",
+            "caution": "science 变成 scientist 时词干是 scient-，不是 scien-，也不要拼成 sciencetist。scientist 是 19 世纪才出现的词，本义是“研究知识的人”，当时用来代替 natural philosopher。",
+            "syllables": [
+              "sci",
+              "en",
+              "tist"
+            ],
+            "phonetic": "'saiәntist",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "scient",
+                "kind": "base",
+                "meaning": "知识（science 的词干变化）"
+              },
+              {
+                "text": "ist",
+                "kind": "suffix",
+                "meaning": "做……的人"
+              }
+            ],
+            "origin_note": "scientist 由 William Whewell 于 1834 年仿照 artist 创制，取自拉丁语 scientia“知识”加 -ist；1834 年 3 月他匿名评论 Mary Somerville 的著作时首次使用该词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/scientist",
+              "https://en.wiktionary.org/wiki/-ist"
+            ]
+          },
+          "journalist": {
+            "memory": "journal（日报、期刊）+ -ist（做……的人）：为报刊采写新闻的人 → 新闻记者。",
+            "caution": "journalist 是采集、撰写并报道新闻的人；reporter 更侧重现场报道，两者不完全等同。拼写是 journal + ist，注意 journal 中间的 a 不能漏。",
+            "syllables": [
+              "jour",
+              "nal",
+              "ist"
+            ],
+            "phonetic": "'dʒә:nәlist",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "journal",
+                "kind": "base",
+                "meaning": "日报；期刊"
+              },
+              {
+                "text": "ist",
+                "kind": "suffix",
+                "meaning": "做……的人"
+              }
+            ],
+            "origin_note": "journalist 由 journal 加 -ist 构成；journal 经中古英语 journal、盎格鲁-诺曼语 jurnal“每日的”来自拉丁语 diurnalis，与 diurnus“每日的”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/journalist",
+              "https://en.wiktionary.org/wiki/journal",
+              "https://en.wiktionary.org/wiki/-ist"
+            ]
+          },
+          "tourist": {
+            "memory": "tour（旅行）+ -ist（参与……的人）：参加旅行、观光的人 → 游客。",
+            "caution": "tourist 不是职业称谓，-ist 在这里表示“参与某项活动的人”，不是“以……为业”。tourist 还可作定语，如 tourist industry“旅游业”。",
+            "syllables": [
+              "tour",
+              "ist"
+            ],
+            "phonetic": "'tuәrist",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "tour",
+                "kind": "base",
+                "meaning": "旅行；游览"
+              },
+              {
+                "text": "ist",
+                "kind": "suffix",
+                "meaning": "参与……的人"
+              }
+            ],
+            "origin_note": "tourist 由 tour 加 -ist 构成；tour 经中古英语 tour、古法语 tour/tourn 进入英语，与古法语动词 torner“转、环绕”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/tourist",
+              "https://en.wiktionary.org/wiki/tour",
+              "https://en.wiktionary.org/wiki/-ist"
+            ]
+          },
+          "economist": {
+            "memory": "economy 的词干 econom-（经济）+ -ist（做……的人）：研究经济的人 → 经济学家。",
+            "caution": "economy 去尾 y 加 -ist，拼作 econom- + -ist，不要写成 economyist。economist 指研究经济的人，不一定等于在金融行业工作的人。",
+            "syllables": [
+              "e",
+              "co",
+              "nom",
+              "ist"
+            ],
+            "phonetic": "i:'kɒnәmist",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "econom",
+                "kind": "base",
+                "meaning": "经济（economy 去尾 y 的词干）"
+              },
+              {
+                "text": "ist",
+                "kind": "suffix",
+                "meaning": "做……的人"
+              }
+            ],
+            "origin_note": "economist 经中古法语 économiste“管理家计的人”进入英语，现代也可按 economy + -ist 分析；economy 源自希腊语 oikonomia“家计管理”，由 oikos“家”与 némō“分配、管理”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/economist",
+              "https://en.wiktionary.org/wiki/economy",
+              "https://en.wiktionary.org/wiki/-ist"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ist-root",
+          "nodes": [
+            {
+              "id": "ist-root",
+              "kind": "root",
+              "title": "-ist",
+              "meaning": "做……的人 · 希腊 -istēs / 拉丁 -ista"
+            },
+            {
+              "id": "creator-rule",
+              "kind": "rule",
+              "title": "创作与传播",
+              "meaning": "art / journal + -ist"
+            },
+            {
+              "id": "researcher-rule",
+              "kind": "rule",
+              "title": "研究与分析",
+              "meaning": "scient- / econom- + -ist"
+            },
+            {
+              "id": "visitor-rule",
+              "kind": "rule",
+              "title": "旅行观光",
+              "meaning": "tour + -ist：参与者，不是职业"
+            },
+            {
+              "id": "artist",
+              "kind": "word",
+              "word": "artist"
+            },
+            {
+              "id": "scientist",
+              "kind": "word",
+              "word": "scientist"
+            },
+            {
+              "id": "journalist",
+              "kind": "word",
+              "word": "journalist"
+            },
+            {
+              "id": "tourist",
+              "kind": "word",
+              "word": "tourist"
+            },
+            {
+              "id": "economist",
+              "kind": "word",
+              "word": "economist"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ist-root",
+              "target": "creator-rule",
+              "label": "用作品或文字表达",
+              "explanation": "-ist 加在艺术或文字工作的词基上，表示从事这项工作的人。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ist-root",
+              "target": "researcher-rule",
+              "label": "研究某个领域",
+              "explanation": "-ist 也可加在表示知识领域的词基上，表示系统研究该领域的人。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ist-root",
+              "target": "visitor-rule",
+              "label": "参与某项活动",
+              "explanation": "-ist 不只表示职业，也可表示参与某项活动的人；tourist 就是参加旅行观光的人。",
+              "basis": "grouping"
+            },
+            {
+              "source": "creator-rule",
+              "target": "artist",
+              "label": "art + -ist",
+              "explanation": "art“艺术”加 -ist“做……的人”，得到从事艺术创作的人。历史上 artist 是经法语 artiste 整体借入的，按现代构词可这样分解。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "creator-rule",
+              "target": "journalist",
+              "label": "journal + -ist",
+              "explanation": "journal“日报、期刊”加 -ist“做……的人”，得到为报刊采写新闻的人。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "researcher-rule",
+              "target": "scientist",
+              "label": "scient- + -ist（science 词干）",
+              "explanation": "science“科学”的词干 scient- 加 -ist；scientist 是 1834 年仿照 artist 创制的词。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "researcher-rule",
+              "target": "economist",
+              "label": "econom- + -ist（economy 去尾 y）",
+              "explanation": "economy“经济”去尾 y 得 econom-，加 -ist“做……的人”，表示研究经济的人；economist 历史上经中古法语 économiste 进入英语。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "visitor-rule",
+              "target": "tourist",
+              "label": "tour + -ist",
+              "explanation": "tour“旅行”加 -ist，表示参加旅行观光的人；这里指活动参与者，不是职业称谓。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-ist 是可追溯到希腊语 -istēs 的人称后缀，经拉丁语 -ista 和古法语 -iste 进入英语，核心义是“做……的人”。本课五个词都指人，但成词路径不同：artist 经法语整体借入；scientist 是 1834 年仿照 artist 新造；journalist、tourist 是英语内部由 journal、tour 加 -ist 构成；economist 经中古法语 économiste 进入英语。",
+          "stages": [
+            {
+              "label": "希腊语 -istēs",
+              "meaning": "由 -ízō 与施事后缀 -tēs 构成"
+            },
+            {
+              "label": "拉丁 -ista / 法语 -iste",
+              "meaning": "经拉丁语和古法语进入中古英语"
+            },
+            {
+              "label": "现代英语 -ist",
+              "meaning": "构成从业者、研究者或活动参与者名词"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-ist",
+            "https://en.wiktionary.org/wiki/artist",
+            "https://en.wiktionary.org/wiki/scientist",
+            "https://en.wiktionary.org/wiki/journalist",
+            "https://en.wiktionary.org/wiki/tourist",
+            "https://en.wiktionary.org/wiki/economist"
+          ]
+        }
+      }
+    }
+  ]
+}

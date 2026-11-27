@@ -1,0 +1,481 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "loqu-log-family",
+      "version": 1,
+      "title": "loqu / log：说话与言语词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树分清两个表示“说话、言语”的来源：拉丁 loqui 给出 eloquent（说得好）和 loquacious（说得多），希腊 logos 给出 dialogue（对话）、monologue（独白）、prologue（序言）和 logic（道理、推理）。loqu 与 log 意思相近，但不是同一条历史词根，不把 logic 说成 loqui 的后代。",
+      "senses": [
+        {
+          "word": "eloquent",
+          "pos": "adjective",
+          "definition_zh": "口才好、表达流畅且能把话说得有说服力的",
+          "definition_en": "Speaking or writing in a clear, fluent, and persuasive way.",
+          "example_en": "Her eloquent speech persuaded the committee to approve the plan.",
+          "example_zh": "她富有说服力的发言让委员会批准了这项计划。",
+          "prompt": "Her ___ speech persuaded the committee to approve the plan.",
+          "answer": [
+            "eloquent"
+          ],
+          "sense_key": "eloquent-loqu-log-network",
+          "domain": "loqu-log-speech-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/eloquent"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "loquacious",
+          "pos": "adjective",
+          "definition_zh": "话多的；健谈的，常暗示说得过多",
+          "definition_en": "Tending to talk a great deal; very talkative.",
+          "example_en": "Our loquacious neighbour turned a quick hello into a twenty-minute conversation.",
+          "example_zh": "我们那位健谈的邻居把一句简短问候变成二十分钟的聊天。",
+          "prompt": "Our ___ neighbour turned a quick hello into a twenty-minute conversation.",
+          "answer": [
+            "loquacious"
+          ],
+          "sense_key": "loquacious-loqu-log-network",
+          "domain": "loqu-log-speech-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/loquacious"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "dialogue",
+          "pos": "noun",
+          "definition_zh": "对话；两人或多人之间的交谈，也指作品中的对白",
+          "definition_en": "A conversation between two or more people, especially one written for a book, play, or film.",
+          "example_en": "The film uses sharp dialogue to show the tension between the two sisters.",
+          "example_zh": "这部电影用犀利的对白表现两姐妹之间的紧张关系。",
+          "prompt": "The film uses sharp ___ to show the tension between the two sisters.",
+          "answer": [
+            "dialogue"
+          ],
+          "sense_key": "dialogue-loqu-log-network",
+          "domain": "loqu-log-speech-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/dialogue"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "monologue",
+          "pos": "noun",
+          "definition_zh": "独白；一个人独自说的长篇话",
+          "definition_en": "A long speech by one person, especially in a play or film.",
+          "example_en": "The play opens with a quiet monologue about the narrator's childhood.",
+          "example_zh": "这部戏以一段安静的独白开场，讲述叙述者的童年。",
+          "prompt": "The play opens with a quiet ___ about the narrator's childhood.",
+          "answer": [
+            "monologue"
+          ],
+          "sense_key": "monologue-loqu-log-network",
+          "domain": "loqu-log-speech-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/monologue"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "prologue",
+          "pos": "noun",
+          "definition_zh": "序言；开场白；作品开头的序幕",
+          "definition_en": "A short introduction at the beginning of a book, play, or other work.",
+          "example_en": "The prologue explains how the narrator lost his memory.",
+          "example_zh": "序言解释了叙述者如何失去记忆。",
+          "prompt": "The ___ explains how the narrator lost his memory.",
+          "answer": [
+            "prologue"
+          ],
+          "sense_key": "prologue-loqu-log-network",
+          "domain": "loqu-log-speech-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/prologue"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "logic",
+          "pos": "noun",
+          "definition_zh": "逻辑；推理方法；条理",
+          "definition_en": "The system or method of reasoning, or the quality of clear and sensible thinking.",
+          "example_en": "The detective used careful logic to connect the two clues.",
+          "example_zh": "侦探用缜密的逻辑把两条线索联系起来。",
+          "prompt": "The detective used careful ___ to connect the two clues.",
+          "answer": [
+            "logic"
+          ],
+          "sense_key": "logic-loqu-log-network",
+          "domain": "loqu-log-speech-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/logic"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "loqu / log：说话与言语词族",
+        "focus": "loqu/log",
+        "note": "从左向右沿规则学习。loqu 来自拉丁 loqui，log 来自希腊 logos；本课按“说话、言语”义合并学习，但不表示两者同源。箭头表示现代构词或学习分支，不是完整历史时间线。",
+        "nodes": [
+          {
+            "word": "eloquent",
+            "label": "有口才的"
+          },
+          {
+            "word": "loquacious",
+            "label": "话多的"
+          },
+          {
+            "word": "dialogue",
+            "label": "对话"
+          },
+          {
+            "word": "monologue",
+            "label": "独白"
+          },
+          {
+            "word": "prologue",
+            "label": "序言"
+          },
+          {
+            "word": "logic",
+            "label": "逻辑"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "eloquent": {
+            "memory": "e-（出）+ loqu（说）+ -ent（形容词）：能把话说出来、说得漂亮 → 有口才的。",
+            "caution": "eloquent 强调表达有力，不等于话多；别与 loquacious 混用。开头的 e- 是 ex- 在历史词形中的缩减，不宜当作现代英语能随意加的前缀。",
+            "syllables": [
+              "el",
+              "o",
+              "quent"
+            ],
+            "phonetic": "'elәkwәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "e",
+                "kind": "prefix",
+                "meaning": "出（ex- 的缩减形式）"
+              },
+              {
+                "text": "loqu",
+                "kind": "root",
+                "meaning": "说"
+              },
+              {
+                "text": "ent",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ],
+            "origin_note": "eloquent 经古法语进入英语，源于拉丁 eloquens，是 eloqui“说出口”的现在分词；由 ex-“出”+ loqui“说”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/eloquent"
+            ]
+          },
+          "loquacious": {
+            "memory": "loqu（说）+ -acious（倾向于……的）：爱说、说个不停 → 话多的。",
+            "caution": "loquacious 往往带“话太多”的意味，比中性的 talkative 更书面；不是“口才好”的褒义词。",
+            "syllables": [
+              "lo",
+              "qua",
+              "cious"
+            ],
+            "phonetic": "lәu'kweiʃәs",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "loqu",
+                "kind": "root",
+                "meaning": "说"
+              },
+              {
+                "text": "acious",
+                "kind": "suffix",
+                "meaning": "倾向于……的"
+              }
+            ],
+            "origin_note": "loquacious 来自拉丁 loquax“爱说话的”，源于 loqui“说”；英语中可分析为 loqu + -acious，但 -acious 是借入的形容词构词成分。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/loquacious"
+            ]
+          },
+          "dialogue": {
+            "memory": "dia-（在两者之间）+ log（言语）：两人之间来回说话 → 对话。",
+            "caution": "本课取名词“对话”；英式拼写 dialogue，美式也常见 dialog。不要把它拆成 dia + 现代英语自由词 log（原木）。",
+            "syllables": [
+              "di",
+              "a",
+              "logue"
+            ],
+            "phonetic": "'daiәlɒg",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dia",
+                "kind": "prefix",
+                "meaning": "穿过；在……之间"
+              },
+              {
+                "text": "logue",
+                "kind": "base",
+                "meaning": "log 的词形变化：言语"
+              }
+            ],
+            "origin_note": "dialogue 经古法语、拉丁语来自希腊 διάλογος (diálogos)，由 διά“穿过、之间”+ λόγος“言语、话”组成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/dialogue"
+            ]
+          },
+          "monologue": {
+            "memory": "mono-（独自、单一）+ log（言语）：一个人说的一长段话 → 独白。",
+            "caution": "monologue 既可指戏剧独白，也可指一个人长篇大论；与 dialogue（对话）相对。",
+            "syllables": [
+              "mon",
+              "o",
+              "logue"
+            ],
+            "phonetic": "'mɔnәlɔ^",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。monologue 末尾的 ^ 符号按 ECDICT 快照原样保留，未改写为标准 IPA。",
+            "parts": [
+              {
+                "text": "mono",
+                "kind": "prefix",
+                "meaning": "独自；单一"
+              },
+              {
+                "text": "logue",
+                "kind": "base",
+                "meaning": "log 的词形变化：言语"
+              }
+            ],
+            "origin_note": "monologue 经法语进入英语，源自希腊 μονόλογος (monólogos)，由 μόνος“独自”+ λόγος“言语”组成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/monologue"
+            ]
+          },
+          "prologue": {
+            "memory": "pro-（在前）+ log（言语）：作品前面的话 → 序言、开场白。",
+            "caution": "prologue 是开头的引言；结尾的对应部分是 epilogue。不要把 pro- 理解成“支持”。",
+            "syllables": [
+              "pro",
+              "logue"
+            ],
+            "phonetic": "'prәulɒ:g",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pro",
+                "kind": "prefix",
+                "meaning": "在前"
+              },
+              {
+                "text": "logue",
+                "kind": "base",
+                "meaning": "log 的词形变化：言语"
+              }
+            ],
+            "origin_note": "prologue 经古法语、拉丁语来自希腊 πρόλογος (prólogos)，由 πρό“在前”+ λόγος“言语”组成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/prologue"
+            ]
+          },
+          "logic": {
+            "memory": "log（言语、道理）+ -ic（……的学问）：研究正确推理的学问 → 逻辑。",
+            "caution": "logic 的核心是推理与条理，不只是“说话”。也不要把所有含 log 的现代词都归入本族：原木 log、标识 logo 另有来源。",
+            "syllables": [
+              "log",
+              "ic"
+            ],
+            "phonetic": "'lɒdʒik",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "log",
+                "kind": "root",
+                "meaning": "言语；道理"
+              },
+              {
+                "text": "ic",
+                "kind": "suffix",
+                "meaning": "……的学问；形容词或名词形式"
+              }
+            ],
+            "origin_note": "logic 经古法语 logique、拉丁语 logica 来自希腊 λογική (logikḗ)，是 λόγος“言语、道理、理性”的形容词形式；希腊语 λογική (τέχνη) 指与推理相关的技艺，现代英语义侧重推理规则。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/logic"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "loqu-log-root",
+          "nodes": [
+            {
+              "id": "loqu-log-root",
+              "kind": "root",
+              "title": "loqu / log",
+              "meaning": "说话；言语 · loqui / logos"
+            },
+            {
+              "id": "speak-out-rule",
+              "kind": "rule",
+              "title": "loqu：说出口",
+              "meaning": "拉丁 loqui：说得好、说得多"
+            },
+            {
+              "id": "speech-scene-rule",
+              "kind": "rule",
+              "title": "log：言语的场景",
+              "meaning": "dia- 之间 / mono- 独自 / pro- 在前 + log"
+            },
+            {
+              "id": "logos-reason-rule",
+              "kind": "rule",
+              "title": "logos：道理与推理",
+              "meaning": "logic：从言语到推理的学问"
+            },
+            {
+              "id": "eloquent",
+              "kind": "word",
+              "word": "eloquent"
+            },
+            {
+              "id": "loquacious",
+              "kind": "word",
+              "word": "loquacious"
+            },
+            {
+              "id": "dialogue",
+              "kind": "word",
+              "word": "dialogue"
+            },
+            {
+              "id": "monologue",
+              "kind": "word",
+              "word": "monologue"
+            },
+            {
+              "id": "prologue",
+              "kind": "word",
+              "word": "prologue"
+            },
+            {
+              "id": "logic",
+              "kind": "word",
+              "word": "logic"
+            }
+          ],
+          "edges": [
+            {
+              "source": "loqu-log-root",
+              "target": "speak-out-rule",
+              "label": "loqui：说",
+              "explanation": "拉丁 loqui 表示“说、说话”。这一支看说话的能力和习惯：说得好、说得多。",
+              "basis": "grouping"
+            },
+            {
+              "source": "loqu-log-root",
+              "target": "speech-scene-rule",
+              "label": "logos：言语",
+              "explanation": "希腊 logos 表示“言语、话”，也能指道理。加上 dia-、mono-、pro- 后，表示对话、独白、序言等不同说话场景。",
+              "basis": "grouping"
+            },
+            {
+              "source": "loqu-log-root",
+              "target": "logos-reason-rule",
+              "label": "logos：道理 · 推理",
+              "explanation": "logos 不只指“话”，也可指道理、理性。logic 从“关于推理的学问”发展而来，因此单独成支，避免与单纯“说话”混在一起。",
+              "basis": "grouping"
+            },
+            {
+              "source": "speak-out-rule",
+              "target": "eloquent",
+              "label": "e(x)- + loqu + -ent",
+              "explanation": "ex-“出”缩减为 e-，加 loqu“说”和形容词 -ent，表示能把话说出来、说得有说服力。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "speak-out-rule",
+              "target": "loquacious",
+              "label": "loqu + -acious",
+              "explanation": "loqu“说”加 -acious“倾向于……的”，表示爱说话、话多的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "speech-scene-rule",
+              "target": "dialogue",
+              "label": "dia- + logue",
+              "explanation": "dia- 表示“在两者之间、穿过”，加 log“言语”，表示两人或多人之间的对话。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "speech-scene-rule",
+              "target": "monologue",
+              "label": "mono- + logue",
+              "explanation": "mono- 表示“独自、单一”，加 log“言语”，表示一个人说的独白。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "speech-scene-rule",
+              "target": "prologue",
+              "label": "pro- + logue",
+              "explanation": "pro- 表示“在前”，加 log“言语”，表示作品开头的话，即序言、开场白。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "logos-reason-rule",
+              "target": "logic",
+              "label": "log + -ic",
+              "explanation": "logic 经法语和拉丁语借入，来自希腊 logikē“与 logos（道理、理性）相关的（技艺）”；现代词形可拆作 log + -ic，但它是历史借词，不是英语内部随意新造的组合。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "本课把两个来源放在一起学：拉丁 loqui“说”形成 loqu- 词族（eloquent、loquacious）；希腊 logos“言语、道理”形成 log- 词族（dialogue、monologue、prologue、logic）。现代英语可借这些成分理解词义，但各词是经法语或拉丁语借入，不能把箭头当成英语内部的完整派生史，也不能把两个来源说成同一条词根。",
+          "stages": [
+            {
+              "label": "拉丁 loqui",
+              "meaning": "说；说话 → loqu-：eloquent、loquacious"
+            },
+            {
+              "label": "希腊 logos",
+              "meaning": "言语、话、道理 → log-：dialogue、monologue、prologue、logic"
+            },
+            {
+              "label": "英语借入与现代词形",
+              "meaning": "经法语、拉丁语进入英语；现代拆解只作学习辅助，不等于英语内部自由造词"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/eloquent",
+            "https://en.wiktionary.org/wiki/loquacious",
+            "https://en.wiktionary.org/wiki/dialogue",
+            "https://en.wiktionary.org/wiki/monologue",
+            "https://en.wiktionary.org/wiki/prologue",
+            "https://en.wiktionary.org/wiki/logic"
+          ]
+        }
+      }
+    }
+  ]
+}

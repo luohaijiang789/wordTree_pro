@@ -1,0 +1,402 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ize-ise-suffix",
+      "version": 1,
+      "title": "-ize/-ise：使……化的动词后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -ize/-ise：核心义是“使……化、使成为”，可追溯到希腊 -izein / 拉丁 -izāre。按词干词性分两支：名词 organ、critic 加 -ize 表示“使成为……、像……一样行事”；形容词 real、modern、global 加 -ize 表示“使变得……”。-ize 与 -ise 是同一后缀的两种拼写，本课按任务词形统一用 -ize；realize 的常用义“意识到”是词义发展结果，不能只按字面“使成为真实”理解。",
+      "senses": [
+        {
+          "word": "organize",
+          "pos": "verb",
+          "definition_zh": "把人、事物或活动安排成有序的整体，使各部分协同运作；组织、安排",
+          "definition_en": "To arrange people, things, or activities into an ordered structure so that they can work together.",
+          "example_en": "Volunteers organize the donated books by reading level before the school sale.",
+          "example_zh": "志愿者在学校义卖前按阅读水平整理捐赠的书籍。",
+          "prompt": "Volunteers ___ the donated books by reading level before the school sale.",
+          "answer": [
+            "organize"
+          ],
+          "sense_key": "organize-ize-ise-suffix-network",
+          "domain": "ize-ise-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/organize"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "realize",
+          "pos": "verb",
+          "definition_zh": "开始知道或明白某个事实、情况；意识到、认识到",
+          "definition_en": "To become aware of a fact or situation that you did not fully understand before.",
+          "example_en": "Many drivers do not realize how much fuel they waste while waiting in traffic.",
+          "example_zh": "许多司机没有意识到自己在堵车等待时浪费了多少燃油。",
+          "prompt": "Many drivers do not ___ how much fuel they waste while waiting in traffic.",
+          "answer": [
+            "realize"
+          ],
+          "sense_key": "realize-ize-ise-suffix-network",
+          "domain": "ize-ise-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/realize"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "modernize",
+          "pos": "verb",
+          "definition_zh": "更新设备、制度或方法，使其符合现代标准；使现代化",
+          "definition_en": "To update equipment, systems, or methods so that they meet present-day standards.",
+          "example_en": "The hospital plans to modernize its booking system next year.",
+          "example_zh": "这家医院计划明年更新其预约系统。",
+          "prompt": "The hospital plans to ___ its booking system next year.",
+          "answer": [
+            "modernize"
+          ],
+          "sense_key": "modernize-ize-ise-suffix-network",
+          "domain": "ize-ise-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/modernize"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "criticize",
+          "pos": "verb",
+          "definition_zh": "指出某人或某事的缺点并加以评判；批评",
+          "definition_en": "To point out the faults of someone or something, often in a detailed or public way.",
+          "example_en": "Good editors criticize the draft, not the writer.",
+          "example_zh": "好的编辑批评的是稿件，而不是作者。",
+          "prompt": "Good editors ___ the draft, not the writer.",
+          "answer": [
+            "criticize"
+          ],
+          "sense_key": "criticize-ize-ise-suffix-network",
+          "domain": "ize-ise-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/criticize"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "globalize",
+          "pos": "verb",
+          "definition_zh": "使业务、文化或影响扩展到世界各地；使全球化",
+          "definition_en": "To make something operate, spread, or be recognized throughout the world.",
+          "example_en": "Streaming services have helped globalize local films and music.",
+          "example_zh": "流媒体服务推动了本地电影和音乐的全球化。",
+          "prompt": "Streaming services have helped ___ local films and music.",
+          "answer": [
+            "globalize"
+          ],
+          "sense_key": "globalize-ize-ise-suffix-network",
+          "domain": "ize-ise-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/globalize"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-ize/-ise：使……化的动词后缀",
+        "focus": "-ize/-ise",
+        "note": "从左向右沿规则学习。根节点是表示“使……化、使成为”的 -ize/-ise 后缀；按词干词性分两支：名词 organ、critic 直接加 -ize，形容词 real、modern、global 直接加 -ize。箭头表示现代可理解的构词或学习分支，不把历史借入当成英语内部的直接派生；-ise 是英式拼写变体，本课按任务词形统一用 -ize。",
+        "nodes": [
+          {
+            "word": "organize",
+            "label": "组织"
+          },
+          {
+            "word": "realize",
+            "label": "意识到"
+          },
+          {
+            "word": "modernize",
+            "label": "使现代化"
+          },
+          {
+            "word": "criticize",
+            "label": "批评"
+          },
+          {
+            "word": "globalize",
+            "label": "使全球化"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "organize": {
+            "memory": "organ（器官；机构）+ -ize（使……化）：把零散的部分组织成一个能运转的整体。",
+            "caution": "本课取“组织、安排”义；organize 也可指“筹办活动”。英式拼写常作 organise，本课按任务词形统一用 -ize。",
+            "syllables": [
+              "or",
+              "gan",
+              "ize"
+            ],
+            "phonetic": "'ɒ:gәnaiz",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "organ",
+                "kind": "base",
+                "meaning": "器官；机构（拉丁 organum）"
+              },
+              {
+                "text": "ize",
+                "kind": "suffix",
+                "meaning": "使……化、使成为"
+              }
+            ],
+            "origin_note": "organize 经法语 organiser 追溯到中古拉丁 organizare；词干 organ 来自拉丁 organum“工具、器官”，最终与希腊 organon 相关；-ize 对应希腊 -izein / 拉丁 -izāre 动词后缀。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/organize"
+            ]
+          },
+          "realize": {
+            "memory": "real（真实的）+ -ize（使……化）：让事实在头脑中变得真实 → 意识到。",
+            "caution": "本课取“意识到”义，不取“实现（目标）”义；英式拼写常作 realise。不要与名词 reality 混淆。",
+            "syllables": [
+              "re",
+              "al",
+              "ize"
+            ],
+            "phonetic": "'riәlaiz",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "real",
+                "kind": "base",
+                "meaning": "真实的"
+              },
+              {
+                "text": "ize",
+                "kind": "suffix",
+                "meaning": "使……化、使成为"
+              }
+            ],
+            "origin_note": "realize 借自法语 réaliser 或按 real + -ize 构成，字面义是“使成为真实”；“意识到”是英语中发展出的常用义。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/realize"
+            ]
+          },
+          "modernize": {
+            "memory": "modern（现代的）+ -ize（使……化）：使设备或制度变得现代 → 现代化。",
+            "caution": "modernize 可作及物或不及物动词；英式拼写常作 modernise。注意 modern 是形容词，modernize 是动词。",
+            "syllables": [
+              "mod",
+              "ern",
+              "ize"
+            ],
+            "phonetic": "'mɒdәnaiz",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "modern",
+                "kind": "base",
+                "meaning": "现代的"
+              },
+              {
+                "text": "ize",
+                "kind": "suffix",
+                "meaning": "使……化、使成为"
+              }
+            ],
+            "origin_note": "modernize 由 modern + -ize 构成，可能受法语 moderniser 影响；modern 来自拉丁 modernus“近来的”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/modernize"
+            ]
+          },
+          "criticize": {
+            "memory": "critic（批评者；评论家）+ -ize（使……化/使成为）：像批评者一样作出判断 → 批评。",
+            "caution": "criticize 是动词；critic 是“批评者”，criticism 是“批评（名词）”。英式拼写常作 criticise。",
+            "syllables": [
+              "crit",
+              "i",
+              "cize"
+            ],
+            "phonetic": "'kritisaiz",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "critic",
+                "kind": "base",
+                "meaning": "批评者；评论家"
+              },
+              {
+                "text": "ize",
+                "kind": "suffix",
+                "meaning": "使……化、使成为"
+              }
+            ],
+            "origin_note": "criticize 由 critic + -ize 构成，可能受法语 critiquer 影响；critic 来自拉丁 criticus，最终源自希腊 kritikos“能判断的”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/criticize"
+            ]
+          },
+          "globalize": {
+            "memory": "global（全球的）+ -ize（使……化）：使业务或影响扩展到全球 → 全球化。",
+            "caution": "globalize 是动词；global 是形容词，globalization 是名词。英式拼写常作 globalise。",
+            "syllables": [
+              "glob",
+              "al",
+              "ize"
+            ],
+            "phonetic": "'ɡlәubәlaiz",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "global",
+                "kind": "base",
+                "meaning": "全球的"
+              },
+              {
+                "text": "ize",
+                "kind": "suffix",
+                "meaning": "使……化、使成为"
+              }
+            ],
+            "origin_note": "globalize 由 global + -ize 构成，是近现代英语新词；global 由 globe + -al 构成，globe 源自拉丁 globus“球体”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/globalize"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ize-ise-root",
+          "nodes": [
+            {
+              "id": "ize-ise-root",
+              "kind": "root",
+              "title": "-ize/-ise",
+              "meaning": "使……化、使成为 · 希腊 -izein / 拉丁 -izāre"
+            },
+            {
+              "id": "noun-rule",
+              "kind": "rule",
+              "title": "名词词干 + -ize",
+              "meaning": "organ / critic + -ize：使成为……、像……一样行事"
+            },
+            {
+              "id": "adj-rule",
+              "kind": "rule",
+              "title": "形容词词干 + -ize",
+              "meaning": "real / modern / global + -ize：使变得……"
+            },
+            {
+              "id": "organize",
+              "kind": "word",
+              "word": "organize"
+            },
+            {
+              "id": "criticize",
+              "kind": "word",
+              "word": "criticize"
+            },
+            {
+              "id": "realize",
+              "kind": "word",
+              "word": "realize"
+            },
+            {
+              "id": "modernize",
+              "kind": "word",
+              "word": "modernize"
+            },
+            {
+              "id": "globalize",
+              "kind": "word",
+              "word": "globalize"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ize-ise-root",
+              "target": "noun-rule",
+              "label": "名词 + -ize",
+              "explanation": "organ“器官、机构”和 critic“批评者”都是名词词干，接 -ize 后构成动词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ize-ise-root",
+              "target": "adj-rule",
+              "label": "形容词 + -ize",
+              "explanation": "real、modern、global 都是形容词词干，接 -ize 后表示“使变得……”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "noun-rule",
+              "target": "organize",
+              "label": "organ + -ize",
+              "explanation": "organ“器官、机构”加 -ize“使……化”，得到“把部分组成能运转的整体 → 组织”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "noun-rule",
+              "target": "criticize",
+              "label": "critic + -ize",
+              "explanation": "critic“批评者”加 -ize“使……化、使成为”，得到“像批评者一样评判 → 批评”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "adj-rule",
+              "target": "realize",
+              "label": "real + -ize",
+              "explanation": "real“真实的”加 -ize，字面是“使成为真实”；现代常用义是“意识到”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "adj-rule",
+              "target": "modernize",
+              "label": "modern + -ize",
+              "explanation": "modern“现代的”加 -ize“使……化”，得到“使现代化”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "adj-rule",
+              "target": "globalize",
+              "label": "global + -ize",
+              "explanation": "global“全球的”加 -ize“使……化”，得到“使全球化”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-ize/-ise 是构成动词的后缀，核心义是“使……化、使成为”，可追溯到希腊 -izein / 拉丁 -izāre；英语中 -ize 与 -ise 是同一后缀的两种拼写。organ、critic 等名词词干和 real、modern、global 等形容词词干加 -ize 构成动词；各词多有法语或拉丁语借入背景，现代拆分只用于学习，不等同于英语内部的直接派生史。",
+          "stages": [
+            {
+              "label": "希腊 -izein / 拉丁 -izāre",
+              "meaning": "动词后缀，表示使……化、使成为"
+            },
+            {
+              "label": "英语 -ize / -ise",
+              "meaning": "同一后缀的两种拼写；-ise 常见于英式英语"
+            },
+            {
+              "label": "现代英语构词",
+              "meaning": "real、modern、global 等词干加 -ize 构成动词"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/organize",
+            "https://en.wiktionary.org/wiki/realize",
+            "https://en.wiktionary.org/wiki/modernize",
+            "https://en.wiktionary.org/wiki/criticize",
+            "https://en.wiktionary.org/wiki/globalize"
+          ]
+        }
+      }
+    }
+  ]
+}

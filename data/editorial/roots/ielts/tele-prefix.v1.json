@@ -1,0 +1,434 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "tele-prefix",
+      "version": 1,
+      "title": "tele-：远与远距离构词",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 tele-：核心是希腊 tēle“远”。先按“远传声音、远距离通讯、远距离观看、远距离感知”分清 telephone、telecommunication、television、telescope、telepathy，再注意它们多是近代用希腊词素构成的术语，不是古希腊语原词。",
+      "senses": [
+        {
+          "word": "telephone",
+          "pos": "noun / verb",
+          "definition_zh": "通过电线或无线电远距离传递声音的设备；用电话联系",
+          "definition_en": "A device that carries voices over a distance so that people can talk to each other; to contact someone using such a device.",
+          "example_en": "She picked up the telephone and called the clinic.",
+          "example_zh": "她拿起电话，打给诊所。",
+          "prompt": "She picked up the ___ and called the clinic.",
+          "answer": [
+            "telephone"
+          ],
+          "sense_key": "telephone-tele-prefix-network",
+          "domain": "tele-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/telephone"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "television",
+          "pos": "noun",
+          "definition_zh": "通过电信号远距离传送活动图像和声音的技术或接收设备；电视",
+          "definition_en": "A system that sends moving images and sound over a distance, or the device that receives them.",
+          "example_en": "We watched the documentary on television last night.",
+          "example_zh": "我们昨晚在电视上看了那部纪录片。",
+          "prompt": "We watched the documentary on ___ last night.",
+          "answer": [
+            "television"
+          ],
+          "sense_key": "television-tele-prefix-network",
+          "domain": "tele-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/television"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "telescope",
+          "pos": "noun",
+          "definition_zh": "利用透镜或反射镜观察远处物体的光学仪器；望远镜",
+          "definition_en": "An instrument that makes distant objects appear larger and clearer, especially one used to observe the sky.",
+          "example_en": "Through the telescope, we could see the rings around Saturn.",
+          "example_zh": "通过望远镜，我们能看到土星周围的光环。",
+          "prompt": "Through the ___, we could see the rings around Saturn.",
+          "answer": [
+            "telescope"
+          ],
+          "sense_key": "telescope-tele-prefix-network",
+          "domain": "tele-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/telescope"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "telecommunication",
+          "pos": "noun",
+          "definition_zh": "借助电缆、无线电等远距离传递信息的通讯技术或行业；电信",
+          "definition_en": "The technology or industry of sending information over long distances using electrical or radio signals.",
+          "example_en": "The new cable improved telecommunication between the two islands.",
+          "example_zh": "新电缆改善了两座岛屿之间的电信联络。",
+          "prompt": "The new cable improved ___ between the two islands.",
+          "answer": [
+            "telecommunication"
+          ],
+          "sense_key": "telecommunication-tele-prefix-network",
+          "domain": "tele-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/telecommunication"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "telepathy",
+          "pos": "noun",
+          "definition_zh": "不经由已知感官、直接感知他人思想的假想能力；传心术，心灵感应",
+          "definition_en": "The supposed ability to communicate thoughts or feelings directly from one mind to another without speech or other senses.",
+          "example_en": "The twins joked that they shared a kind of telepathy.",
+          "example_zh": "这对双胞胎开玩笑说他们之间有某种心灵感应。",
+          "prompt": "The twins joked that they shared a kind of ___.",
+          "answer": [
+            "telepathy"
+          ],
+          "sense_key": "telepathy-tele-prefix-network",
+          "domain": "tele-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/telepathy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "tele-：远与远距离构词",
+        "focus": "tele-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；telephone、television、telescope、telepathy 都是近代用希腊 tele- 构成的术语，telecommunication 是现代复合词，不把它们当作古希腊语原词。",
+        "nodes": [
+          {
+            "word": "telephone",
+            "label": "电话"
+          },
+          {
+            "word": "television",
+            "label": "电视"
+          },
+          {
+            "word": "telescope",
+            "label": "望远镜"
+          },
+          {
+            "word": "telecommunication",
+            "label": "电信；远距离通讯"
+          },
+          {
+            "word": "telepathy",
+            "label": "传心术；心灵感应"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "telephone": {
+            "memory": "tele-（远）+ phone（声音）：把声音送到远处 → 电话。",
+            "caution": "telephone 也可作动词“打电话”；日常口语更常说 phone 或 call，正式语境才常用 telephone。",
+            "syllables": [
+              "tel",
+              "e",
+              "phone"
+            ],
+            "phonetic": "'telifәun",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "tele",
+                "kind": "prefix",
+                "meaning": "远"
+              },
+              {
+                "text": "phone",
+                "kind": "root",
+                "meaning": "声音（希腊 phōnē）"
+              }
+            ],
+            "origin_note": "telephone 先见于 19 世纪法语 téléphone，由希腊 tēle“远”与 phōnē“声音”构成，随后进入英语；不是古希腊语原词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/telephone"
+            ]
+          },
+          "television": {
+            "memory": "tele-（远）+ vision（看）：远处影像也能看到 → 电视。",
+            "caution": "television 是希腊 tele- 与拉丁 vis-（看）的混合构词，不是纯希腊词；口语常缩写为 TV。",
+            "syllables": [
+              "tel",
+              "e",
+              "vi",
+              "sion"
+            ],
+            "phonetic": "'teli.viʒәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "tele",
+                "kind": "prefix",
+                "meaning": "远"
+              },
+              {
+                "text": "vision",
+                "kind": "root",
+                "meaning": "看；视觉（拉丁 videre）"
+              }
+            ],
+            "origin_note": "television 先见于法语 télévision，由希腊 tēle“远”与拉丁 visio“视觉”构成，是 20 世纪初出现的现代术语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/television"
+            ]
+          },
+          "telescope": {
+            "memory": "tele-（远）+ -scope（看）：看远处的东西 → 望远镜。",
+            "caution": "telescope 还可作动词表示“叠缩、嵌进”，本课只取望远镜义；不要与 microscope（micro-“小”）混淆。",
+            "syllables": [
+              "tel",
+              "e",
+              "scope"
+            ],
+            "phonetic": "'teliskәup",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "tele",
+                "kind": "prefix",
+                "meaning": "远"
+              },
+              {
+                "text": "scope",
+                "kind": "root",
+                "meaning": "看（希腊 skopein）"
+              }
+            ],
+            "origin_note": "telescope 来自 17 世纪意大利语 telescopio / 科学拉丁语 telescopium，由希腊 tēle“远”与 skopein“看”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/telescope"
+            ]
+          },
+          "telecommunication": {
+            "memory": "tele-（远）+ communication（通讯）：远距离通讯 → 电信。",
+            "caution": "telecommunication 是 20 世纪的现代复合词；指电信行业时更常用复数 telecommunications，本课取单数泛指通讯。",
+            "syllables": [
+              "tel",
+              "e",
+              "com",
+              "mu",
+              "ni",
+              "ca",
+              "tion"
+            ],
+            "phonetic": "'telikәmju:ni'keiʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "tele",
+                "kind": "prefix",
+                "meaning": "远"
+              },
+              {
+                "text": "communication",
+                "kind": "base",
+                "meaning": "通讯（拉丁 communicare）"
+              }
+            ],
+            "origin_note": "telecommunication 是 20 世纪英语的现代复合词，由 tele-“远”与 communication“通讯”组成，不是希腊或拉丁原词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/telecommunication"
+            ]
+          },
+          "telepathy": {
+            "memory": "tele-（远）+ -pathy（感受）：在远处感受他人 → 传心术。",
+            "caution": "telepathy 描述的是未经科学证实的心灵感应，常见于假想、科幻或比喻语境；不要当作已证实的能力来陈述。",
+            "syllables": [
+              "te",
+              "lep",
+              "a",
+              "thy"
+            ],
+            "phonetic": "ti'lepәθi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "tele",
+                "kind": "prefix",
+                "meaning": "远"
+              },
+              {
+                "text": "pathy",
+                "kind": "root",
+                "meaning": "感受；痛苦（希腊 patheia）"
+              }
+            ],
+            "origin_note": "telepathy 由 Frederic W. H. Myers 于 1882 年用希腊 tēle“远”与 patheia“感受”构成，是现代术语而非古希腊词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/telepathy"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "tele-root",
+          "nodes": [
+            {
+              "id": "tele-root",
+              "kind": "root",
+              "title": "tele-",
+              "meaning": "远 · 希腊 tēle"
+            },
+            {
+              "id": "voice-rule",
+              "kind": "rule",
+              "title": "远传声音",
+              "meaning": "tele- + phone：把声音送到远处"
+            },
+            {
+              "id": "signal-rule",
+              "kind": "rule",
+              "title": "远距离通讯",
+              "meaning": "tele- + communication：现代电信"
+            },
+            {
+              "id": "sight-rule",
+              "kind": "rule",
+              "title": "远距离观看",
+              "meaning": "tele- + vision / -scope：看清远处"
+            },
+            {
+              "id": "sense-rule",
+              "kind": "rule",
+              "title": "远距离感知",
+              "meaning": "tele- + -pathy：远处的感受"
+            },
+            {
+              "id": "telephone",
+              "kind": "word",
+              "word": "telephone"
+            },
+            {
+              "id": "television",
+              "kind": "word",
+              "word": "television"
+            },
+            {
+              "id": "telescope",
+              "kind": "word",
+              "word": "telescope"
+            },
+            {
+              "id": "telecommunication",
+              "kind": "word",
+              "word": "telecommunication"
+            },
+            {
+              "id": "telepathy",
+              "kind": "word",
+              "word": "telepathy"
+            }
+          ],
+          "edges": [
+            {
+              "source": "tele-root",
+              "target": "voice-rule",
+              "label": "远传声音",
+              "explanation": "tele- 表示“远”。这一支看如何把人的声音送到远处。",
+              "basis": "grouping"
+            },
+            {
+              "source": "tele-root",
+              "target": "signal-rule",
+              "label": "远距离通讯",
+              "explanation": "tele- 与 communication 组合，指借助信号进行的远距离信息传递。",
+              "basis": "grouping"
+            },
+            {
+              "source": "tele-root",
+              "target": "sight-rule",
+              "label": "远距离观看",
+              "explanation": "tele- 把“看”的方向推向远处：接收远处影像或用仪器观察远处物体。",
+              "basis": "grouping"
+            },
+            {
+              "source": "tele-root",
+              "target": "sense-rule",
+              "label": "远距离感知",
+              "explanation": "tele- 也可以指跨越距离去感受他人，形成传心术这类假想概念。",
+              "basis": "grouping"
+            },
+            {
+              "source": "voice-rule",
+              "target": "telephone",
+              "label": "tele- + phone",
+              "explanation": "tele-“远”+ phone“声音”（希腊 phōnē），指把声音传到远处的设备；19 世纪法语 téléphone 是早期形式。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "signal-rule",
+              "target": "telecommunication",
+              "label": "tele- + communication",
+              "explanation": "tele-“远”+ communication“通讯”，指借助电信号进行的远距离通讯；这是 20 世纪的现代复合词。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "sight-rule",
+              "target": "television",
+              "label": "tele- + vision",
+              "explanation": "tele-“远”+ vision“视觉”（拉丁 videre），把远处的活动影像和声音传送到眼前；先见于法语 télévision。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "sight-rule",
+              "target": "telescope",
+              "label": "tele- + -scope",
+              "explanation": "tele-“远”+ -scope“看”（希腊 skopein），指用于观察远处物体的光学仪器。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "sense-rule",
+              "target": "telepathy",
+              "label": "tele- + -pathy",
+              "explanation": "tele-“远”+ -pathy“感受”（希腊 patheia），指不经感官直接感知他人想法的假想能力。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "tele- 词族的核心是希腊 tēle“远”。telephone、television、telescope、telepathy 都是 19—20 世纪用希腊词素构成的现代术语，telecommunication 则是 tele- 与 communication 的现代复合；它们共享“远”的意象，但不是古希腊语原有单词。",
+          "stages": [
+            {
+              "label": "希腊 tēle",
+              "meaning": "远；远方"
+            },
+            {
+              "label": "近代科学构词",
+              "meaning": "telephone、television、telescope、telepathy 等以 tele- 构成新术语"
+            },
+            {
+              "label": "现代复合与行业词",
+              "meaning": "telecommunication 等继续扩展“远距离”语义"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/tele-",
+            "https://en.wiktionary.org/wiki/telephone",
+            "https://en.wiktionary.org/wiki/television",
+            "https://en.wiktionary.org/wiki/telescope",
+            "https://en.wiktionary.org/wiki/telepathy"
+          ]
+        }
+      }
+    }
+  ]
+}

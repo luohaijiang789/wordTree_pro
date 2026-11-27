@@ -1,0 +1,500 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "a-an-prefix",
+      "version": 1,
+      "title": "a-/an-：否定与“无”前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 a-/an-：核心是希腊语否定前缀（alpha privative），a- 多出现在辅音前，an- 多出现在元音前。现代英语用 a- 加形容词构成否定（atypical、amoral）；anonymous、anarchy、atheist、apathy 是经拉丁语或法语借入的希腊词，本课把历史借入与现代构词分开标注，不把每个词都硬拆成现代自由组合。",
+      "senses": [
+        {
+          "word": "atypical",
+          "pos": "adjective",
+          "definition_zh": "非典型的；与常见类型或预期不同的",
+          "definition_en": "Not typical; different from what is usual or expected.",
+          "example_en": "The doctor noted that the test results were atypical for her age group.",
+          "example_zh": "医生指出，这些检查结果在她的年龄组中并不典型。",
+          "prompt": "The doctor noted that the test results were ___ for her age group.",
+          "answer": [
+            "atypical"
+          ],
+          "sense_key": "atypical-a-an-prefix-network",
+          "domain": "a-an-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/atypical"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "amoral",
+          "pos": "adjective",
+          "definition_zh": "不属于道德判断范畴的；无所谓道德的",
+          "definition_en": "Not concerned with or guided by moral standards; outside the scope of moral judgement.",
+          "example_en": "The film presents the corporation as an amoral machine concerned only with profit.",
+          "example_zh": "这部电影把这家公司描绘成一部只关心利润、毫无道德考量的机器。",
+          "prompt": "The film presents the corporation as an ___ machine concerned only with profit.",
+          "answer": [
+            "amoral"
+          ],
+          "sense_key": "amoral-a-an-prefix-network",
+          "domain": "a-an-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/amoral"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "anonymous",
+          "pos": "adjective",
+          "definition_zh": "匿名的；姓名不详或未公开的",
+          "definition_en": "Having a name that is not known or not made public.",
+          "example_en": "The donation was made by an anonymous supporter who left no contact details.",
+          "example_zh": "这笔捐款来自一位没有留下任何联系方式的匿名支持者。",
+          "prompt": "The donation was made by an ___ supporter who left no contact details.",
+          "answer": [
+            "anonymous"
+          ],
+          "sense_key": "anonymous-a-an-prefix-network",
+          "domain": "a-an-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/anonymous"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "anarchy",
+          "pos": "noun",
+          "definition_zh": "无政府状态；缺乏政府或秩序的政治混乱",
+          "definition_en": "A state of society without government or law; political disorder.",
+          "example_en": "After the government collapsed, the region fell into anarchy for several months.",
+          "example_zh": "政府垮台后，该地区陷入了数月的无政府状态。",
+          "prompt": "After the government collapsed, the region fell into ___ for several months.",
+          "answer": [
+            "anarchy"
+          ],
+          "sense_key": "anarchy-a-an-prefix-network",
+          "domain": "a-an-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/anarchy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "atheist",
+          "pos": "noun",
+          "definition_zh": "无神论者；不相信神存在的人",
+          "definition_en": "A person who does not believe in the existence of a god or gods.",
+          "example_en": "As an atheist, he celebrates cultural festivals but does not attend religious services.",
+          "example_zh": "作为无神论者，他会庆祝文化节日，但不参加宗教仪式。",
+          "prompt": "As an ___, he celebrates cultural festivals but does not attend religious services.",
+          "answer": [
+            "atheist"
+          ],
+          "sense_key": "atheist-a-an-prefix-network",
+          "domain": "a-an-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/atheist"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "apathy",
+          "pos": "noun",
+          "definition_zh": "冷漠；缺乏兴趣、热情或关心",
+          "definition_en": "A lack of interest, enthusiasm, or concern.",
+          "example_en": "The low turnout suggests growing apathy among younger voters.",
+          "example_zh": "低投票率表明年轻选民中冷漠情绪日益增长。",
+          "prompt": "The low turnout suggests growing ___ among younger voters.",
+          "answer": [
+            "apathy"
+          ],
+          "sense_key": "apathy-a-an-prefix-network",
+          "domain": "a-an-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/apathy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "a-/an-：否定与“无”前缀",
+        "focus": "a-/an-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或历史借入：a- 加形容词是现代否定构词；anonymous、anarchy、atheist、apathy 是经拉丁语或法语借入的希腊词，虽然都能看出“无”的成分，但不按现代英语前缀自由拆分。an- 出现在元音前、a- 出现在辅音前，是希腊否定前缀的拼写规律。",
+        "nodes": [
+          {
+            "word": "atypical",
+            "label": "非典型的"
+          },
+          {
+            "word": "amoral",
+            "label": "无所谓道德的"
+          },
+          {
+            "word": "anonymous",
+            "label": "匿名的"
+          },
+          {
+            "word": "anarchy",
+            "label": "无政府状态"
+          },
+          {
+            "word": "atheist",
+            "label": "无神论者"
+          },
+          {
+            "word": "apathy",
+            "label": "冷漠"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "atypical": {
+            "memory": "a-（不）+ typical（典型的）：不是典型的、不常见的。",
+            "caution": "atypical 表示“非典型、不常见”，不等于“病态”；医学语境里常用来描述偏离常见表现的症状。",
+            "syllables": [
+              "a",
+              "typ",
+              "i",
+              "cal"
+            ],
+            "phonetic": ".ei'tipikl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "a",
+                "kind": "prefix",
+                "meaning": "不；无"
+              },
+              {
+                "text": "typical",
+                "kind": "base",
+                "meaning": "典型的"
+              }
+            ],
+            "origin_note": "由否定前缀 a-（源自希腊 alpha privative）加 typical 构成，是 19 世纪以来的现代英语构词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/atypical"
+            ]
+          },
+          "amoral": {
+            "memory": "a-（不）+ moral（道德的）：不属于道德判断范围的。",
+            "caution": "amoral 指“无所谓道德、超出道德判断”，immoral 指“违反道德的”，两者不能混用。",
+            "syllables": [
+              "a",
+              "mor",
+              "al"
+            ],
+            "phonetic": "ei'mɒrәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "a",
+                "kind": "prefix",
+                "meaning": "不；无"
+              },
+              {
+                "text": "moral",
+                "kind": "base",
+                "meaning": "道德的"
+              }
+            ],
+            "origin_note": "由否定前缀 a- 加 moral 构成，是 19 世纪出现的现代英语构词；与 immoral 的“违背道德”义不同。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/amoral"
+            ]
+          },
+          "anonymous": {
+            "memory": "an-（无）+ onym（名字）+ -ous（形容词）：没有名字的。",
+            "caution": "anonymous 强调姓名未知或不公开，不是“用假名”；指“匿名状态”时常用名词 anonymity。",
+            "syllables": [
+              "a",
+              "non",
+              "y",
+              "mous"
+            ],
+            "phonetic": "ә'nɒnimәs",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "an",
+                "kind": "prefix",
+                "meaning": "无；不"
+              },
+              {
+                "text": "onym",
+                "kind": "base",
+                "meaning": "名字"
+              },
+              {
+                "text": "ous",
+                "kind": "suffix",
+                "meaning": "形容词后缀"
+              }
+            ],
+            "origin_note": "经拉丁 anonymus 借自希腊 anōnumos，an-“无”+ onoma“名字”；英语整词借入，不是现代 an- + onymous 的自由组合。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/anonymous"
+            ]
+          },
+          "anarchy": {
+            "memory": "an-（无）+ archy（统治）：没有统治 → 无政府状态。",
+            "caution": "日常英语里 anarchy 常指“混乱、无序”，政治学上特指没有政府或权威的状态；不要与 monarchy（君主制）混淆。",
+            "syllables": [
+              "an",
+              "ar",
+              "chy"
+            ],
+            "phonetic": "'ænәki",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "an",
+                "kind": "prefix",
+                "meaning": "无；不"
+              },
+              {
+                "text": "archy",
+                "kind": "base",
+                "meaning": "统治；领导"
+              }
+            ],
+            "origin_note": "经中世纪拉丁 anarchia、法语 anarchie 借自希腊 anarkhia，an-“无”+ arkhē“统治、领导”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/anarchy"
+            ]
+          },
+          "atheist": {
+            "memory": "a-（无）+ the（神）+ -ist（人）：认为没有神的人。",
+            "caution": "atheist 指不相信神存在的人；agnostic 指认为神是否存在不可知的人，两者不同。词中的 the 不是现代英语定冠词 the。",
+            "syllables": [
+              "a",
+              "the",
+              "ist"
+            ],
+            "phonetic": "'eiθiist",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "a",
+                "kind": "prefix",
+                "meaning": "无；不"
+              },
+              {
+                "text": "the",
+                "kind": "base",
+                "meaning": "神（希腊语 theos）"
+              },
+              {
+                "text": "ist",
+                "kind": "suffix",
+                "meaning": "表示人的后缀"
+              }
+            ],
+            "origin_note": "经法语 athéiste 借自希腊 atheos“无神的”，a-“无”+ theos“神”；-ist 是表示人的后缀。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/atheist"
+            ]
+          },
+          "apathy": {
+            "memory": "a-（无）+ pathy（感情）：没有感情 → 冷漠。",
+            "caution": "apathy 是缺乏兴趣或关心，不是主动的敌意；pathy 也出现在 sympathy、empathy 中，但各词意义已分别发展。",
+            "syllables": [
+              "ap",
+              "a",
+              "thy"
+            ],
+            "phonetic": "'æpәθi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "a",
+                "kind": "prefix",
+                "meaning": "无；不"
+              },
+              {
+                "text": "pathy",
+                "kind": "base",
+                "meaning": "感情；感受"
+              }
+            ],
+            "origin_note": "经拉丁 apathia、法语 apathie 借自希腊 apatheia，a-“无”+ pathos“感受、情感”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/apathy"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "a-an-root",
+          "nodes": [
+            {
+              "id": "a-an-root",
+              "kind": "root",
+              "title": "a-/an-",
+              "meaning": "不；无 · 希腊否定前缀"
+            },
+            {
+              "id": "modern-rule",
+              "kind": "rule",
+              "title": "现代英语否定构词",
+              "meaning": "a- + 常见形容词：不是……的"
+            },
+            {
+              "id": "an-vowel-rule",
+              "kind": "rule",
+              "title": "希腊借词 · 元音前 an-",
+              "meaning": "an- + 元音开头的希腊词根：没有……"
+            },
+            {
+              "id": "a-consonant-rule",
+              "kind": "rule",
+              "title": "希腊借词 · 辅音前 a-",
+              "meaning": "a- + 辅音开头的希腊词根：缺乏……"
+            },
+            {
+              "id": "atypical",
+              "kind": "word",
+              "word": "atypical"
+            },
+            {
+              "id": "amoral",
+              "kind": "word",
+              "word": "amoral"
+            },
+            {
+              "id": "anonymous",
+              "kind": "word",
+              "word": "anonymous"
+            },
+            {
+              "id": "anarchy",
+              "kind": "word",
+              "word": "anarchy"
+            },
+            {
+              "id": "atheist",
+              "kind": "word",
+              "word": "atheist"
+            },
+            {
+              "id": "apathy",
+              "kind": "word",
+              "word": "apathy"
+            }
+          ],
+          "edges": [
+            {
+              "source": "a-an-root",
+              "target": "modern-rule",
+              "label": "否定形容词",
+              "explanation": "a- 直接加在常见形容词前，表示“不是……的”；这类词是现代英语里可以理解的透明构词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "a-an-root",
+              "target": "an-vowel-rule",
+              "label": "元音前 an-",
+              "explanation": "希腊否定前缀在元音前作 an-；anonymous、anarchy 都是经拉丁语或法语整体借入的希腊词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "a-an-root",
+              "target": "a-consonant-rule",
+              "label": "辅音前 a-",
+              "explanation": "同一个希腊否定前缀在辅音前作 a-；atheist、apathy 也是历史借入，不是现代英语的自由组合。",
+              "basis": "grouping"
+            },
+            {
+              "source": "modern-rule",
+              "target": "atypical",
+              "label": "a- + typical",
+              "explanation": "a-“不”+ typical“典型的”，得到“非典型的、不常见的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "modern-rule",
+              "target": "amoral",
+              "label": "a- + moral",
+              "explanation": "a-“不”+ moral“道德的”，得到“不属于道德判断范围的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "an-vowel-rule",
+              "target": "anonymous",
+              "label": "希腊 an- + onoma“名字”",
+              "explanation": "anonymous 经拉丁语借自希腊 anōnumos，an-“无”+ onoma“名字”+ 形容词后缀；现代拼写中的 onym 不是独立英语词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/anonymous"
+              ]
+            },
+            {
+              "source": "an-vowel-rule",
+              "target": "anarchy",
+              "label": "希腊 an- + arkhē“统治”",
+              "explanation": "anarchy 经拉丁语、法语借自希腊 anarkhia，an-“无”+ arkhē“统治、领导”；不是现代英语用 an- + archy 新造的词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/anarchy"
+              ]
+            },
+            {
+              "source": "a-consonant-rule",
+              "target": "atheist",
+              "label": "希腊 a- + theos“神”",
+              "explanation": "atheist 经法语借自希腊 atheos“无神的”，a-“无”+ theos“神”；-ist 表示人。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/atheist"
+              ]
+            },
+            {
+              "source": "a-consonant-rule",
+              "target": "apathy",
+              "label": "希腊 a- + pathos“感受”",
+              "explanation": "apathy 经拉丁语、法语借自希腊 apatheia，a-“无”+ pathos“感受、情感”。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/apathy"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "a-/an- 是希腊语的否定前缀（alpha privative）：a- 多出现在辅音前，an- 多出现在元音前。英语中 atypical、amoral 是现代加在形容词前的否定构词；anonymous、anarchy、atheist、apathy 则是经拉丁语或法语借入的希腊词，虽然都能看出“无”的成分，但不能都当作现代英语的自由拆分。",
+          "stages": [
+            {
+              "label": "希腊语 a-/an-",
+              "meaning": "否定、缺乏（alpha privative）"
+            },
+            {
+              "label": "希腊词经拉丁语、法语借入",
+              "meaning": "anonymous、anarchy、atheist、apathy 作为整词进入英语"
+            },
+            {
+              "label": "现代英语构词",
+              "meaning": "a- 加 typical、moral 等形容词构成否定"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/a-",
+            "https://en.wiktionary.org/wiki/atypical",
+            "https://en.wiktionary.org/wiki/anonymous",
+            "https://en.wiktionary.org/wiki/amoral"
+          ]
+        }
+      }
+    }
+  ]
+}

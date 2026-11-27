@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "par-family",
+      "version": 1,
+      "title": "par：相等与准备词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树分清 par 的两条来源：拉丁 par“相等”带来 compare、pair、parity；拉丁 parare“使就绪”带来 prepare、repair。两义共用拼写 par 但历史来源不同，不能把所有词都解释成“相等”。",
+      "senses": [
+        {
+          "word": "compare",
+          "pos": "verb",
+          "definition_zh": "把两个或更多事物放在一起，考察它们的相同点和不同点",
+          "definition_en": "To examine two or more things together in order to identify how they are alike and how they differ.",
+          "example_en": "She compared the two job offers before making a decision.",
+          "example_zh": "她在做决定前比较了两份工作邀约。",
+          "prompt": "She will ___ the two job offers before making a decision.",
+          "answer": [
+            "compare"
+          ],
+          "sense_key": "compare-par-network",
+          "domain": "par-equal-ready-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/compare"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "pair",
+          "pos": "noun / verb",
+          "definition_zh": "两个相配的人或物组成的一双；把两个事物配成一对",
+          "definition_en": "Two matching people or things considered as a set; to join two things into such a set.",
+          "example_en": "He bought a pair of running shoes for the marathon.",
+          "example_zh": "他为马拉松买了一双跑鞋。",
+          "prompt": "He bought a ___ of running shoes for the marathon.",
+          "answer": [
+            "pair"
+          ],
+          "sense_key": "pair-par-network",
+          "domain": "par-equal-ready-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/pair"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "parity",
+          "pos": "noun",
+          "definition_zh": "地位、水平或价值上的相等；同等（常用于薪酬、机会等）",
+          "definition_en": "The state of being equal in status, level, or value, especially in pay or opportunities.",
+          "example_en": "Women in the company are still fighting for pay parity with men.",
+          "example_zh": "公司里的女性仍在争取与男性同等的薪酬。",
+          "prompt": "Women in the company are still fighting for pay ___ with men.",
+          "answer": [
+            "parity"
+          ],
+          "sense_key": "parity-par-network",
+          "domain": "par-equal-ready-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/parity"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "prepare",
+          "pos": "verb",
+          "definition_zh": "为将来要做的事提前做好安排或准备",
+          "definition_en": "To make someone or something ready for a future event or purpose.",
+          "example_en": "The team prepared the classroom before the parents arrived.",
+          "example_zh": "家长们到达前，团队把教室准备好了。",
+          "prompt": "The team will ___ the classroom before the parents arrive.",
+          "answer": [
+            "prepare"
+          ],
+          "sense_key": "prepare-par-network",
+          "domain": "par-equal-ready-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/prepare"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "repair",
+          "pos": "verb / noun",
+          "definition_zh": "把损坏或无法正常工作的事物修好；修理",
+          "definition_en": "To restore something damaged or broken to a working condition.",
+          "example_en": "A technician repaired the school's projector before the assembly.",
+          "example_zh": "一名技术人员在集会前修好了学校的投影仪。",
+          "prompt": "A technician will ___ the school's projector before the assembly.",
+          "answer": [
+            "repair"
+          ],
+          "sense_key": "repair-par-network",
+          "domain": "par-equal-ready-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/repair"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "par：相等与准备词族",
+        "focus": "par",
+        "note": "从左向右沿两条规则学习：par“相等”和 parare“使就绪”在现代英语中同形，但历史来源不同。箭头表示现代拼写分析或历史借入；pair 的整体借入关系标为 historical，prepare/repair 中的 par 不表示“相等”。",
+        "nodes": [
+          {
+            "word": "compare",
+            "label": "比较"
+          },
+          {
+            "word": "pair",
+            "label": "一双；成对"
+          },
+          {
+            "word": "parity",
+            "label": "同等（薪酬等）"
+          },
+          {
+            "word": "prepare",
+            "label": "准备"
+          },
+          {
+            "word": "repair",
+            "label": "修理"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "compare": {
+            "memory": "com-（一起）+ par（相等）：把事物放在一起衡量是否相等 → 比较。",
+            "caution": "compare 经古法语 comparer 来自拉丁 comparare，不是现代英语随意用 com- 加 par 新造的词；表示“比作”时常用 compare A to B，表示“比较异同”时常用 compare A with B。",
+            "syllables": [
+              "com",
+              "pare"
+            ],
+            "phonetic": "kәm'pєә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "com",
+                "kind": "prefix",
+                "meaning": "一起"
+              },
+              {
+                "text": "par",
+                "kind": "root",
+                "meaning": "相等"
+              },
+              {
+                "text": "e",
+                "kind": "base",
+                "meaning": "拉丁/法语动词词尾在英语拼写中保留的 -e"
+              }
+            ],
+            "origin_note": "compare 经中古英语 comparen、古法语 comparer 来自拉丁 comparare；“比较”义与 compar“相等的”相关，可分析为 com-“一起”+ par“相等”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/compare",
+              "https://en.wiktionary.org/wiki/comparo"
+            ]
+          },
+          "pair": {
+            "memory": "pair 与 par“相等”同源：拉丁 paria 指“相等的一双”，经古法语 paire 进入英语。",
+            "caution": "pair 的拼写不是 par，不要硬拆成 p + air；repair 里也有 pair，但那里的 pair 来自拉丁 parare“使就绪”，与“一对”无关。",
+            "syllables": [
+              "pair"
+            ],
+            "phonetic": "pєә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pair",
+                "kind": "base",
+                "meaning": "拉丁 par“相等”经 paria / paire 演变的词形"
+              }
+            ],
+            "origin_note": "pair 经中古英语 paire、古法语 paire 来自拉丁 paria，是 par“相等”的中性复数，原指“相等的一双”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/pair"
+            ]
+          },
+          "parity": {
+            "memory": "par（相等）+ -ity（性质）：相等的状态 → 同等。",
+            "caution": "parity 还可指数学和计算机里的“奇偶性”、经济学的“平价”；本课取“同等”义。它是经法语借入的词，不是现代英语里 par 加 -ity 新造的。",
+            "syllables": [
+              "par",
+              "i",
+              "ty"
+            ],
+            "phonetic": "'pærәti",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "par",
+                "kind": "root",
+                "meaning": "相等"
+              },
+              {
+                "text": "ity",
+                "kind": "suffix",
+                "meaning": "名词性质"
+              }
+            ],
+            "origin_note": "parity 经中古法语 parité 来自晚期拉丁 paritas，词根是 par“相等”；“奇偶性”是后来在数学和计算机中发展出的专门义。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/parity"
+            ]
+          },
+          "prepare": {
+            "memory": "pre-（预先）+ par（使就绪）+ -e：提前把事情弄就绪 → 准备。",
+            "caution": "prepare 的历史来源是拉丁 praeparare（prae-“预先”+ parare“使就绪”），部分也受 preparation 逆构词影响；这里的 par 不是“相等”，不要与 parity 的来源混在一起。",
+            "syllables": [
+              "pre",
+              "pare"
+            ],
+            "phonetic": "pri'pєә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pre",
+                "kind": "prefix",
+                "meaning": "预先"
+              },
+              {
+                "text": "par",
+                "kind": "root",
+                "meaning": "使就绪；备好"
+              },
+              {
+                "text": "e",
+                "kind": "base",
+                "meaning": "拉丁/法语动词词尾在英语拼写中保留的 -e"
+              }
+            ],
+            "origin_note": "prepare 部分经中古法语 preparer 来自拉丁 praeparare，prae-“预先”+ parare“使就绪”；英语中也受到 preparation 逆构词的影响。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/prepare",
+              "https://en.wiktionary.org/wiki/praeparo"
+            ]
+          },
+          "repair": {
+            "memory": "re-（再次）+ pair（parare“使就绪”的词形）：重新弄好 → 修理。",
+            "caution": "repair 里的 pair 与单词 pair“一对”无关；修理义的 repair 来自拉丁 reparare（re- + parare）。另有“去、常去”的旧义来自 repatriare，是另一个词源，本课不取。",
+            "syllables": [
+              "re",
+              "pair"
+            ],
+            "phonetic": "ri'pєә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "再次"
+              },
+              {
+                "text": "pair",
+                "kind": "base",
+                "meaning": "拉丁 parare“使就绪”经法语演变的词干，与 pair“一对”无关"
+              }
+            ],
+            "origin_note": "修理义的 repair 经中古英语 repairen、中古法语 reparer 来自拉丁 reparare，re-“再次”+ parare“使就绪、备好”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/repair",
+              "https://en.wiktionary.org/wiki/reparo"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "par-root",
+          "nodes": [
+            {
+              "id": "par-root",
+              "kind": "root",
+              "title": "par",
+              "meaning": "相等（par）· 使就绪（parare）"
+            },
+            {
+              "id": "equal-rule",
+              "kind": "rule",
+              "title": "相等 · 配对",
+              "meaning": "拉丁 par“相等”"
+            },
+            {
+              "id": "ready-rule",
+              "kind": "rule",
+              "title": "使就绪 · 准备修复",
+              "meaning": "拉丁 parare“使就绪、备好”"
+            },
+            {
+              "id": "compare",
+              "kind": "word",
+              "word": "compare"
+            },
+            {
+              "id": "pair",
+              "kind": "word",
+              "word": "pair"
+            },
+            {
+              "id": "parity",
+              "kind": "word",
+              "word": "parity"
+            },
+            {
+              "id": "prepare",
+              "kind": "word",
+              "word": "prepare"
+            },
+            {
+              "id": "repair",
+              "kind": "word",
+              "word": "repair"
+            }
+          ],
+          "edges": [
+            {
+              "source": "par-root",
+              "target": "equal-rule",
+              "label": "相等 · 配对",
+              "explanation": "par 的第一条来源是拉丁形容词 par“相等、同等”，它带来 compare、pair 和 parity。",
+              "basis": "grouping"
+            },
+            {
+              "source": "par-root",
+              "target": "ready-rule",
+              "label": "准备 · 修复",
+              "explanation": "第二条来源是拉丁动词 parare“使就绪、备好”，它带来 prepare 和 repair。两组词在英语中都含 par 拼写，但历史来源不同。",
+              "basis": "grouping"
+            },
+            {
+              "source": "equal-rule",
+              "target": "compare",
+              "label": "com- + par",
+              "explanation": "com-“一起”+ par“相等”：把事物放在一起衡量，就是比较。compare 经古法语 comparer 来自拉丁 comparare。",
+              "basis": "modern_form",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/compare"
+              ]
+            },
+            {
+              "source": "equal-rule",
+              "target": "pair",
+              "label": "paria → pair",
+              "explanation": "pair 经古法语 paire 来自拉丁 paria，原指“相等的一双”；拼写中 par 演变为 pair，不能按现代英语硬拆。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/pair"
+              ]
+            },
+            {
+              "source": "equal-rule",
+              "target": "parity",
+              "label": "par + -ity",
+              "explanation": "par“相等”+ -ity“性质”，表示相等的状态；parity 经中古法语 parité 来自晚期拉丁 paritas。",
+              "basis": "modern_form",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/parity"
+              ]
+            },
+            {
+              "source": "ready-rule",
+              "target": "prepare",
+              "label": "prae- + parare",
+              "explanation": "prae-“预先”+ parare“使就绪”，经古法语 preparer 进入英语，表示提前备好。",
+              "basis": "modern_form",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/prepare"
+              ]
+            },
+            {
+              "source": "ready-rule",
+              "target": "repair",
+              "label": "re- + parare",
+              "explanation": "re-“再次”+ parare“使就绪”：重新弄好，就是修理。repair 经古法语 reparer 来自拉丁 reparare；词内的 pair 与“一对”无关。",
+              "basis": "modern_form",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/repair",
+                "https://en.wiktionary.org/wiki/reparo"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "par 词族有两条拉丁来源：形容词 par“相等”产生 compare、pair、parity；动词 parare“使就绪、备好”产生 prepare、repair。两组在现代英语中共享 par 拼写，学习时可以并置，但词源上要分开，不能把 prepare/repair 解释成“使相等”。",
+          "stages": [
+            {
+              "label": "拉丁 par“相等”",
+              "meaning": "同等、配对；进入 comparare、paria、paritas"
+            },
+            {
+              "label": "拉丁 parare“使就绪”",
+              "meaning": "准备、备好；进入 praeparare、reparare"
+            },
+            {
+              "label": "法语与英语词形",
+              "meaning": "compare、pair、parity、prepare、repair 形成现代拼写"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/compare",
+            "https://en.wiktionary.org/wiki/pair",
+            "https://en.wiktionary.org/wiki/parity",
+            "https://en.wiktionary.org/wiki/prepare",
+            "https://en.wiktionary.org/wiki/repair"
+          ]
+        }
+      }
+    }
+  ]
+}

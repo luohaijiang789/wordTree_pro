@@ -1,0 +1,445 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "mor-mort-family",
+      "version": 1,
+      "title": "mor/mort：死与必死词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 mor/mort：核心是拉丁 mors“死”与 mori“死、死亡”，再分清必死与不死的状态、必死性/死亡率、停放遗体的场所，以及 mortify 从“使死”到“使难堪”的语义变化；mortuary 和 mortify 是历史借入，不能按现代英语自由拼接。",
+      "senses": [
+        {
+          "word": "mortal",
+          "pos": "adjective",
+          "definition_zh": "终将死亡的；不能永生的",
+          "definition_en": "Certain to die eventually; not able to live forever.",
+          "example_en": "The story reminds us that even kings are mortal.",
+          "example_zh": "这个故事提醒我们，即使是国王也终有一死。",
+          "prompt": "The story reminds us that even kings are ___.",
+          "answer": [
+            "mortal"
+          ],
+          "sense_key": "mortal-mort-network",
+          "domain": "mort-death-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/mortal"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "immortal",
+          "pos": "adjective",
+          "definition_zh": "不死的；永生的",
+          "definition_en": "Living or lasting forever; never dying.",
+          "example_en": "In the myth, the hero is granted an immortal body but not eternal youth.",
+          "example_zh": "在这个神话中，英雄得到了不死的身体，却没有得到永恒的青春。",
+          "prompt": "In the myth, the hero is granted an ___ body but not eternal youth.",
+          "answer": [
+            "immortal"
+          ],
+          "sense_key": "immortal-mort-network",
+          "domain": "mort-death-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/immortal"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "mortality",
+          "pos": "noun",
+          "definition_zh": "死亡率；某一时期的死亡人数",
+          "definition_en": "The number of deaths in a population, usually measured as a rate.",
+          "example_en": "Infant mortality has fallen sharply in the region over the past decade.",
+          "example_zh": "过去十年，该地区的婴儿死亡率大幅下降。",
+          "prompt": "Infant ___ has fallen sharply in the region over the past decade.",
+          "answer": [
+            "mortality"
+          ],
+          "sense_key": "mortality-mort-network",
+          "domain": "mort-death-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/mortality"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "mortuary",
+          "pos": "noun",
+          "definition_zh": "停放遗体等待安葬或火化的地方；太平间、殡仪馆",
+          "definition_en": "A room or building where dead bodies are kept before burial or cremation.",
+          "example_en": "The body was taken to the hospital mortuary for examination.",
+          "example_zh": "遗体被送到医院太平间进行查验。",
+          "prompt": "The body was taken to the hospital ___ for examination.",
+          "answer": [
+            "mortuary"
+          ],
+          "sense_key": "mortuary-mort-network",
+          "domain": "mort-death-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/mortuary"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "mortify",
+          "pos": "verb",
+          "definition_zh": "使难堪；使蒙受羞辱",
+          "definition_en": "To cause someone to feel deeply embarrassed or ashamed.",
+          "example_en": "He did not mean to mortify his colleague in front of the clients.",
+          "example_zh": "他并不想在客户面前让同事难堪。",
+          "prompt": "He did not mean to ___ his colleague in front of the clients.",
+          "answer": [
+            "mortify"
+          ],
+          "sense_key": "mortify-mort-network",
+          "domain": "mort-death-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/mortify"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "mor/mort：死与必死词族",
+        "focus": "mor/mort",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；mortuary 与 mortify 是历史借入，语义已经专门化，不把每条箭头都当成英语内部的自由派生。",
+        "nodes": [
+          {
+            "word": "mortal",
+            "label": "终将死亡的"
+          },
+          {
+            "word": "immortal",
+            "label": "不死的"
+          },
+          {
+            "word": "mortality",
+            "label": "死亡率"
+          },
+          {
+            "word": "mortuary",
+            "label": "太平间"
+          },
+          {
+            "word": "mortify",
+            "label": "使难堪"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "mortal": {
+            "memory": "mort（死）+ -al（形容词）：会死的。",
+            "caution": "mortal 作名词可指“凡人”，本课取形容词义；不要与 mortal wound“致命伤”中的“致命的”义混为同一条释义。",
+            "syllables": [
+              "mor",
+              "tal"
+            ],
+            "phonetic": "'mɒ:tәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "mort",
+                "kind": "root",
+                "meaning": "死"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "形容词后缀"
+              }
+            ],
+            "origin_note": "经中古英语和古法语 mortal/mortel 进入英语，上溯拉丁 mortalis“必死的”，来自 mors（词干 mort-）“死”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/mortal"
+            ]
+          },
+          "immortal": {
+            "memory": "im-（不）+ mort（死）+ -al：不死的、永生的。",
+            "caution": "immortal 也可作名词指“不朽人物”；本课取形容词义。im- 是否定前缀 in- 在 m 前的拼写变化。",
+            "syllables": [
+              "im",
+              "mor",
+              "tal"
+            ],
+            "phonetic": "i'mɒ:tәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "im",
+                "kind": "prefix",
+                "meaning": "否定（in- 在 m 前的变体）"
+              },
+              {
+                "text": "mort",
+                "kind": "root",
+                "meaning": "死"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "形容词后缀"
+              }
+            ],
+            "origin_note": "来自拉丁 immortalis，im-（in- 的变体，表示“不”）+ mortalis“必死的”；英语中可分析为 im- + mortal。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/immortal"
+            ]
+          },
+          "mortality": {
+            "memory": "mortal 加 -ity：必死的状态；现代常用“死亡率”。",
+            "caution": "mortality 还可指“必死的命运、必死性”；本课取“死亡率”义。拼写是 mortal + -ity，不是 mort + ality 的任意切分。",
+            "syllables": [
+              "mor",
+              "tal",
+              "i",
+              "ty"
+            ],
+            "phonetic": "mɒ:'tælәti",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "mort",
+                "kind": "root",
+                "meaning": "死"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "形容词后缀"
+              },
+              {
+                "text": "ity",
+                "kind": "suffix",
+                "meaning": "名词后缀，表示性质或状态"
+              }
+            ],
+            "origin_note": "经古法语 mortalite 进入英语，上溯拉丁 mortalitas，来自 mortalis“必死的”；现代常用义包括“必死性”和“死亡率”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/mortality"
+            ]
+          },
+          "mortuary": {
+            "memory": "mort（死）+ -uary（场所词尾）：停放遗体的地方。",
+            "caution": "mortuary 也可作形容词“丧葬的”；本课取名词“太平间/殡仪馆”。-uary 不是现代英语可自由造词的后缀，mortuary 是历史借入。",
+            "syllables": [
+              "mor",
+              "tu",
+              "ary"
+            ],
+            "phonetic": "'mɒ:tʃuәri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "mort",
+                "kind": "root",
+                "meaning": "死"
+              },
+              {
+                "text": "uary",
+                "kind": "base",
+                "meaning": "拉丁借入词尾 -uarium，表示场所"
+              }
+            ],
+            "origin_note": "经中古英语、盎格鲁-诺曼语 mortuarie 上溯中世纪拉丁 mortuarium“停放遗体之处”，来自拉丁 mortuus“死了的”，是 morior“死”的分词形式；与 mors 同源。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/mortuary"
+            ]
+          },
+          "mortify": {
+            "memory": "mort（死）+ -ify（使……化）：使人像“社死”一样难堪。",
+            "caution": "现代常用义是“使难堪”；“克制欲望、苦修”是较早义，医学中还指组织坏死。不要把 mort 直接理解成现代“杀死”动作。",
+            "syllables": [
+              "mor",
+              "ti",
+              "fy"
+            ],
+            "phonetic": "'mɒ:tifai",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "mort",
+                "kind": "root",
+                "meaning": "死"
+              },
+              {
+                "text": "ify",
+                "kind": "suffix",
+                "meaning": "使……化；动词后缀"
+              }
+            ],
+            "origin_note": "经中古英语和古法语 mortifier 上溯晚期拉丁 mortifico“使死”，由 mors“死”+ -fico（-fy，“做、使”）构成；早期义为克制欲望、苦修，17 世纪起常用“使难堪”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/mortify"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "mor-mort-root",
+          "nodes": [
+            {
+              "id": "mor-mort-root",
+              "kind": "root",
+              "title": "mor/mort",
+              "meaning": "死 · 拉丁 mors / mori"
+            },
+            {
+              "id": "death-rule",
+              "kind": "rule",
+              "title": "必死 · 不死",
+              "meaning": "mort + -al；im- + mortal"
+            },
+            {
+              "id": "rate-rule",
+              "kind": "rule",
+              "title": "必死性 · 死亡率",
+              "meaning": "mortal + -ity"
+            },
+            {
+              "id": "burial-rule",
+              "kind": "rule",
+              "title": "停放遗体之处",
+              "meaning": "mort- + 拉丁 -uarium"
+            },
+            {
+              "id": "shame-rule",
+              "kind": "rule",
+              "title": "使如死 · 羞辱",
+              "meaning": "mort + -ify：从“使死”到“使难堪”"
+            },
+            {
+              "id": "mortal",
+              "kind": "word",
+              "word": "mortal"
+            },
+            {
+              "id": "immortal",
+              "kind": "word",
+              "word": "immortal"
+            },
+            {
+              "id": "mortality",
+              "kind": "word",
+              "word": "mortality"
+            },
+            {
+              "id": "mortuary",
+              "kind": "word",
+              "word": "mortuary"
+            },
+            {
+              "id": "mortify",
+              "kind": "word",
+              "word": "mortify"
+            }
+          ],
+          "edges": [
+            {
+              "source": "mor-mort-root",
+              "target": "death-rule",
+              "label": "必死 · 不死",
+              "explanation": "mort 表示“死”。mortal 是终将死亡的，immortal 用否定前缀表示不死的。",
+              "basis": "grouping"
+            },
+            {
+              "source": "mor-mort-root",
+              "target": "rate-rule",
+              "label": "必死性 · 死亡率",
+              "explanation": "从 mortal“必死的”加 -ity 构成 mortality，表示必死性或人口中的死亡率。",
+              "basis": "grouping"
+            },
+            {
+              "source": "mor-mort-root",
+              "target": "burial-rule",
+              "label": "停放遗体之处",
+              "explanation": "mort- 也出现在与死者有关的场所名称中；mortuary 指停放遗体等待安葬或火化的地方。",
+              "basis": "grouping"
+            },
+            {
+              "source": "mor-mort-root",
+              "target": "shame-rule",
+              "label": "使如死 · 羞辱",
+              "explanation": "mortify 的历史义是“使死、克制欲望”，现代常用义转为“使难堪”，仍保留 mort“死”的词源线索。",
+              "basis": "grouping"
+            },
+            {
+              "source": "death-rule",
+              "target": "mortal",
+              "label": "mort + -al",
+              "explanation": "mort“死”加形容词后缀 -al，表示终将死亡的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "death-rule",
+              "target": "immortal",
+              "label": "im- + mortal",
+              "explanation": "im- 是否定前缀 in- 在 m 前的拼写变化，加在 mortal 前表示不死的；历史上来自拉丁 immortalis。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "rate-rule",
+              "target": "mortality",
+              "label": "mortal + -ity",
+              "explanation": "mortal 加名词后缀 -ity 构成 mortality，表示必死性或死亡率。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "burial-rule",
+              "target": "mortuary",
+              "label": "拉丁 mortuarium 整体借入",
+              "explanation": "mortuary 经中世纪拉丁 mortuarium 进入英语，含 mortuus“死了的”这一成分；现代英语不能把 -uary 当作自由后缀随意造词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/mortuary"
+              ]
+            },
+            {
+              "source": "shame-rule",
+              "target": "mortify",
+              "label": "mort + -ify",
+              "explanation": "mort“死”加 -ify“使……化”，历史上来自晚期拉丁 mortifico“使死”；现代常用义已转为“使难堪”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "mor/mort 词族的核心是拉丁 mors“死”及其词干 mort-，以及动词 mori“死、死亡”。mortal、immortal、mortality 经法语或拉丁进入英语，围绕“必死/不死/死亡率”展开；mortuary 来自拉丁 mortuus“死了的”和中世纪拉丁 mortuarium；mortify 来自晚期拉丁 mortifico“使死”，现代义转为“使难堪”。",
+          "stages": [
+            {
+              "label": "拉丁 mors / mori",
+              "meaning": "死、死亡；词干 mort-"
+            },
+            {
+              "label": "拉丁 mortalis",
+              "meaning": "必死的（mortal、immortal、mortality）"
+            },
+            {
+              "label": "拉丁 mortuarium / mortificare",
+              "meaning": "停放遗体之处；使死（mortuary、mortify）"
+            },
+            {
+              "label": "英语借入与语义分化",
+              "meaning": "mortal 等经法语或拉丁借入；mortify 现代常用义转为“使难堪”"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/mortal",
+            "https://en.wiktionary.org/wiki/immortal",
+            "https://en.wiktionary.org/wiki/mortality",
+            "https://en.wiktionary.org/wiki/mortuary",
+            "https://en.wiktionary.org/wiki/mortify"
+          ]
+        }
+      }
+    }
+  ]
+}

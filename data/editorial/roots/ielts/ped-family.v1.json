@@ -1,0 +1,454 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ped-family",
+      "version": 1,
+      "title": "ped：脚与足部词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 ped：本课取拉丁 pes/pedis“脚”，串起踏板、计步器、行人、足部护理，以及由“解开脚上的束缚”引申为“加快”的 expedite；希腊 ped-“儿童”是另一词源，不并入本族。",
+      "senses": [
+        {
+          "word": "pedal",
+          "pos": "noun / verb",
+          "definition_zh": "自行车、钢琴等由脚操作的踏板；用脚踩动踏板",
+          "definition_en": "A lever operated by the foot, especially on a bicycle or piano; to press such a lever.",
+          "example_en": "She pressed the pedal and the bicycle moved forward.",
+          "example_zh": "她踩下踏板，自行车向前驶去。",
+          "prompt": "She pressed the ___ and the bicycle moved forward.",
+          "answer": [
+            "pedal"
+          ],
+          "sense_key": "pedal-ped-network",
+          "domain": "ped-foot-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/pedal"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "pedestrian",
+          "pos": "noun",
+          "definition_zh": "在道路上步行的人；行人",
+          "definition_en": "A person who is walking, especially along a road.",
+          "example_en": "The city built wider pavements to keep every pedestrian safe.",
+          "example_zh": "这座城市加宽了人行道，以保障每位行人的安全。",
+          "prompt": "The city built wider pavements to keep every ___ safe.",
+          "answer": [
+            "pedestrian"
+          ],
+          "sense_key": "pedestrian-ped-network",
+          "domain": "ped-foot-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/pedestrian"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "pedicure",
+          "pos": "noun",
+          "definition_zh": "足部护理；修脚（修剪趾甲、护理足部皮肤）",
+          "definition_en": "Care and treatment of the feet, especially the toenails and skin.",
+          "example_en": "She booked a pedicure before the wedding.",
+          "example_zh": "婚礼前她预约了足部护理。",
+          "prompt": "She booked a ___ before the wedding.",
+          "answer": [
+            "pedicure"
+          ],
+          "sense_key": "pedicure-ped-network",
+          "domain": "ped-foot-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/pedicure"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "pedometer",
+          "pos": "noun",
+          "definition_zh": "记录行走步数的仪器；计步器",
+          "definition_en": "A device that counts the number of steps a person takes while walking.",
+          "example_en": "He clipped a pedometer to his belt before the morning walk.",
+          "example_zh": "晨走前，他把计步器别在腰带上。",
+          "prompt": "He clipped a ___ to his belt before the morning walk.",
+          "answer": [
+            "pedometer"
+          ],
+          "sense_key": "pedometer-ped-network",
+          "domain": "ped-foot-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/pedometer"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "expedite",
+          "pos": "verb",
+          "definition_zh": "使（流程、事务）更快完成；加快、促进",
+          "definition_en": "To make a process or action happen more quickly.",
+          "example_en": "The company hired extra staff to expedite the visa process.",
+          "example_zh": "公司增聘员工，以加快签证办理流程。",
+          "prompt": "The company hired extra staff to ___ the visa process.",
+          "answer": [
+            "expedite"
+          ],
+          "sense_key": "expedite-ped-network",
+          "domain": "ped-foot-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/expedite"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "ped：脚与足部词族",
+        "focus": "ped",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；expedite 是历史借入，单独标注拉丁来源。本课 ped 只取拉丁“脚”，希腊 ped-“儿童”词族不进这棵树。",
+        "nodes": [
+          {
+            "word": "pedal",
+            "label": "踏板；踩踏板"
+          },
+          {
+            "word": "pedestrian",
+            "label": "行人"
+          },
+          {
+            "word": "pedicure",
+            "label": "足部护理"
+          },
+          {
+            "word": "pedometer",
+            "label": "计步器"
+          },
+          {
+            "word": "expedite",
+            "label": "加快；促进"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "pedal": {
+            "memory": "ped（脚）+ -al：用脚踩的 → 踏板、踩踏板。",
+            "caution": "pedal 作名词是“踏板”，作动词是“踩踏板”；不要与 peddle“沿街叫卖”混淆，后者是另一个词。",
+            "syllables": [
+              "pe",
+              "dal"
+            ],
+            "phonetic": "'pedl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ped",
+                "kind": "root",
+                "meaning": "脚"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "形容词/名词词尾"
+              }
+            ],
+            "origin_note": "pedal 经法语 pédale 进入英语，法语词又来自意大利语 pedale，最终回到拉丁 pedalis“脚的”，源于 pes/pedis“脚”；名词与动词用法都归到这一来源。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/pedal"
+            ]
+          },
+          "pedestrian": {
+            "memory": "ped（脚）+ estr（步行词干）+ -ian（人）：靠脚走路的人 → 行人。",
+            "caution": "pedestrian 作形容词还可表示“平淡无奇的、缺乏想象力的”，是从“步行、普通”引申出来的评价义；本课只取名词“行人”。",
+            "syllables": [
+              "pe",
+              "des",
+              "tri",
+              "an"
+            ],
+            "phonetic": "pә'destriәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ped",
+                "kind": "root",
+                "meaning": "脚"
+              },
+              {
+                "text": "estr",
+                "kind": "base",
+                "meaning": "拉丁 pedester 的词干部分（徒步）"
+              },
+              {
+                "text": "ian",
+                "kind": "suffix",
+                "meaning": "表人的词尾"
+              }
+            ],
+            "origin_note": "pedestrian 来自拉丁 pedester“徒步的”（词干 pedestri-）加英语 -ian，核心仍是 pes/pedis“脚”；-ian 在这里作表人或形容词的词尾。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/pedestrian"
+            ]
+          },
+          "pedicure": {
+            "memory": "pedi（脚，pedis 的词干）+ cure（护理）：护理双脚 → 修脚、足部护理。",
+            "caution": "pedicure 是美容护理意义上的修脚、足部护理；医学上的足病诊疗通常说 podiatry，两者不要混用。",
+            "syllables": [
+              "pe",
+              "di",
+              "cure"
+            ],
+            "phonetic": "'pedikjuә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pedi",
+                "kind": "root",
+                "meaning": "脚（拉丁 pedis 词干）"
+              },
+              {
+                "text": "cure",
+                "kind": "base",
+                "meaning": "护理 · 拉丁 cura"
+              }
+            ],
+            "origin_note": "pedicure 来自法语 pédicure，源自拉丁 pedis“脚”+ cura“护理”；英语整体借入。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/pedicure"
+            ]
+          },
+          "pedometer": {
+            "memory": "ped（脚）+ -o-（连接元音）+ meter（测量）：测量脚步的仪器 → 计步器。",
+            "caution": "pedometer 是拉丁“脚”加希腊“测量”的混合词，不要因为拼写里有 ped 就归到希腊 ped-“儿童”词族；本课 ped 一律指脚。",
+            "syllables": [
+              "pe",
+              "do",
+              "me",
+              "ter"
+            ],
+            "phonetic": "pi'dɒmitә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ped",
+                "kind": "root",
+                "meaning": "脚"
+              },
+              {
+                "text": "o",
+                "kind": "base",
+                "meaning": "连接元音"
+              },
+              {
+                "text": "meter",
+                "kind": "root",
+                "meaning": "测量；测量器"
+              }
+            ],
+            "origin_note": "pedometer 经法语 pédomètre 进入英语；pedi- 是拉丁 pes“脚”的组合形式，-ometer 来自希腊语，属于拉丁语与希腊语成分的混合词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/pedometer"
+            ]
+          },
+          "expedite": {
+            "memory": "ex-（解除）+ ped（脚）+ -ite：把脚从束缚中解开 → 使畅通、加快。",
+            "caution": "现代义是“加快、促进”，不要按字面讲成“把脚伸出去”；expedite 是整体借入的拉丁词，-ite 不是现代英语的能产后缀。",
+            "syllables": [
+              "ex",
+              "pe",
+              "dite"
+            ],
+            "phonetic": "'ekspidait",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ex",
+                "kind": "prefix",
+                "meaning": "向外；解除"
+              },
+              {
+                "text": "ped",
+                "kind": "root",
+                "meaning": "脚"
+              },
+              {
+                "text": "ite",
+                "kind": "base",
+                "meaning": "拉丁分词词尾的英语形式"
+              }
+            ],
+            "origin_note": "expedite 来自拉丁 expeditus，是 expedire 的分词；ex-“向外、解除”+ pes/pedis“脚”，原意与“解开脚上的束缚、使畅通”相关，后引申为加快。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/expedite",
+              "https://en.wiktionary.org/wiki/expedio"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ped-root",
+          "nodes": [
+            {
+              "id": "ped-root",
+              "kind": "root",
+              "title": "ped",
+              "meaning": "脚 · pes / pedis"
+            },
+            {
+              "id": "device-rule",
+              "kind": "rule",
+              "title": "脚部器具",
+              "meaning": "ped + -al / -o-meter"
+            },
+            {
+              "id": "walker-rule",
+              "kind": "rule",
+              "title": "步行的人",
+              "meaning": "pedester（徒步）+ -ian"
+            },
+            {
+              "id": "care-rule",
+              "kind": "rule",
+              "title": "足部护理",
+              "meaning": "pedis（脚）+ cura（护理）"
+            },
+            {
+              "id": "release-rule",
+              "kind": "rule",
+              "title": "解开束缚 · 加快",
+              "meaning": "ex- + ped + -ite：使畅通"
+            },
+            {
+              "id": "pedal",
+              "kind": "word",
+              "word": "pedal"
+            },
+            {
+              "id": "pedometer",
+              "kind": "word",
+              "word": "pedometer"
+            },
+            {
+              "id": "pedestrian",
+              "kind": "word",
+              "word": "pedestrian"
+            },
+            {
+              "id": "pedicure",
+              "kind": "word",
+              "word": "pedicure"
+            },
+            {
+              "id": "expedite",
+              "kind": "word",
+              "word": "expedite"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ped-root",
+              "target": "device-rule",
+              "label": "脚部器具",
+              "explanation": "ped 的核心义是“脚”。先看与脚直接相关的器具：用脚操作的踏板，以及记录脚步的计步器。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ped-root",
+              "target": "walker-rule",
+              "label": "步行的人",
+              "explanation": "靠脚走路的人，就是行人。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ped-root",
+              "target": "care-rule",
+              "label": "足部护理",
+              "explanation": "pedis“脚”加上 cura“护理”，构成足部护理这个词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ped-root",
+              "target": "release-rule",
+              "label": "解开束缚 · 加快",
+              "explanation": "拉丁 expedire 有“解开脚上的束缚、使畅通”的意象，现代义发展为加快。",
+              "basis": "grouping"
+            },
+            {
+              "source": "device-rule",
+              "target": "pedal",
+              "label": "ped + -al",
+              "explanation": "ped“脚”加 -al 构成与脚有关的词；pedal 指用脚操作的踏板，也可作动词“踩踏板”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "device-rule",
+              "target": "pedometer",
+              "label": "ped + -o- + -meter",
+              "explanation": "ped“脚”加连接元音 -o- 和 meter“测量”，得到测量脚步的计步器。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "walker-rule",
+              "target": "pedestrian",
+              "label": "pedester + -ian",
+              "explanation": "pedester 是拉丁“徒步的”（词干 pedestri-），加英语 -ian 构成 pedestrian，指行人。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "care-rule",
+              "target": "pedicure",
+              "label": "pedi- + cure",
+              "explanation": "pedi- 是拉丁 pedis“脚”的词干形式，cure 来自拉丁 cura“护理”；英语整体借入为 pedicure。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "release-rule",
+              "target": "expedite",
+              "label": "ex- + ped + -ite",
+              "explanation": "来自拉丁 expeditus（expedire 的分词），ex-“解除”+ ped“脚”，原意与解开脚上的束缚有关；现代义为加快。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/expedite",
+                "https://en.wiktionary.org/wiki/expedio"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "本课 ped 都来自拉丁 pes/pedis“脚”：pedal、pedestrian、pedicure、pedometer 直接围绕“脚”，expedite 则从“解开脚上的束缚”引申为“加快”。希腊 ped-“儿童”是另一词源，与本族无关。",
+          "stages": [
+            {
+              "label": "拉丁 pes / pedis",
+              "meaning": "脚"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "pedal、pedestrian、pedicure 进入英语"
+            },
+            {
+              "label": "混合构词",
+              "meaning": "pedometer 用拉丁 ped- 加希腊语测量成分构成"
+            },
+            {
+              "label": "语义引申",
+              "meaning": "expedite 从“解开脚的束缚”发展出“加快”"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/pedal",
+            "https://en.wiktionary.org/wiki/pedestrian",
+            "https://en.wiktionary.org/wiki/pedicure",
+            "https://en.wiktionary.org/wiki/pedometer",
+            "https://en.wiktionary.org/wiki/expedite",
+            "https://en.wiktionary.org/wiki/expedio"
+          ]
+        }
+      }
+    }
+  ]
+}

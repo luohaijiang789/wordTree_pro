@@ -1,0 +1,411 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ant-ent-suffix",
+      "version": 1,
+      "title": "-ant/-ent：人与性质后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -ant/-ent：两者都来自拉丁现在分词词尾，在现代英语中读音相同，都可构成表示“人/物”的名词或表示“具有……性质”的形容词。assistant、immigrant、important 取 -ant，dependent、different 取 -ent；a/e 的拼写选择要按词记忆，不能只凭读音推断，也不要把这两组当成语义不同的两个后缀。",
+      "senses": [
+        {
+          "word": "assistant",
+          "pos": "noun / adjective",
+          "definition_zh": "协助他人完成工作的人，如助理、助手；也可形容起辅助作用的",
+          "definition_en": "A person who helps someone with their work; also used adjectivally to mean serving in a supporting role.",
+          "example_en": "The research assistant organized the survey data before the meeting.",
+          "example_zh": "研究助理在会议前整理了调查数据。",
+          "prompt": "The research ___ organized the survey data before the meeting.",
+          "answer": [
+            "assistant"
+          ],
+          "sense_key": "assistant-ant-ent-suffix-network",
+          "domain": "ant-ent-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/assistant"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "immigrant",
+          "pos": "noun / adjective",
+          "definition_zh": "从外国迁入并在当地长期定居的人；也可形容与这类移民有关的",
+          "definition_en": "A person who comes from another country to settle there permanently; also used adjectivally to describe people or things connected with such settlers.",
+          "example_en": "Each new immigrant received a welcome guide from the city.",
+          "example_zh": "每位新移民都收到了市政府发放的欢迎指南。",
+          "prompt": "Each new ___ received a welcome guide from the city.",
+          "answer": [
+            "immigrant"
+          ],
+          "sense_key": "immigrant-ant-ent-suffix-network",
+          "domain": "ant-ent-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/immigrant"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "dependent",
+          "pos": "adjective / noun",
+          "definition_zh": "需要依靠他人或他物才能存在、运作的；也可指依赖他人供养的人",
+          "definition_en": "Needing another person or thing for support in order to exist or function; also a person who relies on someone else for support.",
+          "example_en": "The device is dependent on a stable power supply.",
+          "example_zh": "这台设备依赖稳定的电源。",
+          "prompt": "The device is ___ on a stable power supply.",
+          "answer": [
+            "dependent"
+          ],
+          "sense_key": "dependent-ant-ent-suffix-network",
+          "domain": "ant-ent-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/dependent"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "different",
+          "pos": "adjective",
+          "definition_zh": "彼此不相同、有差异的",
+          "definition_en": "Not the same as another person or thing; showing a difference.",
+          "example_en": "The two brothers have very different approaches to solving problems.",
+          "example_zh": "兄弟俩解决问题的思路很不相同。",
+          "prompt": "The two brothers have very ___ approaches to solving problems.",
+          "answer": [
+            "different"
+          ],
+          "sense_key": "different-ant-ent-suffix-network",
+          "domain": "ant-ent-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/different"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "important",
+          "pos": "adjective",
+          "definition_zh": "具有重大影响或价值、值得重视的",
+          "definition_en": "Having great influence, value, or significance; worth paying attention to.",
+          "example_en": "It is important to check the data before drawing a conclusion.",
+          "example_zh": "在得出结论前核对数据很重要。",
+          "prompt": "It is ___ to check the data before drawing a conclusion.",
+          "answer": [
+            "important"
+          ],
+          "sense_key": "important-ant-ent-suffix-network",
+          "domain": "ant-ent-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/important"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-ant/-ent：人与性质后缀",
+        "focus": "-ant / -ent",
+        "note": "从左向右沿规则学习。根节点是表示“人/物；具有……的”的 -ant/-ent 后缀；先按拼写分成 -ant 与 -ent 两支，再看每个词如何由词基加后缀构成。两支在英语中读音相同，a/e 的选择属于词形记忆，不是可推导的语义规则；箭头只表示现代构词或学习分支，借入路径写在 teaching.origin_note。",
+        "nodes": [
+          {
+            "word": "assistant",
+            "label": "助手；助理的"
+          },
+          {
+            "word": "immigrant",
+            "label": "移民"
+          },
+          {
+            "word": "dependent",
+            "label": "依赖的；依赖者"
+          },
+          {
+            "word": "different",
+            "label": "不同的"
+          },
+          {
+            "word": "important",
+            "label": "重要的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "assistant": {
+            "memory": "assist（协助）+ -ant（人）：协助他人工作的人。",
+            "caution": "assistant 是整体借入词，-ant 不是现代英语里可随意加在任意动词后的规则；它还可作形容词，如 an assistant manager“副经理”，仍表示辅助角色。",
+            "syllables": [
+              "as",
+              "sis",
+              "tant"
+            ],
+            "phonetic": "ә'sistәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "assist",
+                "kind": "base",
+                "meaning": "协助；帮助"
+              },
+              {
+                "text": "ant",
+                "kind": "suffix",
+                "meaning": "人；具有……的"
+              }
+            ],
+            "origin_note": "assistant 经中古英语 assistent、中古法语 assistant 进入英语，来自拉丁 assistere（ad-“到”+ sistere“站立”）的现在分词；现代可按 assist + -ant 辅助记忆。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/assistant"
+            ]
+          },
+          "immigrant": {
+            "memory": "im-（向内）+ migr（迁移）+ -ant（人）：迁入某地的人。",
+            "caution": "immigrant 指迁入者，emigrant 指迁出者；migrant 可泛指迁移的人或动物。拼写有两个 m：in- 在 m 前同化为 im-，再加 migr-。",
+            "syllables": [
+              "im",
+              "mi",
+              "grant"
+            ],
+            "phonetic": "'imigrәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "im",
+                "kind": "prefix",
+                "meaning": "in- 在 m 前的拼写变体，表示向内"
+              },
+              {
+                "text": "migr",
+                "kind": "root",
+                "meaning": "迁移"
+              },
+              {
+                "text": "ant",
+                "kind": "suffix",
+                "meaning": "人；具有……的"
+              }
+            ],
+            "origin_note": "immigrant 来自拉丁 immigrans，是 immigrare“迁入”的现在分词，由 in-“向内”+ migrare“迁移”构成；英语保留 -ant 词尾。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/immigrant"
+            ]
+          },
+          "dependent": {
+            "memory": "de-（向下）+ pend（悬挂）+ -ent（具有……的）：挂在别处、靠他物支撑 → 依赖的。",
+            "caution": "dependent 可作形容词，也可作名词；英式英语名词常拼作 dependant。dependable 是“可靠的”，不要与 dependent 混淆。",
+            "syllables": [
+              "de",
+              "pen",
+              "dent"
+            ],
+            "phonetic": "di'pendәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "de",
+                "kind": "prefix",
+                "meaning": "向下；离开"
+              },
+              {
+                "text": "pend",
+                "kind": "root",
+                "meaning": "悬挂"
+              },
+              {
+                "text": "ent",
+                "kind": "suffix",
+                "meaning": "具有……的；人/物"
+              }
+            ],
+            "origin_note": "dependent 经中古英语 dependent/dependaunt、中古法语 dependant 来自拉丁 dependens，是 dependere“悬挂；依赖”的现在分词；dependere 由 de-“向下”+ pendere“悬挂”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/dependent"
+            ]
+          },
+          "different": {
+            "memory": "differ（不同）+ -ent（具有……的）：具有相异性质的 → 不同的。",
+            "caution": "different 是形容词，differ 是动词，difference 是名词；拼写保留 differ 的双 f，再加 -ent，不要写成 differant。",
+            "syllables": [
+              "dif",
+              "fer",
+              "ent"
+            ],
+            "phonetic": "'difәrәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "differ",
+                "kind": "base",
+                "meaning": "不同；相异"
+              },
+              {
+                "text": "ent",
+                "kind": "suffix",
+                "meaning": "具有……的"
+              }
+            ],
+            "origin_note": "different 经中古英语、古法语 different 来自拉丁 differens，是 differre“分开、相异”的现在分词；differre 由 dis-“分开”+ ferre“携带”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/different"
+            ]
+          },
+          "important": {
+            "memory": "import（带来分量、要紧）+ -ant（具有……的）：有分量、值得重视的。",
+            "caution": "现代 import 常指“进口”；important 的 import- 取拉丁语“带入、有分量”的旧义，不要讲成“进口的”。名词是 importance，后缀为 -ance。",
+            "syllables": [
+              "im",
+              "por",
+              "tant"
+            ],
+            "phonetic": "im'pɒ:tәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "import",
+                "kind": "base",
+                "meaning": "带来分量；要紧（拉丁 importare）"
+              },
+              {
+                "text": "ant",
+                "kind": "suffix",
+                "meaning": "具有……的"
+              }
+            ],
+            "origin_note": "important 经中古英语来自中世纪拉丁 importans（importare 的现在分词）；importare 本义“带入”，中世纪拉丁引申出“有分量、要紧”，现代英语取“重要的”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/important"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ant-ent-root",
+          "nodes": [
+            {
+              "id": "ant-ent-root",
+              "kind": "root",
+              "title": "-ant / -ent",
+              "meaning": "人/物；具有……的 · 拉丁现在分词后缀"
+            },
+            {
+              "id": "ant-rule",
+              "kind": "rule",
+              "title": "-ant 拼写",
+              "meaning": "assistant、immigrant（指人）；important（表性质）"
+            },
+            {
+              "id": "ent-rule",
+              "kind": "rule",
+              "title": "-ent 拼写",
+              "meaning": "dependent（依赖的/依赖者）；different（不同的）"
+            },
+            {
+              "id": "assistant",
+              "kind": "word",
+              "word": "assistant"
+            },
+            {
+              "id": "immigrant",
+              "kind": "word",
+              "word": "immigrant"
+            },
+            {
+              "id": "important",
+              "kind": "word",
+              "word": "important"
+            },
+            {
+              "id": "dependent",
+              "kind": "word",
+              "word": "dependent"
+            },
+            {
+              "id": "different",
+              "kind": "word",
+              "word": "different"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ant-ent-root",
+              "target": "ant-rule",
+              "label": "-ant 拼写",
+              "explanation": "-ant 源自拉丁现在分词 -ans，经法语 -ant 进入英语；本支收纳 assistant、immigrant 两个指人名词和 important 这个形容词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ant-ent-root",
+              "target": "ent-rule",
+              "label": "-ent 拼写",
+              "explanation": "-ent 源自拉丁现在分词 -ens/-ent-，经法语 -ent 进入英语；本支收纳 dependent 和 different。它与 -ant 在英语中读音相同，a/e 的拼写需要按词记忆。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ant-rule",
+              "target": "assistant",
+              "label": "assist + -ant",
+              "explanation": "assist“协助”加 -ant“人”，表示协助他人工作的人；现代可按 assist + -ant 辅助记忆。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "ant-rule",
+              "target": "immigrant",
+              "label": "im- + migr + -ant",
+              "explanation": "im- 是 in- 在 m 前的拼写变体，表示“向内”；migr“迁移”加 -ant“人”，表示迁入某地的人。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "ant-rule",
+              "target": "important",
+              "label": "import + -ant",
+              "explanation": "import- 取“带来分量、要紧”的旧义，加 -ant“具有……的”，表示有分量、值得重视的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "ent-rule",
+              "target": "dependent",
+              "label": "de- + pend + -ent",
+              "explanation": "de-“向下”+ pend“悬挂”+ -ent“具有……的”，原意象是挂在下面、依靠他物，表示依赖的；也可指依赖他人者。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "ent-rule",
+              "target": "different",
+              "label": "differ + -ent",
+              "explanation": "differ“不同”+ -ent“具有……的”，表示具有相异性质的、不同的。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-ant/-ent 都源于拉丁现在分词词尾（-ans / -ens，经法语 -ant/-ent 进入英语），在现代英语中读音同为 /ənt/。它们都能构成指人或物的名词，也能构成表示“具有……性质”的形容词。assistant、immigrant、important 取 -ant；dependent、different 取 -ent。a/e 的区别主要靠词形记忆，不是两组不同的语义。",
+          "stages": [
+            {
+              "label": "拉丁现在分词 -ans / -ens",
+              "meaning": "加在动词词干后，表示正在做或具有某性质"
+            },
+            {
+              "label": "法语 -ant / -ent",
+              "meaning": "assistant、different 等经法语进入英语，词尾随法语形式"
+            },
+            {
+              "label": "现代英语词形",
+              "meaning": "读音合并为 /ənt/，a/e 拼写按词记忆"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-ant",
+            "https://en.wiktionary.org/wiki/-ent",
+            "https://en.wiktionary.org/wiki/assistant",
+            "https://en.wiktionary.org/wiki/dependent"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "pass-family",
+      "version": 1,
+      "title": "pass：步与通过词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 pass：核心是拉丁 passus“步”，经通俗拉丁语 *passāre、古法语 passer 进入英语，表示经过、通过；再区分通道 passage、乘客 passenger、通行凭证 passport 和绕行 bypass。注意 passport 里的 port 是“港口”，不是“携带”。",
+      "senses": [
+        {
+          "word": "pass",
+          "pos": "verb",
+          "definition_zh": "从某人或某物旁边经过；越过某个位置",
+          "definition_en": "To move past someone or something.",
+          "example_en": "We pass the old library on our way to school every morning.",
+          "example_zh": "我们每天早上上学都会经过那座旧图书馆。",
+          "prompt": "We ___ the old library on our way to school every morning.",
+          "answer": [
+            "pass"
+          ],
+          "sense_key": "pass-pass-network",
+          "domain": "pass-step-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/pass"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "passage",
+          "pos": "noun",
+          "definition_zh": "通道；穿过建筑物或地形的一条狭长通路",
+          "definition_en": "A narrow way through or between things, especially inside a building.",
+          "example_en": "A narrow passage connects the kitchen to the garden.",
+          "example_zh": "一条狭窄的通道把厨房和花园连接起来。",
+          "prompt": "A narrow ___ connects the kitchen to the garden.",
+          "answer": [
+            "passage"
+          ],
+          "sense_key": "passage-pass-network",
+          "domain": "pass-step-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/passage"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "passenger",
+          "pos": "noun",
+          "definition_zh": "乘坐交通工具出行的人；乘客",
+          "definition_en": "A person who travels in a vehicle but is not driving it or working in it.",
+          "example_en": "Every passenger must show a ticket before boarding the train.",
+          "example_zh": "每位乘客上车前都必须出示车票。",
+          "prompt": "Every ___ must show a ticket before boarding the train.",
+          "answer": [
+            "passenger"
+          ],
+          "sense_key": "passenger-pass-network",
+          "domain": "pass-step-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/passenger"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "passport",
+          "pos": "noun",
+          "definition_zh": "由国家签发、用于证明身份和旅行资格的护照",
+          "definition_en": "An official document that proves your identity and allows you to travel to other countries.",
+          "example_en": "She renewed her passport before the trip to Japan.",
+          "example_zh": "她在去日本旅行前更新了护照。",
+          "prompt": "She renewed her ___ before the trip to Japan.",
+          "answer": [
+            "passport"
+          ],
+          "sense_key": "passport-pass-network",
+          "domain": "pass-step-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/passport"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "bypass",
+          "pos": "verb",
+          "definition_zh": "绕过城镇、障碍或通常的程序，从旁边通过",
+          "definition_en": "To go around a town, obstacle, or usual process instead of through it.",
+          "example_en": "The new road allows drivers to bypass the city centre.",
+          "example_zh": "这条新路让司机可以绕过市中心。",
+          "prompt": "The new road allows drivers to ___ the city centre.",
+          "answer": [
+            "bypass"
+          ],
+          "sense_key": "bypass-pass-network",
+          "domain": "pass-step-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/bypass"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "pass：步与通过词族",
+        "focus": "pass",
+        "note": "从左向右沿规则学习。箭头表示现代构词或历史来源；passenger 的插入 n、passport 中 port 的“港口”义都在边上说明，不把同形部分硬套成同一词根。",
+        "nodes": [
+          {
+            "word": "pass",
+            "label": "经过；通过"
+          },
+          {
+            "word": "passage",
+            "label": "通道"
+          },
+          {
+            "word": "passenger",
+            "label": "乘客"
+          },
+          {
+            "word": "passport",
+            "label": "护照"
+          },
+          {
+            "word": "bypass",
+            "label": "绕过；旁路"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "pass": {
+            "memory": "pass 本身就是词根：拉丁 passus 是“步”，一步一步走过去，就是经过、通过。",
+            "caution": "本课取“经过、通过”义；pass 还可作名词表示通行证、及格，也可表示“传递、度过”，这些义项不在这里展开。",
+            "syllables": [
+              "pass"
+            ],
+            "phonetic": "pæs",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pass",
+                "kind": "root",
+                "meaning": "步；通过"
+              }
+            ],
+            "origin_note": "pass 经中古英语 passen、古法语 passer“走过、经过”进入英语，源头是通俗拉丁语 *passāre，进一步来自拉丁 passus“步”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/pass"
+            ]
+          },
+          "passage": {
+            "memory": "pass（通过）+ -age（名词后缀）：通过的行为，也指供人通过的地方 → 通道。",
+            "caution": "passage 也常指文章或乐曲的一段，以及“通过”这一行为；本课取“通道”义，遇到 reading passage 要按语境理解为“阅读篇章”。",
+            "syllables": [
+              "pas",
+              "sage"
+            ],
+            "phonetic": "'pæsidʒ",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pass",
+                "kind": "root",
+                "meaning": "步；通过"
+              },
+              {
+                "text": "age",
+                "kind": "suffix",
+                "meaning": "名词后缀：行为、结果或场所"
+              }
+            ],
+            "origin_note": "passage 经古法语 passage 进入英语，源于 passer“通过”；pass 家族最终可追溯到拉丁 passus“步”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/passage",
+              "https://en.wiktionary.org/wiki/pass"
+            ]
+          },
+          "passenger": {
+            "memory": "pass（通过）+ -enger（人，含插入的 n）：通行的人 → 乘客。",
+            "caution": "passenger 比 passager 多一个 n，这是历史拼写中的插入音；-enger 不是可自由套用的现代后缀，记词时把 passenger 整体记住。",
+            "syllables": [
+              "pas",
+              "sen",
+              "ger"
+            ],
+            "phonetic": "'pæsindʒә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pass",
+                "kind": "root",
+                "meaning": "步；通过"
+              },
+              {
+                "text": "enger",
+                "kind": "suffix",
+                "meaning": "人（-ager/-ier 的英语变体，拼写含插入的 n）"
+              }
+            ],
+            "origin_note": "passenger 来自古法语 passagier“通行者”，进入英语时插入 -n-，与 messenger 属同类拼写变化；passagier 与 passage 同源。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/passenger"
+            ]
+          },
+          "passport": {
+            "memory": "pass（通过）+ port（港口）：通过港口所需的凭证 → 护照。",
+            "caution": "passport 里的 port 是“港口”（拉丁 portus），不是 port“携带”（portare）；不要拆成“携带通过”。",
+            "syllables": [
+              "pass",
+              "port"
+            ],
+            "phonetic": "'pæspɒ:t",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pass",
+                "kind": "root",
+                "meaning": "步；通过"
+              },
+              {
+                "text": "port",
+                "kind": "root",
+                "meaning": "港口（拉丁 portus）"
+              }
+            ],
+            "origin_note": "passport 借自法语 passeport，由 passer“通过”+ port“港口”构成，原指通过港口或关卡所需的许可文件。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/passport",
+              "https://en.wiktionary.org/wiki/port"
+            ]
+          },
+          "bypass": {
+            "memory": "by-（在旁边）+ pass（通过）：不从中间走，从旁边绕过去 → 绕过。",
+            "caution": "bypass 也可作名词，指“旁路、绕行道”，医学中还指“搭桥、分流”；本课取动词“绕过”义。",
+            "syllables": [
+              "by",
+              "pass"
+            ],
+            "phonetic": "'baipɑ:s",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "by",
+                "kind": "prefix",
+                "meaning": "在旁边；绕开"
+              },
+              {
+                "text": "pass",
+                "kind": "root",
+                "meaning": "步；通过"
+              }
+            ],
+            "origin_note": "bypass 由英语 by-“在旁边”+ pass“通过”构成，中古英语已有 *bypassen 形式，核心是“从旁边绕过去”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/bypass"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "pass-root",
+          "nodes": [
+            {
+              "id": "pass-root",
+              "kind": "root",
+              "title": "pass",
+              "meaning": "步；通过 · passus"
+            },
+            {
+              "id": "passage-rule",
+              "kind": "rule",
+              "title": "通过 · 通道",
+              "meaning": "pass + -age：通过的行为或通道"
+            },
+            {
+              "id": "passenger-rule",
+              "kind": "rule",
+              "title": "通行的人",
+              "meaning": "passage/passager 相关；-er 指人"
+            },
+            {
+              "id": "passport-rule",
+              "kind": "rule",
+              "title": "通行凭证",
+              "meaning": "pass + port（港口）"
+            },
+            {
+              "id": "bypass-rule",
+              "kind": "rule",
+              "title": "绕行 · 旁路",
+              "meaning": "by-（在旁边）+ pass"
+            },
+            {
+              "id": "pass",
+              "kind": "word",
+              "word": "pass"
+            },
+            {
+              "id": "passage",
+              "kind": "word",
+              "word": "passage"
+            },
+            {
+              "id": "passenger",
+              "kind": "word",
+              "word": "passenger"
+            },
+            {
+              "id": "passport",
+              "kind": "word",
+              "word": "passport"
+            },
+            {
+              "id": "bypass",
+              "kind": "word",
+              "word": "bypass"
+            }
+          ],
+          "edges": [
+            {
+              "source": "pass-root",
+              "target": "pass",
+              "label": "拉丁 passus → 法语 passer",
+              "explanation": "pass 经古法语 passer“走过、经过”进入英语，源头是拉丁 passus“步”；它既是这一族的词根形式，也是现代常用动词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/pass"
+              ]
+            },
+            {
+              "source": "pass-root",
+              "target": "passage-rule",
+              "label": "通过 · 通道",
+              "explanation": "pass 的核心是“走过、通过”。先看通过这一行为本身，以及供人通过的地方。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pass-root",
+              "target": "passenger-rule",
+              "label": "通行的人",
+              "explanation": "从“通行”这一核心再分出人：在交通工具上出行的人。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pass-root",
+              "target": "passport-rule",
+              "label": "通行凭证",
+              "explanation": "通过边境或港口需要凭证；pass 与表示“港口”的 port 组合成 passport。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pass-root",
+              "target": "bypass-rule",
+              "label": "绕行 · 旁路",
+              "explanation": "不直接穿过，而是从旁边通过；by- 加在 pass 前表示绕行。",
+              "basis": "grouping"
+            },
+            {
+              "source": "passage-rule",
+              "target": "passage",
+              "label": "pass + -age",
+              "explanation": "pass“通过”加 -age（名词后缀），表示通过的行为，也表示供人通过的通道。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "passenger-rule",
+              "target": "passenger",
+              "label": "passagier + 插入 n",
+              "explanation": "passenger 借自古法语 passagier“通行者”，英语拼写中插入了 -n-；现代可把 -enger 整体记作“人”，但它不是能产后缀。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/passenger"
+              ]
+            },
+            {
+              "source": "passport-rule",
+              "target": "passport",
+              "label": "pass + port（港口）",
+              "explanation": "pass“通过”+ port“港口”，原指通过港口或关卡所需的许可，后来指护照；port 来自拉丁 portus，与 portare“携带”无关。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/passport",
+                "https://en.wiktionary.org/wiki/port"
+              ]
+            },
+            {
+              "source": "bypass-rule",
+              "target": "bypass",
+              "label": "by- + pass",
+              "explanation": "by- 表示“在旁边”，加 pass“通过”，得到从旁边绕过去的 bypass。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "pass 词族的核心是拉丁 passus“步”，经通俗拉丁语 *passāre 和古法语 passer 进入英语，表示“走过、经过”。passage 由 passer 派生；passenger 经古法语 passagier 借入并插入 n；passport 借自法语 passeport，其中 port 指“港口”；bypass 是英语内部 by- + pass 的复合词。",
+          "stages": [
+            {
+              "label": "拉丁 passus",
+              "meaning": "步；步伐"
+            },
+            {
+              "label": "通俗拉丁语 *passāre → 古法语 passer",
+              "meaning": "迈步走过、经过"
+            },
+            {
+              "label": "中古英语借入",
+              "meaning": "pass、passage、passenger 等进入英语"
+            },
+            {
+              "label": "英语内部复合",
+              "meaning": "by- + pass 构成 bypass"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/pass",
+            "https://en.wiktionary.org/wiki/passage",
+            "https://en.wiktionary.org/wiki/passenger",
+            "https://en.wiktionary.org/wiki/passport",
+            "https://en.wiktionary.org/wiki/bypass"
+          ]
+        }
+      }
+    }
+  ]
+}

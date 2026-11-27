@@ -1,0 +1,424 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "mis-prefix",
+      "version": 1,
+      "title": "mis-：错误与做错前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 mis-：核心是古英语前缀“错误地、坏”，常加在动词前表示做错、做坏。mistake 经古诺斯语 mistaka 进入英语，mislead 可追到古英语 mislǣdan，其余多可按 mis- + 基础词理解；本课用现代拼写辅助记忆，不把各词说成同一时代的新造词。",
+      "senses": [
+        {
+          "word": "mistake",
+          "pos": "noun / verb",
+          "definition_zh": "错误；误会；弄错、误解",
+          "definition_en": "An error or wrong judgment; to understand or identify something incorrectly.",
+          "example_en": "It was a mistake to leave the tickets at home.",
+          "example_zh": "把票落在家里是个错误。",
+          "prompt": "It was a ___ to leave the tickets at home.",
+          "answer": [
+            "mistake"
+          ],
+          "sense_key": "mistake-mis-prefix-network",
+          "domain": "mis-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/mistake"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "misunderstand",
+          "pos": "verb",
+          "definition_zh": "误解；把（话、意图）理解错",
+          "definition_en": "To understand something or someone incorrectly, while believing one has understood correctly.",
+          "example_en": "It is easy to misunderstand a short message without context.",
+          "example_zh": "没有上下文时，一条简短信息很容易被误解。",
+          "prompt": "It is easy to ___ a short message without context.",
+          "answer": [
+            "misunderstand"
+          ],
+          "sense_key": "misunderstand-mis-prefix-network",
+          "domain": "mis-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/misunderstand"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "mislead",
+          "pos": "verb",
+          "definition_zh": "误导；使（某人）相信错误的事或走错方向",
+          "definition_en": "To cause someone to believe something that is not true or to go in the wrong direction.",
+          "example_en": "Some advertisements mislead customers about the real cost.",
+          "example_zh": "一些广告在真实费用上误导顾客。",
+          "prompt": "Some advertisements ___ customers about the real cost.",
+          "answer": [
+            "mislead"
+          ],
+          "sense_key": "mislead-mis-prefix-network",
+          "domain": "mis-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/mislead"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "misuse",
+          "pos": "verb / noun",
+          "definition_zh": "误用；滥用（使用方式错误或目的不当）",
+          "definition_en": "To use something incorrectly or for the wrong purpose; wrong or improper use.",
+          "example_en": "Drivers who misuse their phones cause serious accidents.",
+          "example_zh": "滥用手机的司机造成严重事故。",
+          "prompt": "Drivers who ___ their phones cause serious accidents.",
+          "answer": [
+            "misuse"
+          ],
+          "sense_key": "misuse-mis-prefix-network",
+          "domain": "mis-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/misuse"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "mispronounce",
+          "pos": "verb",
+          "definition_zh": "把（单词或语音）读错；发错音",
+          "definition_en": "To pronounce a word or sound incorrectly.",
+          "example_en": "Many learners mispronounce the word “comfortable”.",
+          "example_zh": "许多学习者把 comfortable 这个词读错。",
+          "prompt": "Many learners ___ the word “comfortable”.",
+          "answer": [
+            "mispronounce"
+          ],
+          "sense_key": "mispronounce-mis-prefix-network",
+          "domain": "mis-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/mispronounce"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "mis-：错误与做错前缀",
+        "focus": "mis-",
+        "note": "从左向右沿规则学习。箭头按现代拼写展示 mis- + 基础词的记忆关系；mistake 的古诺斯语来源、mislead 的古英语来源写在词条说明里，不把所有词都当成现代英语新造词。",
+        "nodes": [
+          {
+            "word": "mistake",
+            "label": "错误；弄错"
+          },
+          {
+            "word": "misunderstand",
+            "label": "误解"
+          },
+          {
+            "word": "mislead",
+            "label": "误导"
+          },
+          {
+            "word": "misuse",
+            "label": "误用；滥用"
+          },
+          {
+            "word": "mispronounce",
+            "label": "发错音"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "mistake": {
+            "memory": "mis-（错误地）+ take（拿）：拿错了 → 错误；弄错。",
+            "caution": "mistake 的源头是古诺斯语 mistaka，不是现代英语内部新造；但现代拼写可按 mis- + take 记忆。动词过去式是 mistook，过去分词是 mistaken，不要写成 mistaked。",
+            "syllables": [
+              "mis",
+              "take"
+            ],
+            "phonetic": "mis'teik",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "mis",
+                "kind": "prefix",
+                "meaning": "错误地"
+              },
+              {
+                "text": "take",
+                "kind": "base",
+                "meaning": "拿；取"
+              }
+            ],
+            "origin_note": "mistake 经中古英语 mistaken 来自古诺斯语 mistaka（“拿错、失误”），可分析为 mis- + taka“拿”；名词“错误”义由动词发展而来。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/mistake"
+            ]
+          },
+          "misunderstand": {
+            "memory": "mis-（错误地）+ understand（理解）：理解错了 → 误解。",
+            "caution": "misunderstand 的过去式和过去分词都是 misunderstood；名词形式是 misunderstanding。",
+            "syllables": [
+              "mis",
+              "un",
+              "der",
+              "stand"
+            ],
+            "phonetic": ".misʌndә'stænd",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "mis",
+                "kind": "prefix",
+                "meaning": "错误地"
+              },
+              {
+                "text": "understand",
+                "kind": "base",
+                "meaning": "理解"
+              }
+            ],
+            "origin_note": "由 mis- 加 understand 构成，中古英语已有 mys-understanden 形式；mis- 表示“错误地”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/misunderstand"
+            ]
+          },
+          "mislead": {
+            "memory": "mis-（错误地）+ lead（引导）：带错方向 → 误导。",
+            "caution": "mislead 的过去式和过去分词是 misled，不是 misleaded；misleading 是形容词“误导性的”。",
+            "syllables": [
+              "mis",
+              "lead"
+            ],
+            "phonetic": "mis'li:d",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "mis",
+                "kind": "prefix",
+                "meaning": "错误地"
+              },
+              {
+                "text": "lead",
+                "kind": "base",
+                "meaning": "引导；带领"
+              }
+            ],
+            "origin_note": "来自中古英语 mysleden，可追到古英语 mislǣdan（“使误入歧途”），由 mis- 与 lǣdan“带领”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/mislead"
+            ]
+          },
+          "misuse": {
+            "memory": "mis-（错误地）+ use（使用）：用错了 → 误用、滥用。",
+            "caution": "名词读 /ˌmɪsˈjuːs/，动词读 /ˌmɪsˈjuːz/；本课 ECDICT 记音对应动词读音。misuse 不只指“用错”，也可指滥用；按语境判断。",
+            "syllables": [
+              "mis",
+              "use"
+            ],
+            "phonetic": ".mis'ju:z",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "mis",
+                "kind": "prefix",
+                "meaning": "错误地"
+              },
+              {
+                "text": "use",
+                "kind": "base",
+                "meaning": "使用"
+              }
+            ],
+            "origin_note": "由 mis- 加 use 构成；use 经古法语 us 来自拉丁 uti“使用”。名词与动词同形，读音只差末尾辅音。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/misuse"
+            ]
+          },
+          "mispronounce": {
+            "memory": "mis-（错误地）+ pronounce（发音）：发错音。",
+            "caution": "mispronounce 指发音错误，不是拼写错误；名词 mispronunciation 的拼写是 mis- + pronunciation，不要写成 mispronounciation。",
+            "syllables": [
+              "mis",
+              "pro",
+              "nounce"
+            ],
+            "phonetic": ".misprә'nauns",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "mis",
+                "kind": "prefix",
+                "meaning": "错误地"
+              },
+              {
+                "text": "pronounce",
+                "kind": "base",
+                "meaning": "发音；读"
+              }
+            ],
+            "origin_note": "由 mis- 加 pronounce 构成；pronounce 经古法语 prononcier 来自拉丁 pronuntiare“宣告、发音”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/mispronounce"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "mis-root",
+          "nodes": [
+            {
+              "id": "mis-root",
+              "kind": "root",
+              "title": "mis-",
+              "meaning": "错误地；坏 · 古英语 mis-"
+            },
+            {
+              "id": "take-rule",
+              "kind": "rule",
+              "title": "拿错 · 理解错",
+              "meaning": "mis- + take / understand"
+            },
+            {
+              "id": "lead-rule",
+              "kind": "rule",
+              "title": "带错方向",
+              "meaning": "mis- + lead"
+            },
+            {
+              "id": "use-rule",
+              "kind": "rule",
+              "title": "用错",
+              "meaning": "mis- + use"
+            },
+            {
+              "id": "sound-rule",
+              "kind": "rule",
+              "title": "读错音",
+              "meaning": "mis- + pronounce"
+            },
+            {
+              "id": "mistake",
+              "kind": "word",
+              "word": "mistake"
+            },
+            {
+              "id": "misunderstand",
+              "kind": "word",
+              "word": "misunderstand"
+            },
+            {
+              "id": "mislead",
+              "kind": "word",
+              "word": "mislead"
+            },
+            {
+              "id": "misuse",
+              "kind": "word",
+              "word": "misuse"
+            },
+            {
+              "id": "mispronounce",
+              "kind": "word",
+              "word": "mispronounce"
+            }
+          ],
+          "edges": [
+            {
+              "source": "mis-root",
+              "target": "take-rule",
+              "label": "拿取 · 理解",
+              "explanation": "mis- 表示“错误地”。take 和 understand 都是常用动词，加 mis- 后表示拿错或理解错。",
+              "basis": "grouping"
+            },
+            {
+              "source": "mis-root",
+              "target": "lead-rule",
+              "label": "引导方向",
+              "explanation": "mis- 加在 lead“引导”前，表示把人带向错误的方向。",
+              "basis": "grouping"
+            },
+            {
+              "source": "mis-root",
+              "target": "use-rule",
+              "label": "使用方式",
+              "explanation": "mis- 加在 use“使用”前，表示使用方式错误或目的不当。",
+              "basis": "grouping"
+            },
+            {
+              "source": "mis-root",
+              "target": "sound-rule",
+              "label": "发音",
+              "explanation": "mis- 加在 pronounce“发音”前，表示把单词或语音读错。",
+              "basis": "grouping"
+            },
+            {
+              "source": "take-rule",
+              "target": "mistake",
+              "label": "mis- + take",
+              "explanation": "mis-“错误地”+ take“拿”，现代拼写为 mistake；词义从“拿错”发展为“错误、弄错”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "take-rule",
+              "target": "misunderstand",
+              "label": "mis- + understand",
+              "explanation": "mis-“错误地”+ understand“理解”，得到“误解”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "lead-rule",
+              "target": "mislead",
+              "label": "mis- + lead",
+              "explanation": "mis-“错误地”+ lead“引导”，得到“误导”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "use-rule",
+              "target": "misuse",
+              "label": "mis- + use",
+              "explanation": "mis-“错误地”+ use“使用”，得到“误用、滥用”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "sound-rule",
+              "target": "mispronounce",
+              "label": "mis- + pronounce",
+              "explanation": "mis-“错误地”+ pronounce“发音”，得到“发错音”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "mis- 是古英语已有的前缀，源自原始日耳曼语 *missa-，核心义是“错误地、坏”。mistake 经古诺斯语 mistaka 进入中古英语；mislead 可追到古英语 mislǣdan；misunderstand、misuse、mispronounce 都可用 mis- 加基础词来理解。",
+          "stages": [
+            {
+              "label": "古英语 mis-",
+              "meaning": "错误地；坏（源自原始日耳曼语 *missa-）"
+            },
+            {
+              "label": "中古英语词形",
+              "meaning": "mistake、misunderstand、mislead 等经借入或本土组合出现"
+            },
+            {
+              "label": "现代构词",
+              "meaning": "mis- 继续加在 use、pronounce 等基础词前"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/mis-",
+            "https://en.wiktionary.org/wiki/mistake",
+            "https://en.wiktionary.org/wiki/mislead"
+          ]
+        }
+      }
+    }
+  ]
+}

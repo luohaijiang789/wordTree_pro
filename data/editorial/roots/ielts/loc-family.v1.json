@@ -1,0 +1,440 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "loc-family",
+      "version": 1,
+      "title": "loc：地方与放置词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 loc：核心是拉丁 locus“地方”及其派生动词 locare“放置”，再分清地点与当地、找出或安置位置、把资源分配到某处、使某物离开原位；这五个词都是经拉丁或法语借入英语，现代拆分只用于学习记忆。",
+      "senses": [
+        {
+          "word": "location",
+          "pos": "noun",
+          "definition_zh": "某人或某物所在、或某事件发生的地点；位置",
+          "definition_en": "A particular place where someone or something is, or where an event happens.",
+          "example_en": "The map shows the exact location of the new library.",
+          "example_zh": "地图标出了新图书馆的确切位置。",
+          "prompt": "The map shows the exact ___ of the new library.",
+          "answer": [
+            "location"
+          ],
+          "sense_key": "location-loc-network",
+          "domain": "loc-place-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/location"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "local",
+          "pos": "adjective",
+          "definition_zh": "属于某个特定地区、城镇或社区的；当地的、本地的",
+          "definition_en": "Connected with a particular area, town, or neighbourhood rather than a whole country.",
+          "example_en": "The local market sells fresh vegetables from nearby farms.",
+          "example_zh": "当地市场出售附近农场的新鲜蔬菜。",
+          "prompt": "The ___ market sells fresh vegetables from nearby farms.",
+          "answer": [
+            "local"
+          ],
+          "sense_key": "local-loc-network",
+          "domain": "loc-place-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/local"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "locate",
+          "pos": "verb",
+          "definition_zh": "找出某人或某物的确切位置；把某物安置在某处",
+          "definition_en": "To discover the exact place where someone or something is; to put something in a particular position.",
+          "example_en": "Rescue teams used a drone to locate the missing hikers.",
+          "example_zh": "救援队用无人机找到了失踪的徒步者。",
+          "prompt": "Rescue teams used a drone to ___ the missing hikers.",
+          "answer": [
+            "locate"
+          ],
+          "sense_key": "locate-loc-network",
+          "domain": "loc-place-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/locate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "allocate",
+          "pos": "verb",
+          "definition_zh": "把资金、时间、任务等分配或划拨给特定的人、用途",
+          "definition_en": "To set aside money, time, or other resources for a particular person or purpose.",
+          "example_en": "The council plans to allocate more funds to public transport next year.",
+          "example_zh": "市议会计划明年为公共交通拨出更多资金。",
+          "prompt": "The council plans to ___ more funds to public transport next year.",
+          "answer": [
+            "allocate"
+          ],
+          "sense_key": "allocate-loc-network",
+          "domain": "loc-place-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/allocate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "dislocate",
+          "pos": "verb",
+          "definition_zh": "使骨头脱臼；使某物离开正常位置、打乱原有秩序",
+          "definition_en": "To force a bone out of its normal position; to disrupt the normal arrangement of something.",
+          "example_en": "Climbers can dislocate a shoulder if they fall awkwardly.",
+          "example_zh": "攀岩者如果摔倒姿势不当，可能会肩膀脱臼。",
+          "prompt": "Climbers can ___ a shoulder if they fall awkwardly.",
+          "answer": [
+            "dislocate"
+          ],
+          "sense_key": "dislocate-loc-network",
+          "domain": "loc-place-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/dislocate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "loc：地方与放置词族",
+        "focus": "loc",
+        "note": "从左向右沿规则学习。箭头表示现代拼写拆分或学习分支；这五个词都经拉丁或法语借入英语，历史来源写在 origin_note，不把现代拆分当成英语内部新造。",
+        "nodes": [
+          {
+            "word": "location",
+            "label": "位置；地点"
+          },
+          {
+            "word": "local",
+            "label": "当地的"
+          },
+          {
+            "word": "locate",
+            "label": "确定位置"
+          },
+          {
+            "word": "allocate",
+            "label": "分配"
+          },
+          {
+            "word": "dislocate",
+            "label": "使脱臼；打乱"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "location": {
+            "memory": "loc（地方）+ -ation（名词形式）：某物所在的地方 → 位置。",
+            "caution": "location 是名词，指地点或位置；表示“找出位置”的动词是 locate，不要混用词性。",
+            "syllables": [
+              "lo",
+              "ca",
+              "tion"
+            ],
+            "phonetic": "lәu'keiʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "loc",
+                "kind": "root",
+                "meaning": "地方"
+              },
+              {
+                "text": "ation",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "英语 location 借自拉丁 locatio（属格 locationis）“放置、位置”，源自 locare“放置”，更早可追溯到 locus“地方”；现代 loc + -ation 只是学习拆分。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/location"
+            ]
+          },
+          "local": {
+            "memory": "loc（地方）+ -al（与……有关的）：与某个地方有关的 → 当地的。",
+            "caution": "local 也可作名词指“当地人、本地酒吧”，本课取形容词义；不要把它理解成“使……地方化”。",
+            "syllables": [
+              "lo",
+              "cal"
+            ],
+            "phonetic": "'lәukәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "loc",
+                "kind": "root",
+                "meaning": "地方"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ],
+            "origin_note": "英语 local 经古法语 local 借自晚期拉丁 localis“地方的”，源自拉丁 locus“地方”；不是现代英语用 loc + -al 新造的词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/local"
+            ]
+          },
+          "locate": {
+            "memory": "loc（地方）+ -ate（动词形式）：确定东西在哪个地方 → 找出位置。",
+            "caution": "locate 既可指“找出位置”，也常用于 be located in“位于”；不要把它解释成“使……地方化”。",
+            "syllables": [
+              "lo",
+              "cate"
+            ],
+            "phonetic": "'lәukeit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "loc",
+                "kind": "root",
+                "meaning": "地方"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词形式"
+              }
+            ],
+            "origin_note": "英语 locate 来自拉丁 locatus，是 locare“放置”的过去分词形式；词根可追溯到 locus“地方”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/locate"
+            ]
+          },
+          "allocate": {
+            "memory": "al-（ad- 的拼写变体，表示“到”）+ loc（地方）+ -ate：把资源放到某个去处 → 分配。",
+            "caution": "al- 不是形容词后缀，而是 ad- 在 l 前的拼写变化；常见搭配是 allocate something to someone/something。",
+            "syllables": [
+              "al",
+              "lo",
+              "cate"
+            ],
+            "phonetic": "'ælәukeit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "al",
+                "kind": "prefix",
+                "meaning": "ad- 的拼写变体，表示到、朝向"
+              },
+              {
+                "text": "loc",
+                "kind": "root",
+                "meaning": "地方"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词形式"
+              }
+            ],
+            "origin_note": "英语 allocate 来自拉丁 allocatus，源于 allocare，由 ad-“到”+ locare“放置”构成；ad- 在 l 前同化为 al-。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/allocate"
+            ]
+          },
+          "dislocate": {
+            "memory": "dis-（离开）+ loc（地方）+ -ate：让某物离开原来的位置 → 脱臼、打乱。",
+            "caution": "dis- 在这里表示“离开”，不是否定；dislocate 常见指关节脱臼，也可引申为打乱正常秩序。",
+            "syllables": [
+              "dis",
+              "lo",
+              "cate"
+            ],
+            "phonetic": "'dislәukeit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dis",
+                "kind": "prefix",
+                "meaning": "离开"
+              },
+              {
+                "text": "loc",
+                "kind": "root",
+                "meaning": "地方"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词形式"
+              }
+            ],
+            "origin_note": "英语 dislocate 来自中世纪拉丁 dislocatus，源于 dislocare，由 dis-“离开”+ locare“放置”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/dislocate"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "loc-root",
+          "nodes": [
+            {
+              "id": "loc-root",
+              "kind": "root",
+              "title": "loc",
+              "meaning": "地方 · locus"
+            },
+            {
+              "id": "place-rule",
+              "kind": "rule",
+              "title": "地方 · 位置",
+              "meaning": "loc + -ation / -al：地点与当地"
+            },
+            {
+              "id": "put-rule",
+              "kind": "rule",
+              "title": "放置 · 定位",
+              "meaning": "loc + -ate：确定或安置位置"
+            },
+            {
+              "id": "assign-rule",
+              "kind": "rule",
+              "title": "分配到某处",
+              "meaning": "al-（ad-）+ loc + -ate"
+            },
+            {
+              "id": "away-rule",
+              "kind": "rule",
+              "title": "移离原位",
+              "meaning": "dis- + loc + -ate"
+            },
+            {
+              "id": "location",
+              "kind": "word",
+              "word": "location"
+            },
+            {
+              "id": "local",
+              "kind": "word",
+              "word": "local"
+            },
+            {
+              "id": "locate",
+              "kind": "word",
+              "word": "locate"
+            },
+            {
+              "id": "allocate",
+              "kind": "word",
+              "word": "allocate"
+            },
+            {
+              "id": "dislocate",
+              "kind": "word",
+              "word": "dislocate"
+            }
+          ],
+          "edges": [
+            {
+              "source": "loc-root",
+              "target": "place-rule",
+              "label": "地方 · 位置",
+              "explanation": "loc 的核心义是“地方”：location 指某处所在的地点，local 指与某个地方有关的。",
+              "basis": "grouping"
+            },
+            {
+              "source": "loc-root",
+              "target": "put-rule",
+              "label": "放置 · 定位",
+              "explanation": "拉丁 locare 表示“放置”。locate 从“放到某处”发展出“找出位置”和“安置”的意思。",
+              "basis": "grouping"
+            },
+            {
+              "source": "loc-root",
+              "target": "assign-rule",
+              "label": "分配到某处",
+              "explanation": "ad- 表示“到、朝向”。把资金或时间“放到”某个去处，就是 allocate 的分配义。",
+              "basis": "grouping"
+            },
+            {
+              "source": "loc-root",
+              "target": "away-rule",
+              "label": "移离原位",
+              "explanation": "dis- 表示“离开”。使某物离开原来的位置，就是 dislocate 的脱臼、打乱义。",
+              "basis": "grouping"
+            },
+            {
+              "source": "place-rule",
+              "target": "location",
+              "label": "loc + -ation",
+              "explanation": "loc“地方”加名词后缀 -ation，得到“位置、地点”；历史上 location 是拉丁 locatio 的整体借入。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "place-rule",
+              "target": "local",
+              "label": "loc + -al",
+              "explanation": "loc“地方”加形容词后缀 -al，得到“当地的、地方的”；历史上经法语借自拉丁 localis。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "put-rule",
+              "target": "locate",
+              "label": "loc + -ate",
+              "explanation": "loc“地方”加动词后缀 -ate，表示确定位置或安置；词源是拉丁 locare 的过去分词 locatus。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "assign-rule",
+              "target": "allocate",
+              "label": "al- + loc + -ate",
+              "explanation": "al- 是 ad- 在 l 前的拼写变体，表示“到”；allocate 把资金、时间等分配到特定去处。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "away-rule",
+              "target": "dislocate",
+              "label": "dis- + loc + -ate",
+              "explanation": "dis- 表示“离开”；dislocate 使骨头等离开正常位置，也可引申为打乱秩序。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "loc 词族的核心是拉丁 locus“地方”及其派生动词 locare“放置、安置”。location、local 围绕“地方”，locate 围绕“确定或安置位置”；allocate 用 ad-（到）表示把资源放到特定去处，dislocate 用 dis-（离开）表示使某物离开原位。这五个词都是经拉丁或法语借入英语的，现代拆分用于学习记忆，不代表英语内部新造。",
+          "stages": [
+            {
+              "label": "拉丁 locus",
+              "meaning": "地方；地点"
+            },
+            {
+              "label": "拉丁 locare",
+              "meaning": "放置；安置（由 locus 派生）"
+            },
+            {
+              "label": "拉丁前缀形式",
+              "meaning": "allocare（ad- + locare）、dislocare（dis- + locare）"
+            },
+            {
+              "label": "借入英语",
+              "meaning": "local、locate、location、allocate、dislocate 经拉丁或法语进入英语"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/local",
+            "https://en.wiktionary.org/wiki/locate",
+            "https://en.wiktionary.org/wiki/location",
+            "https://en.wiktionary.org/wiki/allocate",
+            "https://en.wiktionary.org/wiki/dislocate"
+          ]
+        }
+      }
+    }
+  ]
+}

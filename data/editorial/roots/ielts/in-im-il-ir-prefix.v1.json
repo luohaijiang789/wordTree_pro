@@ -1,0 +1,493 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "in-im-il-ir-prefix",
+      "version": 1,
+      "title": "in- / im- / il- / ir-：否定前缀与同化拼写",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 in- 及其同化形式：核心是否定“不”。in- 直接加在 visible、correct 等词前；在 p、b、m 前拼作 im-，在 l 前拼作 il-，在 r 前拼作 ir-。六词在现代英语中都可识别为否定前缀加形容词，但词本身多经法语或拉丁语借入。",
+      "senses": [
+        {
+          "word": "invisible",
+          "pos": "adjective",
+          "definition_zh": "看不见的；无法被看见的",
+          "definition_en": "Not able to be seen.",
+          "example_en": "The stars are invisible during the day because the sunlight is too bright.",
+          "example_zh": "白天阳光太亮，星星是看不见的。",
+          "prompt": "The stars are ___ during the day because the sunlight is too bright.",
+          "answer": [
+            "invisible"
+          ],
+          "sense_key": "invisible-in-im-il-ir-prefix-network",
+          "domain": "in-im-il-ir-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/invisible"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "incorrect",
+          "pos": "adjective",
+          "definition_zh": "不正确的；错误的",
+          "definition_en": "Not right or accurate.",
+          "example_en": "The teacher marked my answer incorrect because I had misread the question.",
+          "example_zh": "老师把我的答案判为错误，因为我看错了题目。",
+          "prompt": "The teacher marked my answer ___ because I had misread the question.",
+          "answer": [
+            "incorrect"
+          ],
+          "sense_key": "incorrect-in-im-il-ir-prefix-network",
+          "domain": "in-im-il-ir-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/incorrect"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "impossible",
+          "pos": "adjective",
+          "definition_zh": "不可能的；无法做到的",
+          "definition_en": "Not able to happen or be done.",
+          "example_en": "It is impossible to finish the whole report before lunch.",
+          "example_zh": "在午饭前完成整份报告是不可能的。",
+          "prompt": "It is ___ to finish the whole report before lunch.",
+          "answer": [
+            "impossible"
+          ],
+          "sense_key": "impossible-in-im-il-ir-prefix-network",
+          "domain": "in-im-il-ir-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/impossible"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "impatient",
+          "pos": "adjective",
+          "definition_zh": "不耐烦的；等不及的",
+          "definition_en": "Annoyed at having to wait or unable to wait calmly.",
+          "example_en": "The passengers grew impatient while waiting for the delayed train.",
+          "example_zh": "乘客们在等待晚点的火车时变得不耐烦了。",
+          "prompt": "The passengers grew ___ while waiting for the delayed train.",
+          "answer": [
+            "impatient"
+          ],
+          "sense_key": "impatient-in-im-il-ir-prefix-network",
+          "domain": "in-im-il-ir-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/impatient"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "illegal",
+          "pos": "adjective",
+          "definition_zh": "违法的；法律不允许的",
+          "definition_en": "Not allowed by law.",
+          "example_en": "It is illegal to park your car on this side of the street.",
+          "example_zh": "把车停在街道这一侧是违法的。",
+          "prompt": "It is ___ to park your car on this side of the street.",
+          "answer": [
+            "illegal"
+          ],
+          "sense_key": "illegal-in-im-il-ir-prefix-network",
+          "domain": "in-im-il-ir-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/illegal"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "irregular",
+          "pos": "adjective",
+          "definition_zh": "不规则的；不规律的",
+          "definition_en": "Not following a regular pattern or schedule.",
+          "example_en": "Her working hours are irregular, so she rarely eats dinner at the same time.",
+          "example_zh": "她的工作时间不规律，所以很少在同一时间吃晚饭。",
+          "prompt": "Her working hours are ___, so she rarely eats dinner at the same time.",
+          "answer": [
+            "irregular"
+          ],
+          "sense_key": "irregular-in-im-il-ir-prefix-network",
+          "domain": "in-im-il-ir-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/irregular"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "in- / im- / il- / ir-：否定前缀与同化拼写",
+        "focus": "in-",
+        "note": "从左向右沿规则学习。in- 是否定前缀，拼写会随后面辅音同化：p、b、m 前作 im-，l 前作 il-，r 前作 ir-。箭头按现代可识别的构词关系绘制；这些词本身多经法语或拉丁语借入，origin_note 另有说明。",
+        "nodes": [
+          {
+            "word": "invisible",
+            "label": "看不见的"
+          },
+          {
+            "word": "incorrect",
+            "label": "不正确的"
+          },
+          {
+            "word": "impossible",
+            "label": "不可能的"
+          },
+          {
+            "word": "impatient",
+            "label": "不耐烦的"
+          },
+          {
+            "word": "illegal",
+            "label": "违法的"
+          },
+          {
+            "word": "irregular",
+            "label": "不规则的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "invisible": {
+            "memory": "in-（不）+ visible（看得见的）：看不见的。",
+            "caution": "invisible 是形容词，名词是 invisibility；in- 直接加在完整词 visible 前，表示否定。",
+            "syllables": [
+              "in",
+              "vis",
+              "i",
+              "ble"
+            ],
+            "phonetic": "in'vizәbl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "不"
+              },
+              {
+                "text": "visible",
+                "kind": "base",
+                "meaning": "看得见的"
+              }
+            ],
+            "origin_note": "invisible 经古法语 invisible 进入英语，可追溯到拉丁 invisibilis，由 in-“不”+ visibilis“看得见的”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/invisible"
+            ]
+          },
+          "incorrect": {
+            "memory": "in-（不）+ correct（正确的）：不正确的。",
+            "caution": "拼写是 in + correct，两个 c 都要写；名词是 incorrectness。",
+            "syllables": [
+              "in",
+              "cor",
+              "rect"
+            ],
+            "phonetic": ".inkә'rekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "不"
+              },
+              {
+                "text": "correct",
+                "kind": "base",
+                "meaning": "正确的"
+              }
+            ],
+            "origin_note": "incorrect 经中古法语 incorrect 来自拉丁 incorrectus，in-“不”+ correctus“改正的、正确的”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/incorrect"
+            ]
+          },
+          "impossible": {
+            "memory": "im-（in- 在 p 前的变体，不）+ possible（可能的）：不可能的。",
+            "caution": "拼写是 im-，不是 in-；im- 出现在 p、b、m 前，如 impossible、imbalance、immoral。",
+            "syllables": [
+              "im",
+              "pos",
+              "si",
+              "ble"
+            ],
+            "phonetic": "im'pɒsәbl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "im",
+                "kind": "prefix",
+                "meaning": "不；in- 的拼写变体"
+              },
+              {
+                "text": "possible",
+                "kind": "base",
+                "meaning": "可能的"
+              }
+            ],
+            "origin_note": "impossible 经古法语 impossible 来自拉丁 impossibilis，in- 在 p 前拼作 im-，加 possibilis“可能的”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/impossible"
+            ]
+          },
+          "impatient": {
+            "memory": "im-（in- 在 p 前的变体，不）+ patient（有耐心的）：不耐烦的。",
+            "caution": "impatient 是形容词，名词是 impatience；不要与 inpatient（住院病人）混淆，后者是另一个构词。",
+            "syllables": [
+              "im",
+              "pa",
+              "tient"
+            ],
+            "phonetic": "im'peiʃәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "im",
+                "kind": "prefix",
+                "meaning": "不；in- 的拼写变体"
+              },
+              {
+                "text": "patient",
+                "kind": "base",
+                "meaning": "有耐心的"
+              }
+            ],
+            "origin_note": "impatient 经古法语 impacient 来自拉丁 impatiens，in- 在 p 前拼作 im-，加 patiens“能忍耐的”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/impatient"
+            ]
+          },
+          "illegal": {
+            "memory": "il-（in- 在 l 前的变体，不）+ legal（合法的）：不合法的。",
+            "caution": "拼写是两个 l：il- + legal；不要写成 inlegal。名词是 illegality。",
+            "syllables": [
+              "il",
+              "le",
+              "gal"
+            ],
+            "phonetic": "i'li:gәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "il",
+                "kind": "prefix",
+                "meaning": "不；in- 的拼写变体"
+              },
+              {
+                "text": "legal",
+                "kind": "base",
+                "meaning": "合法的"
+              }
+            ],
+            "origin_note": "illegal 经法语 illégal 或中世纪拉丁 illegalis 进入英语，in- 在 l 前同化为 il-，加 legalis“合法的”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/illegal"
+            ]
+          },
+          "irregular": {
+            "memory": "ir-（in- 在 r 前的变体，不）+ regular（规则的）：不规则的。",
+            "caution": "拼写是两个 r：ir- + regular；不要写成 inregular。本课取形容词义，不取名词“不规则物”。",
+            "syllables": [
+              "ir",
+              "reg",
+              "u",
+              "lar"
+            ],
+            "phonetic": "i'regjulә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ir",
+                "kind": "prefix",
+                "meaning": "不；in- 的拼写变体"
+              },
+              {
+                "text": "regular",
+                "kind": "base",
+                "meaning": "规则的"
+              }
+            ],
+            "origin_note": "irregular 经古法语 irreguler 来自晚期拉丁 irregularis，in- 在 r 前同化为 ir-，加 regularis“规则的”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/irregular"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "in-root",
+          "nodes": [
+            {
+              "id": "in-root",
+              "kind": "root",
+              "title": "in-",
+              "meaning": "不；否定 · 拉丁 in-（同化变体 im- / il- / ir-）"
+            },
+            {
+              "id": "plain-in",
+              "kind": "rule",
+              "title": "一般形式 · in-",
+              "meaning": "in- + visible / correct：直接否定"
+            },
+            {
+              "id": "im-rule",
+              "kind": "rule",
+              "title": "p、b、m 前 · im-",
+              "meaning": "in- 在 p 前同化为 im-：impossible / impatient"
+            },
+            {
+              "id": "il-rule",
+              "kind": "rule",
+              "title": "l 前 · il-",
+              "meaning": "in- 在 l 前同化为 il-：illegal"
+            },
+            {
+              "id": "ir-rule",
+              "kind": "rule",
+              "title": "r 前 · ir-",
+              "meaning": "in- 在 r 前同化为 ir-：irregular"
+            },
+            {
+              "id": "invisible",
+              "kind": "word",
+              "word": "invisible"
+            },
+            {
+              "id": "incorrect",
+              "kind": "word",
+              "word": "incorrect"
+            },
+            {
+              "id": "impossible",
+              "kind": "word",
+              "word": "impossible"
+            },
+            {
+              "id": "impatient",
+              "kind": "word",
+              "word": "impatient"
+            },
+            {
+              "id": "illegal",
+              "kind": "word",
+              "word": "illegal"
+            },
+            {
+              "id": "irregular",
+              "kind": "word",
+              "word": "irregular"
+            }
+          ],
+          "edges": [
+            {
+              "source": "in-root",
+              "target": "plain-in",
+              "label": "一般形式 · in-",
+              "explanation": "in- 是最基本的形式，直接加在 visible、correct 等词前表示“不”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "in-root",
+              "target": "im-rule",
+              "label": "p、b、m 前同化",
+              "explanation": "in- 在 p、b、m 前受发音影响拼作 im-，如 impossible、impatient。",
+              "basis": "grouping"
+            },
+            {
+              "source": "in-root",
+              "target": "il-rule",
+              "label": "l 前同化",
+              "explanation": "in- 在 l 前拼作 il-，如 illegal；同化避免连续两个 l 的拗口组合。",
+              "basis": "grouping"
+            },
+            {
+              "source": "in-root",
+              "target": "ir-rule",
+              "label": "r 前同化",
+              "explanation": "in- 在 r 前拼作 ir-，如 irregular。",
+              "basis": "grouping"
+            },
+            {
+              "source": "plain-in",
+              "target": "invisible",
+              "label": "in- + visible",
+              "explanation": "in-“不”+ visible“看得见的”，得到“看不见的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "plain-in",
+              "target": "incorrect",
+              "label": "in- + correct",
+              "explanation": "in-“不”+ correct“正确的”，得到“不正确的、错误的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "im-rule",
+              "target": "impossible",
+              "label": "im- + possible",
+              "explanation": "im- 是 in- 在 p 前的拼写变体，加 possible“可能的”，得到“不可能的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "im-rule",
+              "target": "impatient",
+              "label": "im- + patient",
+              "explanation": "im- 是 in- 在 p 前的拼写变体，加 patient“有耐心的”，得到“不耐烦的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "il-rule",
+              "target": "illegal",
+              "label": "il- + legal",
+              "explanation": "il- 是 in- 在 l 前的拼写变体，加 legal“合法的”，得到“违法的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "ir-rule",
+              "target": "irregular",
+              "label": "ir- + regular",
+              "explanation": "ir- 是 in- 在 r 前的拼写变体，加 regular“规则的”，得到“不规则的”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "in- 是拉丁否定前缀，核心义为“不”。拉丁语和法语中，in- 会随后面辅音的发音部位同化：p、b、m 前作 im-，l 前作 il-，r 前作 ir-。英语经法语或拉丁语借入 invisible、impossible、illegal 等词后保留这些拼写；现代英语仍可把它们分析为否定前缀加形容词。",
+          "stages": [
+            {
+              "label": "拉丁 in-",
+              "meaning": "否定；不"
+            },
+            {
+              "label": "辅音同化",
+              "meaning": "p、b、m 前作 im-；l 前作 il-；r 前作 ir-"
+            },
+            {
+              "label": "英语借入",
+              "meaning": "invisible、incorrect、impossible 等进入英语，否定前缀仍可识别"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/in-",
+            "https://en.wiktionary.org/wiki/invisible",
+            "https://en.wiktionary.org/wiki/impossible",
+            "https://en.wiktionary.org/wiki/illegal",
+            "https://en.wiktionary.org/wiki/irregular"
+          ]
+        }
+      }
+    }
+  ]
+}

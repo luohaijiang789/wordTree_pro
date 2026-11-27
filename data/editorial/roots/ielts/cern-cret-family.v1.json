@@ -1,0 +1,423 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "cern-cret-family",
+      "version": 1,
+      "title": "cern/cret：筛分、分开与辨别词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 cern/cret：核心是拉丁 cernere“筛分、分开、判定”，再分清“分开后辨认”“隔开或筛出”“判定为确定”三条意义路径；部分词形来自拉丁分词，是整体借入，不按现代前缀规则硬拆。",
+      "senses": [
+        {
+          "word": "discern",
+          "pos": "verb",
+          "definition_zh": "辨认出；看清（难以察觉的事物）",
+          "definition_en": "To notice or recognize something that is not clear or obvious.",
+          "example_en": "From the hill, we could discern the faint outline of the coast.",
+          "example_zh": "从山上，我们能辨认出海岸模糊的轮廓。",
+          "prompt": "From the hill, we could ___ the faint outline of the coast.",
+          "answer": [
+            "discern"
+          ],
+          "sense_key": "discern-cern-cret-network",
+          "domain": "cern-cret-separate-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/discern"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "secret",
+          "pos": "noun",
+          "definition_zh": "不让他人知道的事情；秘密",
+          "definition_en": "A fact or piece of information that is kept hidden from other people.",
+          "example_en": "Only two people knew the secret before the announcement.",
+          "example_zh": "公告发布前只有两个人知道这个秘密。",
+          "prompt": "Only two people knew the ___ before the announcement.",
+          "answer": [
+            "secret"
+          ],
+          "sense_key": "secret-cern-cret-network",
+          "domain": "cern-cret-separate-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/secret"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "certain",
+          "pos": "adjective",
+          "definition_zh": "确定的；确信的",
+          "definition_en": "Sure that something is true or will happen.",
+          "example_en": "She felt certain that she had locked the door before leaving.",
+          "example_zh": "她确信自己离开前锁了门。",
+          "prompt": "She felt ___ that she had locked the door before leaving.",
+          "answer": [
+            "certain"
+          ],
+          "sense_key": "certain-cern-cret-network",
+          "domain": "cern-cret-separate-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/certain"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "discriminate",
+          "pos": "verb",
+          "definition_zh": "区分；辨别（事物之间的差别）",
+          "definition_en": "To recognize or point out a difference between things.",
+          "example_en": "A trained ear can discriminate between the two notes.",
+          "example_zh": "受过训练的耳朵能分辨这两个音。",
+          "prompt": "A trained ear can ___ between the two notes.",
+          "answer": [
+            "discriminate"
+          ],
+          "sense_key": "discriminate-cern-cret-network",
+          "domain": "cern-cret-separate-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/discriminate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "excrete",
+          "pos": "verb",
+          "definition_zh": "（生物体）排出废物；排泄",
+          "definition_en": "To remove waste matter from the body.",
+          "example_en": "The kidneys excrete urea and other waste products.",
+          "example_zh": "肾脏排出尿素和其他废物。",
+          "prompt": "The kidneys ___ urea and other waste products.",
+          "answer": [
+            "excrete"
+          ],
+          "sense_key": "excrete-cern-cret-network",
+          "domain": "cern-cret-separate-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/excrete"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "cern/cret：筛分、分开与辨别词族",
+        "focus": "cern / cret",
+        "note": "从左向右沿规则学习。箭头表示可讲解的词形切分或历史借入；secret、certain 来自拉丁分词，标为历史关系，不把整棵树都当成英语内部的直接派生。",
+        "nodes": [
+          {
+            "word": "discern",
+            "label": "辨认出"
+          },
+          {
+            "word": "secret",
+            "label": "秘密"
+          },
+          {
+            "word": "certain",
+            "label": "确定的"
+          },
+          {
+            "word": "discriminate",
+            "label": "区分"
+          },
+          {
+            "word": "excrete",
+            "label": "排泄"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "discern": {
+            "memory": "dis-（分开）+ cern（筛分、分辨）：从混杂的背景中分开、认出目标。",
+            "caution": "discern 强调“辨认出”，常用于光线不足、差别细微的语境；discriminate 更强调“区分差别”，也可指差别对待。",
+            "syllables": [
+              "dis",
+              "cern"
+            ],
+            "phonetic": "di'zә:n",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dis",
+                "kind": "prefix",
+                "meaning": "分开"
+              },
+              {
+                "text": "cern",
+                "kind": "root",
+                "meaning": "筛分；分辨"
+              }
+            ],
+            "origin_note": "来自拉丁 discernere“分开、分辨”，dis-“分开”+ cernere“筛分”；经古法语进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/discern"
+            ]
+          },
+          "secret": {
+            "memory": "se-（分开）+ cret（筛开、隔开）：被单独隔开、不公开的信息 → 秘密。",
+            "caution": "本课取名词“秘密”；secret 也可作形容词“秘密的”。词形来自拉丁分词 secretus，不是现代英语里 se- 加任意词根的能产构词。",
+            "syllables": [
+              "se",
+              "cret"
+            ],
+            "phonetic": "'si:krit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "se",
+                "kind": "prefix",
+                "meaning": "分开；离开"
+              },
+              {
+                "text": "cret",
+                "kind": "root",
+                "meaning": "筛分；隔开（cernere 的分词词干）"
+              }
+            ],
+            "origin_note": "来自拉丁 secretus，是 secernere“分开、隔开”的过去分词，经古法语 secret 进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/secret"
+            ]
+          },
+          "certain": {
+            "memory": "cert-（已裁决、已定）+ -ain（形容词词尾）：已经定下来的 → 确定的。",
+            "caution": "certain 还可表示“某个、某些”（如 a certain book），本课取“确定的”义；cert- 是 cernere 的分词词干，不要拆成现代 cern + tain。",
+            "syllables": [
+              "cer",
+              "tain"
+            ],
+            "phonetic": "'sә:tәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "cert",
+                "kind": "root",
+                "meaning": "已裁决的；已确定的"
+              },
+              {
+                "text": "ain",
+                "kind": "suffix",
+                "meaning": "形容词词尾（经法语 -ain）"
+              }
+            ],
+            "origin_note": "经古法语 certain 来自俗拉丁 *certanus，根源是拉丁 certus“已确定、已裁决”，与 cernere“筛分、判定”的分词形式相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/certain"
+            ]
+          },
+          "discriminate": {
+            "memory": "dis-（分开）+ crimin-（界限、区别）+ -ate（动词）：划清界限 → 区分、辨别。",
+            "caution": "discriminate 也可表示“差别对待、歧视”，本课取“辨别”义；crimin- 来自拉丁 discrimen“界限”，不是 cern 的直接现代拼接。",
+            "syllables": [
+              "dis",
+              "crim",
+              "i",
+              "nate"
+            ],
+            "phonetic": "dis'krimineit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dis",
+                "kind": "prefix",
+                "meaning": "分开"
+              },
+              {
+                "text": "crimin",
+                "kind": "base",
+                "meaning": "界限；区别（拉丁 discrimen）"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 discriminare“分开、区别”，源于 discrimen“界限、区别”，而 discrimen 又来自 discernere“分开、分辨”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/discriminate"
+            ]
+          },
+          "excrete": {
+            "memory": "ex-（向外）+ cret（筛出）：把体内的废物筛出去 → 排泄。",
+            "caution": "excrete 是生理上的排泄；不要与 secrete“分泌”混淆，两者拼写只差一个字母。",
+            "syllables": [
+              "ex",
+              "crete"
+            ],
+            "phonetic": "ek'skri:t",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ex",
+                "kind": "prefix",
+                "meaning": "向外"
+              },
+              {
+                "text": "crete",
+                "kind": "root",
+                "meaning": "筛出；分出（cernere 的分词词干）"
+              }
+            ],
+            "origin_note": "来自拉丁 excernere“筛出、分出”的过去分词 excretus，ex-“向外”+ cernere“筛分”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/excrete"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "cern-cret-root",
+          "nodes": [
+            {
+              "id": "cern-cret-root",
+              "kind": "root",
+              "title": "cern / cret",
+              "meaning": "筛分 · 分开 · 判定 · cernere"
+            },
+            {
+              "id": "distinguish-rule",
+              "kind": "rule",
+              "title": "筛分 · 辨别",
+              "meaning": "dis- + cern / crimin-：分开后认出差别"
+            },
+            {
+              "id": "separate-rule",
+              "kind": "rule",
+              "title": "隔开 · 筛出",
+              "meaning": "se- / ex- + cret：隔开隐藏或排出体外"
+            },
+            {
+              "id": "decide-rule",
+              "kind": "rule",
+              "title": "判定 · 确定",
+              "meaning": "cert-：经裁决而确定"
+            },
+            {
+              "id": "discern",
+              "kind": "word",
+              "word": "discern"
+            },
+            {
+              "id": "discriminate",
+              "kind": "word",
+              "word": "discriminate"
+            },
+            {
+              "id": "secret",
+              "kind": "word",
+              "word": "secret"
+            },
+            {
+              "id": "excrete",
+              "kind": "word",
+              "word": "excrete"
+            },
+            {
+              "id": "certain",
+              "kind": "word",
+              "word": "certain"
+            }
+          ],
+          "edges": [
+            {
+              "source": "cern-cret-root",
+              "target": "distinguish-rule",
+              "label": "筛分后辨认",
+              "explanation": "cernere 本义是把东西筛开、分开；分开之后才能认出差别，形成 discern 与 discriminate。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cern-cret-root",
+              "target": "separate-rule",
+              "label": "隔开 · 排出",
+              "explanation": "同一“分开”意象：secret 指被隔开而不公开，excrete 指把废物筛出体外。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cern-cret-root",
+              "target": "decide-rule",
+              "label": "判定为确定",
+              "explanation": "把事物筛开、判定清楚，就得到“已确定”的 certus；certain 由此而来。",
+              "basis": "grouping"
+            },
+            {
+              "source": "distinguish-rule",
+              "target": "discern",
+              "label": "dis- + cern",
+              "explanation": "dis-“分开”+ cern“筛分、分辨”，把混杂之物分开而辨认。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "distinguish-rule",
+              "target": "discriminate",
+              "label": "dis- + crimin- + -ate",
+              "explanation": "crimin- 来自拉丁 discrimen“界限、区别”，加 dis- 与 -ate 构成“划出界限、加以区分”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "separate-rule",
+              "target": "secret",
+              "label": "se- + cret",
+              "explanation": "secret 来自拉丁分词 secretus：被分开、隔开而不公开；现代英语整体借入，不把 se- 当作能产前缀。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/secret"
+              ]
+            },
+            {
+              "source": "separate-rule",
+              "target": "excrete",
+              "label": "ex- + crete",
+              "explanation": "ex-“向外”+ cret“筛出”，把体内废物排出。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "decide-rule",
+              "target": "certain",
+              "label": "cert- + -ain",
+              "explanation": "cert- 来自拉丁 certus“已裁决、已确定”，经古法语 certain 进入英语；与 cernere 的分词形式相关。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/certain"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "cern/cret 词族的核心是拉丁 cernere“筛分、分开、判定”。discern、discriminate 侧重“分开后辨认”，secret、excrete 侧重“隔开、筛出”，certain 侧重“判定后确定”。这些词多经法语或拉丁语整体进入英语，现代切分是学习辅助，不等同于英语内部的自由构词。",
+          "stages": [
+            {
+              "label": "拉丁 cernere",
+              "meaning": "筛分、分开、判定"
+            },
+            {
+              "label": "分词与派生词干",
+              "meaning": "cret-、cert-、crimin- 等进入不同拉丁词"
+            },
+            {
+              "label": "英语借入",
+              "meaning": "经古法语或拉丁语进入现代英语"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/discern",
+            "https://en.wiktionary.org/wiki/secret",
+            "https://en.wiktionary.org/wiki/certain",
+            "https://en.wiktionary.org/wiki/discriminate",
+            "https://en.wiktionary.org/wiki/excrete"
+          ]
+        }
+      }
+    }
+  ]
+}

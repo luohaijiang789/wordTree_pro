@@ -1,0 +1,506 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "grad-gress-family",
+      "version": 1,
+      "title": "grad/gress：步与走词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 grad/gress：核心是拉丁 gradi“走、迈步”和 gradus“步、等级”，再分清等级与程度、逐步变化、向前进步、走到一起和走进成分；grade、degree、gradual、ingredient 含历史借入或词干变化，不把每个词都硬拆成同一条现代英语构词规则。",
+      "senses": [
+        {
+          "word": "grade",
+          "pos": "noun",
+          "definition_zh": "等级；成绩等级；某事物达到的水平或级别",
+          "definition_en": "A level of quality, rank, or achievement, especially a mark given for school work.",
+          "example_en": "She was pleased with the grade she received on her history essay.",
+          "example_zh": "她对自己历史论文得到的成绩很满意。",
+          "prompt": "She was pleased with the ___ she received on her history essay.",
+          "answer": [
+            "grade"
+          ],
+          "sense_key": "grade-grad-network",
+          "domain": "grad-gress-step-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/grade"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "gradual",
+          "pos": "adjective",
+          "definition_zh": "逐渐的；一步一步发生的",
+          "definition_en": "Happening slowly and in small stages over time.",
+          "example_en": "The patient made a gradual recovery after the operation.",
+          "example_zh": "手术后，病人逐渐康复。",
+          "prompt": "The patient made a ___ recovery after the operation.",
+          "answer": [
+            "gradual"
+          ],
+          "sense_key": "gradual-grad-network",
+          "domain": "grad-gress-step-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/gradual"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "progress",
+          "pos": "noun",
+          "definition_zh": "进步；向前发展或取得的进展",
+          "definition_en": "Movement forward or improvement toward a goal.",
+          "example_en": "The student made steady progress in reading during the term.",
+          "example_zh": "这个学期，学生的阅读能力稳步提高。",
+          "prompt": "The student made steady ___ in reading during the term.",
+          "answer": [
+            "progress"
+          ],
+          "sense_key": "progress-grad-network",
+          "domain": "grad-gress-step-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/progress"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "congress",
+          "pos": "noun",
+          "definition_zh": "代表大会；国会（由代表共同议事、制定法律的会议或机构）",
+          "definition_en": "A formal meeting or assembly of representatives, especially one that makes laws.",
+          "example_en": "The medical congress attracted researchers from more than forty countries.",
+          "example_zh": "这次医学大会吸引了来自四十多个国家的研究人员。",
+          "prompt": "The medical ___ attracted researchers from more than forty countries.",
+          "answer": [
+            "congress"
+          ],
+          "sense_key": "congress-grad-network",
+          "domain": "grad-gress-step-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/congress"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "degree",
+          "pos": "noun",
+          "definition_zh": "程度；某事物达到的水平或数量",
+          "definition_en": "The level or amount to which something happens or exists.",
+          "example_en": "The degree of damage caused by the storm surprised the engineers.",
+          "example_zh": "风暴造成的破坏程度让工程师们感到惊讶。",
+          "prompt": "The ___ of damage caused by the storm surprised the engineers.",
+          "answer": [
+            "degree"
+          ],
+          "sense_key": "degree-grad-network",
+          "domain": "grad-gress-step-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/degree"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "ingredient",
+          "pos": "noun",
+          "definition_zh": "成分；原料（构成混合物、食物或药物的一部分）",
+          "definition_en": "One of the substances that are combined to make a food, medicine, or other product.",
+          "example_en": "Flour is the main ingredient in this traditional bread.",
+          "example_zh": "面粉是这种传统面包的主要原料。",
+          "prompt": "Flour is the main ___ in this traditional bread.",
+          "answer": [
+            "ingredient"
+          ],
+          "sense_key": "ingredient-grad-network",
+          "domain": "grad-gress-step-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/ingredient"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "grad/gress：步与走词族",
+        "focus": "grad/gress",
+        "note": "从左向右沿规则学习。箭头表示现代可分析的构词或历史借入；grade、degree、gradual、ingredient 的拼写已经固化或经法语、拉丁语整体借入，不把每个词都当成现代英语内部的自由拼接。",
+        "nodes": [
+          {
+            "word": "grade",
+            "label": "等级；成绩"
+          },
+          {
+            "word": "gradual",
+            "label": "逐渐的"
+          },
+          {
+            "word": "progress",
+            "label": "进步；进展"
+          },
+          {
+            "word": "congress",
+            "label": "代表大会；国会"
+          },
+          {
+            "word": "degree",
+            "label": "程度"
+          },
+          {
+            "word": "ingredient",
+            "label": "成分；原料"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "grade": {
+            "memory": "grad（步、等级）：一级一级量出来的等级；成绩也是一种等级。",
+            "caution": "本课取名词“等级/成绩”义；grade 还可作动词“评分、分级”，也可指“坡度”。现代拼写整体借自法语，不宜硬拆成 grad + e 两个现代词素。",
+            "syllables": [
+              "grade"
+            ],
+            "phonetic": "greid",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "grade",
+                "kind": "base",
+                "meaning": "整体借入词形；核心 grad- 来自拉丁 gradus“步、等级”"
+              }
+            ],
+            "origin_note": "grade 经法语 grade 借自拉丁 gradus“步、等级、级别”，与 gradi“走、迈步”同源；现代英语中整体使用。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/grade"
+            ]
+          },
+          "gradual": {
+            "memory": "gradu-（拉丁 gradus 的词干：步、等级）+ -al（……的）：一步一步的 → 逐渐的。",
+            "caution": "gradual 是形容词，副词是 gradually；不要与 grade（等级/成绩）混淆。拼写中的 u 属于拉丁词干 gradu-，不是英语里随意加的连接字母。",
+            "syllables": [
+              "grad",
+              "u",
+              "al"
+            ],
+            "phonetic": "'grædʒuәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "gradu",
+                "kind": "base",
+                "meaning": "拉丁 gradus 的词干：步、等级"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "形容词后缀，……的"
+              }
+            ],
+            "origin_note": "gradual 来自中世纪拉丁 gradualis，源于拉丁 gradus“步”；英语整体借入，现代可用 gradu- + -al 帮助记忆。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/gradual"
+            ]
+          },
+          "progress": {
+            "memory": "pro-（向前）+ gress（走）：向前走 → 进步、进展。",
+            "caution": "本课取名词“进步/进展”义；progress 也可作动词，重音位置不同。ECDICT 记音对应名词读法。",
+            "syllables": [
+              "pro",
+              "gress"
+            ],
+            "phonetic": "'prәugres",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pro",
+                "kind": "prefix",
+                "meaning": "向前"
+              },
+              {
+                "text": "gress",
+                "kind": "root",
+                "meaning": "走；步"
+              }
+            ],
+            "origin_note": "progress 经古法语 progres 来自拉丁 progressus，是 progredi“向前走”的分词形式；pro-“向前”+ gradi“走”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/progress"
+            ]
+          },
+          "congress": {
+            "memory": "con-（共同）+ gress（走）：走到一起 → 开会、代表大会。",
+            "caution": "指美国国会时通常大写 Congress；本课例句取小写 congress 的“代表大会”义。不要与 conference（会议）混为一谈，congress 更强调代表集会。",
+            "syllables": [
+              "con",
+              "gress"
+            ],
+            "phonetic": "'kɒŋgres",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "con",
+                "kind": "prefix",
+                "meaning": "共同；一起"
+              },
+              {
+                "text": "gress",
+                "kind": "root",
+                "meaning": "走；步"
+              }
+            ],
+            "origin_note": "congress 来自拉丁 congressus，是 congredi“走到一起、会面”的分词名词；con-“共同”+ gradi“走”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/congress"
+            ]
+          },
+          "degree": {
+            "memory": "de- + gree（gradus 经法语演变的词干）：沿着步阶往下量 → 程度、度数。",
+            "caution": "本课取“程度”义；degree 还可指“学位”“度数”，是同一词的其他用法。现代英语中 degree 整体使用，de- 与 gree 不是能产的前缀/词根组合；gree 只作为 base 帮助记忆来源。",
+            "syllables": [
+              "de",
+              "gree"
+            ],
+            "phonetic": "di'gri:",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "de",
+                "kind": "prefix",
+                "meaning": "拉丁 de-，向下；此处见于历史构词"
+              },
+              {
+                "text": "gree",
+                "kind": "base",
+                "meaning": "拉丁 gradus 经古法语演变的词干，步、等级"
+              }
+            ],
+            "origin_note": "degree 经中古英语 degre、古法语 degré 借入，源头是拉丁 gradus“步、等级”，前面带有 de-；拼写已固化，不能按现代英语规则重新拆分。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/degree"
+            ]
+          },
+          "ingredient": {
+            "memory": "in-（进入）+ gredi（走）+ -ent（拉丁分词词尾）：走进混合物里的东西 → 成分。",
+            "caution": "ingredient 是整体借自拉丁的词，in-/gredi/-ent 是历史构词分析，不是现代英语里可随意套用的规则；不要把它与 gradient 混淆。",
+            "syllables": [
+              "in",
+              "gre",
+              "di",
+              "ent"
+            ],
+            "phonetic": "in'gri:diәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "进入"
+              },
+              {
+                "text": "gredi",
+                "kind": "root",
+                "meaning": "走；拉丁 gradi 的词干形式"
+              },
+              {
+                "text": "ent",
+                "kind": "suffix",
+                "meaning": "拉丁现在分词词尾"
+              }
+            ],
+            "origin_note": "ingredient 是晚期中古英语借入词，来自拉丁 ingredient-（ingrediens 的词干），是 ingredi“走进、进入”的现在分词；in-“进入”+ gradi“走”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/ingredient",
+              "https://www.dictionary.com/browse/ingredient"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "grad-gress-root",
+          "nodes": [
+            {
+              "id": "grad-gress-root",
+              "kind": "root",
+              "title": "grad / gress",
+              "meaning": "步；走 · gradus / gradi"
+            },
+            {
+              "id": "step-rule",
+              "kind": "rule",
+              "title": "步阶 · 等级与渐进",
+              "meaning": "gradus：步、等级；gradu- + -al"
+            },
+            {
+              "id": "forward-rule",
+              "kind": "rule",
+              "title": "向前走",
+              "meaning": "pro- + gress"
+            },
+            {
+              "id": "together-rule",
+              "kind": "rule",
+              "title": "走到一起",
+              "meaning": "con- + gress"
+            },
+            {
+              "id": "enter-rule",
+              "kind": "rule",
+              "title": "走进 · 成分",
+              "meaning": "in- + gredi"
+            },
+            {
+              "id": "grade",
+              "kind": "word",
+              "word": "grade"
+            },
+            {
+              "id": "gradual",
+              "kind": "word",
+              "word": "gradual"
+            },
+            {
+              "id": "progress",
+              "kind": "word",
+              "word": "progress"
+            },
+            {
+              "id": "congress",
+              "kind": "word",
+              "word": "congress"
+            },
+            {
+              "id": "degree",
+              "kind": "word",
+              "word": "degree"
+            },
+            {
+              "id": "ingredient",
+              "kind": "word",
+              "word": "ingredient"
+            }
+          ],
+          "edges": [
+            {
+              "source": "grad-gress-root",
+              "target": "step-rule",
+              "label": "步阶 · 等级",
+              "explanation": "gradus 表示“步、等级”，gradual 则表示一步一步、逐渐。",
+              "basis": "grouping"
+            },
+            {
+              "source": "grad-gress-root",
+              "target": "forward-rule",
+              "label": "向前 · gress",
+              "explanation": "pro- 表示向前，gress 是 gradi“走”的词根形式。",
+              "basis": "grouping"
+            },
+            {
+              "source": "grad-gress-root",
+              "target": "together-rule",
+              "label": "共同 · gress",
+              "explanation": "con- 表示共同；走到一起引申为集会、代表大会。",
+              "basis": "grouping"
+            },
+            {
+              "source": "grad-gress-root",
+              "target": "enter-rule",
+              "label": "进入 · gredi",
+              "explanation": "in- 表示进入，gredi 是 gradi“走”的拉丁词干；走进某物引申为成分。",
+              "basis": "grouping"
+            },
+            {
+              "source": "step-rule",
+              "target": "grade",
+              "label": "法语 grade < gradus",
+              "explanation": "grade 经法语 grade 借自拉丁 gradus“步、等级”；现代拼写整体使用，不硬拆成 grad + e。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/grade"
+              ]
+            },
+            {
+              "source": "step-rule",
+              "target": "gradual",
+              "label": "gradu- + -al < gradualis",
+              "explanation": "gradual 来自中世纪拉丁 gradualis，词干 gradu- 源于 gradus“步”；现代可用 gradu- + -al 帮助记忆。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/gradual"
+              ]
+            },
+            {
+              "source": "step-rule",
+              "target": "degree",
+              "label": "古法语 degré < de- + gradus",
+              "explanation": "degree 经古法语 degré 借入，de- 加在 gradus 前；拼写已固化，用 base 记忆整体词形。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/degree"
+              ]
+            },
+            {
+              "source": "forward-rule",
+              "target": "progress",
+              "label": "pro- + gress",
+              "explanation": "pro-“向前”+ gress“走”，向前走就是进步、进展。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "together-rule",
+              "target": "congress",
+              "label": "con- + gress",
+              "explanation": "con-“共同”+ gress“走”，走到一起就是集会、代表大会。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "enter-rule",
+              "target": "ingredient",
+              "label": "拉丁 ingrediens 借入",
+              "explanation": "ingredient 借自拉丁 ingrediens（ingredi 的现在分词）：in-“进入”+ gradi“走”；现代英语整体使用。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/ingredient",
+                "https://www.dictionary.com/browse/ingredient"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "grad/gress 词族的核心是拉丁 gradi“走、迈步”及其名词 gradus“步、等级”。grade、gradual、degree 经法语或中世纪拉丁借入，围绕“步阶、等级”发展；progress 和 congress 由 pro-/con- 加 gress 表示“向前走、走到一起”；ingredient 借自拉丁 ingrediens，是“走进”的现在分词。",
+          "stages": [
+            {
+              "label": "拉丁 gradi / gradus",
+              "meaning": "走、迈步；步、等级"
+            },
+            {
+              "label": "法语与中世纪拉丁借入",
+              "meaning": "grade、degree、gradual 进入英语，拼写逐渐固化"
+            },
+            {
+              "label": "前缀 + gress",
+              "meaning": "pro- 向前、con- 共同，构成 progress、congress"
+            },
+            {
+              "label": "拉丁分词借入",
+              "meaning": "ingredient 来自 ingrediens“走进”"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/grade",
+            "https://en.wiktionary.org/wiki/gradual",
+            "https://en.wiktionary.org/wiki/progress",
+            "https://en.wiktionary.org/wiki/congress",
+            "https://en.wiktionary.org/wiki/degree",
+            "https://en.wiktionary.org/wiki/ingredient",
+            "https://www.dictionary.com/browse/ingredient"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "syn-sym-prefix",
+      "version": 1,
+      "title": "syn- / sym-：共同与一起的前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 syn-/sym-：核心是希腊语 syn“共同、一起”。syn- 在 p、ph、m 等唇音前同化为 sym-，在元音和其他辅音前保持 syn-。再通过六个希腊借词看这一前缀的不同用法：同感、共鸣、同名、组合、对称、同时。六个词都是经拉丁语或法语整体进入英语的借词，现代按前缀 + 词根拆分是学习用的形式分析，不代表英语内部新造。",
+      "senses": [
+        {
+          "word": "sympathy",
+          "pos": "noun",
+          "definition_zh": "对他人痛苦或困难的理解与怜悯；同情",
+          "definition_en": "A feeling of understanding and pity for someone who is suffering or in difficulty.",
+          "example_en": "She felt deep sympathy for the families who lost their homes in the flood.",
+          "example_zh": "她对在洪水中失去家园的家庭深感同情。",
+          "prompt": "She felt deep ___ for the families who lost their homes in the flood.",
+          "answer": [
+            "sympathy"
+          ],
+          "sense_key": "sympathy-syn-sym-prefix-network",
+          "domain": "syn-sym-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/sympathy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "symphony",
+          "pos": "noun",
+          "definition_zh": "由管弦乐队演奏的大型多乐章乐曲；交响曲",
+          "definition_en": "A long musical work written for an orchestra, usually in several movements.",
+          "example_en": "The orchestra ended the season with a symphony by Mahler.",
+          "example_zh": "管弦乐队以马勒的一部交响曲结束了乐季。",
+          "prompt": "The orchestra ended the season with a ___ by Mahler.",
+          "answer": [
+            "symphony"
+          ],
+          "sense_key": "symphony-syn-sym-prefix-network",
+          "domain": "syn-sym-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/symphony"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "synonym",
+          "pos": "noun",
+          "definition_zh": "与另一个词意义相同或非常相近的词；同义词",
+          "definition_en": "A word that means the same as, or almost the same as, another word.",
+          "example_en": "“Big” is a common synonym for “large”.",
+          "example_zh": "big 是 large 的常见同义词。",
+          "prompt": "“Big” is a common ___ for “large”.",
+          "answer": [
+            "synonym"
+          ],
+          "sense_key": "synonym-syn-sym-prefix-network",
+          "domain": "syn-sym-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/synonym"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "synthesis",
+          "pos": "noun",
+          "definition_zh": "把不同部分、想法或物质组合成整体；综合；合成",
+          "definition_en": "The combining of separate parts, ideas, or substances into a whole.",
+          "example_en": "The essay offers a synthesis of ideas from several research fields.",
+          "example_zh": "这篇文章综合了来自多个研究领域的观点。",
+          "prompt": "The essay offers a ___ of ideas from several research fields.",
+          "answer": [
+            "synthesis"
+          ],
+          "sense_key": "synthesis-syn-sym-prefix-network",
+          "domain": "syn-sym-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/synthesis"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "symmetry",
+          "pos": "noun",
+          "definition_zh": "两侧或各部分在形状、大小上相互对应、均衡；对称",
+          "definition_en": "The quality of having two sides or parts that are the same in shape and size.",
+          "example_en": "The building’s facade is admired for its perfect symmetry.",
+          "example_zh": "这座建筑的立面因完美的对称而受到赞赏。",
+          "prompt": "The building’s facade is admired for its perfect ___.",
+          "answer": [
+            "symmetry"
+          ],
+          "sense_key": "symmetry-syn-sym-prefix-network",
+          "domain": "syn-sym-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/symmetry"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "synchronize",
+          "pos": "verb",
+          "definition_zh": "使两个或多个事物在时间或速度上保持一致；使同步",
+          "definition_en": "To make two or more things happen at the same time or move at the same rate.",
+          "example_en": "The software can synchronize files across all your devices.",
+          "example_zh": "这款软件可以让文件在你的所有设备之间保持同步。",
+          "prompt": "Please ___ the two clocks before the race begins.",
+          "answer": [
+            "synchronize"
+          ],
+          "sense_key": "synchronize-syn-sym-prefix-network",
+          "domain": "syn-sym-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/synchronize"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "syn- / sym-：共同与一起的前缀",
+        "focus": "syn- / sym-",
+        "note": "从左向右沿规则学习。根节点是前缀 syn-/sym-；sym- 是 syn- 在 p、ph、m 前发生的同化拼写。箭头表示现代形式分析：六个词都是经拉丁语或法语整体借入的希腊词，历史来源在各词 teaching 中说明。",
+        "nodes": [
+          {
+            "word": "sympathy",
+            "label": "同情"
+          },
+          {
+            "word": "symphony",
+            "label": "交响曲"
+          },
+          {
+            "word": "synonym",
+            "label": "同义词"
+          },
+          {
+            "word": "synthesis",
+            "label": "综合；合成"
+          },
+          {
+            "word": "symmetry",
+            "label": "对称"
+          },
+          {
+            "word": "synchronize",
+            "label": "使同步"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "sympathy": {
+            "memory": "sym-（共同）+ path（感受）+ -y：与他人的感受在一起 → 同情。",
+            "caution": "本课取“同情、怜悯”义；sympathy 还可指“赞同、支持”。sym- 是 syn- 在 p 前的同化拼写；注意与 empathy“共情、设身处地”区分。",
+            "syllables": [
+              "sym",
+              "pa",
+              "thy"
+            ],
+            "phonetic": "'simpәθi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sym",
+                "kind": "prefix",
+                "meaning": "共同；一起（syn- 在 p 前的同化形式）"
+              },
+              {
+                "text": "path",
+                "kind": "root",
+                "meaning": "感受；情感（希腊 pathos）"
+              },
+              {
+                "text": "y",
+                "kind": "suffix",
+                "meaning": "名词词尾"
+              }
+            ],
+            "origin_note": "sympathy 经拉丁 sympathia 和法语 sympathie 进入英语，源自希腊 sympatheia：syn-“一起”+ pathos“感受、痛苦”，原意是“共同的感受”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/sympathy"
+            ]
+          },
+          "symphony": {
+            "memory": "sym-（共同）+ phon（声音）+ -y：声音一起响 → 交响曲。",
+            "caution": "本课取“交响曲”义；不要按字面把它理解成任何同时发出的声音。sym- 是 syn- 在 ph 前的同化拼写，不要写成 syn-。",
+            "syllables": [
+              "sym",
+              "pho",
+              "ny"
+            ],
+            "phonetic": "'simfәni",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sym",
+                "kind": "prefix",
+                "meaning": "共同；一起（syn- 在 ph 前的同化形式）"
+              },
+              {
+                "text": "phon",
+                "kind": "root",
+                "meaning": "声音（希腊 phone）"
+              },
+              {
+                "text": "y",
+                "kind": "suffix",
+                "meaning": "名词词尾"
+              }
+            ],
+            "origin_note": "symphony 经拉丁 symphonia 和古法语 symphonie 进入英语，源自希腊 symphonia：syn-“一起”+ phone“声音”，原指声音的和谐一致。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/symphony"
+            ]
+          },
+          "synonym": {
+            "memory": "syn-（共同）+ onym（名称）：共同指同一事物的名称 → 同义词。",
+            "caution": "synonym 指词与词的关系，反义词是 antonym；形容词形式是 synonymous。syn- 在元音前保持 n，不要写成 sym-。",
+            "syllables": [
+              "syn",
+              "o",
+              "nym"
+            ],
+            "phonetic": "'sinәnim",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "syn",
+                "kind": "prefix",
+                "meaning": "共同；一起"
+              },
+              {
+                "text": "onym",
+                "kind": "root",
+                "meaning": "名称（希腊 onoma/onyma）"
+              }
+            ],
+            "origin_note": "synonym 源自希腊 synōnymon“同名的”，经拉丁 synonymum 进入英语：syn-“一起”+ onyma“名称”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/synonym"
+            ]
+          },
+          "synthesis": {
+            "memory": "syn-（一起）+ thesis（放置）：把各部分放到一起 → 综合、合成。",
+            "caution": "synthesis 是名词，动词是 synthesize；化学“合成”与写作“综合”都取“把部分组合成整体”这一核心。不要与 thesis“论文、论点”混淆。",
+            "syllables": [
+              "syn",
+              "the",
+              "sis"
+            ],
+            "phonetic": "'sinθisis",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "syn",
+                "kind": "prefix",
+                "meaning": "一起；共同"
+              },
+              {
+                "text": "thesis",
+                "kind": "base",
+                "meaning": "放置；组合（希腊 thesis）"
+              }
+            ],
+            "origin_note": "synthesis 经拉丁 synthesis 进入英语，源自希腊 synthesis：syn-“一起”+ thesis“放置”，字面是“放在一起、组合”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/synthesis"
+            ]
+          },
+          "symmetry": {
+            "memory": "sym-（共同）+ metr（测量）+ -y：两边量出来一样 → 对称。",
+            "caution": "本课取“对称、匀称”义；数学和艺术中的对称性都取“两边对应”这一核心。sym- 是 syn- 在 m 前的同化拼写。",
+            "syllables": [
+              "sym",
+              "me",
+              "try"
+            ],
+            "phonetic": "'simitri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sym",
+                "kind": "prefix",
+                "meaning": "共同；一起（syn- 在 m 前的同化形式）"
+              },
+              {
+                "text": "metr",
+                "kind": "root",
+                "meaning": "测量（希腊 metron）"
+              },
+              {
+                "text": "y",
+                "kind": "suffix",
+                "meaning": "名词词尾"
+              }
+            ],
+            "origin_note": "symmetry 经拉丁 symmetria 进入英语，源自希腊 symmetria：syn-“一起”+ metron“测量”，原指各部分比例相称。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/symmetry"
+            ]
+          },
+          "synchronize": {
+            "memory": "syn-（共同）+ chron（时间）+ -ize（使……）：使时间一致 → 同步。",
+            "caution": "英式英语也写作 synchronise；本课采用 ECDICT 词条的 synchronize。注意 syn- 在 ch 前保持 n，不要误写成 sym-。",
+            "syllables": [
+              "syn",
+              "chro",
+              "nize"
+            ],
+            "phonetic": "'siŋkrәnaiz",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "syn",
+                "kind": "prefix",
+                "meaning": "共同；一起"
+              },
+              {
+                "text": "chron",
+                "kind": "root",
+                "meaning": "时间（希腊 chronos）"
+              },
+              {
+                "text": "ize",
+                "kind": "suffix",
+                "meaning": "动词词尾，使……"
+              }
+            ],
+            "origin_note": "synchronize 源自希腊 synchronizein“处于同一时间”，其词源是 syn-“一起”+ chronos“时间”；英语中作动词使用始于 17 世纪。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/synchronize"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "syn-root",
+          "nodes": [
+            {
+              "id": "syn-root",
+              "kind": "root",
+              "title": "syn- / sym-",
+              "meaning": "共同；一起 · 希腊 syn"
+            },
+            {
+              "id": "sym-rule",
+              "kind": "rule",
+              "title": "sym- · 唇音前同化",
+              "meaning": "syn- 在 p、ph、m 前写作 sym-"
+            },
+            {
+              "id": "syn-rule",
+              "kind": "rule",
+              "title": "syn- · 其他位置",
+              "meaning": "syn- 在元音和其他辅音前保持 syn-"
+            },
+            {
+              "id": "sympathy",
+              "kind": "word",
+              "word": "sympathy"
+            },
+            {
+              "id": "symphony",
+              "kind": "word",
+              "word": "symphony"
+            },
+            {
+              "id": "symmetry",
+              "kind": "word",
+              "word": "symmetry"
+            },
+            {
+              "id": "synonym",
+              "kind": "word",
+              "word": "synonym"
+            },
+            {
+              "id": "synthesis",
+              "kind": "word",
+              "word": "synthesis"
+            },
+            {
+              "id": "synchronize",
+              "kind": "word",
+              "word": "synchronize"
+            }
+          ],
+          "edges": [
+            {
+              "source": "syn-root",
+              "target": "sym-rule",
+              "label": "p / ph / m 前",
+              "explanation": "syn- 遇到唇音 p、ph、m 时，n 同化为 m，写作 sym-。",
+              "basis": "grouping"
+            },
+            {
+              "source": "syn-root",
+              "target": "syn-rule",
+              "label": "元音与其他辅音前",
+              "explanation": "syn- 在元音或非唇音辅音前保持 syn- 的拼写。",
+              "basis": "grouping"
+            },
+            {
+              "source": "sym-rule",
+              "target": "sympathy",
+              "label": "sym- + path + -y",
+              "explanation": "sym-“共同”+ path“感受”+ -y，字面是“共同的感受”，现代指同情。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "sym-rule",
+              "target": "symphony",
+              "label": "sym- + phon + -y",
+              "explanation": "sym-“共同”+ phon“声音”+ -y，原指声音和谐一致，现代指交响曲。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "sym-rule",
+              "target": "symmetry",
+              "label": "sym- + metr + -y",
+              "explanation": "sym-“共同”+ metr“测量”+ -y，原指比例相称，现代指对称。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "syn-rule",
+              "target": "synonym",
+              "label": "syn- + onym",
+              "explanation": "syn-“共同”+ onym“名称”，指表达同一意义的另一个名称。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "syn-rule",
+              "target": "synthesis",
+              "label": "syn- + thesis",
+              "explanation": "syn-“一起”+ thesis“放置”，指把部分放到一起、组合成整体。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "syn-rule",
+              "target": "synchronize",
+              "label": "syn- + chron + -ize",
+              "explanation": "syn-“一起”+ chron“时间”+ -ize“使……”，指使时间一致。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "syn-/sym- 的核心是希腊语 syn“一起、共同”。syn- 在 p、ph、m 等唇音前同化为 sym-；sympathy、symphony、synonym、synthesis、symmetry、synchronize 都是经拉丁语或法语进入英语的希腊借词，现代按前缀 + 词根理解是学习用的形式分析。",
+          "stages": [
+            {
+              "label": "希腊语 syn",
+              "meaning": "一起；共同"
+            },
+            {
+              "label": "唇音前同化",
+              "meaning": "syn- 在 p、ph、m 前写作 sym-"
+            },
+            {
+              "label": "拉丁语与法语借入",
+              "meaning": "六个希腊词作为整词进入英语"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/syn-",
+            "https://en.wiktionary.org/wiki/sympathy",
+            "https://en.wiktionary.org/wiki/symphony",
+            "https://en.wiktionary.org/wiki/synonym",
+            "https://en.wiktionary.org/wiki/synthesis",
+            "https://en.wiktionary.org/wiki/symmetry",
+            "https://en.wiktionary.org/wiki/synchronize"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,409 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "fy-ify-suffix",
+      "version": 1,
+      "title": "-fy/-ify：使……化的动词后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -fy/-ify：核心义是“使……化”，来自拉丁 -ificāre，与 facere“做”相关。-ify 是主要形式：simple 去尾 e 得 simpl-，clear 的拉丁词干是 clar-，class 直接加，electric 去掉 -ic 后加；beauty 以 y 结尾，y 变 i 后加 -fy，得到 beautify。-fy 与 -ify 是同一后缀的拼写变体，具体词干变化要逐词看，不能把词干硬拆成独立单词。",
+      "senses": [
+        {
+          "word": "simplify",
+          "pos": "verb",
+          "definition_zh": "使某事物更简单、更易理解或操作；简化",
+          "definition_en": "To make something less complicated or easier to understand or do.",
+          "example_en": "The editor will simplify the instructions so that new users can follow them.",
+          "example_zh": "编辑会简化说明，让新用户也能照着操作。",
+          "prompt": "The editor will ___ the instructions so that new users can follow them.",
+          "answer": [
+            "simplify"
+          ],
+          "sense_key": "simplify-fy-ify-suffix-network",
+          "domain": "fy-ify-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/simplify"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "clarify",
+          "pos": "verb",
+          "definition_zh": "使某事物清楚易懂；澄清、阐明",
+          "definition_en": "To make something clear or easier to understand, especially by explaining it.",
+          "example_en": "The teacher paused to clarify the difference between the two terms.",
+          "example_zh": "老师停下来澄清这两个术语的区别。",
+          "prompt": "The teacher paused to ___ the difference between the two terms.",
+          "answer": [
+            "clarify"
+          ],
+          "sense_key": "clarify-fy-ify-suffix-network",
+          "domain": "fy-ify-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/clarify"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "classify",
+          "pos": "verb",
+          "definition_zh": "把事物按类别归并或区分；分类、归类",
+          "definition_en": "To arrange things into groups according to shared features.",
+          "example_en": "Librarians classify new books by subject before putting them on the shelves.",
+          "example_zh": "图书馆员先把新书按主题分类，再放到书架上。",
+          "prompt": "Librarians ___ new books by subject before putting them on the shelves.",
+          "answer": [
+            "classify"
+          ],
+          "sense_key": "classify-fy-ify-suffix-network",
+          "domain": "fy-ify-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/classify"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "beautify",
+          "pos": "verb",
+          "definition_zh": "使某处或某物变得更美；美化",
+          "definition_en": "To make a place or thing more beautiful.",
+          "example_en": "Volunteers planted flowers to beautify the empty square.",
+          "example_zh": "志愿者们种花来美化这片空广场。",
+          "prompt": "Volunteers planted flowers to ___ the empty square.",
+          "answer": [
+            "beautify"
+          ],
+          "sense_key": "beautify-fy-ify-suffix-network",
+          "domain": "fy-ify-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/beautify"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "electrify",
+          "pos": "verb",
+          "definition_zh": "向某地或某物供电；使电气化",
+          "definition_en": "To supply a place or device with electricity.",
+          "example_en": "The project will electrify the remote village for the first time.",
+          "example_zh": "这个项目将首次为那个偏远村庄通电。",
+          "prompt": "The project will ___ the remote village for the first time.",
+          "answer": [
+            "electrify"
+          ],
+          "sense_key": "electrify-fy-ify-suffix-network",
+          "domain": "fy-ify-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/electrify"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-fy/-ify：使……化的动词后缀",
+        "focus": "-fy/-ify",
+        "note": "从左向右沿规则学习。根节点是表示“使……化”的 -fy/-ify 后缀；先看加 -ify 的四个词，再看 beauty 变 y 为 i 加 -fy 的写法。箭头表示现代可理解的构词或学习分支，不把同形词或历史借入当成同一条现代派生链。",
+        "nodes": [
+          {
+            "word": "simplify",
+            "label": "简化"
+          },
+          {
+            "word": "clarify",
+            "label": "澄清"
+          },
+          {
+            "word": "classify",
+            "label": "分类"
+          },
+          {
+            "word": "beautify",
+            "label": "美化"
+          },
+          {
+            "word": "electrify",
+            "label": "供电；电气化"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "simplify": {
+            "memory": "simple（简单的）+ -ify（使……化）：使变简单 → 简化。",
+            "caution": "simple 加 -ify 时去掉词尾 e，拼写是 simpl- + -ify，不是 simpleify；不要与名词 simplicity 混淆。",
+            "syllables": [
+              "sim",
+              "pli",
+              "fy"
+            ],
+            "phonetic": "'simplifai",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "simpl",
+                "kind": "base",
+                "meaning": "simple 去尾 e 的词干"
+              },
+              {
+                "text": "ify",
+                "kind": "suffix",
+                "meaning": "使……化"
+              }
+            ],
+            "origin_note": "simplify 经法语 simplifier 进入英语，也可分析为 simple + -ify；-ify 来自拉丁 -ificāre，与 facere“做”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/simplify",
+              "https://en.wiktionary.org/wiki/-ify"
+            ]
+          },
+          "clarify": {
+            "memory": "clar（清晰）+ -ify（使……化）：使变清楚 → 澄清。",
+            "caution": "拼写是 clar- + -ify，不是 clearify；clear 与 clar- 同源，但这里用的是拉丁词干。",
+            "syllables": [
+              "clar",
+              "i",
+              "fy"
+            ],
+            "phonetic": "'klærifai",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "clar",
+                "kind": "root",
+                "meaning": "清晰（拉丁 clārus）"
+              },
+              {
+                "text": "ify",
+                "kind": "suffix",
+                "meaning": "使……化"
+              }
+            ],
+            "origin_note": "clarify 来自中古英语 clarifien，经古法语 clarifiier 追溯到拉丁 clārificāre，由 clārus“清晰”加 facere“做”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/clarify",
+              "https://en.wiktionary.org/wiki/-ify"
+            ]
+          },
+          "classify": {
+            "memory": "class（类别）+ -ify（使……化）：把事物归入类别 → 分类。",
+            "caution": "classify 借自法语 classifier，现代可理解为 class + -ify；拼写不是 classfy，名词形式是 classification。",
+            "syllables": [
+              "clas",
+              "si",
+              "fy"
+            ],
+            "phonetic": "'klæsifai",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "class",
+                "kind": "base",
+                "meaning": "类别"
+              },
+              {
+                "text": "ify",
+                "kind": "suffix",
+                "meaning": "使……化"
+              }
+            ],
+            "origin_note": "classify 借自法语 classifier，与法语 classe“类别”相关；现代英语可分析为 class + -ify，-ify 来自拉丁 -ificāre。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/classify",
+              "https://en.wiktionary.org/wiki/-ify"
+            ]
+          },
+          "beautify": {
+            "memory": "beauty（美）+ -fy（使……化）：使变美 → 美化。",
+            "caution": "beauty 以 y 结尾，加 -fy 时 y 变 i，拼写是 beauti- + -fy，不是 beautyfy；-fy 是 -ify 的变体。beautify 是动词，beautiful 是形容词。",
+            "syllables": [
+              "beau",
+              "ti",
+              "fy"
+            ],
+            "phonetic": "'bju:tifai",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "beauti",
+                "kind": "base",
+                "meaning": "beauty 的 y → i 词干"
+              },
+              {
+                "text": "fy",
+                "kind": "suffix",
+                "meaning": "使……化（-ify 的变体）"
+              }
+            ],
+            "origin_note": "beautify 来自中古英语 beutifien，源自古法语 beaute“美”加 -ify；现代可理解为 beauty 的 y 变 i 后加 -fy。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/beautify",
+              "https://en.wiktionary.org/wiki/-ify",
+              "https://en.wiktionary.org/wiki/-fy"
+            ]
+          },
+          "electrify": {
+            "memory": "electric（电的）+ -fy（使……化）：使通电 → 供电、电气化。",
+            "caution": "electric 加 -ify 时去掉 -ic，拼写是 electr- + -ify，不是 electricfy；本课取“供电、使电气化”义，不取“使激动”的引申义。",
+            "syllables": [
+              "e",
+              "lec",
+              "tri",
+              "fy"
+            ],
+            "phonetic": "i'lektrifai",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "electr",
+                "kind": "root",
+                "meaning": "电（希腊语 ēlektron）"
+              },
+              {
+                "text": "ify",
+                "kind": "suffix",
+                "meaning": "使……化"
+              }
+            ],
+            "origin_note": "electrify 由英语 electric 加 -fy 构成，拼写中 electric 去掉 -ic 后接 -ify；electric 源自新拉丁 ēlectricus，最终与希腊语 ēlektron“琥珀”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/electrify",
+              "https://en.wiktionary.org/wiki/-fy",
+              "https://en.wiktionary.org/wiki/electric"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "fy-ify-root",
+          "nodes": [
+            {
+              "id": "fy-ify-root",
+              "kind": "root",
+              "title": "-fy/-ify",
+              "meaning": "使……化 · 拉丁 -ificāre（facere 做）"
+            },
+            {
+              "id": "ify-rule",
+              "kind": "rule",
+              "title": "加 -ify",
+              "meaning": "simpl- / clar- / class- / electr- + -ify：使变得……"
+            },
+            {
+              "id": "fy-rule",
+              "kind": "rule",
+              "title": "y 变 i 加 -fy",
+              "meaning": "beauty → beauti- + -fy：使变美"
+            },
+            {
+              "id": "simplify",
+              "kind": "word",
+              "word": "simplify"
+            },
+            {
+              "id": "clarify",
+              "kind": "word",
+              "word": "clarify"
+            },
+            {
+              "id": "classify",
+              "kind": "word",
+              "word": "classify"
+            },
+            {
+              "id": "beautify",
+              "kind": "word",
+              "word": "beautify"
+            },
+            {
+              "id": "electrify",
+              "kind": "word",
+              "word": "electrify"
+            }
+          ],
+          "edges": [
+            {
+              "source": "fy-ify-root",
+              "target": "ify-rule",
+              "label": "-ify：主要形式",
+              "explanation": "-ify 直接加在词干后，表示“使……化”。本课的 simplify、clarify、classify、electrify 都用这一形式，但各词词干变化不同。",
+              "basis": "grouping"
+            },
+            {
+              "source": "fy-ify-root",
+              "target": "fy-rule",
+              "label": "y 变 i 加 -fy",
+              "explanation": "-fy 是 -ify 的拼写变体；beauty 以 y 结尾，y 变 i 后加 -fy，得到 beautify。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ify-rule",
+              "target": "simplify",
+              "label": "simpl- + -ify",
+              "explanation": "simple“简单的”去掉词尾 e 得 simpl-，加 -ify“使……化”，得到“使变简单、简化”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "ify-rule",
+              "target": "clarify",
+              "label": "clar- + -ify",
+              "explanation": "clar- 是拉丁词干，意为“清晰”，与英语 clear 同源；加 -ify 得到“使变清楚、澄清”。拼写不是 clearify。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "ify-rule",
+              "target": "classify",
+              "label": "class + -ify",
+              "explanation": "class“类别”直接加 -ify“使……化”，得到“把事物归入类别、分类”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "ify-rule",
+              "target": "electrify",
+              "label": "electr- + -ify（去 -ic）",
+              "explanation": "electric“电的”去掉词尾 -ic，用词干 electr- 加 -ify，得到“使通电、使电气化”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "fy-rule",
+              "target": "beautify",
+              "label": "beauti- + -fy（y → i）",
+              "explanation": "beauty“美”以 y 结尾，y 变 i 得 beauti-，加 -fy“使……化”，得到“使变美、美化”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-fy/-ify 是构成动词的后缀，核心义是“使……化”，可追溯到拉丁 -ificāre，与 facere“做、使”相关；-fy 是 -ify 的拼写变体。simplify、clarify、classify 经法语进入英语，beautify 来自中古英语并受古法语影响，electrify 则是英语内部由 electric 加 -fy 构成。",
+          "stages": [
+            {
+              "label": "拉丁 -ificāre",
+              "meaning": "由 facere“做”参与构成的动词后缀"
+            },
+            {
+              "label": "法语 -ifier / 中古英语 -ifien",
+              "meaning": "simplify、clarify、classify、beautify 等经法语或中古英语进入"
+            },
+            {
+              "label": "现代英语 -ify / -fy",
+              "meaning": "electrify 等新词继续用该后缀构成"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-ify",
+            "https://en.wiktionary.org/wiki/-fy",
+            "https://en.wiktionary.org/wiki/simplify",
+            "https://en.wiktionary.org/wiki/electrify"
+          ]
+        }
+      }
+    }
+  ]
+}

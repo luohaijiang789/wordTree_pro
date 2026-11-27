@@ -1,0 +1,482 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "dis-prefix",
+      "version": 1,
+      "title": "dis-：否定与分离前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 dis-：核心是“不、相反、分开”。disagree、disappear、dishonest 是直接的否定构词；disconnect 表示拆开连接；dismiss 和 distribute 经拉丁语借入，词内的 dis- 分别表示“离开”和“分开”，不当作现代英语的自由组合。",
+      "senses": [
+        {
+          "word": "disagree",
+          "pos": "verb",
+          "definition_zh": "持不同意见；不一致",
+          "definition_en": "To have a different opinion from someone, or to be different from something.",
+          "example_en": "My sister and I disagree about which film to watch tonight.",
+          "example_zh": "我和姐姐对今晚看哪部电影意见不同。",
+          "prompt": "My sister and I ___ about which film to watch tonight.",
+          "answer": [
+            "disagree"
+          ],
+          "sense_key": "disagree-dis-prefix-network",
+          "domain": "dis-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/disagree"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "disappear",
+          "pos": "verb",
+          "definition_zh": "消失；不见了",
+          "definition_en": "To stop being visible or to become impossible to find.",
+          "example_en": "The sun disappeared behind the clouds before we reached the beach.",
+          "example_zh": "我们还没到海滩，太阳就消失在云层后面了。",
+          "prompt": "The sun ___ behind the clouds before we reached the beach.",
+          "answer": [
+            "disappear"
+          ],
+          "sense_key": "disappear-dis-prefix-network",
+          "domain": "dis-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/disappear"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "disconnect",
+          "pos": "verb",
+          "definition_zh": "使断开；断开连接",
+          "definition_en": "To separate something from the thing it is joined to, or to become separated.",
+          "example_en": "Please disconnect the printer before you move the computer.",
+          "example_zh": "移动电脑前请先断开打印机。",
+          "prompt": "Please ___ the printer before you move the computer.",
+          "answer": [
+            "disconnect"
+          ],
+          "sense_key": "disconnect-dis-prefix-network",
+          "domain": "dis-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/disconnect"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "dishonest",
+          "pos": "adjective",
+          "definition_zh": "不诚实的；会欺骗的",
+          "definition_en": "Not truthful and willing to deceive people.",
+          "example_en": "It is dishonest to take credit for work you did not do.",
+          "example_zh": "把别人做的工作说成自己的，是不诚实的。",
+          "prompt": "It is ___ to take credit for work you did not do.",
+          "answer": [
+            "dishonest"
+          ],
+          "sense_key": "dishonest-dis-prefix-network",
+          "domain": "dis-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/dishonest"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "dismiss",
+          "pos": "verb",
+          "definition_zh": "解雇；免职",
+          "definition_en": "To officially remove someone from a job or position.",
+          "example_en": "The manager dismissed the intern for repeatedly missing deadlines.",
+          "example_zh": "经理因实习生多次错过截止时间而将其解雇。",
+          "prompt": "The manager may ___ the intern for repeatedly missing deadlines.",
+          "answer": [
+            "dismiss"
+          ],
+          "sense_key": "dismiss-dis-prefix-network",
+          "domain": "dis-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/dismiss"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "distribute",
+          "pos": "verb",
+          "definition_zh": "分发；分配；散布",
+          "definition_en": "To give or deliver something to several people or places.",
+          "example_en": "Volunteers distributed blankets to families who lost their homes in the flood.",
+          "example_zh": "志愿者把毯子分发给在洪水中失去家园的家庭。",
+          "prompt": "Volunteers ___ blankets to families who lost their homes in the flood.",
+          "answer": [
+            "distribute"
+          ],
+          "sense_key": "distribute-dis-prefix-network",
+          "domain": "dis-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/distribute"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "dis-：否定与分离前缀",
+        "focus": "dis-",
+        "note": "从左向右沿规则学习。dis- 的核心是“不、相反、分开”：disagree、disappear、dishonest 是直接加在英语词前的否定构词，disconnect 表示拆开连接；dismiss 和 distribute 是经拉丁语借入的整体词，词内 dis- 仍可辨认，但不按现代自由构词处理。",
+        "nodes": [
+          {
+            "word": "disagree",
+            "label": "意见不同"
+          },
+          {
+            "word": "disappear",
+            "label": "消失"
+          },
+          {
+            "word": "disconnect",
+            "label": "断开"
+          },
+          {
+            "word": "dishonest",
+            "label": "不诚实的"
+          },
+          {
+            "word": "dismiss",
+            "label": "解雇；解散"
+          },
+          {
+            "word": "distribute",
+            "label": "分发；分配"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "disagree": {
+            "memory": "dis-（不）+ agree（同意）：不同意、意见不一致。",
+            "caution": "disagree 是不及物动词，常用 disagree with sb / about sth；不要写成 disagree sb。",
+            "syllables": [
+              "dis",
+              "a",
+              "gree"
+            ],
+            "phonetic": ".disә'gri:",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dis",
+                "kind": "prefix",
+                "meaning": "不；相反"
+              },
+              {
+                "text": "agree",
+                "kind": "base",
+                "meaning": "同意"
+              }
+            ],
+            "origin_note": "disagree 经古法语 desagreer 进入英语，des- 表否定，agreer 意为“同意、使满意”；现代英语仍可按 dis- + agree 理解。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/disagree"
+            ]
+          },
+          "disappear": {
+            "memory": "dis-（相反）+ appear（出现）：不再出现 → 消失。",
+            "caution": "disappear 是不及物动词，通常不说 disappear sth；想表达“使消失”要用 remove 或 make sth disappear。",
+            "syllables": [
+              "dis",
+              "ap",
+              "pear"
+            ],
+            "phonetic": ".disә'piә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dis",
+                "kind": "prefix",
+                "meaning": "相反"
+              },
+              {
+                "text": "appear",
+                "kind": "base",
+                "meaning": "出现"
+              }
+            ],
+            "origin_note": "由 dis-（相反）+ appear（出现）构成，字面是“不再出现”，因此表示消失、不见。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/disappear"
+            ]
+          },
+          "disconnect": {
+            "memory": "dis-（分开；取消）+ connect（连接）：把连接拆开。",
+            "caution": "disconnect 可指实物断开，也可指抽象的“与……脱节”，如 disconnect from reality；不要与 unplug（拔掉电源插头）混用。",
+            "syllables": [
+              "dis",
+              "con",
+              "nect"
+            ],
+            "phonetic": ".diskә'nekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dis",
+                "kind": "prefix",
+                "meaning": "分开；取消"
+              },
+              {
+                "text": "connect",
+                "kind": "base",
+                "meaning": "连接"
+              }
+            ],
+            "origin_note": "由 dis-（分开、取消）+ connect（连接）构成，表示拆开连接；既可用于实物，也可用于抽象联系。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/disconnect"
+            ]
+          },
+          "dishonest": {
+            "memory": "dis-（不）+ honest（诚实的）：不诚实的。",
+            "caution": "dishonest 是形容词，名词是 dishonesty；拼写中 dis- 后直接接 h，不要写成 dihonest。",
+            "syllables": [
+              "dis",
+              "hon",
+              "est"
+            ],
+            "phonetic": "dis'ɒnist",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dis",
+                "kind": "prefix",
+                "meaning": "不"
+              },
+              {
+                "text": "honest",
+                "kind": "base",
+                "meaning": "诚实的"
+              }
+            ],
+            "origin_note": "dishonest 经古法语 deshoneste 进入英语，可追溯到拉丁 de-（否定）+ honestus（可敬的）；现代英语写作 dis- + honest。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/dishonest"
+            ]
+          },
+          "dismiss": {
+            "memory": "dis-（离开）+ miss（送）：把人送走 → 解雇、解散。",
+            "caution": "dismiss 还有“解散（人群）”“不予考虑（想法或提议）”等义；本课取解雇义。重音在第二音节。",
+            "syllables": [
+              "dis",
+              "miss"
+            ],
+            "phonetic": "dis'mis",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dis",
+                "kind": "prefix",
+                "meaning": "离开；分开"
+              },
+              {
+                "text": "miss",
+                "kind": "root",
+                "meaning": "送；放"
+              }
+            ],
+            "origin_note": "来自拉丁 dimittere 的过去分词 dimissus，dis-“离开、分开”+ mittere“送、放”，经中古英语进入英语；现代拼写呈现为 dis- + miss。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/dismiss"
+            ]
+          },
+          "distribute": {
+            "memory": "dis-（分开）+ tribute（分配、给予）：分开给出去 → 分发、分配。",
+            "caution": "重音在第二音节；注意与 contribute、attribute 区分，三者都含 tribute，但前缀和搭配不同。",
+            "syllables": [
+              "dis",
+              "trib",
+              "ute"
+            ],
+            "phonetic": "di'stribju:t",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dis",
+                "kind": "prefix",
+                "meaning": "分开"
+              },
+              {
+                "text": "tribute",
+                "kind": "root",
+                "meaning": "分配；给予"
+              }
+            ],
+            "origin_note": "来自拉丁 distribuere（过去分词 distributus），dis-“分开”+ tribuere“分配、给予”；英语整体借入后形成现代拼写 dis- + tribute。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/distribute"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "dis-root",
+          "nodes": [
+            {
+              "id": "dis-root",
+              "kind": "root",
+              "title": "dis-",
+              "meaning": "不；分开；相反 · 拉丁 dis-"
+            },
+            {
+              "id": "negate-rule",
+              "kind": "rule",
+              "title": "否定 · 相反",
+              "meaning": "dis- + agree / appear / honest"
+            },
+            {
+              "id": "apart-rule",
+              "kind": "rule",
+              "title": "分离 · 断开",
+              "meaning": "dis- + connect：拆开连接"
+            },
+            {
+              "id": "latin-rule",
+              "kind": "rule",
+              "title": "拉丁借入 · 送走与分配",
+              "meaning": "dis- + mittere / tribuere"
+            },
+            {
+              "id": "disagree",
+              "kind": "word",
+              "word": "disagree"
+            },
+            {
+              "id": "disappear",
+              "kind": "word",
+              "word": "disappear"
+            },
+            {
+              "id": "disconnect",
+              "kind": "word",
+              "word": "disconnect"
+            },
+            {
+              "id": "dishonest",
+              "kind": "word",
+              "word": "dishonest"
+            },
+            {
+              "id": "dismiss",
+              "kind": "word",
+              "word": "dismiss"
+            },
+            {
+              "id": "distribute",
+              "kind": "word",
+              "word": "distribute"
+            }
+          ],
+          "edges": [
+            {
+              "source": "dis-root",
+              "target": "negate-rule",
+              "label": "不 · 相反",
+              "explanation": "dis- 最透明的一类是直接否定：加在 agree、appear、honest 等词前，表示“不”或相反的状态。",
+              "basis": "grouping"
+            },
+            {
+              "source": "dis-root",
+              "target": "apart-rule",
+              "label": "分开 · 解除",
+              "explanation": "dis- 也表示“分开、取消”，把连在一起的东西拆开，如 connect → disconnect。",
+              "basis": "grouping"
+            },
+            {
+              "source": "dis-root",
+              "target": "latin-rule",
+              "label": "送走 · 分配",
+              "explanation": "dismiss 和 distribute 是经拉丁语进入的整词，词内 dis- 表示“离开、分开”，可帮助理解，但不宜当作现代英语的自由构词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "negate-rule",
+              "target": "disagree",
+              "label": "dis- + agree",
+              "explanation": "dis-“不”+ agree“同意”，表示意见不同、不一致。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "negate-rule",
+              "target": "disappear",
+              "label": "dis- + appear",
+              "explanation": "dis-“相反”+ appear“出现”，表示不再出现、消失。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "negate-rule",
+              "target": "dishonest",
+              "label": "dis- + honest",
+              "explanation": "dis-“不”+ honest“诚实的”，表示不诚实。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "apart-rule",
+              "target": "disconnect",
+              "label": "dis- + connect",
+              "explanation": "dis-“分开、取消”+ connect“连接”，表示使断开、拆开。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "latin-rule",
+              "target": "dismiss",
+              "label": "dis- + miss（拉丁 mittere）",
+              "explanation": "dis-“离开”+ miss“送”，来自拉丁 dimittere：把人送走，因而表示解雇、解散、不予考虑。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/dismiss"
+              ]
+            },
+            {
+              "source": "latin-rule",
+              "target": "distribute",
+              "label": "dis- + tribute（拉丁 tribuere）",
+              "explanation": "dis-“分开”+ tribute“分配、给予”，来自拉丁 distribuere：分开给出，因而表示分发、分配、散布。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/distribute"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "dis- 源自拉丁 dis-“分开、朝不同方向”，也在古法语和现代英语中发展出“不、相反”的否定用法。disagree、disappear、disconnect 是现代英语中可直接拆分的 dis- 构词；dishonest 经古法语进入；dismiss、distribute 是拉丁借入的整词，词内 dis- 分别表示“离开”和“分开”。",
+          "stages": [
+            {
+              "label": "拉丁 dis-",
+              "meaning": "分开；朝不同方向；相反"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "dishonest、dismiss、distribute 等经古法语或拉丁语进入英语"
+            },
+            {
+              "label": "现代英语构词",
+              "meaning": "dis- 与 agree、appear、connect 等词组合，形成透明的否定与分离表达"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/dis-",
+            "https://en.wiktionary.org/wiki/disagree",
+            "https://en.wiktionary.org/wiki/dishonest",
+            "https://en.wiktionary.org/wiki/dismiss",
+            "https://en.wiktionary.org/wiki/distribute"
+          ]
+        }
+      }
+    }
+  ]
+}

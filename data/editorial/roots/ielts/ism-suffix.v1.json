@@ -1,0 +1,406 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ism-suffix",
+      "version": 1,
+      "title": "-ism：主义、体系与行业后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -ism：核心功能是把词基变成表示主义、制度、学说或立场的抽象名词，也可表示行为、做法或行业；capitalism、realism、patriotism 偏“主义/体系”，criticism、tourism 偏“行为/行业”。-ism 通常加在名词或形容词后，具体词义需按词记忆，不能看到 -ism 就一律译成“主义”。",
+      "senses": [
+        {
+          "word": "capitalism",
+          "pos": "noun",
+          "definition_zh": "资本主义——生产资料主要由私人拥有、通过市场组织生产与交换的经济社会制度",
+          "definition_en": "An economic and social system in which private owners control trade and industry for profit.",
+          "example_en": "The course compares capitalism with other economic systems.",
+          "example_zh": "这门课程把资本主义与其他经济制度进行比较。",
+          "prompt": "The course compares ___ with other economic systems.",
+          "answer": [
+            "capitalism"
+          ],
+          "sense_key": "capitalism-ism-suffix-network",
+          "domain": "ism-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/capitalism"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "realism",
+          "pos": "noun",
+          "definition_zh": "现实主义——在艺术、文学或哲学中主张如实呈现现实的态度、方法或学说",
+          "definition_en": "An artistic or philosophical approach that represents things as they really are.",
+          "example_en": "The novel is admired for its realism and precise detail.",
+          "example_zh": "这部小说因其现实主义和精确细节而受到赞赏。",
+          "prompt": "The novel is admired for its ___ and precise detail.",
+          "answer": [
+            "realism"
+          ],
+          "sense_key": "realism-ism-suffix-network",
+          "domain": "ism-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/realism"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "tourism",
+          "pos": "noun",
+          "definition_zh": "旅游业——人们为休闲而旅行以及为其提供服务的行业",
+          "definition_en": "The business of providing services for people who travel for pleasure.",
+          "example_en": "Tourism supports thousands of jobs in the coastal town.",
+          "example_zh": "旅游业为这个海滨小镇提供了数千个工作岗位。",
+          "prompt": "___ supports thousands of jobs in the coastal town.",
+          "answer": [
+            "tourism"
+          ],
+          "sense_key": "tourism-ism-suffix-network",
+          "domain": "ism-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/tourism"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "criticism",
+          "pos": "noun",
+          "definition_zh": "批评——指出缺点或问题的评论；也可指对作品、观点的分析评价",
+          "definition_en": "The act of expressing disapproval, or the analysis and judgment of a work or idea.",
+          "example_en": "The plan drew criticism from local residents.",
+          "example_zh": "这项计划受到当地居民的批评。",
+          "prompt": "The plan drew ___ from local residents.",
+          "answer": [
+            "criticism"
+          ],
+          "sense_key": "criticism-ism-suffix-network",
+          "domain": "ism-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/criticism"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "patriotism",
+          "pos": "noun",
+          "definition_zh": "爱国主义——对祖国的热爱、忠诚与奉献情感",
+          "definition_en": "Love of and devotion to one's country.",
+          "example_en": "Patriotism inspired many volunteers to serve their communities.",
+          "example_zh": "爱国精神激励许多志愿者为社区服务。",
+          "prompt": "___ inspired many volunteers to serve their communities.",
+          "answer": [
+            "patriotism"
+          ],
+          "sense_key": "patriotism-ism-suffix-network",
+          "domain": "ism-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/patriotism"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-ism：主义、体系与行业后缀",
+        "focus": "-ism",
+        "note": "从左向右沿规则学习。根节点是表示“主义、体系”的 -ism 后缀；先分“主义/体系”与“行为/行业”两支，再看每个词基如何加后缀。箭头表示现代构词与学习分支，不表示历史时间线；词源说明另见各词 teaching。",
+        "nodes": [
+          {
+            "word": "capitalism",
+            "label": "资本主义"
+          },
+          {
+            "word": "realism",
+            "label": "现实主义"
+          },
+          {
+            "word": "tourism",
+            "label": "旅游业"
+          },
+          {
+            "word": "criticism",
+            "label": "批评；评论"
+          },
+          {
+            "word": "patriotism",
+            "label": "爱国主义"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "capitalism": {
+            "memory": "capital（资本）+ -ism（主义、制度）：围绕资本组织经济的制度 → 资本主义。",
+            "caution": "capitalism 是制度/体系名词；capitalist 可指“资本家”或作形容词，capital 是“资本”，三者词性与词义都不同。",
+            "syllables": [
+              "cap",
+              "i",
+              "tal",
+              "ism"
+            ],
+            "phonetic": "'kæpitәlizәm",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "capital",
+                "kind": "base",
+                "meaning": "资本"
+              },
+              {
+                "text": "ism",
+                "kind": "suffix",
+                "meaning": "主义；制度"
+              }
+            ],
+            "origin_note": "capitalism 出现于 19 世纪，由 capital“资本”加 -ism 构成；-ism 可追溯到希腊语 -ismos，经拉丁语 -ismus 和法语 -isme 进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/capitalism",
+              "https://en.wiktionary.org/wiki/-ism"
+            ]
+          },
+          "realism": {
+            "memory": "real（真实的）+ -ism（主义、倾向）：主张如实呈现现实 → 现实主义。",
+            "caution": "realism 在艺术、文学和哲学中各有具体所指；本课取“现实主义”这一学说/立场义，不要与 reality“现实本身”混淆。",
+            "syllables": [
+              "re",
+              "al",
+              "ism"
+            ],
+            "phonetic": "'riәlizm",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "real",
+                "kind": "base",
+                "meaning": "真实的；现实的"
+              },
+              {
+                "text": "ism",
+                "kind": "suffix",
+                "meaning": "主义；倾向"
+              }
+            ],
+            "origin_note": "realism 由 real“真实的”加 -ism 构成，19 世纪起用于描述艺术与文学中的写实倾向；-ism 源自希腊 -ismos。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/realism",
+              "https://en.wiktionary.org/wiki/-ism"
+            ]
+          },
+          "tourism": {
+            "memory": "tour（旅行）+ -ism（活动、行业）：围绕旅行形成的行业 → 旅游业。",
+            "caution": "tourism 指旅游业或旅行活动这一整体；单次旅行用 tour 或 trip，tourist 是“游客”，注意词性与词义差别。",
+            "syllables": [
+              "tour",
+              "ism"
+            ],
+            "phonetic": "'tuәrizm",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "tour",
+                "kind": "base",
+                "meaning": "旅行"
+              },
+              {
+                "text": "ism",
+                "kind": "suffix",
+                "meaning": "活动；行业"
+              }
+            ],
+            "origin_note": "tourism 由 tour“旅行”加 -ism 构成，19 世纪初开始使用，指旅行活动及围绕它的行业。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/tourism"
+            ]
+          },
+          "criticism": {
+            "memory": "critic（评论者）+ -ism（行为、做法）：评论者作出的评价行为 → 批评、评论。",
+            "caution": "criticism 可指“批评”也可指“评论、评论文章”，不必然是恶意攻击；critic 是评论者，critical 是形容词“批判的；关键的”。",
+            "syllables": [
+              "crit",
+              "i",
+              "cism"
+            ],
+            "phonetic": "'kritisizm",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "critic",
+                "kind": "base",
+                "meaning": "评论者"
+              },
+              {
+                "text": "ism",
+                "kind": "suffix",
+                "meaning": "行为；做法"
+              }
+            ],
+            "origin_note": "criticism 由 critic“评论者”加 -ism 构成；critic 来自希腊语 kritikos“能判断的”，与 krinein“判断”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/criticism"
+            ]
+          },
+          "patriotism": {
+            "memory": "patriot（爱国者）+ -ism（主义、情感）：爱国者的立场与情感 → 爱国主义。",
+            "caution": "patriotism 指对国家的热爱与忠诚；nationalism 常指民族主义，语义色彩不同，两者不宜完全等同。",
+            "syllables": [
+              "pat",
+              "ri",
+              "ot",
+              "ism"
+            ],
+            "phonetic": "'peitriәtizm",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "patriot",
+                "kind": "base",
+                "meaning": "爱国者"
+              },
+              {
+                "text": "ism",
+                "kind": "suffix",
+                "meaning": "主义；情感"
+              }
+            ],
+            "origin_note": "patriotism 由 patriot“爱国者”加 -ism 构成；patriot 经法语 patriote 来自拉丁 patria“祖国”，与 pater“父亲”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/patriotism"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ism-root",
+          "nodes": [
+            {
+              "id": "ism-root",
+              "kind": "root",
+              "title": "-ism",
+              "meaning": "主义；体系 · 希腊 -ismos / 拉丁 -ismus"
+            },
+            {
+              "id": "doctrine-rule",
+              "kind": "rule",
+              "title": "主义 · 体系",
+              "meaning": "制度、学说或立场：capitalism、realism、patriotism"
+            },
+            {
+              "id": "practice-rule",
+              "kind": "rule",
+              "title": "行为 · 行业",
+              "meaning": "做法、活动或行业：criticism、tourism"
+            },
+            {
+              "id": "capitalism",
+              "kind": "word",
+              "word": "capitalism"
+            },
+            {
+              "id": "realism",
+              "kind": "word",
+              "word": "realism"
+            },
+            {
+              "id": "patriotism",
+              "kind": "word",
+              "word": "patriotism"
+            },
+            {
+              "id": "criticism",
+              "kind": "word",
+              "word": "criticism"
+            },
+            {
+              "id": "tourism",
+              "kind": "word",
+              "word": "tourism"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ism-root",
+              "target": "doctrine-rule",
+              "label": "主义 · 体系",
+              "explanation": "-ism 加在名词或形容词后，构成表示制度、学说或立场的抽象名词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ism-root",
+              "target": "practice-rule",
+              "label": "行为 · 行业",
+              "explanation": "-ism 也可构成表示行为、做法或行业的名词，词义重点从“主张”转向“实践”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "doctrine-rule",
+              "target": "capitalism",
+              "label": "capital + -ism",
+              "explanation": "capital“资本”加 -ism“主义、制度”，得到以资本为核心的经济制度。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "doctrine-rule",
+              "target": "realism",
+              "label": "real + -ism",
+              "explanation": "real“真实的”加 -ism“主义、倾向”，得到重视真实呈现的现实主义。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "doctrine-rule",
+              "target": "patriotism",
+              "label": "patriot + -ism",
+              "explanation": "patriot“爱国者”加 -ism“主义、情感”，得到爱国主义。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "practice-rule",
+              "target": "criticism",
+              "label": "critic + -ism",
+              "explanation": "critic“评论者”加 -ism“行为、做法”，得到批评或评论的行为。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "practice-rule",
+              "target": "tourism",
+              "label": "tour + -ism",
+              "explanation": "tour“旅行”加 -ism“活动、行业”，得到旅游业。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-ism 源自希腊语 -ismos，经拉丁语 -ismus 和法语 -isme 进入英语，主要加在名词或形容词后构成抽象名词，表示主义、制度、学说或立场，也用于行为、做法或行业。capitalism、realism、patriotism 偏“主义/体系”，criticism、tourism 偏“行为/行业”；现代拼写可按词基 + -ism 理解，但具体词义仍需按词记忆。",
+          "stages": [
+            {
+              "label": "希腊 -ismos",
+              "meaning": "构成表示行为、状态或学说的名词"
+            },
+            {
+              "label": "拉丁 -ismus · 法语 -isme",
+              "meaning": "后缀形式经拉丁语和法语进入英语"
+            },
+            {
+              "label": "现代词基 + -ism",
+              "meaning": "capital、real、patriot、critic、tour 等词基构成现代词族"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-ism",
+            "https://en.wiktionary.org/wiki/capitalism",
+            "https://en.wiktionary.org/wiki/realism",
+            "https://en.wiktionary.org/wiki/tourism",
+            "https://en.wiktionary.org/wiki/criticism",
+            "https://en.wiktionary.org/wiki/patriotism"
+          ]
+        }
+      }
+    }
+  ]
+}

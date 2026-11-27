@@ -1,0 +1,442 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "dia-prefix",
+      "version": 1,
+      "title": "dia-：穿过与横跨前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 dia-：核心是希腊语“穿过、横跨”，但在不同词里分别表现为量度上的穿过（diameter）、从角到角（diagonal）、话语之间的往来（dialogue）、彻底分辨（diagnose）和横在中间的隔障（diaphragm）。本课区分可按现代形式理解的构词与整体借入，不把每个 dia- 都硬套成同一条规则。",
+      "senses": [
+        {
+          "word": "dialogue",
+          "pos": "noun",
+          "definition_zh": "两人或多人之间的交谈；对话",
+          "definition_en": "A conversation between two or more people.",
+          "example_en": "The two students had a long dialogue about their future plans.",
+          "example_zh": "两名学生就未来计划进行了一次长谈。",
+          "prompt": "The two students had a long ___ about their future plans.",
+          "answer": [
+            "dialogue"
+          ],
+          "sense_key": "dialogue-dia-prefix-network",
+          "domain": "dia-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/dialogue"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "diameter",
+          "pos": "noun",
+          "definition_zh": "穿过圆心、连接圆周两点的直线段；这条线段的长度，直径",
+          "definition_en": "A straight line that passes through the centre of a circle and joins two points on its edge; the length of this line.",
+          "example_en": "The pipe has a diameter of ten centimetres.",
+          "example_zh": "这根管子的直径是十厘米。",
+          "prompt": "The pipe has a ___ of ten centimetres.",
+          "answer": [
+            "diameter"
+          ],
+          "sense_key": "diameter-dia-prefix-network",
+          "domain": "dia-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/diameter"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "diagnose",
+          "pos": "verb",
+          "definition_zh": "通过检查症状判断疾病；诊断",
+          "definition_en": "To identify an illness by examining its signs and symptoms.",
+          "example_en": "The doctor used a blood test to diagnose the infection.",
+          "example_zh": "医生通过验血诊断了这次感染。",
+          "prompt": "The doctor used a blood test to ___ the infection.",
+          "answer": [
+            "diagnose"
+          ],
+          "sense_key": "diagnose-dia-prefix-network",
+          "domain": "dia-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/diagnose"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "diagonal",
+          "pos": "adjective / noun",
+          "definition_zh": "连接多边形相对两角的；对角线的、斜的（也可作名词指对角线）",
+          "definition_en": "Joining two opposite corners of a shape; (as a noun) a diagonal line.",
+          "example_en": "Draw a diagonal line from one corner of the square to the other.",
+          "example_zh": "从正方形的一个角到对角画一条对角线。",
+          "prompt": "Draw a ___ line from one corner of the square to the other.",
+          "answer": [
+            "diagonal"
+          ],
+          "sense_key": "diagonal-dia-prefix-network",
+          "domain": "dia-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/diagonal"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "diaphragm",
+          "pos": "noun",
+          "definition_zh": "分隔胸腔与腹腔的肌肉膜；膈，横膈膜",
+          "definition_en": "The sheet of muscle that separates the chest from the abdomen.",
+          "example_en": "The diaphragm contracts when you breathe in.",
+          "example_zh": "吸气时，膈会收缩。",
+          "prompt": "The ___ contracts when you breathe in.",
+          "answer": [
+            "diaphragm"
+          ],
+          "sense_key": "diaphragm-dia-prefix-network",
+          "domain": "dia-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/diaphragm"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "dia-：穿过与横跨前缀",
+        "focus": "dia-",
+        "note": "从左向右沿规则学习。箭头表示现代可分解形式或历史借入：diameter、diagonal、dialogue 可按 dia- 加词基理解；diagnose 是从 diagnosis 逆构的动词；diaphragm 是整体借入的希腊词，不强行按现代英语规则拆分。",
+        "nodes": [
+          {
+            "word": "dialogue",
+            "label": "对话"
+          },
+          {
+            "word": "diameter",
+            "label": "直径"
+          },
+          {
+            "word": "diagnose",
+            "label": "诊断"
+          },
+          {
+            "word": "diagonal",
+            "label": "对角线的"
+          },
+          {
+            "word": "diaphragm",
+            "label": "膈；横膈膜"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "dialogue": {
+            "memory": "dia-（在……之间；穿过）+ -logue（言语）：话在两人之间来回穿过 → 对话。",
+            "caution": "英式拼写 dialogue，美式常作 dialog；本课取名词“对话”。这里的 dia- 是“之间、穿过”的交流义，不是空间上的横跨。",
+            "syllables": [
+              "di",
+              "a",
+              "logue"
+            ],
+            "phonetic": "'daiәlɒg",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dia",
+                "kind": "prefix",
+                "meaning": "穿过；在……之间"
+              },
+              {
+                "text": "logue",
+                "kind": "base",
+                "meaning": "言语；言辞（希腊语 logos）"
+              }
+            ],
+            "origin_note": "dialogue 经古法语 dialoge 和拉丁 dialogus 借自希腊 διάλογος (diálogos)，由 διά“穿过、在……之间”与 λόγος“言语、言辞”构成；原义是两人之间的交谈。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/dialogue"
+            ]
+          },
+          "diameter": {
+            "memory": "dia-（穿过）+ -meter（量度）：穿过圆心量过去的长度 → 直径。",
+            "caution": "diameter 是穿过圆心的整条宽度；从圆心到圆周的一半叫 radius。这里的 -meter 是“量度”，不是“测量仪器”。",
+            "syllables": [
+              "di",
+              "am",
+              "e",
+              "ter"
+            ],
+            "phonetic": "dai'æmitә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dia",
+                "kind": "prefix",
+                "meaning": "穿过"
+              },
+              {
+                "text": "meter",
+                "kind": "base",
+                "meaning": "量度（希腊语 metron）"
+              }
+            ],
+            "origin_note": "diameter 经古法语 diametre、拉丁 diametrus 借自希腊 διάμετρος (diámetros)，字面是“量度穿过”，由 διά“穿过”与 μέτρον“量度”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/diameter"
+            ]
+          },
+          "diagnose": {
+            "memory": "dia-（彻底；分辨开）+ -gnose（知道、认识）：把症状分辨清楚 → 诊断。",
+            "caution": "diagnose 是动词，名词是 diagnosis；拼写中 gn- 的 g 不发音。这里的 dia- 偏“彻底分辨”，不是空间上的“穿过”。",
+            "syllables": [
+              "di",
+              "ag",
+              "nose"
+            ],
+            "phonetic": "'daiәgnәuz",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dia",
+                "kind": "prefix",
+                "meaning": "彻底；分辨开"
+              },
+              {
+                "text": "gnose",
+                "kind": "base",
+                "meaning": "知道（希腊语 gnōsis）"
+              }
+            ],
+            "origin_note": "diagnose 是 19 世纪从 diagnosis 逆构的英语动词；diagnosis 借自希腊 διάγνωσις (diágnōsis)，源于 διαγιγνώσκω“分辨、认清”，由 διά“彻底、分开”与 γιγνώσκω“知道”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/diagnose"
+            ]
+          },
+          "diagonal": {
+            "memory": "dia-（穿过）+ -gon（角）+ -al（形容词）：从一个角穿到另一个角 → 对角线的。",
+            "caution": "diagonal 里的 dia- 不是“二”（如 dioxide 的 di-）；它来自希腊 διά“穿过”。-gon 表示“角”，也见于 polygon。",
+            "syllables": [
+              "di",
+              "ag",
+              "o",
+              "nal"
+            ],
+            "phonetic": "dai'ægәnl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dia",
+                "kind": "prefix",
+                "meaning": "穿过"
+              },
+              {
+                "text": "gon",
+                "kind": "base",
+                "meaning": "角（希腊语 gōnia）"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ],
+            "origin_note": "diagonal 经拉丁 diagōnālis 借自希腊 διαγώνιος (diagṓnios)，字面“从角到角”，由 διά“穿过”与 γωνία“角”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/diagonal"
+            ]
+          },
+          "diaphragm": {
+            "memory": "dia-（横过；隔开）+ -phragm（围栏、隔障）：横在胸腔与腹腔之间的隔障 → 膈。",
+            "caution": "diaphragm 在解剖学指膈肌，在光学和摄影里指光圈或隔膜；本课取解剖义。词尾 -phragm 不是现代英语能自由组合的词根。",
+            "syllables": [
+              "di",
+              "a",
+              "phragm"
+            ],
+            "phonetic": "'daiәfræm",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dia",
+                "kind": "prefix",
+                "meaning": "横过；隔开"
+              },
+              {
+                "text": "phragm",
+                "kind": "base",
+                "meaning": "围栏；隔障（希腊语 phragma）"
+              }
+            ],
+            "origin_note": "diaphragm 经拉丁 diaphragma 借自希腊 διάφραγμα (diáphragma)“隔障、围栏”，源于 διαφράσσω“隔开、围住”，由 διά“横过、穿过”与 φράσσω“围住”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/diaphragm"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "dia-root",
+          "nodes": [
+            {
+              "id": "dia-root",
+              "kind": "root",
+              "title": "dia-",
+              "meaning": "穿过；横跨 · 希腊语 diá"
+            },
+            {
+              "id": "measure-rule",
+              "kind": "rule",
+              "title": "穿过量度与角度",
+              "meaning": "dia- + metron / gōnia：直径与对角线"
+            },
+            {
+              "id": "talk-rule",
+              "kind": "rule",
+              "title": "话语之间",
+              "meaning": "dia- + logos：对话"
+            },
+            {
+              "id": "know-rule",
+              "kind": "rule",
+              "title": "彻底分辨",
+              "meaning": "dia- + gignōskein：诊断"
+            },
+            {
+              "id": "barrier-rule",
+              "kind": "rule",
+              "title": "横过成隔障",
+              "meaning": "dia- + phragma：膈"
+            },
+            {
+              "id": "dialogue",
+              "kind": "word",
+              "word": "dialogue"
+            },
+            {
+              "id": "diameter",
+              "kind": "word",
+              "word": "diameter"
+            },
+            {
+              "id": "diagnose",
+              "kind": "word",
+              "word": "diagnose"
+            },
+            {
+              "id": "diagonal",
+              "kind": "word",
+              "word": "diagonal"
+            },
+            {
+              "id": "diaphragm",
+              "kind": "word",
+              "word": "diaphragm"
+            }
+          ],
+          "edges": [
+            {
+              "source": "dia-root",
+              "target": "measure-rule",
+              "label": "穿过 · 量度与角度",
+              "explanation": "dia- 表示“穿过、横跨”。量一条穿过圆心的线，或从一个角穿到另一个角，都保留这个空间义。",
+              "basis": "grouping"
+            },
+            {
+              "source": "dia-root",
+              "target": "talk-rule",
+              "label": "话语之间",
+              "explanation": "dia- 也可表示“在……之间、穿过”。言语在两人之间来回，形成对话。",
+              "basis": "grouping"
+            },
+            {
+              "source": "dia-root",
+              "target": "know-rule",
+              "label": "彻底 · 分辨",
+              "explanation": "dia- 在希腊语里还能加强“彻底、分辨开”的意思：把症状分辨清楚，才能作出诊断。",
+              "basis": "grouping"
+            },
+            {
+              "source": "dia-root",
+              "target": "barrier-rule",
+              "label": "横过 · 隔障",
+              "explanation": "dia- 的“横过”也可以指横在中间形成分隔；diaphragm 的原义就是隔障。",
+              "basis": "grouping"
+            },
+            {
+              "source": "measure-rule",
+              "target": "diameter",
+              "label": "dia- + meter",
+              "explanation": "dia-“穿过”加希腊语 metron“量度”，得到穿过圆心量出的直径。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "measure-rule",
+              "target": "diagonal",
+              "label": "dia- + gon + -al",
+              "explanation": "dia-“穿过”加希腊语 gōnia“角”，再加形容词后缀 -al，得到连接相对两角的对角线。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "talk-rule",
+              "target": "dialogue",
+              "label": "dia- + -logue",
+              "explanation": "dia-“之间、穿过”加希腊语 logos“言语”，得到两人之间的对话。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "know-rule",
+              "target": "diagnose",
+              "label": "dia- + 希腊语“知道”",
+              "explanation": "diagnose 是从 diagnosis 逆构的英语动词；diagnosis 借自希腊 διάγνωσις，由 diá“彻底、分辨”与 gignōskein“知道”构成。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/diagnose"
+              ]
+            },
+            {
+              "source": "barrier-rule",
+              "target": "diaphragm",
+              "label": "希腊语 diaphragma",
+              "explanation": "diaphragm 整体借自希腊 διάφραγμα“隔障”，由 diá“横过、穿过”与 phragma“围栏”构成；现代英语不把它当作可自由拆分的 dia- + phragm 构词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/diaphragm"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "dia- 源自希腊语 διά“穿过、横跨”，经拉丁语和法语进入英语构词。diameter、diagonal 保留空间上的“穿过、从角到角”；dialogue 的 dia- 表示“之间、穿过”的交谈；diagnose 从 diagnosis 逆构，dia- 偏“彻底分辨”；diaphragm 经拉丁借入，原义是横在中间的隔障。",
+          "stages": [
+            {
+              "label": "希腊语 diá",
+              "meaning": "穿过；横跨；在……之间"
+            },
+            {
+              "label": "古典借入",
+              "meaning": "diameter、diagonal、dialogue、diaphragm 经拉丁语或法语进入英语"
+            },
+            {
+              "label": "现代术语",
+              "meaning": "diagnose 从 diagnosis 逆构，成为医学常用动词"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/dia-",
+            "https://en.wiktionary.org/wiki/diameter",
+            "https://en.wiktionary.org/wiki/diagonal",
+            "https://en.wiktionary.org/wiki/dialogue",
+            "https://en.wiktionary.org/wiki/diagnose",
+            "https://en.wiktionary.org/wiki/diaphragm"
+          ]
+        }
+      }
+    }
+  ]
+}

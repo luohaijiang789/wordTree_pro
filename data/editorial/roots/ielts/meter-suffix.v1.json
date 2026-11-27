@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "meter-suffix",
+      "version": 1,
+      "title": "-meter：测量仪器后缀与词义边界",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -meter：它来自希腊 metron“测量”，常接在表示测量对象的成分后构成仪器名词。thermometer、barometer、speedometer 分别测量温度、气压与速度；kilometer 里的 meter 是长度单位“米”，parameter 里的 meter 保留“测量”义但整词指参数。本课用规则节点分清仪器后缀与这两个边界，每词只取一个现代常用义项。",
+      "senses": [
+        {
+          "word": "thermometer",
+          "pos": "noun",
+          "definition_zh": "测量温度的仪器；温度计、体温计",
+          "definition_en": "An instrument for measuring temperature.",
+          "example_en": "The nurse used a digital thermometer to check his temperature.",
+          "example_zh": "护士用一支电子体温计给他量体温。",
+          "prompt": "The nurse used a digital ___ to check his temperature.",
+          "answer": [
+            "thermometer"
+          ],
+          "sense_key": "thermometer-meter-suffix-network",
+          "domain": "meter-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/thermometer"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "barometer",
+          "pos": "noun",
+          "definition_zh": "测量大气压强的仪器；气压计",
+          "definition_en": "An instrument for measuring atmospheric pressure, especially for weather forecasting.",
+          "example_en": "The barometer fell sharply before the storm arrived.",
+          "example_zh": "暴风雨来临前，气压计的读数急剧下降。",
+          "prompt": "The ___ fell sharply before the storm arrived.",
+          "answer": [
+            "barometer"
+          ],
+          "sense_key": "barometer-meter-suffix-network",
+          "domain": "meter-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/barometer"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "speedometer",
+          "pos": "noun",
+          "definition_zh": "测量车辆或机器运行速度的仪表；速度计",
+          "definition_en": "An instrument in a vehicle that shows how fast it is travelling.",
+          "example_en": "The speedometer showed that the car was travelling at ninety kilometers an hour.",
+          "example_zh": "速度计显示这辆车正以每小时九十公里的速度行驶。",
+          "prompt": "The ___ showed that the car was travelling at ninety kilometers an hour.",
+          "answer": [
+            "speedometer"
+          ],
+          "sense_key": "speedometer-meter-suffix-network",
+          "domain": "meter-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/speedometer"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "parameter",
+          "pos": "noun",
+          "definition_zh": "在数学、计算机等领域中描述或控制系统、函数或模型的量；参数",
+          "definition_en": "A quantity that describes or controls a system, function, or model, especially in mathematics or computing.",
+          "example_en": "The researchers adjusted one parameter to see how the model responded.",
+          "example_zh": "研究人员调整了一个参数，观察模型会如何变化。",
+          "prompt": "The researchers adjusted one ___ to see how the model responded.",
+          "answer": [
+            "parameter"
+          ],
+          "sense_key": "parameter-meter-suffix-network",
+          "domain": "meter-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/parameter"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "kilometer",
+          "pos": "noun",
+          "definition_zh": "长度单位，等于一千米；千米、公里",
+          "definition_en": "A unit of length equal to one thousand meters.",
+          "example_en": "The village is five kilometers from the nearest hospital.",
+          "example_zh": "这个村庄离最近的医院有五公里。",
+          "prompt": "The village is five ___ from the nearest hospital.",
+          "answer": [
+            "kilometer"
+          ],
+          "sense_key": "kilometer-meter-suffix-network",
+          "domain": "meter-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/kilometer"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-meter：测量仪器后缀与词义边界",
+        "focus": "-meter",
+        "note": "从左向右沿规则学习。箭头表示现代构词分析：thermo-、baro-、speed 加 -meter 构成仪器名；para- + meter 构成参数，kilo- + meter 构成长度单位。parameter 与 kilometer 不是测量仪器，边界见对应规则节点；各词历史来源见 origin_note，不把所有含 meter 的词都当作仪器后缀。",
+        "nodes": [
+          {
+            "word": "thermometer",
+            "label": "温度计；体温计"
+          },
+          {
+            "word": "barometer",
+            "label": "气压计"
+          },
+          {
+            "word": "speedometer",
+            "label": "速度计"
+          },
+          {
+            "word": "parameter",
+            "label": "参数"
+          },
+          {
+            "word": "kilometer",
+            "label": "千米；公里"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "thermometer": {
+            "memory": "thermo-（热）+ -meter（测量仪器）：测量温度的仪器，就是温度计。",
+            "caution": "thermometer 是测量温度的仪器；温度本身是 temperature。体温计也属于 thermometer，不必另造一个词。",
+            "syllables": [
+              "ther",
+              "mom",
+              "e",
+              "ter"
+            ],
+            "phonetic": "θә'mɒmitә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "thermo",
+                "kind": "root",
+                "meaning": "热 · 希腊 thermos"
+              },
+              {
+                "text": "meter",
+                "kind": "suffix",
+                "meaning": "测量仪器 · 希腊 metron"
+              }
+            ],
+            "origin_note": "thermometer 的英语形式借自法语 thermomètre；构词成分来自希腊 thermos“热”和 metron“测量”。现代义是测量温度的仪器。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/thermometer"
+            ]
+          },
+          "barometer": {
+            "memory": "baro-（重量；气压）+ -meter（测量仪器）：测量气压的仪器，就是气压计。",
+            "caution": "barometer 本义是测量大气压的仪器；新闻中“晴雨表、指标”的用法是比喻义，本课不取。",
+            "syllables": [
+              "ba",
+              "rom",
+              "e",
+              "ter"
+            ],
+            "phonetic": "bә'rɒmitә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "baro",
+                "kind": "root",
+                "meaning": "重量；气压 · 希腊 baros"
+              },
+              {
+                "text": "meter",
+                "kind": "suffix",
+                "meaning": "测量仪器 · 希腊 metron"
+              }
+            ],
+            "origin_note": "barometer 借自法语 baromètre，由希腊 baros“重量、压力”和 metron“测量”构成，指测量大气压的仪器。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/barometer"
+            ]
+          },
+          "speedometer": {
+            "memory": "speed（速度）+ -ometer（-meter 的连接变体）：测量速度的仪表。",
+            "caution": "speedometer 显示瞬时速度；累计行驶距离的仪表通常是 odometer（里程表）。ECDICT 也把“里程计”列为参考义，但本课取速度义，避免与 odometer 混用。",
+            "syllables": [
+              "speed",
+              "om",
+              "e",
+              "ter"
+            ],
+            "phonetic": "spi:'dɒmitә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "speed",
+                "kind": "base",
+                "meaning": "速度"
+              },
+              {
+                "text": "ometer",
+                "kind": "suffix",
+                "meaning": "测量仪器（-meter 的连接变体）"
+              }
+            ],
+            "origin_note": "speedometer 由英语 speed“速度”加 -ometer 构成；-ometer 是 -meter 带连接元音 -o- 的形式，核心仍来自希腊 metron“测量”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/speedometer"
+            ]
+          },
+          "parameter": {
+            "memory": "para-（在旁边；辅助）+ meter（测量）：在旁边辅助量度的量 → 参数。",
+            "caution": "parameter 主要指数值化的“参数”，不是测量仪器；日常英语中有人用它表示“界限、条件”，更清楚的表达是 limit 或 constraint。",
+            "syllables": [
+              "pa",
+              "ram",
+              "e",
+              "ter"
+            ],
+            "phonetic": "pә'ræmitә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "para",
+                "kind": "prefix",
+                "meaning": "在旁边；辅助 · 希腊 para"
+              },
+              {
+                "text": "meter",
+                "kind": "root",
+                "meaning": "测量 · 希腊 metron"
+              }
+            ],
+            "origin_note": "parameter 借自新拉丁语 parameter，来自希腊 para-“在旁边”和 metron“测量”，原指辅助量度；现代常用于数学与计算机，表示参数。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/parameter"
+            ]
+          },
+          "kilometer": {
+            "memory": "kilo-（千）+ meter（米）：一千米就是一公里；这里的 meter 是长度单位，不是仪器后缀。",
+            "caution": "kilometer 里的 meter 是长度单位“米”，不是表示仪器的后缀 -meter；不要理解成“测量千的仪器”。英式拼写常作 kilometre。",
+            "syllables": [
+              "ki",
+              "lo",
+              "me",
+              "ter"
+            ],
+            "phonetic": "'kilәmi:tә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "kilo",
+                "kind": "prefix",
+                "meaning": "千"
+              },
+              {
+                "text": "meter",
+                "kind": "base",
+                "meaning": "米（长度单位）"
+              }
+            ],
+            "origin_note": "kilometer 借自法语 kilomètre，由 kilo-“千”和 mètre“米”构成；mètre 本身来自希腊 metron“测量”，但在这一单位名中 meter 指“米”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/kilometer"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "meter-root",
+          "nodes": [
+            {
+              "id": "meter-root",
+              "kind": "root",
+              "title": "-meter",
+              "meaning": "测量仪器 · 希腊 metron“测量”"
+            },
+            {
+              "id": "instrument-rule",
+              "kind": "rule",
+              "title": "测量仪器",
+              "meaning": "thermo- / baro- / speed + -meter：测量温度、气压、速度"
+            },
+            {
+              "id": "quantity-rule",
+              "kind": "rule",
+              "title": "量度 · 参数",
+              "meaning": "para- + meter：旁测之量，不是仪器"
+            },
+            {
+              "id": "unit-rule",
+              "kind": "rule",
+              "title": "单位“米”",
+              "meaning": "kilo- + meter（米）：不是 -meter 仪器后缀"
+            },
+            {
+              "id": "thermometer",
+              "kind": "word",
+              "word": "thermometer"
+            },
+            {
+              "id": "barometer",
+              "kind": "word",
+              "word": "barometer"
+            },
+            {
+              "id": "speedometer",
+              "kind": "word",
+              "word": "speedometer"
+            },
+            {
+              "id": "parameter",
+              "kind": "word",
+              "word": "parameter"
+            },
+            {
+              "id": "kilometer",
+              "kind": "word",
+              "word": "kilometer"
+            }
+          ],
+          "edges": [
+            {
+              "source": "meter-root",
+              "target": "instrument-rule",
+              "label": "测量仪器",
+              "explanation": "thermo-、baro-、speed 等成分说明测量对象，-meter 说明这是测量仪器：分别测温度、气压与速度。",
+              "basis": "grouping"
+            },
+            {
+              "source": "meter-root",
+              "target": "quantity-rule",
+              "label": "量度 · 参数",
+              "explanation": "para- 表示“在旁边、辅助”；parameter 由“旁测之量”发展为数学与计算机中的参数，不是仪器。",
+              "basis": "grouping"
+            },
+            {
+              "source": "meter-root",
+              "target": "unit-rule",
+              "label": "单位 · 米",
+              "explanation": "kilo- 表示“千”，meter 在这里是长度单位“米”；kilometer 是距离单位，不表示测量仪器。",
+              "basis": "grouping"
+            },
+            {
+              "source": "instrument-rule",
+              "target": "thermometer",
+              "label": "thermo- + -meter",
+              "explanation": "thermo- 表示热，-meter 表示测量仪器；thermometer 是测量温度的温度计。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "instrument-rule",
+              "target": "barometer",
+              "label": "baro- + -meter",
+              "explanation": "baro- 来自希腊 baros“重量、气压”，加 -meter 表示测量气压的气压计。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "instrument-rule",
+              "target": "speedometer",
+              "label": "speed + -ometer",
+              "explanation": "speed 表示速度，-ometer 是 -meter 的连接变体；speedometer 是测量速度的速度计。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "quantity-rule",
+              "target": "parameter",
+              "label": "para- + meter",
+              "explanation": "para- 表示“在旁边、辅助”，meter 保留“测量”义；parameter 指辅助量度，现代义是参数。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "unit-rule",
+              "target": "kilometer",
+              "label": "kilo- + meter（米）",
+              "explanation": "kilo- 表示“千”，meter 是长度单位“米”；kilometer 表示一千米，不是测量仪器。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-meter 来自希腊 metron“测量”，经法语 -mètre 进入英语，主要构成表示测量仪器的名词：thermometer 测温度，barometer 测气压，speedometer 测速度。kilometer 里的 meter 是长度单位“米”，parameter 里的 meter 保留“测量”义但整词指参数；两者都不是仪器，课程用规则节点标出边界。",
+          "stages": [
+            {
+              "label": "希腊 metron",
+              "meaning": "测量；量度"
+            },
+            {
+              "label": "法语 -mètre 与新拉丁语构词",
+              "meaning": "thermomètre、baromètre、kilomètre 等经法语进入英语，parameter 经新拉丁语进入"
+            },
+            {
+              "label": "现代英语 -meter",
+              "meaning": "构成测量仪器名词；meter 同时保留“米”这一长度单位义"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-meter",
+            "https://en.wiktionary.org/wiki/thermometer",
+            "https://en.wiktionary.org/wiki/barometer",
+            "https://en.wiktionary.org/wiki/speedometer",
+            "https://en.wiktionary.org/wiki/parameter",
+            "https://en.wiktionary.org/wiki/kilometer"
+          ]
+        }
+      }
+    }
+  ]
+}

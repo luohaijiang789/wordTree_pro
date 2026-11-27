@@ -1,0 +1,476 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ject-family",
+      "version": 1,
+      "title": "ject：投掷词族与方向前缀",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 ject：核心是拉丁 iacere“投、扔”，再按方向分清向前投、扔回去、投进去、扔出去、投到对面和放到下面；六个词都上溯拉丁分词，部分经法语或中古英语整体借入，现代拼写可借前缀辅助记忆，但不能当成英语内部的自由造词。",
+      "senses": [
+        {
+          "word": "project",
+          "pos": "noun",
+          "definition_zh": "为实现特定目标而规划、需要一段时间完成的工作或研究",
+          "definition_en": "A planned piece of work that has a particular purpose and takes time to complete.",
+          "example_en": "The research project will run for three years.",
+          "example_zh": "这个研究项目将持续三年。",
+          "prompt": "The research ___ will run for three years.",
+          "answer": [
+            "project"
+          ],
+          "sense_key": "project-ject-network",
+          "domain": "ject-throw-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/project"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "reject",
+          "pos": "verb",
+          "definition_zh": "拒绝接受、同意或认可某人、某事物或某种提议",
+          "definition_en": "To refuse to accept, agree with, or approve of someone or something.",
+          "example_en": "The committee rejected the proposal because it was too expensive.",
+          "example_zh": "委员会因为成本太高而否决了这项提案。",
+          "prompt": "The committee ___ the proposal because it was too expensive.",
+          "answer": [
+            "reject"
+          ],
+          "sense_key": "reject-ject-network",
+          "domain": "ject-throw-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/reject"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "inject",
+          "pos": "verb",
+          "definition_zh": "用针头等器械把药液送入人或动物体内",
+          "definition_en": "To put a liquid, especially medicine, into a person's or animal's body with a needle.",
+          "example_en": "The nurse will inject the vaccine into his upper arm.",
+          "example_zh": "护士会把疫苗注射到他的上臂。",
+          "prompt": "The nurse will ___ the vaccine into his upper arm.",
+          "answer": [
+            "inject"
+          ],
+          "sense_key": "inject-ject-network",
+          "domain": "ject-throw-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/inject"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "eject",
+          "pos": "verb",
+          "definition_zh": "把某人或某物强行排出、逐出",
+          "definition_en": "To force someone or something out of a place or container.",
+          "example_en": "The security guard ejected the man from the building.",
+          "example_zh": "保安把那名男子逐出了大楼。",
+          "prompt": "The security guard ___ the man from the building.",
+          "answer": [
+            "eject"
+          ],
+          "sense_key": "eject-ject-network",
+          "domain": "ject-throw-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/eject"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "object",
+          "pos": "noun",
+          "definition_zh": "能够看见或触摸的物体、东西",
+          "definition_en": "A thing that can be seen or touched, especially one that is not alive.",
+          "example_en": "A small round object lay on the table.",
+          "example_zh": "桌上放着一个小圆物体。",
+          "prompt": "A small round ___ lay on the table.",
+          "answer": [
+            "object"
+          ],
+          "sense_key": "object-ject-network",
+          "domain": "ject-throw-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/object"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "subject",
+          "pos": "noun",
+          "definition_zh": "在学校或研究中学习、讨论的科目或主题",
+          "definition_en": "An area of knowledge that is studied or discussed, especially at school or in research.",
+          "example_en": "History is her favourite subject at school.",
+          "example_zh": "历史是她学校里最喜欢的科目。",
+          "prompt": "History is her favourite ___ at school.",
+          "answer": [
+            "subject"
+          ],
+          "sense_key": "subject-ject-network",
+          "domain": "ject-throw-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/subject"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "ject：投掷词族与方向前缀",
+        "focus": "ject",
+        "note": "从左向右沿规则学习。箭头是现代学习分析，不是英语内部的直接派生：六个词都上溯拉丁分词，经法语、中古英语或直接借入英语，现代拼写共享 -ject，可借前缀方向辅助记忆。",
+        "nodes": [
+          {
+            "word": "project",
+            "label": "项目；工程"
+          },
+          {
+            "word": "reject",
+            "label": "拒绝"
+          },
+          {
+            "word": "inject",
+            "label": "注射；注入"
+          },
+          {
+            "word": "eject",
+            "label": "逐出；弹出"
+          },
+          {
+            "word": "object",
+            "label": "物体；对象"
+          },
+          {
+            "word": "subject",
+            "label": "科目；主题"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "project": {
+            "memory": "pro-（向前）+ ject（投）：向前投出的计划 → 项目、工程。",
+            "caution": "project 也可作动词“预计、投射”，动词重音后移读 /prəˈdʒekt/；本课取名词“项目”义，音标为名词读法。",
+            "syllables": [
+              "proj",
+              "ect"
+            ],
+            "phonetic": "'prɒdʒekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；本词记音为名词读法；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pro",
+                "kind": "prefix",
+                "meaning": "向前"
+              },
+              {
+                "text": "ject",
+                "kind": "root",
+                "meaning": "投；扔"
+              }
+            ],
+            "origin_note": "直接借自拉丁 prōiectus，是 prōicere“向前投、伸出”的过去分词，由 prō-“向前”+ iacere“投”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/project"
+            ]
+          },
+          "reject": {
+            "memory": "re-（回）+ ject（投）：把提议扔回去 → 拒绝。",
+            "caution": "re- 在这里是“回、向后”，不是“再次”；reject 也可作名词指被拒之物或次品，本课取动词义。",
+            "syllables": [
+              "re",
+              "ject"
+            ],
+            "phonetic": "ri'dʒekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "回；向后"
+              },
+              {
+                "text": "ject",
+                "kind": "root",
+                "meaning": "投；扔"
+              }
+            ],
+            "origin_note": "经晚期中古英语 rejecten 借入，上溯拉丁 reiectus，是 reicere“扔回去”的过去分词，由 re-“向后、回”+ iacere“投”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/reject"
+            ]
+          },
+          "inject": {
+            "memory": "in-（向内）+ ject（投）：把药液投进体内 → 注射。",
+            "caution": "inject 也可用于抽象意义“注入资金、活力”；本课取医疗注射义。",
+            "syllables": [
+              "in",
+              "ject"
+            ],
+            "phonetic": "in'dʒekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "向内"
+              },
+              {
+                "text": "ject",
+                "kind": "root",
+                "meaning": "投；扔"
+              }
+            ],
+            "origin_note": "直接借自拉丁 iniectus（亦作 injectus），是 inicere“投入”的过去分词，由 in-“向内”+ iacere“投”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/inject"
+            ]
+          },
+          "eject": {
+            "memory": "e-（向外，ex- 的变体）+ ject（投）：把某人或某物投出去 → 逐出、弹出。",
+            "caution": "e- 是 ex- 在辅音前的拼写变体，不要当成独立的现代前缀；eject 也可指机器弹出光盘等。",
+            "syllables": [
+              "e",
+              "ject"
+            ],
+            "phonetic": "i'dʒekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "e",
+                "kind": "prefix",
+                "meaning": "向外（ex- 的变体）"
+              },
+              {
+                "text": "ject",
+                "kind": "root",
+                "meaning": "投；扔"
+              }
+            ],
+            "origin_note": "经古法语 éjecter 上溯拉丁 ēiectus，是 ēicere“扔出去”的过去分词，由 ex-（组合形式 ē-）“向外”+ iacere“投”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/eject"
+            ]
+          },
+          "object": {
+            "memory": "ob-（对着、朝向）+ ject（投）：投到眼前的东西 → 物体、对象。",
+            "caution": "object 也可作动词“反对”，此时重音后移读 /əbˈdʒekt/；本课取名词“物体”义，音标为名词读法。",
+            "syllables": [
+              "ob",
+              "ject"
+            ],
+            "phonetic": "'ɒbdʒekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；本词记音为名词读法；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ob",
+                "kind": "prefix",
+                "meaning": "对着；朝向"
+              },
+              {
+                "text": "ject",
+                "kind": "root",
+                "meaning": "投；扔"
+              }
+            ],
+            "origin_note": "经古法语 object 上溯中世纪拉丁 obiectum，字面义“被投到对面之物”；源自拉丁 obiectus，是 obicere“投到面前、反对”的过去分词（ob-“对着”+ iacere“投”）。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/object"
+            ]
+          },
+          "subject": {
+            "memory": "sub-（在下）+ ject（投）：被放到下面、作为讨论基础的内容 → 科目、主题。",
+            "caution": "subject 还可作形容词“易受……的”和动词“使遭受”，也可指语法“主语”；本课取名词“科目/主题”义，音标为名词读法。",
+            "syllables": [
+              "sub",
+              "ject"
+            ],
+            "phonetic": "'sʌbdʒekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；本词记音为名词读法；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sub",
+                "kind": "prefix",
+                "meaning": "在下"
+              },
+              {
+                "text": "ject",
+                "kind": "root",
+                "meaning": "投；扔"
+              }
+            ],
+            "origin_note": "经中古英语 subget、古法语 suget 上溯拉丁 subiectus / subiectum，是 subicere“放到下面”的过去分词，由 sub-“在下”+ iacere“投”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/subject"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ject-root",
+          "nodes": [
+            {
+              "id": "ject-root",
+              "kind": "root",
+              "title": "ject",
+              "meaning": "投；扔 · iacere"
+            },
+            {
+              "id": "forward-back",
+              "kind": "rule",
+              "title": "向前 · 向后",
+              "meaning": "pro- 向前 / re- 回"
+            },
+            {
+              "id": "in-out",
+              "kind": "rule",
+              "title": "向内 · 向外",
+              "meaning": "in- 向内 / e-(ex-) 向外"
+            },
+            {
+              "id": "opposite-under",
+              "kind": "rule",
+              "title": "对面 · 在下",
+              "meaning": "ob- 朝向 / sub- 置于下方"
+            },
+            {
+              "id": "project",
+              "kind": "word",
+              "word": "project"
+            },
+            {
+              "id": "reject",
+              "kind": "word",
+              "word": "reject"
+            },
+            {
+              "id": "inject",
+              "kind": "word",
+              "word": "inject"
+            },
+            {
+              "id": "eject",
+              "kind": "word",
+              "word": "eject"
+            },
+            {
+              "id": "object",
+              "kind": "word",
+              "word": "object"
+            },
+            {
+              "id": "subject",
+              "kind": "word",
+              "word": "subject"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ject-root",
+              "target": "forward-back",
+              "label": "向前投 · 扔回去",
+              "explanation": "pro- 把投的方向指向前方，re- 指回原处；两个词都保留 ject 的“投、扔”意象。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ject-root",
+              "target": "in-out",
+              "label": "投进去 · 扔出去",
+              "explanation": "in- 表示向内，e-(ex-) 表示向外；方向相反，核心都是 ject“投”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ject-root",
+              "target": "opposite-under",
+              "label": "投到对面 · 放到下面",
+              "explanation": "ob- 表示朝向、对着，sub- 表示在下；object 和 subject 后来发展出语法与学科义。",
+              "basis": "grouping"
+            },
+            {
+              "source": "forward-back",
+              "target": "project",
+              "label": "pro- + ject",
+              "explanation": "pro-“向前”加 ject“投”，原意是向前投出；现代名词指计划、项目。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "forward-back",
+              "target": "reject",
+              "label": "re- + ject",
+              "explanation": "re-“回”加 ject“投”，把提议扔回去就是拒绝。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "in-out",
+              "target": "inject",
+              "label": "in- + ject",
+              "explanation": "in-“向内”加 ject“投”，把药液投入体内就是注射。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "in-out",
+              "target": "eject",
+              "label": "e- + ject（ex- 变体）",
+              "explanation": "e- 是 ex- 的拼写变体，表示“向外”；eject 就是把人或物投出去。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "opposite-under",
+              "target": "object",
+              "label": "ob- + ject",
+              "explanation": "ob-“对着”加 ject“投”，投到面前的东西成为 object“物体、对象”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "opposite-under",
+              "target": "subject",
+              "label": "sub- + ject",
+              "explanation": "sub-“在下”加 ject“投”，被放到下面、作为讨论基础的话题成为 subject“主题、科目”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "ject 词族的核心是拉丁 iacere“投、扔”。它的复合动词 prōicere、reicere、inicere、obicere、subicere、ēicere 的过去分词以 -iectus 形式进入英语，统一写作 -ject；现代英语可借前缀方向理解，但这些词多是整体借入，不是英语内部自由造词。",
+          "stages": [
+            {
+              "label": "拉丁 iacere",
+              "meaning": "投、扔；复合动词分词作 -iectus"
+            },
+            {
+              "label": "拉丁复合动词",
+              "meaning": "prōicere 向前投；reicere 扔回；inicere 投入；obicere 投到对面；subicere 放到下面；ēicere 扔出"
+            },
+            {
+              "label": "借入英语",
+              "meaning": "project、inject 直接借自拉丁分词；reject 经中古英语；object、subject、eject 经古法语"
+            },
+            {
+              "label": "现代学习关联",
+              "meaning": "用 pro-/re-/in-/e-/ob-/sub- 的方向义理解现代词形"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/project",
+            "https://en.wiktionary.org/wiki/reject",
+            "https://en.wiktionary.org/wiki/inject",
+            "https://en.wiktionary.org/wiki/eject",
+            "https://en.wiktionary.org/wiki/object",
+            "https://en.wiktionary.org/wiki/subject"
+          ]
+        }
+      }
+    }
+  ]
+}

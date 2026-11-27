@@ -1,0 +1,427 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ery-ry-suffix",
+      "version": 1,
+      "title": "-ery / -ry：场所、集合与行为的后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -ery/-ry：它经古法语 -erie 来自拉丁 -aria，主要构成三类名词——做某事的地方（bakery、brewery）、同类事物的总称（machinery）、行为或品质（bravery）。这五个词里，surgery 只是词尾拼写相同，来自希腊语 kheirourgia，不属于这条后缀派生链；本课把它单独放在借词分支，避免把同形词尾当成规则。",
+      "senses": [
+        {
+          "word": "bakery",
+          "pos": "noun",
+          "definition_zh": "烤制并售卖面包、糕点等的店铺",
+          "definition_en": "A shop where bread and cakes are baked and sold.",
+          "example_en": "The bakery on the corner sells fresh bread every morning.",
+          "example_zh": "街角的面包店每天早上出售新鲜面包。",
+          "prompt": "The ___ on the corner sells fresh bread every morning.",
+          "answer": [
+            "bakery"
+          ],
+          "sense_key": "bakery-ery-suffix-network",
+          "domain": "ery-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/bakery"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "brewery",
+          "pos": "noun",
+          "definition_zh": "酿造啤酒的工厂",
+          "definition_en": "A factory where beer is brewed.",
+          "example_en": "The old brewery has been turned into a museum.",
+          "example_zh": "那座旧啤酒厂已被改建成博物馆。",
+          "prompt": "The old ___ has been turned into a museum.",
+          "answer": [
+            "brewery"
+          ],
+          "sense_key": "brewery-ery-suffix-network",
+          "domain": "ery-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/brewery"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "machinery",
+          "pos": "noun",
+          "definition_zh": "机器、机械的总称（不可数）",
+          "definition_en": "Machines as a group, especially when considered as equipment.",
+          "example_en": "The factory bought new machinery to increase production.",
+          "example_zh": "工厂购买了新机器以提高产量。",
+          "prompt": "The factory bought new ___ to increase production.",
+          "answer": [
+            "machinery"
+          ],
+          "sense_key": "machinery-ery-suffix-network",
+          "domain": "ery-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/machinery"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "bravery",
+          "pos": "noun",
+          "definition_zh": "勇敢；面对危险或困难时的勇气",
+          "definition_en": "The quality of being brave when facing danger or difficulty.",
+          "example_en": "The firefighter received a medal for her bravery during the rescue.",
+          "example_zh": "这位消防员因救援中的勇敢表现获得了一枚奖章。",
+          "prompt": "The firefighter received a medal for her ___ during the rescue.",
+          "answer": [
+            "bravery"
+          ],
+          "sense_key": "bravery-ery-suffix-network",
+          "domain": "ery-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/bravery"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "surgery",
+          "pos": "noun",
+          "definition_zh": "（英式英语）医生或牙医接诊、治疗病人的诊所",
+          "definition_en": "A place where a doctor or dentist sees and treats patients, especially in British English.",
+          "example_en": "She phoned the surgery to book an appointment with the doctor.",
+          "example_zh": "她打电话到诊所预约看医生。",
+          "prompt": "She phoned the ___ to book an appointment with the doctor.",
+          "answer": [
+            "surgery"
+          ],
+          "sense_key": "surgery-ery-suffix-network",
+          "domain": "ery-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/surgery"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-ery / -ry：场所、集合与行为的后缀",
+        "focus": "-ery / -ry",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：bakery、brewery 是场所名词，machinery 是集合名词，bravery 是行为/品质名词；surgery 只是词尾形似，来自希腊语借词，单独标注，不并入 -ery 后缀规则。",
+        "nodes": [
+          {
+            "word": "bakery",
+            "label": "面包店"
+          },
+          {
+            "word": "brewery",
+            "label": "啤酒厂"
+          },
+          {
+            "word": "machinery",
+            "label": "机械（总称）"
+          },
+          {
+            "word": "bravery",
+            "label": "勇敢"
+          },
+          {
+            "word": "surgery",
+            "label": "诊所（英式）"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "bakery": {
+            "memory": "bake（烤）去 e 加 -ery（场所）：烤面包的地方 → 面包店。",
+            "caution": "bakery 由 bake + -ery 构成，拼写是 bak + ery，不是 bakeery；-ery 在这里表示场所。",
+            "syllables": [
+              "bak",
+              "er",
+              "y"
+            ],
+            "phonetic": "'beikәri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "bak",
+                "kind": "base",
+                "meaning": "bake 的词干变化，烤"
+              },
+              {
+                "text": "ery",
+                "kind": "suffix",
+                "meaning": "场所；做……的地方"
+              }
+            ],
+            "origin_note": "bakery 由 bake“烤”加 -ery“场所”构成；加后缀时 bake 去掉词尾 e。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/bakery"
+            ]
+          },
+          "brewery": {
+            "memory": "brew（酿造）+ -ery（场所）：酿酒的地方 → 啤酒厂。",
+            "caution": "brewery 由 brew + -ery 构成，brew 拼写不变；它通常指啤酒厂，也可泛指酿酒厂。",
+            "syllables": [
+              "brew",
+              "er",
+              "y"
+            ],
+            "phonetic": "'bru:әri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "brew",
+                "kind": "root",
+                "meaning": "酿造"
+              },
+              {
+                "text": "ery",
+                "kind": "suffix",
+                "meaning": "场所；做……的地方"
+              }
+            ],
+            "origin_note": "brewery 由 brew“酿造”加 -ery“场所”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/brewery"
+            ]
+          },
+          "machinery": {
+            "memory": "machine（机器）去 e 加 -ery（总称）：机器这一类东西 → 机械。",
+            "caution": "machinery 是不可数集合名词，不说 a machinery 或 machineries；也可引申指机构或体系的运作方式。",
+            "syllables": [
+              "ma",
+              "chin",
+              "er",
+              "y"
+            ],
+            "phonetic": "mә'ʃi:nәri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "machin",
+                "kind": "base",
+                "meaning": "machine 的词干变化，机器"
+              },
+              {
+                "text": "ery",
+                "kind": "suffix",
+                "meaning": "总称；同类事物的集合"
+              }
+            ],
+            "origin_note": "machinery 借自法语 machinerie，其结构为 machine + -erie；英语中把 -ery 理解为集合名词后缀，machine 去 e 后加 -ery。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/machinery"
+            ]
+          },
+          "bravery": {
+            "memory": "brave（勇敢）去 e 加 -ery（行为/品质）：勇敢的表现 → 勇气。",
+            "caution": "bravery 是不可数名词；brave 是形容词，bravely 是副词；拼写是 brav + ery，不要写成 bravry 或 braveery。",
+            "syllables": [
+              "brav",
+              "er",
+              "y"
+            ],
+            "phonetic": "'breivәri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "brav",
+                "kind": "base",
+                "meaning": "brave 的词干变化，勇敢"
+              },
+              {
+                "text": "ery",
+                "kind": "suffix",
+                "meaning": "行为；品质"
+              }
+            ],
+            "origin_note": "bravery 借自法语 braverie，其结构为 brave + -erie；英语中可分析为 brave 去 e 加 -ery，表示勇敢的行为或品质。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/bravery"
+            ]
+          },
+          "surgery": {
+            "memory": "surg- 整体记住：英式英语里医生接诊的地方 → 诊所；词尾 -ery 不是本课的场所后缀。",
+            "caution": "surgery 的 -ery 不是本课的 -ery 后缀：它经古法语 surgerie 来自拉丁 chirurgia，源头是希腊语 kheirourgia。英式英语用 surgery 指诊所，美式英语更常说 doctor's office；外科手术是另一常见义。",
+            "syllables": [
+              "sur",
+              "ger",
+              "y"
+            ],
+            "phonetic": "'sә:dʒәri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "surgery",
+                "kind": "base",
+                "meaning": "整体借入的借词，不宜按 -ery 后缀拆分"
+              }
+            ],
+            "origin_note": "surgery 经古法语 surgerie 来自拉丁 chirurgia，再往前是希腊语 kheirourgia，由 kheir“手”和 ergon“工作”组成；-ery 只是借词拼写的一部分。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/surgery"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ery-root",
+          "nodes": [
+            {
+              "id": "ery-root",
+              "kind": "root",
+              "title": "-ery / -ry",
+              "meaning": "场所；集合；行为 · 古法语 -erie / 拉丁 -aria"
+            },
+            {
+              "id": "place-rule",
+              "kind": "rule",
+              "title": "场所",
+              "meaning": "-ery：做某事的地方"
+            },
+            {
+              "id": "collective-rule",
+              "kind": "rule",
+              "title": "集合 · 总称",
+              "meaning": "-ery：同类事物的总称"
+            },
+            {
+              "id": "quality-rule",
+              "kind": "rule",
+              "title": "行为 · 品质",
+              "meaning": "-ery：行为或品质"
+            },
+            {
+              "id": "loan-rule",
+              "kind": "rule",
+              "title": "形似借词",
+              "meaning": "词尾相同，来源不同"
+            },
+            {
+              "id": "bakery",
+              "kind": "word",
+              "word": "bakery"
+            },
+            {
+              "id": "brewery",
+              "kind": "word",
+              "word": "brewery"
+            },
+            {
+              "id": "machinery",
+              "kind": "word",
+              "word": "machinery"
+            },
+            {
+              "id": "bravery",
+              "kind": "word",
+              "word": "bravery"
+            },
+            {
+              "id": "surgery",
+              "kind": "word",
+              "word": "surgery"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ery-root",
+              "target": "place-rule",
+              "label": "场所名词",
+              "explanation": "加在动作或施事词后，-ery 表示做某事的地方；bakery、brewery 都走这条分支。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ery-root",
+              "target": "collective-rule",
+              "label": "集合名词",
+              "explanation": "-ery 也可把同类事物收在一起，构成不可数的集合名词；machinery 走这条分支。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ery-root",
+              "target": "quality-rule",
+              "label": "行为 · 品质",
+              "explanation": "-ery 加在形容词后，可表示某种行为或品质；bravery 走这条分支。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ery-root",
+              "target": "loan-rule",
+              "label": "同形词尾",
+              "explanation": "surgery 的词尾与 -ery 拼写相同，但来自希腊语 kheirourgia，不是这条后缀的派生；单独放在借词分支。",
+              "basis": "grouping"
+            },
+            {
+              "source": "place-rule",
+              "target": "bakery",
+              "label": "bake + -ery",
+              "explanation": "bake“烤”去掉词尾 e 加 -ery“场所”，得到烤制并售卖面包的地方。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "place-rule",
+              "target": "brewery",
+              "label": "brew + -ery",
+              "explanation": "brew“酿造”直接加 -ery“场所”，得到酿造啤酒的工厂。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "collective-rule",
+              "target": "machinery",
+              "label": "machine + -ery",
+              "explanation": "machine“机器”去掉词尾 e 加 -ery，构成表示机器总称的集合名词。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "quality-rule",
+              "target": "bravery",
+              "label": "brave + -ery",
+              "explanation": "brave“勇敢”去掉词尾 e 加 -ery，表示勇敢的行为或品质。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "loan-rule",
+              "target": "surgery",
+              "label": "希腊语借词，非 -ery 后缀",
+              "explanation": "surgery 经古法语 surgerie 来自拉丁 chirurgia，源头是希腊语 kheirourgia（kheir“手”+ ergon“工作”）；-ery 只是借词拼写的一部分。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/surgery"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "本课后缀可追溯到古法语 -erie / 拉丁 -aria，主要构成场所名词（bakery、brewery）、集合名词（machinery）和行为/品质名词（bravery）。surgery 只是词尾拼写相同，来自希腊语 kheirourgia，不属于这条后缀派生链。",
+          "stages": [
+            {
+              "label": "拉丁 -aria · 古法语 -erie",
+              "meaning": "表示与……有关的、存放或进行……的场所，后也指集合与行为"
+            },
+            {
+              "label": "英语 -ery 构词",
+              "meaning": "bake、brew、machine、brave 等加 -ery，形成场所、集合与品质名词"
+            },
+            {
+              "label": "同形借词",
+              "meaning": "surgery 经法语和拉丁语来自希腊语，词尾不属本后缀"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/bakery",
+            "https://en.wiktionary.org/wiki/brewery",
+            "https://en.wiktionary.org/wiki/machinery",
+            "https://en.wiktionary.org/wiki/bravery",
+            "https://en.wiktionary.org/wiki/surgery"
+          ]
+        }
+      }
+    }
+  ]
+}

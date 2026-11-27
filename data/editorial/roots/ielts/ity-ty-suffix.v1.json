@@ -1,0 +1,450 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ity-ty-suffix",
+      "version": 1,
+      "title": "-ity / -ty：性质与状态的名词后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -ity/-ty：它来自拉丁 -itas/-itatis，经法语 -ité/-té 进入英语，把形容词变成表示性质、状态的抽象名词。本课按词干处理分成四类：ability 用 abil- 词干，activity 用 activ- 词干，reality 直接加 -ity，diversity 去 e 加 -ity，safety 用短形式 -ty；五个词都是历史借入，不把词干变化当成随意的现代拼接。",
+      "senses": [
+        {
+          "word": "ability",
+          "pos": "noun",
+          "definition_zh": "做某事所需的能力、本领；也指人的才智",
+          "definition_en": "The power or skill needed to do something.",
+          "example_en": "Her ability to stay calm under pressure impressed the whole team.",
+          "example_zh": "她在压力下保持冷静的能力让整个团队印象深刻。",
+          "prompt": "Her ___ to stay calm under pressure impressed the whole team.",
+          "answer": [
+            "ability"
+          ],
+          "sense_key": "ability-ity-suffix-network",
+          "domain": "ity-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/ability"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "activity",
+          "pos": "noun",
+          "definition_zh": "活动；为某一目的而做的事情，也可指活跃的状态",
+          "definition_en": "Something that people do, especially for a particular purpose; the state of being active.",
+          "example_en": "The community centre runs a different activity for children every weekend.",
+          "example_zh": "社区中心每个周末都为孩子们安排不同的活动。",
+          "prompt": "The community centre runs a different ___ for children every weekend.",
+          "answer": [
+            "activity"
+          ],
+          "sense_key": "activity-ity-suffix-network",
+          "domain": "ity-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/activity"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "reality",
+          "pos": "noun",
+          "definition_zh": "现实；真实存在的情况，与想象或预期相对",
+          "definition_en": "The state of things as they actually exist, rather than as they might be imagined.",
+          "example_en": "The documentary captures the reality of daily life in a remote fishing village.",
+          "example_zh": "这部纪录片记录了偏远渔村日常生活的真实面貌。",
+          "prompt": "The documentary captures the ___ of daily life in a remote fishing village.",
+          "answer": [
+            "reality"
+          ],
+          "sense_key": "reality-ity-suffix-network",
+          "domain": "ity-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/reality"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "safety",
+          "pos": "noun",
+          "definition_zh": "安全；免受伤害或危险的状态",
+          "definition_en": "The state of being protected from danger or harm.",
+          "example_en": "Workers received new training to improve safety on the building site.",
+          "example_zh": "工人们接受了新的培训，以提高建筑工地的安全。",
+          "prompt": "Workers received new training to improve ___ on the building site.",
+          "answer": [
+            "safety"
+          ],
+          "sense_key": "safety-ity-suffix-network",
+          "domain": "ity-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/safety"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "diversity",
+          "pos": "noun",
+          "definition_zh": "多样性；人或事物种类繁多的状态",
+          "definition_en": "The state of including many different types of people or things.",
+          "example_en": "The scholarship programme aims to increase diversity among engineering students.",
+          "example_zh": "这项奖学金计划旨在提高工程专业学生的多样性。",
+          "prompt": "The scholarship programme aims to increase ___ among engineering students.",
+          "answer": [
+            "diversity"
+          ],
+          "sense_key": "diversity-ity-suffix-network",
+          "domain": "ity-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/diversity"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-ity / -ty：性质与状态的名词后缀",
+        "focus": "-ity / -ty",
+        "note": "从左向右沿规则学习。箭头表示历史借入关系：五个词都经法语或拉丁语进入英语，边上同时给出词干处理方式；不把 abil-、activ-、divers- 等词干变化说成现代英语里随意的字母拼接。",
+        "nodes": [
+          {
+            "word": "ability",
+            "label": "能力；本领"
+          },
+          {
+            "word": "activity",
+            "label": "活动"
+          },
+          {
+            "word": "reality",
+            "label": "现实"
+          },
+          {
+            "word": "safety",
+            "label": "安全"
+          },
+          {
+            "word": "diversity",
+            "label": "多样性"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "ability": {
+            "memory": "abil-（能、适合）+ -ity（性质）：做事的本领。",
+            "caution": "拼写不是 able + ity，而是 abil- + -ity；ability 与 able 同源，但词形经法语和拉丁语变化，不能按现代英语直接把 able 加 -ity 来拼。",
+            "syllables": [
+              "a",
+              "bil",
+              "i",
+              "ty"
+            ],
+            "phonetic": "ә'biliti",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "abil",
+                "kind": "base",
+                "meaning": "able 的词干变化；能、适合（拉丁 habilis）"
+              },
+              {
+                "text": "ity",
+                "kind": "suffix",
+                "meaning": "名词后缀：性质、状态"
+              }
+            ],
+            "origin_note": "ability 经古法语 ablete 来自拉丁 habilitas“能力、适合”，源于 habilis“能干的、适合的”；英语保留了 abil- 词干。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/ability"
+            ]
+          },
+          "activity": {
+            "memory": "act（做）+ -ive（……的）→ active；active 换 -ity 得 activity：活动、活跃。",
+            "caution": "拼写是 activ- + -ity，不是 act + ivity 的随意拼接；activity 经法语 activité 来自中世纪拉丁 activitas。",
+            "syllables": [
+              "ac",
+              "tiv",
+              "i",
+              "ty"
+            ],
+            "phonetic": "æk'tiviti",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "act",
+                "kind": "root",
+                "meaning": "做；驱动（拉丁 agere）"
+              },
+              {
+                "text": "iv",
+                "kind": "base",
+                "meaning": "active 的词干变化（-ive → -iv-）"
+              },
+              {
+                "text": "ity",
+                "kind": "suffix",
+                "meaning": "名词后缀：性质、状态"
+              }
+            ],
+            "origin_note": "activity 经中古法语 activité 来自中世纪拉丁 activitas，源于拉丁 activus“活跃的、做事的”，与 agere“做、驱动”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/activity"
+            ]
+          },
+          "reality": {
+            "memory": "real（真实的）+ -ity（性质）：真实存在的状态 → 现实。",
+            "caution": "reality 指真实存在的情况，常与 imagination 相对；拼写是 real + ity，词干不变，不要多写一个 l。",
+            "syllables": [
+              "re",
+              "al",
+              "i",
+              "ty"
+            ],
+            "phonetic": "ri'æliti",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "real",
+                "kind": "base",
+                "meaning": "真实的；实在的（拉丁 realis，源于 res“事物”）"
+              },
+              {
+                "text": "ity",
+                "kind": "suffix",
+                "meaning": "名词后缀：性质、状态"
+              }
+            ],
+            "origin_note": "reality 经法语 réalité 来自中世纪拉丁 realitas，源于 realis“真实的”，与拉丁 res“事物”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/reality"
+            ]
+          },
+          "safety": {
+            "memory": "safe（安全的）+ -ty（性质）：安全的状态。",
+            "caution": "safety 是 safe + -ty，不是 safe + -ity；-ty 是 -ity 的短形式，来自法语 -té / 拉丁 -tas，拼写中不要漏掉 e。",
+            "syllables": [
+              "safe",
+              "ty"
+            ],
+            "phonetic": "'seifti",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "safe",
+                "kind": "base",
+                "meaning": "安全的（拉丁 salvus）"
+              },
+              {
+                "text": "ty",
+                "kind": "suffix",
+                "meaning": "名词后缀：性质、状态（-ity 的短形式）"
+              }
+            ],
+            "origin_note": "safety 经古法语 sauveté 来自中世纪拉丁 salvitas，源于拉丁 salvus“未受伤的、健康的”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/safety"
+            ]
+          },
+          "diversity": {
+            "memory": "diverse（多种多样的）+ -ity（性质）：种类繁多的状态 → 多样性。",
+            "caution": "拼写是 divers- + -ity（diverse 去掉词尾 e），不要把 divers 当成现代英语里可以自由加 -ity 的独立词；diverse 来自拉丁 diversus“转向不同方向的”。",
+            "syllables": [
+              "di",
+              "ver",
+              "si",
+              "ty"
+            ],
+            "phonetic": "dai'vә:siti",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "divers",
+                "kind": "base",
+                "meaning": "diverse 的词干变化；多种多样的（拉丁 diversus）"
+              },
+              {
+                "text": "ity",
+                "kind": "suffix",
+                "meaning": "名词后缀：性质、状态"
+              }
+            ],
+            "origin_note": "diversity 经古法语 diversité 来自拉丁 diversitas，源于 diversus“转向不同方向的”，由 dis-“分开”与 vertere“转”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/diversity"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ity-root",
+          "nodes": [
+            {
+              "id": "ity-root",
+              "kind": "root",
+              "title": "-ity / -ty",
+              "meaning": "性质；状态 · 拉丁 -itas / -itatis"
+            },
+            {
+              "id": "ity-rule",
+              "kind": "rule",
+              "title": "形容词 + -ity",
+              "meaning": "real / diverse → reality / diversity"
+            },
+            {
+              "id": "ability-rule",
+              "kind": "rule",
+              "title": "able → -ability",
+              "meaning": "abil- + -ity：能力、本领"
+            },
+            {
+              "id": "ivity-rule",
+              "kind": "rule",
+              "title": "-ive → -ivity",
+              "meaning": "activ- + -ity：活动、活跃"
+            },
+            {
+              "id": "ty-rule",
+              "kind": "rule",
+              "title": "-ity 的短形式 -ty",
+              "meaning": "safe + -ty：安全的状态"
+            },
+            {
+              "id": "ability",
+              "kind": "word",
+              "word": "ability"
+            },
+            {
+              "id": "activity",
+              "kind": "word",
+              "word": "activity"
+            },
+            {
+              "id": "reality",
+              "kind": "word",
+              "word": "reality"
+            },
+            {
+              "id": "safety",
+              "kind": "word",
+              "word": "safety"
+            },
+            {
+              "id": "diversity",
+              "kind": "word",
+              "word": "diversity"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ity-root",
+              "target": "ity-rule",
+              "label": "形容词加 -ity",
+              "explanation": "一般规则：形容词加 -ity 构成抽象名词，表示性质或状态；real → reality 词干不变，diverse → diversity 去掉词尾 e。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ity-root",
+              "target": "ability-rule",
+              "label": "able 的词干变化",
+              "explanation": "able 的词干变为 abil-，再加 -ity；这是历史借入中固定的词干变化，不能写作 able + ity。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ity-root",
+              "target": "ivity-rule",
+              "label": "-ive 形容词变名词",
+              "explanation": "-ive 结尾的形容词常把词尾换成 -ivity；active 的词干是 activ-，加 -ity 得 activity。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ity-root",
+              "target": "ty-rule",
+              "label": "短形式 -ty",
+              "explanation": "有些词直接以 -ty 结尾，对应法语 -té / 拉丁 -tas，可理解为 -ity 的短形式，如 safe + -ty → safety。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ity-rule",
+              "target": "reality",
+              "label": "real + -ity",
+              "explanation": "reality 经法语 réalité 来自中世纪拉丁 realitas，由 realis“真实的”加 -itas 构成；现代可理解为 real + -ity，词干不变。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/reality"
+              ]
+            },
+            {
+              "source": "ity-rule",
+              "target": "diversity",
+              "label": "divers- + -ity",
+              "explanation": "diversity 经古法语 diversité 来自拉丁 diversitas，源于 diversus“转向不同方向的”；英语词干为 divers-，加 -ity。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/diversity"
+              ]
+            },
+            {
+              "source": "ability-rule",
+              "target": "ability",
+              "label": "abil- + -ity",
+              "explanation": "ability 经古法语 ablete 来自拉丁 habilitas，源于 habilis“能干的、适合的”；词干 abil- 加 -ity 构成“能力、本领”。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/ability"
+              ]
+            },
+            {
+              "source": "ivity-rule",
+              "target": "activity",
+              "label": "activ- + -ity",
+              "explanation": "activity 经中古法语 activité 来自中世纪拉丁 activitas，源于 activus“活跃的、做事的”；词干 activ- 加 -ity。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/activity"
+              ]
+            },
+            {
+              "source": "ty-rule",
+              "target": "safety",
+              "label": "safe + -ty",
+              "explanation": "safety 经古法语 sauveté 来自中世纪拉丁 salvitas，源于拉丁 salvus“未受伤的”；现代形式为 safe 加短形式 -ty。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/safety"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-ity/-ty 是构成抽象名词的后缀，表示“性质、状态”，可追溯到拉丁 -itas/-itatis，经古法语 -ité/-té 进入英语。本课五个词都是经法语或拉丁语整体借入：able 的词干变为 abil- 得 ability，active 的词干 activ- 加 -ity 得 activity，real 直接加 -ity 得 reality，safe 用短形式 -ty 得 safety，diverse 的词干 divers- 加 -ity 得 diversity。现代英语中 -ity 仍较能产，但本课按历史借入词形讲解，不把词干变化说成随意的现代拼接。",
+          "stages": [
+            {
+              "label": "拉丁 -itas / -itatis",
+              "meaning": "抽象名词后缀：性质、状态"
+            },
+            {
+              "label": "古法语 -ité / -té",
+              "meaning": "经法语进入英语，形成 -ity 与短形式 -ty"
+            },
+            {
+              "label": "现代英语词形",
+              "meaning": "ability、activity、reality、safety、diversity 按词干处理归入四类"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-ity",
+            "https://en.wiktionary.org/wiki/ability",
+            "https://en.wiktionary.org/wiki/safety",
+            "https://en.wiktionary.org/wiki/diversity"
+          ]
+        }
+      }
+    }
+  ]
+}

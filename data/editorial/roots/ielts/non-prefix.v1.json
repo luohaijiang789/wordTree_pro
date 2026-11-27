@@ -1,0 +1,412 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "non-prefix",
+      "version": 1,
+      "title": "non-：否定与“非”前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 non-：核心是“不；非”，加在自由词前构成否定或“不属于该类别”的表达。nonsense 否定“意义、道理”，nonverbal、nonprofit、nonfiction 表示“非言语的、非营利的、非虚构的”，nonstop 表示“不停、直达”。这五个词都是现代英语以 non- 加单词构成的组合；non- 本身来自拉丁 non“不”，但不要与 no、not 或 un- 的用法混为一谈。",
+      "senses": [
+        {
+          "word": "nonsense",
+          "pos": "noun",
+          "definition_zh": "没有意义、不合常理的话或行为",
+          "definition_en": "Spoken or written words, or behavior, that have no meaning or make no sense.",
+          "example_en": "The rumor that the library would close turned out to be complete nonsense.",
+          "example_zh": "图书馆要关闭的传言最后被证明完全是无稽之谈。",
+          "prompt": "The rumor that the library would close turned out to be complete ___.",
+          "answer": [
+            "nonsense"
+          ],
+          "sense_key": "nonsense-non-prefix-network",
+          "domain": "non-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/nonsense"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "nonstop",
+          "pos": "adjective / adverb",
+          "definition_zh": "中途不停、不休息的；直达的",
+          "definition_en": "Continuing without stopping or taking a break; (of a journey) direct.",
+          "example_en": "We took a nonstop flight from Singapore to London.",
+          "example_zh": "我们乘坐了从新加坡到伦敦的直达航班。",
+          "prompt": "We took a ___ flight from Singapore to London.",
+          "answer": [
+            "nonstop"
+          ],
+          "sense_key": "nonstop-non-prefix-network",
+          "domain": "non-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/nonstop"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "nonprofit",
+          "pos": "adjective",
+          "definition_zh": "不以营利为目的的；非营利的",
+          "definition_en": "Existing to help people or support a cause rather than to make money.",
+          "example_en": "She works for a nonprofit organization that offers free legal advice.",
+          "example_zh": "她在一家提供免费法律咨询的非营利机构工作。",
+          "prompt": "She works for a ___ organization that offers free legal advice.",
+          "answer": [
+            "nonprofit"
+          ],
+          "sense_key": "nonprofit-non-prefix-network",
+          "domain": "non-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/nonprofit"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "nonverbal",
+          "pos": "adjective",
+          "definition_zh": "不使用语言的；非言语的",
+          "definition_en": "Expressed or communicated without using words.",
+          "example_en": "Gestures and facial expressions are important forms of nonverbal communication.",
+          "example_zh": "手势和面部表情是非言语沟通的重要形式。",
+          "prompt": "Gestures and facial expressions are important forms of ___ communication.",
+          "answer": [
+            "nonverbal"
+          ],
+          "sense_key": "nonverbal-non-prefix-network",
+          "domain": "non-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/nonverbal"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "nonfiction",
+          "pos": "noun",
+          "definition_zh": "以真实人物、事件或事实为内容的写实作品；非虚构文学",
+          "definition_en": "Writing about real people, events, and facts rather than invented stories.",
+          "example_en": "The shelves are divided into fiction and nonfiction.",
+          "example_zh": "书架上分为虚构类和非虚构类两部分。",
+          "prompt": "The shelves are divided into fiction and ___.",
+          "answer": [
+            "nonfiction"
+          ],
+          "sense_key": "nonfiction-non-prefix-network",
+          "domain": "non-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/nonfiction"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "non-：否定与“非”前缀",
+        "focus": "non-",
+        "note": "从左向右沿规则学习。箭头表示现代英语中 non- 加自由词的构词分支，不是历史演变时间线；non- 来自拉丁 non“不”，但这五个词都是英语内部形成的组合。",
+        "nodes": [
+          {
+            "word": "nonsense",
+            "label": "无稽之谈"
+          },
+          {
+            "word": "nonstop",
+            "label": "直达的；不停的"
+          },
+          {
+            "word": "nonprofit",
+            "label": "非营利的"
+          },
+          {
+            "word": "nonverbal",
+            "label": "非言语的"
+          },
+          {
+            "word": "nonfiction",
+            "label": "非虚构写实作品"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "nonsense": {
+            "memory": "non-（不）+ sense（意义）：没有意义的话或行为。",
+            "caution": "nonsense 通常不可数，说 a lot of nonsense，不说 many nonsenses；这里的 sense 取“意义、道理”，不是“感觉”。",
+            "syllables": [
+              "non",
+              "sense"
+            ],
+            "phonetic": "'nɒnsәns",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "non",
+                "kind": "prefix",
+                "meaning": "不；非"
+              },
+              {
+                "text": "sense",
+                "kind": "base",
+                "meaning": "意义；道理"
+              }
+            ],
+            "origin_note": "由英语前缀 non-“不”加 sense“意义”构成，是英语内部形成的组合；non- 可追溯到拉丁 non“不”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/nonsense"
+            ]
+          },
+          "nonstop": {
+            "memory": "non-（不）+ stop（停）：不停 → 直达的、不间断的。",
+            "caution": "nonstop 常作形容词或副词；作名词时可指直达列车或直达航班。本课取形容词/副词义。",
+            "syllables": [
+              "non",
+              "stop"
+            ],
+            "phonetic": "nɒn'stɒp",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "non",
+                "kind": "prefix",
+                "meaning": "不；非"
+              },
+              {
+                "text": "stop",
+                "kind": "base",
+                "meaning": "停止"
+              }
+            ],
+            "origin_note": "由英语前缀 non-“不”加 stop“停止”构成，是英语内部形成的组合；non- 可追溯到拉丁 non“不”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/nonstop"
+            ]
+          },
+          "nonprofit": {
+            "memory": "non-（非）+ profit（利润）：不以营利为目的的。",
+            "caution": "nonprofit 也可作名词指“非营利组织”；英式英语常写 non-profit。本课取形容词义。",
+            "syllables": [
+              "non",
+              "prof",
+              "it"
+            ],
+            "phonetic": "nɒn'prɒfit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "non",
+                "kind": "prefix",
+                "meaning": "不；非"
+              },
+              {
+                "text": "profit",
+                "kind": "base",
+                "meaning": "利润；收益"
+              }
+            ],
+            "origin_note": "由英语前缀 non-“非”加 profit“利润”构成，是英语内部形成的组合；non- 可追溯到拉丁 non“不”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/nonprofit"
+            ]
+          },
+          "nonverbal": {
+            "memory": "non-（非）+ verbal（言语的）：不使用语言的。",
+            "caution": "本课取“不使用语言的”义；ECDICT 还列有语法术语“不用动词的”，本课不取。常见变体为 non-verbal。",
+            "syllables": [
+              "non",
+              "ver",
+              "bal"
+            ],
+            "phonetic": "nɔn'vә:bәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "non",
+                "kind": "prefix",
+                "meaning": "不；非"
+              },
+              {
+                "text": "verbal",
+                "kind": "base",
+                "meaning": "言语的"
+              }
+            ],
+            "origin_note": "由英语前缀 non-“非”加 verbal“言语的”构成，是英语内部形成的组合；non- 可追溯到拉丁 non“不”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/nonverbal"
+            ]
+          },
+          "nonfiction": {
+            "memory": "non-（非）+ fiction（虚构）：非虚构的写实作品。",
+            "caution": "nonfiction 通常不可数，涵盖传记、纪实、科普等写实作品；出版界也常写 non-fiction。不要理解成“不是小说”以外的任意文字，它强调内容基于真实。",
+            "syllables": [
+              "non",
+              "fic",
+              "tion"
+            ],
+            "phonetic": "nɒn'fikʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "non",
+                "kind": "prefix",
+                "meaning": "不；非"
+              },
+              {
+                "text": "fiction",
+                "kind": "base",
+                "meaning": "虚构；小说"
+              }
+            ],
+            "origin_note": "由英语前缀 non-“非”加 fiction“虚构”构成，是英语内部形成的组合；non- 可追溯到拉丁 non“不”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/nonfiction"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "non-root",
+          "nodes": [
+            {
+              "id": "non-root",
+              "kind": "root",
+              "title": "non-",
+              "meaning": "不；非 · 拉丁 non"
+            },
+            {
+              "id": "negate-meaning",
+              "kind": "rule",
+              "title": "否定意义",
+              "meaning": "non- + sense：没有意义"
+            },
+            {
+              "id": "non-property",
+              "kind": "rule",
+              "title": "非此属性",
+              "meaning": "non- + verbal / profit / fiction：不属于该类别"
+            },
+            {
+              "id": "no-stop",
+              "kind": "rule",
+              "title": "不停止",
+              "meaning": "non- + stop：不停、直达"
+            },
+            {
+              "id": "nonsense",
+              "kind": "word",
+              "word": "nonsense"
+            },
+            {
+              "id": "nonstop",
+              "kind": "word",
+              "word": "nonstop"
+            },
+            {
+              "id": "nonprofit",
+              "kind": "word",
+              "word": "nonprofit"
+            },
+            {
+              "id": "nonverbal",
+              "kind": "word",
+              "word": "nonverbal"
+            },
+            {
+              "id": "nonfiction",
+              "kind": "word",
+              "word": "nonfiction"
+            }
+          ],
+          "edges": [
+            {
+              "source": "non-root",
+              "target": "negate-meaning",
+              "label": "否定 · 无意义",
+              "explanation": "non- 直接否定后面名词所表达的内容：non- + sense 就是“没有意义、没有道理”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "non-root",
+              "target": "non-property",
+              "label": "非此类别 · 属性否定",
+              "explanation": "non- 加在形容词或名词前，表示“不属于该类别、不具备该属性”，如非言语、非营利、非虚构。",
+              "basis": "grouping"
+            },
+            {
+              "source": "non-root",
+              "target": "no-stop",
+              "label": "不停 · 不间断",
+              "explanation": "non- 加 stop，字面是“不停”，用于交通或活动时表示中途不休息、直达。",
+              "basis": "grouping"
+            },
+            {
+              "source": "negate-meaning",
+              "target": "nonsense",
+              "label": "non- + sense",
+              "explanation": "non-“不”+ sense“意义”，得到“没有意义的话或行为”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "non-property",
+              "target": "nonverbal",
+              "label": "non- + verbal",
+              "explanation": "non-“非”+ verbal“言语的”，得到“不使用语言的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "non-property",
+              "target": "nonprofit",
+              "label": "non- + profit",
+              "explanation": "non-“非”+ profit“利润”，得到“不以营利为目的的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "non-property",
+              "target": "nonfiction",
+              "label": "non- + fiction",
+              "explanation": "non-“非”+ fiction“虚构”，得到以真实内容为主的非虚构写实作品。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "no-stop",
+              "target": "nonstop",
+              "label": "non- + stop",
+              "explanation": "non-“不”+ stop“停止”，得到“不停、直达的”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "non- 是英语中能产的否定前缀，可追溯到拉丁 non“不”。本课五个词都是现代英语以 non- 加自由词构成的组合：nonsense 否定“意义”，nonverbal、nonprofit、nonfiction 否定属性或类别，nonstop 表示不停止。它们不是从拉丁语整体借入的单词。",
+          "stages": [
+            {
+              "label": "拉丁 non",
+              "meaning": "不；不是"
+            },
+            {
+              "label": "英语前缀 non-",
+              "meaning": "能产的否定/“非”前缀，可加在自由词前"
+            },
+            {
+              "label": "现代组合",
+              "meaning": "nonsense、nonstop、nonprofit、nonverbal、nonfiction 均为英语内部构词"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/non-",
+            "https://en.wiktionary.org/wiki/nonsense",
+            "https://en.wiktionary.org/wiki/nonprofit",
+            "https://en.wiktionary.org/wiki/nonfiction"
+          ]
+        }
+      }
+    }
+  ]
+}

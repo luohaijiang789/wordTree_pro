@@ -1,0 +1,499 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "pos-pon-family",
+      "version": 1,
+      "title": "pos/pon：放置词族与方向前缀",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 pos/pon：核心是拉丁 ponere“放置”，再分清放置的位置、放到一起组成、向前提出、向下存放和放到后面；position、component、postpone 保留拉丁词形，compose、propose 经古法语 -poser 进入英语，不能把每个词都当成现代英语的自由拼接。",
+      "senses": [
+        {
+          "word": "position",
+          "pos": "noun",
+          "definition_zh": "某人或某物所在的地点；位置",
+          "definition_en": "The place where someone or something is located.",
+          "example_en": "The app shows the position of every bus on the route.",
+          "example_zh": "这个应用显示线路上每辆公交车的位置。",
+          "prompt": "The app shows the ___ of every bus on the route.",
+          "answer": [
+            "position"
+          ],
+          "sense_key": "position-pos-network",
+          "domain": "pos-pon-put-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/position"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "compose",
+          "pos": "verb",
+          "definition_zh": "由若干部分共同组成一个整体",
+          "definition_en": "To combine different parts to form a whole.",
+          "example_en": "Eleven players compose a football team.",
+          "example_zh": "十一名球员组成一支足球队。",
+          "prompt": "Eleven players ___ a football team.",
+          "answer": [
+            "compose"
+          ],
+          "sense_key": "compose-pos-network",
+          "domain": "pos-pon-put-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/compose"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "component",
+          "pos": "noun",
+          "definition_zh": "构成机器或系统的部件之一；组件、成分",
+          "definition_en": "One of the parts that make up a machine or system.",
+          "example_en": "The factory tests every electronic component before assembly.",
+          "example_zh": "工厂在组装前检测每一个电子元件。",
+          "prompt": "The factory tests every electronic ___ before assembly.",
+          "answer": [
+            "component"
+          ],
+          "sense_key": "component-pos-network",
+          "domain": "pos-pon-put-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/component"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "propose",
+          "pos": "verb",
+          "definition_zh": "提出计划或想法供他人考虑；提议",
+          "definition_en": "To suggest a plan or idea for others to consider.",
+          "example_en": "The council will propose a new bike-sharing scheme next month.",
+          "example_zh": "市议会下月将提出一项新的共享单车方案。",
+          "prompt": "The council will ___ a new bike-sharing scheme next month.",
+          "answer": [
+            "propose"
+          ],
+          "sense_key": "propose-pos-network",
+          "domain": "pos-pon-put-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/propose"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "deposit",
+          "pos": "verb",
+          "definition_zh": "把钱存入银行账户",
+          "definition_en": "To put money into a bank account.",
+          "example_en": "Many people deposit part of their salary into a savings account each month.",
+          "example_zh": "许多人每月把部分工资存入储蓄账户。",
+          "prompt": "Many people ___ part of their salary into a savings account each month.",
+          "answer": [
+            "deposit"
+          ],
+          "sense_key": "deposit-pos-network",
+          "domain": "pos-pon-put-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/deposit"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "postpone",
+          "pos": "verb",
+          "definition_zh": "把活动改到更晚的时间；推迟",
+          "definition_en": "To delay an event and arrange it for a later time.",
+          "example_en": "The organizers postponed the match because of heavy rain.",
+          "example_zh": "组织者因大雨推迟了比赛。",
+          "prompt": "The organizers will ___ the match because of heavy rain.",
+          "answer": [
+            "postpone"
+          ],
+          "sense_key": "postpone-pos-network",
+          "domain": "pos-pon-put-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/postpone"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "pos/pon：放置词族与方向前缀",
+        "focus": "pos/pon",
+        "note": "从左向右沿规则学习。箭头表示现代构词与学习分支；compose、propose 经古法语 -poser 进入英语，component 来自拉丁分词形式，历史细节写在词条注释中，不把同形词当成英语内部的直接派生。",
+        "nodes": [
+          {
+            "word": "position",
+            "label": "位置"
+          },
+          {
+            "word": "compose",
+            "label": "组成"
+          },
+          {
+            "word": "component",
+            "label": "组件；成分"
+          },
+          {
+            "word": "propose",
+            "label": "提议"
+          },
+          {
+            "word": "deposit",
+            "label": "存入"
+          },
+          {
+            "word": "postpone",
+            "label": "推迟"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "position": {
+            "memory": "pos（放置）+ -ition（名词形式）：放下来的地方 → 位置。",
+            "caution": "position 还可指职位、立场、姿势等；本课取具体的“位置”义。作动词“安置”的用法本课不展开。",
+            "syllables": [
+              "po",
+              "si",
+              "tion"
+            ],
+            "phonetic": "pә'ziʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pos",
+                "kind": "root",
+                "meaning": "放置"
+              },
+              {
+                "text": "ition",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "position 经古法语 posicion 进入英语，可回溯到拉丁 positiō“放置、位置”，源于 pōnere 的过去分词 positus。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/position"
+            ]
+          },
+          "compose": {
+            "memory": "com-（一起）+ pose（放置）：把部分放到一起 → 组成。",
+            "caution": "compose 还可表示作曲、写作；本课取“组成”义。常见被动结构 be composed of 也表示“由……组成”。",
+            "syllables": [
+              "com",
+              "pose"
+            ],
+            "phonetic": "kәm'pәuz",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "com",
+                "kind": "prefix",
+                "meaning": "一起"
+              },
+              {
+                "text": "pose",
+                "kind": "base",
+                "meaning": "放置；ponere 经法语的词干形式"
+              }
+            ],
+            "origin_note": "compose 经古法语 composer 进入英语；法语 poser 在用法上承接拉丁 pōnere“放置”，拉丁对应形式是 compōnere（com-“一起”+ pōnere）。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/compose"
+            ]
+          },
+          "component": {
+            "memory": "com-（一起）+ ponent（放置）：放到一起的组成部分 → 成分、组件。",
+            "caution": "component 也可作形容词“组成的”，但现代最常见用法是名词；本课取名词“组件、成分”义。",
+            "syllables": [
+              "com",
+              "po",
+              "nent"
+            ],
+            "phonetic": "kәm'pәunәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "com",
+                "kind": "prefix",
+                "meaning": "一起"
+              },
+              {
+                "text": "ponent",
+                "kind": "base",
+                "meaning": "ponere 的现在分词词干，放置"
+              }
+            ],
+            "origin_note": "component 来自拉丁 compōnēns，是 compōnere 的现在分词形式，com-“一起”+ pōnere“放置”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/component"
+            ]
+          },
+          "propose": {
+            "memory": "pro-（向前）+ pose（放置）：把想法放到前面 → 提议。",
+            "caution": "propose 还可表示求婚（propose to someone）；本课取“提出计划或建议”义。",
+            "syllables": [
+              "pro",
+              "pose"
+            ],
+            "phonetic": "prә'pәuz",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pro",
+                "kind": "prefix",
+                "meaning": "向前"
+              },
+              {
+                "text": "pose",
+                "kind": "base",
+                "meaning": "放置；ponere 经法语的词干形式"
+              }
+            ],
+            "origin_note": "propose 经古法语 proposer 进入英语，与拉丁 prōpōnere“向前放置、提出”相关（pro-“向前”+ pōnere“放置”）。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/propose"
+            ]
+          },
+          "deposit": {
+            "memory": "de-（向下）+ posit（放置）：把东西放下存起来 → 存入。",
+            "caution": "deposit 也可作名词，指存款、定金或沉积物；本课取动词“把钱存入银行”义。",
+            "syllables": [
+              "de",
+              "pos",
+              "it"
+            ],
+            "phonetic": "di'pɒzit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "de",
+                "kind": "prefix",
+                "meaning": "向下"
+              },
+              {
+                "text": "posit",
+                "kind": "base",
+                "meaning": "ponere 的过去分词词干 positus，放置"
+              }
+            ],
+            "origin_note": "deposit 来自拉丁 dēpositus，是 dēpōnere 的过去分词，dē-“向下”+ pōnere“放置”，原意是放下、存放。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/deposit"
+            ]
+          },
+          "postpone": {
+            "memory": "post-（在后）+ pone（放置）：把安排放到后面 → 推迟。",
+            "caution": "postpone 后面接名词或动名词，不说 postpone to do；本课取“推迟”义。",
+            "syllables": [
+              "post",
+              "pone"
+            ],
+            "phonetic": "pәust'pәun",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "post",
+                "kind": "prefix",
+                "meaning": "在后"
+              },
+              {
+                "text": "pone",
+                "kind": "base",
+                "meaning": "ponere 的词干形式，放置"
+              }
+            ],
+            "origin_note": "postpone 来自拉丁 postpōnere，post-“在后”+ pōnere“放置”，字面意思是放到后面。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/postpone"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "pos-pon-root",
+          "nodes": [
+            {
+              "id": "pos-pon-root",
+              "kind": "root",
+              "title": "pos/pon",
+              "meaning": "放置 · ponere"
+            },
+            {
+              "id": "place-rule",
+              "kind": "rule",
+              "title": "放置的位置",
+              "meaning": "pos + -ition：放置的结果或地点"
+            },
+            {
+              "id": "together-rule",
+              "kind": "rule",
+              "title": "放到一起",
+              "meaning": "com- + pose / ponent：组成、构成"
+            },
+            {
+              "id": "forward-rule",
+              "kind": "rule",
+              "title": "向前提出",
+              "meaning": "pro- + pose：把想法放到前面"
+            },
+            {
+              "id": "down-rule",
+              "kind": "rule",
+              "title": "向下存放",
+              "meaning": "de- + posit：放下、存起来"
+            },
+            {
+              "id": "after-rule",
+              "kind": "rule",
+              "title": "放到后面",
+              "meaning": "post- + pone：往后放、推迟"
+            },
+            {
+              "id": "position",
+              "kind": "word",
+              "word": "position"
+            },
+            {
+              "id": "compose",
+              "kind": "word",
+              "word": "compose"
+            },
+            {
+              "id": "component",
+              "kind": "word",
+              "word": "component"
+            },
+            {
+              "id": "propose",
+              "kind": "word",
+              "word": "propose"
+            },
+            {
+              "id": "deposit",
+              "kind": "word",
+              "word": "deposit"
+            },
+            {
+              "id": "postpone",
+              "kind": "word",
+              "word": "postpone"
+            }
+          ],
+          "edges": [
+            {
+              "source": "pos-pon-root",
+              "target": "place-rule",
+              "label": "放置的结果",
+              "explanation": "pos/pon 的核心义是“放置”。放置下来的结果或地点，就是 position 的“位置”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pos-pon-root",
+              "target": "together-rule",
+              "label": "放到一起 · 组成",
+              "explanation": "com- 表示“一起”。把若干部分放到一起，就得到 compose、component 的“组成、成分”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pos-pon-root",
+              "target": "forward-rule",
+              "label": "向前提出",
+              "explanation": "pro- 表示“向前”。把计划或想法向前摆到别人面前，就是 propose 的“提议”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pos-pon-root",
+              "target": "down-rule",
+              "label": "向下存放",
+              "explanation": "de- 表示“向下”。把钱或物品放下存好，就是 deposit 的“存入”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pos-pon-root",
+              "target": "after-rule",
+              "label": "放到后面",
+              "explanation": "post- 表示“在后”。把原定安排放到后面，就是 postpone 的“推迟”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "place-rule",
+              "target": "position",
+              "label": "pos + -ition",
+              "explanation": "pos“放置”加名词后缀 -ition，表示放置下来的位置或状态。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "together-rule",
+              "target": "compose",
+              "label": "com- + pose",
+              "explanation": "com-“一起”+ pose“放置”，把部分放到一起就是组成；法语 poser 在用法上承接拉丁 ponere。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "together-rule",
+              "target": "component",
+              "label": "com- + ponent",
+              "explanation": "com-“一起”+ ponent（ponere 的分词词干），指放到一起的组成部分。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "forward-rule",
+              "target": "propose",
+              "label": "pro- + pose",
+              "explanation": "pro-“向前”+ pose“放置”，把想法向前摆出来就是提议；法语 proposer 承接拉丁 prōpōnere。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "down-rule",
+              "target": "deposit",
+              "label": "de- + posit",
+              "explanation": "de-“向下”+ posit“放置”，把钱放下存好就是存入；来自拉丁 dēpōnere 的过去分词。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "after-rule",
+              "target": "postpone",
+              "label": "post- + pone",
+              "explanation": "post-“在后”+ pone“放置”，把安排放到后面就是推迟；来自拉丁 postpōnere。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "pos/pon 词族的核心是拉丁 ponere“放置”，过去分词词干为 posit-。position、deposit、component、postpone 直接承接拉丁词形；compose、propose 经古法语 -poser 进入英语，法语形式在用法上承接拉丁 ponere。现代英语中 pos/pon/pose/posit 是同一词根的不同拼写形式。",
+          "stages": [
+            {
+              "label": "拉丁 ponere",
+              "meaning": "放置；过去分词 positus"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "compose、propose 经古法语；position、deposit、component、postpone 经拉丁"
+            },
+            {
+              "label": "现代拼写形式",
+              "meaning": "pos、pon、pose、posit 成为同族词的不同词干形式"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/position",
+            "https://en.wiktionary.org/wiki/compose",
+            "https://en.wiktionary.org/wiki/component",
+            "https://en.wiktionary.org/wiki/postpone"
+          ]
+        }
+      }
+    }
+  ]
+}

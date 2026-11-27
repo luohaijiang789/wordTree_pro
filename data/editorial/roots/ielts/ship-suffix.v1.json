@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ship-suffix",
+      "version": 1,
+      "title": "-ship：状态、身份与关系名词后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -ship：它源自古英语 -scipe，主要加在名词后构成抽象名词，表示状态、身份、职位、关系或境遇。本课把 friendship 与 relationship 放在“关系与状态”分支，把 leadership 与 citizenship 放在“身份与职位”分支，把词基为形容词的 hardship 单列为“艰难境遇”。五个词都直接加 -ship，拼写不变；注意 -ship 是后缀而不是独立单词，也不要与 -ness、-ment 等抽象名词后缀混用。",
+      "senses": [
+        {
+          "word": "friendship",
+          "pos": "noun",
+          "definition_zh": "朋友之间的情谊与友好关系",
+          "definition_en": "The relationship between people who are friends and care about each other.",
+          "example_en": "Their friendship started in primary school and lasted for decades.",
+          "example_zh": "他们的友谊始于小学，持续了几十年。",
+          "prompt": "Their ___ started in primary school and lasted for decades.",
+          "answer": [
+            "friendship"
+          ],
+          "sense_key": "friendship-ship-suffix-network",
+          "domain": "ship-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/friendship"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "relationship",
+          "pos": "noun",
+          "definition_zh": "人或事物之间的关联；关系",
+          "definition_en": "The way in which two or more people, groups, or things are connected.",
+          "example_en": "The study found a strong relationship between sleep and memory.",
+          "example_zh": "这项研究发现睡眠与记忆之间存在很强的关联。",
+          "prompt": "The study found a strong ___ between sleep and memory.",
+          "answer": [
+            "relationship"
+          ],
+          "sense_key": "relationship-ship-suffix-network",
+          "domain": "ship-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/relationship"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "leadership",
+          "pos": "noun",
+          "definition_zh": "领导能力；领导地位或领导层",
+          "definition_en": "The ability to lead a group, or the position of being a leader.",
+          "example_en": "Her calm leadership helped the team finish the project on time.",
+          "example_zh": "她沉着的领导让团队按时完成了项目。",
+          "prompt": "Her calm ___ helped the team finish the project on time.",
+          "answer": [
+            "leadership"
+          ],
+          "sense_key": "leadership-ship-suffix-network",
+          "domain": "ship-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/leadership"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "citizenship",
+          "pos": "noun",
+          "definition_zh": "公民身份；由公民身份带来的权利与义务",
+          "definition_en": "The legal status of being a citizen of a country, with its rights and responsibilities.",
+          "example_en": "He applied for citizenship after living in the country for ten years.",
+          "example_zh": "在该国居住十年后，他申请了公民身份。",
+          "prompt": "He applied for ___ after living in the country for ten years.",
+          "answer": [
+            "citizenship"
+          ],
+          "sense_key": "citizenship-ship-suffix-network",
+          "domain": "ship-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/citizenship"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "hardship",
+          "pos": "noun",
+          "definition_zh": "艰难困苦的境况；困苦",
+          "definition_en": "A difficult situation or condition that causes suffering.",
+          "example_en": "The family endured years of hardship after the factory closed.",
+          "example_zh": "工厂关闭后，这家人多年饱受困苦。",
+          "prompt": "The family endured years of ___ after the factory closed.",
+          "answer": [
+            "hardship"
+          ],
+          "sense_key": "hardship-ship-suffix-network",
+          "domain": "ship-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/hardship"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-ship：状态、身份与关系",
+        "focus": "-ship",
+        "note": "从左向右沿规则学习。箭头表示现代构词与学习分支：friend、relation、leader、citizen、hard 都直接加 -ship，拼写不变。friendship 可追溯至古英语 frēondscipe；本课把五个词都按现代可分析的“词基 + -ship”关系呈现，历史来源只写在 origin_note 里。",
+        "nodes": [
+          {
+            "word": "friendship",
+            "label": "友谊"
+          },
+          {
+            "word": "relationship",
+            "label": "关系；关联"
+          },
+          {
+            "word": "leadership",
+            "label": "领导能力；领导层"
+          },
+          {
+            "word": "citizenship",
+            "label": "公民身份"
+          },
+          {
+            "word": "hardship",
+            "label": "艰难；困苦"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "friendship": {
+            "memory": "friend（朋友）+ -ship（状态；关系）：朋友之间的情谊。",
+            "caution": "friendship 多指朋友之间的情谊，常作不可数名词，也可作可数名词；不要把它与泛指关联的 relationship 完全等同。",
+            "syllables": [
+              "friend",
+              "ship"
+            ],
+            "phonetic": "'frendʃip",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "friend",
+                "kind": "base",
+                "meaning": "朋友"
+              },
+              {
+                "text": "ship",
+                "kind": "suffix",
+                "meaning": "状态；关系"
+              }
+            ],
+            "origin_note": "由 friend 加 -ship 构成；friendship 可追溯至古英语 frēondscipe，-ship 源自古英语 -scipe。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/friendship",
+              "https://en.wiktionary.org/wiki/-ship"
+            ]
+          },
+          "relationship": {
+            "memory": "relation（关系）+ -ship（状态）：相互关联的状态。",
+            "caution": "relationship 可指人际关系，也可指事物之间的关联；本课取通用义，不专指恋爱关系。",
+            "syllables": [
+              "re",
+              "la",
+              "tion",
+              "ship"
+            ],
+            "phonetic": "ri'leiʃәnʃip",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "relation",
+                "kind": "base",
+                "meaning": "关系；关联"
+              },
+              {
+                "text": "ship",
+                "kind": "suffix",
+                "meaning": "状态；关系"
+              }
+            ],
+            "origin_note": "由 relation 加 -ship 构成；relation 经法语来自拉丁 relatio，-ship 源自古英语 -scipe。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/relationship",
+              "https://en.wiktionary.org/wiki/-ship"
+            ]
+          },
+          "leadership": {
+            "memory": "leader（领导者）+ -ship（身份；能力）：领导者的身份与能力。",
+            "caution": "leadership 可指领导能力，也可指领导层或领导地位；本课取能力与职位这一整体义。",
+            "syllables": [
+              "lead",
+              "er",
+              "ship"
+            ],
+            "phonetic": "'li:dәʃip",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "leader",
+                "kind": "base",
+                "meaning": "领导者"
+              },
+              {
+                "text": "ship",
+                "kind": "suffix",
+                "meaning": "身份；职位；能力"
+              }
+            ],
+            "origin_note": "由 leader 加 -ship 构成；leader 来自 lead + -er，-ship 源自古英语 -scipe。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/leadership",
+              "https://en.wiktionary.org/wiki/-ship"
+            ]
+          },
+          "citizenship": {
+            "memory": "citizen（公民）+ -ship（身份）：公民的身份与权利。",
+            "caution": "citizenship 指法律上的公民身份及权利义务，不只是“住在某地”；注意与 resident“居民”区分。",
+            "syllables": [
+              "cit",
+              "i",
+              "zen",
+              "ship"
+            ],
+            "phonetic": "'sitizәnʃip",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "citizen",
+                "kind": "base",
+                "meaning": "公民"
+              },
+              {
+                "text": "ship",
+                "kind": "suffix",
+                "meaning": "身份；资格"
+              }
+            ],
+            "origin_note": "由 citizen 加 -ship 构成；citizen 经法语进入英语，-ship 是英语本土后缀，表示身份与资格。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/citizenship",
+              "https://en.wiktionary.org/wiki/-ship"
+            ]
+          },
+          "hardship": {
+            "memory": "hard（艰难的）+ -ship（境况）：艰难的境况。",
+            "caution": "hardship 的词基是形容词 hard，不是名词；这里的 -ship 表示境况，与 friendship 的“关系”义不同。",
+            "syllables": [
+              "hard",
+              "ship"
+            ],
+            "phonetic": "'hɑ:dʃip",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "hard",
+                "kind": "base",
+                "meaning": "艰难的；严酷的"
+              },
+              {
+                "text": "ship",
+                "kind": "suffix",
+                "meaning": "境况；状态"
+              }
+            ],
+            "origin_note": "由 hard 加 -ship 构成；与多数加在名词后的 -ship 词不同，这里的词基是形容词 hard，-ship 表示境况。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/hardship",
+              "https://en.wiktionary.org/wiki/-ship"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ship-root",
+          "nodes": [
+            {
+              "id": "ship-root",
+              "kind": "root",
+              "title": "-ship",
+              "meaning": "状态；身份；关系 · 古英语 -scipe"
+            },
+            {
+              "id": "relation-rule",
+              "kind": "rule",
+              "title": "关系与状态",
+              "meaning": "friend / relation + -ship"
+            },
+            {
+              "id": "status-rule",
+              "kind": "rule",
+              "title": "身份与职位",
+              "meaning": "leader / citizen + -ship"
+            },
+            {
+              "id": "condition-rule",
+              "kind": "rule",
+              "title": "艰难境遇",
+              "meaning": "hard（形容词）+ -ship"
+            },
+            {
+              "id": "friendship",
+              "kind": "word",
+              "word": "friendship"
+            },
+            {
+              "id": "relationship",
+              "kind": "word",
+              "word": "relationship"
+            },
+            {
+              "id": "leadership",
+              "kind": "word",
+              "word": "leadership"
+            },
+            {
+              "id": "citizenship",
+              "kind": "word",
+              "word": "citizenship"
+            },
+            {
+              "id": "hardship",
+              "kind": "word",
+              "word": "hardship"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ship-root",
+              "target": "relation-rule",
+              "label": "关系 · 状态",
+              "explanation": "这一支的 -ship 表示人与人、事物与事物之间持续的关系或状态。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ship-root",
+              "target": "status-rule",
+              "label": "身份 · 职位",
+              "explanation": "这一支的 -ship 表示身份、资格或领导职位。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ship-root",
+              "target": "condition-rule",
+              "label": "境况",
+              "explanation": "-ship 也可以表示某种境况；hardship 的词基是形容词 hard。",
+              "basis": "grouping"
+            },
+            {
+              "source": "relation-rule",
+              "target": "friendship",
+              "label": "friend + -ship",
+              "explanation": "friend“朋友”加 -ship“状态；关系”，得到朋友之间的情谊。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "relation-rule",
+              "target": "relationship",
+              "label": "relation + -ship",
+              "explanation": "relation“关系”加 -ship“状态”，得到相互关联的状态。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "status-rule",
+              "target": "leadership",
+              "label": "leader + -ship",
+              "explanation": "leader“领导者”加 -ship“身份；职位；能力”，得到领导者的身份与能力。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "status-rule",
+              "target": "citizenship",
+              "label": "citizen + -ship",
+              "explanation": "citizen“公民”加 -ship“身份；资格”，得到公民身份。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "condition-rule",
+              "target": "hardship",
+              "label": "hard + -ship",
+              "explanation": "hard“艰难的”加 -ship“境况”，得到艰难的境况。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-ship 源自古英语 -scipe，是英语本土的日耳曼语后缀，主要加在名词后构成抽象名词，表示状态、身份、职位、关系或境遇。本课五词中，friendship 可直接追溯到古英语 frēondscipe；leadership、citizenship、relationship、hardship 由 leader、citizen、relation、hard 加 -ship 构成。五个词的现代拼写都是词基直接加 -ship，没有发生词干拼写变化。",
+          "stages": [
+            {
+              "label": "古英语 -scipe",
+              "meaning": "构成表示状态、身份或境遇的名词"
+            },
+            {
+              "label": "中古英语 -ship(e)",
+              "meaning": "拼写逐渐简化，继续构成抽象名词"
+            },
+            {
+              "label": "现代英语 -ship",
+              "meaning": "friend、relation、leader、citizen、hard 直接加 -ship"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-ship",
+            "https://en.wiktionary.org/wiki/friendship",
+            "https://en.wiktionary.org/wiki/relationship",
+            "https://en.wiktionary.org/wiki/leadership",
+            "https://en.wiktionary.org/wiki/citizenship",
+            "https://en.wiktionary.org/wiki/hardship"
+          ]
+        }
+      }
+    }
+  ]
+}

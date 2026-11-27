@@ -1,0 +1,424 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "quer-quir-family",
+      "version": 1,
+      "title": "quer/quir：询问与寻求词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 quer/quir：核心是拉丁 quaerere“寻求、询问”，再分清直接询问、索求要求，以及经法语或拉丁整体借入的 quest/quis 形式；不要把 conquest、exquisite 硬拆成现代英语的能产组合。",
+      "senses": [
+        {
+          "word": "query",
+          "pos": "noun / verb",
+          "definition_zh": "疑问；查询（向人或系统提出的问题，或提问这一动作）",
+          "definition_en": "A question asking for information, or the act of asking for information.",
+          "example_en": "The support team answered every query within a day.",
+          "example_zh": "支持团队在一天内回复了每一个查询。",
+          "prompt": "The support team answered every ___ within a day.",
+          "answer": [
+            "query"
+          ],
+          "sense_key": "query-quer-network",
+          "domain": "quer-seek-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/query"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "inquire",
+          "pos": "verb",
+          "definition_zh": "询问；打听（客气或正式地了解情况）",
+          "definition_en": "To ask for information, especially in a polite or formal way.",
+          "example_en": "She called the hotel to inquire about available rooms.",
+          "example_zh": "她打电话到酒店询问是否有空房。",
+          "prompt": "She called the hotel to ___ about available rooms.",
+          "answer": [
+            "inquire"
+          ],
+          "sense_key": "inquire-quer-network",
+          "domain": "quer-seek-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/inquire"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "require",
+          "pos": "verb",
+          "definition_zh": "需要；要求（把某事规定为必要条件）",
+          "definition_en": "To need something, or to make it necessary or compulsory.",
+          "example_en": "Some universities require applicants to submit two reference letters.",
+          "example_zh": "一些大学要求申请者提交两封推荐信。",
+          "prompt": "Some universities ___ applicants to submit two reference letters.",
+          "answer": [
+            "require"
+          ],
+          "sense_key": "require-quer-network",
+          "domain": "quer-seek-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/require"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "conquest",
+          "pos": "noun",
+          "definition_zh": "征服；占领（用武力取得控制权）",
+          "definition_en": "The act of taking control of a place or people by force.",
+          "example_en": "The history book describes the conquest of the city.",
+          "example_zh": "这本历史书记述了这座城市的征服过程。",
+          "prompt": "The history book describes the ___ of the city.",
+          "answer": [
+            "conquest"
+          ],
+          "sense_key": "conquest-quer-network",
+          "domain": "quer-seek-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/conquest"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "exquisite",
+          "pos": "adjective",
+          "definition_zh": "精美的；精致的（做工或趣味极为细腻考究）",
+          "definition_en": "Extremely beautiful and delicate, especially because of fine workmanship or taste.",
+          "example_en": "The box was decorated with exquisite silver patterns.",
+          "example_zh": "盒子上装饰着精美的银色花纹。",
+          "prompt": "The box was decorated with ___ silver patterns.",
+          "answer": [
+            "exquisite"
+          ],
+          "sense_key": "exquisite-quer-network",
+          "domain": "quer-seek-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/exquisite"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "quer/quir：询问与寻求词族",
+        "focus": "quer/quir",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；query 的英语化词形、conquest 的法语借入与 exquisite 的拉丁借入都单独标注，不把历史形式当成现代能产规则。",
+        "nodes": [
+          {
+            "word": "query",
+            "label": "疑问；查询"
+          },
+          {
+            "word": "inquire",
+            "label": "询问；打听"
+          },
+          {
+            "word": "require",
+            "label": "需要；要求"
+          },
+          {
+            "word": "conquest",
+            "label": "征服"
+          },
+          {
+            "word": "exquisite",
+            "label": "精致的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "query": {
+            "memory": "query 来自拉丁 quaere“问吧”，是 quaerere“寻求、询问”的祈使形式；把它记成“发出的疑问、查询”。",
+            "caution": "query 是拉丁形式的英语化，词尾 -y 不是现代英语的能产后缀；名词和动词同形，不要按 quer+y 随意造新词。",
+            "syllables": [
+              "que",
+              "ry"
+            ],
+            "phonetic": "'kwiәri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "quer",
+                "kind": "root",
+                "meaning": "询问；寻求"
+              },
+              {
+                "text": "y",
+                "kind": "base",
+                "meaning": "英语化词尾，不单独表义"
+              }
+            ],
+            "origin_note": "query 是拉丁 quaere 的英语化形式；quaere 是 quaerere“寻求、询问”的第二人称单数祈使式，英语可能再加 -y 构成名词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/query"
+            ]
+          },
+          "inquire": {
+            "memory": "in-（向内）+ quire（寻求；询问）：向事情内部追问 → 打听、调查。",
+            "caution": "英式英语常写 enquire，含义与 inquire 很接近；不要与 require“要求”混淆。",
+            "syllables": [
+              "in",
+              "quire"
+            ],
+            "phonetic": "in'kwaiә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "向内"
+              },
+              {
+                "text": "quire",
+                "kind": "root",
+                "meaning": "寻求；询问"
+              }
+            ],
+            "origin_note": "来自拉丁 inquirere，in-“向内”+ quaerere“寻求、询问”；现代英语 inquire 取代了中古英语 enqueren（源自古法语 enquerre），二者同源。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/inquire"
+            ]
+          },
+          "require": {
+            "memory": "re-（回；反复）+ quire（寻求）：一再索求 → 需要、要求。",
+            "caution": "require 的 re- 不宜简单讲成“再次”；核心是索求、要求。注意与 inquire“询问”区分。",
+            "syllables": [
+              "re",
+              "quire"
+            ],
+            "phonetic": "ri'kwaiә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "回；反复"
+              },
+              {
+                "text": "quire",
+                "kind": "root",
+                "meaning": "寻求；询问"
+              }
+            ],
+            "origin_note": "经古法语 requerre 来自拉丁 requirere，re-“回”+ quaerere“寻求”，字面有“寻求回来”之意；现代义为需要、要求。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/require"
+            ]
+          },
+          "conquest": {
+            "memory": "con-（共同；彻底）+ quest（寻求，来自拉丁 quaest-）：追寻到底并夺取 → 征服。",
+            "caution": "conquest 经古法语整体借入，不能当作现代英语 con + quest 的自由组合；quest 与 quer/quir 同源，但拼写已变化。",
+            "syllables": [
+              "con",
+              "quest"
+            ],
+            "phonetic": "'kɒŋkwest",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "con",
+                "kind": "prefix",
+                "meaning": "共同；彻底"
+              },
+              {
+                "text": "quest",
+                "kind": "base",
+                "meaning": "拉丁 quaest-/quisit- 词干，意为寻求"
+              }
+            ],
+            "origin_note": "conquest 经中古英语 conquest 借自古法语 conqueste，来自拉丁 conquīsītus（conquirere 的过去分词），由 con- 与 quaerere“寻求”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/conquest"
+            ]
+          },
+          "exquisite": {
+            "memory": "ex-（向外；彻底）+ quis（寻求）：仔细寻求、挑选出来的 → 精致考究的。",
+            "caution": "exquisite 是拉丁整体借词，不能按现代英语把 ex + quisite 当成能产组合；quis- 是 quaerere 在拉丁派生中的词干变化。",
+            "syllables": [
+              "ex",
+              "qui",
+              "site"
+            ],
+            "phonetic": "'ekskwizit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ex",
+                "kind": "prefix",
+                "meaning": "向外；彻底"
+              },
+              {
+                "text": "quisite",
+                "kind": "base",
+                "meaning": "拉丁 exquisitus 的词干，意为经寻求而挑出的"
+              }
+            ],
+            "origin_note": "借自拉丁 exquīsītus，是 exquīrō“仔细寻求、挑选”的过去分词；词根可回溯到 quaerere“寻求”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/exquisite"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "quer-root",
+          "nodes": [
+            {
+              "id": "quer-root",
+              "kind": "root",
+              "title": "quer/quir",
+              "meaning": "询问；寻求 · 拉丁 quaerere"
+            },
+            {
+              "id": "ask-rule",
+              "kind": "rule",
+              "title": "询问 · 查询",
+              "meaning": "直接发问，寻求信息"
+            },
+            {
+              "id": "demand-rule",
+              "kind": "rule",
+              "title": "要求 · 需要",
+              "meaning": "re- + quire：索求、要求"
+            },
+            {
+              "id": "history-rule",
+              "kind": "rule",
+              "title": "历史借入 · quest/quis",
+              "meaning": "整体借入，词形已变化"
+            },
+            {
+              "id": "query",
+              "kind": "word",
+              "word": "query"
+            },
+            {
+              "id": "inquire",
+              "kind": "word",
+              "word": "inquire"
+            },
+            {
+              "id": "require",
+              "kind": "word",
+              "word": "require"
+            },
+            {
+              "id": "conquest",
+              "kind": "word",
+              "word": "conquest"
+            },
+            {
+              "id": "exquisite",
+              "kind": "word",
+              "word": "exquisite"
+            }
+          ],
+          "edges": [
+            {
+              "source": "quer-root",
+              "target": "ask-rule",
+              "label": "直接询问",
+              "explanation": "quer/quir 的核心是“寻求、询问”；先看直接发问、查询信息的一支。",
+              "basis": "grouping"
+            },
+            {
+              "source": "quer-root",
+              "target": "demand-rule",
+              "label": "索求 · 要求",
+              "explanation": "在“寻求”前加 re-，表示一再索求，发展出“需要、要求”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "quer-root",
+              "target": "history-rule",
+              "label": "历史词形",
+              "explanation": "conquest 与 exquisite 是整体借入词，词形中的 quest/quis 属于历史变化，不按现代英语能产规则拆分。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ask-rule",
+              "target": "query",
+              "label": "拉丁 quaere 的英语化",
+              "explanation": "query 是拉丁 quaere（quaerere 的祈使式）的英语化形式，词尾 -y 不是现代能产后缀；它保留“询问”义，不是现代 quer+y 构词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/query"
+              ]
+            },
+            {
+              "source": "ask-rule",
+              "target": "inquire",
+              "label": "in- + quire",
+              "explanation": "in-“向内”+ quire“寻求、询问”，表示深入追问、打听。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "demand-rule",
+              "target": "require",
+              "label": "re- + quire",
+              "explanation": "re-“回；反复”+ quire“寻求”，表示索求、要求。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "history-rule",
+              "target": "conquest",
+              "label": "con- + quest（法语借入）",
+              "explanation": "conquest 经古法语 conqueste 整体借入，来自拉丁 conquīsītus；quest 对应 quaest-/quisit- 词干，与 quaerere 同源，不是现代 con + quest 的自由组合。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/conquest"
+              ]
+            },
+            {
+              "source": "history-rule",
+              "target": "exquisite",
+              "label": "ex- + quis-（拉丁借入）",
+              "explanation": "exquisite 借自拉丁 exquīsītus，是 exquīrō 的过去分词；quis- 是 quaerere 词干在拉丁派生中的变化形式。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/exquisite"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "quer/quir 词族的核心是拉丁 quaerere“寻求、询问”。query 由拉丁 quaere 英语化而来；inquire、require 可借 in-/re- + quire 理解；conquest 经古法语传入，exquisite 直接借自拉丁，词形中的 quest/quis 属于历史变化，不能按现代英语随意拆分。",
+          "stages": [
+            {
+              "label": "拉丁 quaerere",
+              "meaning": "寻求；询问"
+            },
+            {
+              "label": "带前缀的拉丁动词",
+              "meaning": "inquirere、requirere、conquirere、exquirere 等"
+            },
+            {
+              "label": "英语借入",
+              "meaning": "query 由 quaere 英语化；conquest 经古法语；其余经法语或拉丁进入英语"
+            },
+            {
+              "label": "现代词形",
+              "meaning": "quer/quir/quest/quis 词形并存，按词族分组学习"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/query",
+            "https://en.wiktionary.org/wiki/inquire",
+            "https://en.wiktionary.org/wiki/require",
+            "https://en.wiktionary.org/wiki/conquest",
+            "https://en.wiktionary.org/wiki/exquisite"
+          ]
+        }
+      }
+    }
+  ]
+}

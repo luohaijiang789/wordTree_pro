@@ -1,0 +1,448 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "clar-family",
+      "version": 1,
+      "title": "clar：清楚与说明词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 clar：核心是拉丁 clarus“清楚、明亮”，先分清“使清楚”“清楚的性质”和“正式宣布”三条线；clairvoyant 是法语整体借入，只作历史关联，不当作现代英语的自由造词。",
+      "senses": [
+        {
+          "word": "clarify",
+          "pos": "verb",
+          "definition_zh": "把难懂的事说清楚；澄清、阐明",
+          "definition_en": "To make something easier to understand by explaining it more fully.",
+          "example_en": "The teacher drew a diagram to clarify how the two systems interact.",
+          "example_zh": "老师画了一张示意图，说明这两个系统如何相互作用。",
+          "prompt": "The teacher drew a diagram to ___ how the two systems interact.",
+          "answer": [
+            "clarify"
+          ],
+          "sense_key": "clarify-clar-network",
+          "domain": "clar-clarity-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/clarify"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "clarity",
+          "pos": "noun",
+          "definition_zh": "表达或思考清楚、明晰的性质",
+          "definition_en": "The quality of being expressed or understood clearly.",
+          "example_en": "The final report presents the data with unexpected clarity.",
+          "example_zh": "最终报告以出人意料的清晰度呈现了数据。",
+          "prompt": "The final report presents the data with unexpected ___.",
+          "answer": [
+            "clarity"
+          ],
+          "sense_key": "clarity-clar-network",
+          "domain": "clar-clarity-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/clarity"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "declare",
+          "pos": "verb",
+          "definition_zh": "正式而明确地宣布、声明",
+          "definition_en": "To state something officially, publicly, or with confidence.",
+          "example_en": "The council will declare the old theatre a protected building.",
+          "example_zh": "市议会将宣布这座老剧院为受保护建筑。",
+          "prompt": "The council will ___ the old theatre a protected building.",
+          "answer": [
+            "declare"
+          ],
+          "sense_key": "declare-clar-network",
+          "domain": "clar-clarity-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/declare"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "clarification",
+          "pos": "noun",
+          "definition_zh": "为消除疑惑而作出的澄清或说明",
+          "definition_en": "An explanation that removes confusion or makes something easier to understand.",
+          "example_en": "The manager sent a short clarification after several staff raised questions.",
+          "example_zh": "几名员工提出疑问后，经理发了一份简短的澄清说明。",
+          "prompt": "The manager sent a short ___ after several staff raised questions.",
+          "answer": [
+            "clarification"
+          ],
+          "sense_key": "clarification-clar-network",
+          "domain": "clar-clarity-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/clarification"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "clairvoyant",
+          "pos": "adjective / noun",
+          "definition_zh": "自称能感知常人无法看见之物的；有这种能力的人",
+          "definition_en": "Claiming to perceive events or things beyond ordinary sight; a person who claims this ability.",
+          "example_en": "In the novel, a clairvoyant warns the village about the flood.",
+          "example_zh": "小说中，一位能预知未来的人警告村民洪水将至。",
+          "prompt": "In the novel, a ___ warns the village about the flood.",
+          "answer": [
+            "clairvoyant"
+          ],
+          "sense_key": "clairvoyant-clar-network",
+          "domain": "clar-clarity-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/clairvoyant"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "clar：清楚与说明词族",
+        "focus": "clar",
+        "note": "从左向右沿规则学习。箭头表示现代构词或历史词源关联；clarify、clarity 可按现代后缀理解，declare 与 clairvoyant 是借入词，历史边附来源，不把同源当成现代英语的自由组合。",
+        "nodes": [
+          {
+            "word": "clarify",
+            "label": "澄清；阐明"
+          },
+          {
+            "word": "clarity",
+            "label": "清晰；明晰"
+          },
+          {
+            "word": "declare",
+            "label": "宣布；声明"
+          },
+          {
+            "word": "clarification",
+            "label": "澄清（名词）"
+          },
+          {
+            "word": "clairvoyant",
+            "label": "千里眼；有洞察力的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "clarify": {
+            "memory": "clar（清楚）+ -ify（使……）：使不清楚变清楚 → 澄清、阐明。",
+            "caution": "clarify 是动词，名词是 clarification；烹饪里的 clarified butter 指“澄清黄油”，是去除杂质的同源具体义，不影响本课的说明义。",
+            "syllables": [
+              "clar",
+              "i",
+              "fy"
+            ],
+            "phonetic": "'klærifai",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "clar",
+                "kind": "root",
+                "meaning": "清楚"
+              },
+              {
+                "text": "ify",
+                "kind": "suffix",
+                "meaning": "使……；使成为"
+              }
+            ],
+            "origin_note": "经中古英语 clarifien、古法语 clarifier 来自晚期拉丁 clarificare，由 clarus“清楚”与 facere“做”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/clarify"
+            ]
+          },
+          "clarity": {
+            "memory": "clar（清楚）+ -ity（性质）：清楚的性质 → 清晰、明晰。",
+            "caution": "clarity 只作名词；不要用它代替动词 clarify。常见搭配是 with clarity、clarity of thought。",
+            "syllables": [
+              "clar",
+              "i",
+              "ty"
+            ],
+            "phonetic": "'klærәti",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "clar",
+                "kind": "root",
+                "meaning": "清楚"
+              },
+              {
+                "text": "ity",
+                "kind": "suffix",
+                "meaning": "名词性质"
+              }
+            ],
+            "origin_note": "经古法语 clarté 来自拉丁 claritas，词根是 clarus“清楚、明亮”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/clarity"
+            ]
+          },
+          "declare": {
+            "memory": "de- + 拉丁 clare（清楚）：把话说清楚 → 正式宣布、声明。",
+            "caution": "不要按现代英语把 de- 理解成“离开”；declare 的核心是正式说明。报关时 declare goods 是同一“正式说明”义的延伸。",
+            "syllables": [
+              "de",
+              "clare"
+            ],
+            "phonetic": "di'klєә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "de",
+                "kind": "prefix",
+                "meaning": "拉丁构词前缀；此处不取现代英语“离开”义"
+              },
+              {
+                "text": "clare",
+                "kind": "base",
+                "meaning": "拉丁 clarus“清楚”经法语形成的词干"
+              }
+            ],
+            "origin_note": "经古法语 declarer 来自拉丁 declarare，由 de- 与 clarus“清楚”相关词干构成，原意是使明白、说清楚。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/declare"
+            ]
+          },
+          "clarification": {
+            "memory": "clarify 去 y 加 -ication：澄清、说明（名词）。",
+            "caution": "词干先变成 clarific- 再加 -ation，不是 clarify 原样加 -ation；动词仍用 clarify。",
+            "syllables": [
+              "clar",
+              "i",
+              "fi",
+              "ca",
+              "tion"
+            ],
+            "phonetic": ".klærifi'keiʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "clar",
+                "kind": "root",
+                "meaning": "清楚"
+              },
+              {
+                "text": "ific",
+                "kind": "suffix",
+                "meaning": "使……化（-ify 的拉丁词形）"
+              },
+              {
+                "text": "ation",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "借自法语 clarification，可回溯到拉丁 clarificatio；与 clarify 属于同一条构词链。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/clarification"
+            ]
+          },
+          "clairvoyant": {
+            "memory": "法语 clair（清楚）+ voyant（看见）：能“清楚看见”的人 → 千里眼；引申为有洞察力的。",
+            "caution": "clairvoyant 是英语整体借自法语的词，不是现代英语 clar/clair + voy + ant 的自由造词；不要用它类推新词，也不要把传说中的能力当成可验证事实。",
+            "syllables": [
+              "clair",
+              "voy",
+              "ant"
+            ],
+            "phonetic": "klєә'vɒiәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "clair",
+                "kind": "root",
+                "meaning": "清楚（法语 clair，来自拉丁 clarus）"
+              },
+              {
+                "text": "voy",
+                "kind": "base",
+                "meaning": "看见（法语 voir 的词干）"
+              },
+              {
+                "text": "ant",
+                "kind": "suffix",
+                "meaning": "形容词/名词后缀"
+              }
+            ],
+            "origin_note": "借自法语 clairvoyant，由 clair“清楚”（来自拉丁 clarus）与 voyant“看见”（voir，来自拉丁 videre）组成；英语整体借入。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/clairvoyant"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "clar-root",
+          "nodes": [
+            {
+              "id": "clar-root",
+              "kind": "root",
+              "title": "clar",
+              "meaning": "清楚；明亮 · 拉丁 clarus"
+            },
+            {
+              "id": "make-clear-rule",
+              "kind": "rule",
+              "title": "使清楚",
+              "meaning": "clar + -ify / -ification：说明、澄清"
+            },
+            {
+              "id": "clearness-rule",
+              "kind": "rule",
+              "title": "清楚的性质",
+              "meaning": "clar + -ity：清晰、明晰"
+            },
+            {
+              "id": "declare-rule",
+              "kind": "rule",
+              "title": "说清楚 · 宣布",
+              "meaning": "de- + 拉丁 clare：正式声明"
+            },
+            {
+              "id": "french-see-rule",
+              "kind": "rule",
+              "title": "法语借入 · 看见",
+              "meaning": "clair + voyant：整体借入"
+            },
+            {
+              "id": "clarify",
+              "kind": "word",
+              "word": "clarify"
+            },
+            {
+              "id": "clarity",
+              "kind": "word",
+              "word": "clarity"
+            },
+            {
+              "id": "declare",
+              "kind": "word",
+              "word": "declare"
+            },
+            {
+              "id": "clarification",
+              "kind": "word",
+              "word": "clarification"
+            },
+            {
+              "id": "clairvoyant",
+              "kind": "word",
+              "word": "clairvoyant"
+            }
+          ],
+          "edges": [
+            {
+              "source": "clar-root",
+              "target": "make-clear-rule",
+              "label": "使清楚 · 说明",
+              "explanation": "clar 的核心义是“清楚”。加上“使……”的构词成分，就得到说明、澄清这类动作。",
+              "basis": "grouping"
+            },
+            {
+              "source": "clar-root",
+              "target": "clearness-rule",
+              "label": "清楚的性质",
+              "explanation": "从“清楚”转为名词性质，表示清晰、明晰。",
+              "basis": "grouping"
+            },
+            {
+              "source": "clar-root",
+              "target": "declare-rule",
+              "label": "说清楚 · 正式声明",
+              "explanation": "拉丁 declarare 原意是“使明白、说清楚”，后来发展出正式宣布的意思。",
+              "basis": "grouping"
+            },
+            {
+              "source": "clar-root",
+              "target": "french-see-rule",
+              "label": "法语借入",
+              "explanation": "clairvoyant 里的 clair 同样来自 clarus，但整词是法语借入，单独成支。",
+              "basis": "grouping"
+            },
+            {
+              "source": "make-clear-rule",
+              "target": "clarify",
+              "label": "clar + -ify",
+              "explanation": "clar“清楚”+ -ify“使……”，表示使清楚、阐明。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "clarify",
+              "target": "clarification",
+              "label": "clarify → -ication",
+              "explanation": "clarify 去 y 加 -ication 构成名词；拼写中词干变为 clarific-。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "clearness-rule",
+              "target": "clarity",
+              "label": "clar + -ity",
+              "explanation": "clar“清楚”+ -ity“性质”，表示清晰、明晰。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "declare-rule",
+              "target": "declare",
+              "label": "de- + clare（拉丁）",
+              "explanation": "经古法语 declarer 来自拉丁 declarare；de- 是拉丁构词前缀，不按现代英语“离开”义理解。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/declare"
+              ]
+            },
+            {
+              "source": "french-see-rule",
+              "target": "clairvoyant",
+              "label": "法语 clair + voyant",
+              "explanation": "法语 clair“清楚”+ voyant“看见”构成，英语整体借入，不是现代英语的自由组合。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/clairvoyant"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "clar 词族的核心是拉丁 clarus“清楚、明亮”。clarify、clarity、clarification 经法语或拉丁进入英语，现代仍可借 -ify、-ity、-ification 理解；declare 经古法语来自拉丁 declarare；clairvoyant 是整体借自法语的复合词，其中 clair 同样来自 clarus。",
+          "stages": [
+            {
+              "label": "拉丁 clarus",
+              "meaning": "清楚；明亮"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "clarify、clarity、declare 经古法语进入英语"
+            },
+            {
+              "label": "现代后缀重组",
+              "meaning": "clar + -ity 形成 clarity；clarify 加 -ication 形成 clarification"
+            },
+            {
+              "label": "法语整体借入",
+              "meaning": "clairvoyant 作为法语复合词整体进入英语"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/clarify",
+            "https://en.wiktionary.org/wiki/clarity",
+            "https://en.wiktionary.org/wiki/declare",
+            "https://en.wiktionary.org/wiki/clairvoyant"
+          ]
+        }
+      }
+    }
+  ]
+}

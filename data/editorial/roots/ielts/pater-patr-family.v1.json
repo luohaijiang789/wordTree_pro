@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "pater-patr-family",
+      "version": 1,
+      "title": "pater / patr：父亲词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 pater/patr：核心是拉丁 pater“父亲”，再分清父系亲属与身份（paternal、paternity）、家长与保护人（patriarch、patron）以及父国与爱国（patriotism）；patriarch 和 patriotism 的 patri- 来自希腊 patēr，与拉丁 pater 同源但不是直接派生。",
+      "senses": [
+        {
+          "word": "paternal",
+          "pos": "adjective",
+          "definition_zh": "父亲的；父系的；与父亲一方亲属有关的",
+          "definition_en": "Relating to a father or to the father's side of a family.",
+          "example_en": "My paternal grandmother grew up in a small fishing village on the coast.",
+          "example_zh": "我的祖母（父亲的母亲）在一个海滨小渔村长大。",
+          "prompt": "My ___ grandmother grew up in a small fishing village on the coast.",
+          "answer": [
+            "paternal"
+          ],
+          "sense_key": "paternal-pater-network",
+          "domain": "pater-father-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/paternal"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "paternity",
+          "pos": "noun",
+          "definition_zh": "父亲身份；（法律上的）父子关系",
+          "definition_en": "The state or fact of being a father, especially as a legal relationship.",
+          "example_en": "The court ordered a paternity test to establish who the child's father was.",
+          "example_zh": "法院下令进行亲子鉴定，以确定孩子的父亲是谁。",
+          "prompt": "The court ordered a ___ test to establish who the child's father was.",
+          "answer": [
+            "paternity"
+          ],
+          "sense_key": "paternity-pater-network",
+          "domain": "pater-father-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/paternity"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "patriarch",
+          "pos": "noun",
+          "definition_zh": "家长；族长；父系家族的男性首领",
+          "definition_en": "The male head of a family, clan, or tribe.",
+          "example_en": "The patriarch divided the family land among his three sons.",
+          "example_zh": "族长把家族的土地分给了三个儿子。",
+          "prompt": "The ___ divided the family land among his three sons.",
+          "answer": [
+            "patriarch"
+          ],
+          "sense_key": "patriarch-pater-network",
+          "domain": "pater-father-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/patriarch"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "patron",
+          "pos": "noun",
+          "definition_zh": "赞助人；资助者；保护人",
+          "definition_en": "A person who gives money or support to an artist, organization, or cause.",
+          "example_en": "A wealthy patron funded the young painter's studies in Rome.",
+          "example_zh": "一位富有的赞助人资助了这位年轻画家在罗马的学业。",
+          "prompt": "A wealthy ___ funded the young painter's studies in Rome.",
+          "answer": [
+            "patron"
+          ],
+          "sense_key": "patron-pater-network",
+          "domain": "pater-father-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/patron"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "patriotism",
+          "pos": "noun",
+          "definition_zh": "爱国心；爱国主义；对祖国的热爱与忠诚",
+          "definition_en": "Love of and devotion to one's country.",
+          "example_en": "Her speech combined personal memory with quiet patriotism.",
+          "example_zh": "她的演讲把个人回忆与朴素的爱国情感结合在一起。",
+          "prompt": "Her speech combined personal memory with quiet ___.",
+          "answer": [
+            "patriotism"
+          ],
+          "sense_key": "patriotism-pater-network",
+          "domain": "pater-father-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/patriotism"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "pater / patr：父亲词族",
+        "focus": "pater / patr",
+        "note": "从左向右沿规则学习。箭头表示现代构词分析或历史借入；paternal、paternity 的 patern- 是 pater 的词干形式，不硬拆成 pater + n；patriarch、patron、patriotism 的历史来源在边上标注。",
+        "nodes": [
+          {
+            "word": "paternal",
+            "label": "父亲的；父系的"
+          },
+          {
+            "word": "paternity",
+            "label": "父亲身份"
+          },
+          {
+            "word": "patriarch",
+            "label": "家长；族长"
+          },
+          {
+            "word": "patron",
+            "label": "赞助人；保护人"
+          },
+          {
+            "word": "patriotism",
+            "label": "爱国主义"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "paternal": {
+            "memory": "pater/patr（父亲）的词干 patern- 加 -al（……的）：父亲的、父系的。",
+            "caution": "paternal 指父亲一方或像父亲一样；maternal 才是母亲一方。paternal grandmother 是祖母（父亲的母亲），不是外祖母。",
+            "syllables": [
+              "pa",
+              "ter",
+              "nal"
+            ],
+            "phonetic": "pә'tә:nl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "patern",
+                "kind": "base",
+                "meaning": "父亲（拉丁 pater 的词干形式）"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "形容词后缀，……的"
+              }
+            ],
+            "origin_note": "paternal 经古法语 paternal 进入英语，可回溯到俗拉丁 paternālis、拉丁 paternus，最终源于 pater“父亲”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/paternal"
+            ]
+          },
+          "paternity": {
+            "memory": "patern-（父亲词干）+ -ity（名词后缀）：父亲的身份。",
+            "caution": "paternity test 是亲子鉴定，paternity leave 是（父亲）陪产假；不要与 maternity（母亲身份）混淆。",
+            "syllables": [
+              "pa",
+              "ter",
+              "ni",
+              "ty"
+            ],
+            "phonetic": "pә'tә:niti",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "patern",
+                "kind": "base",
+                "meaning": "父亲（拉丁 pater 的词干形式）"
+              },
+              {
+                "text": "ity",
+                "kind": "suffix",
+                "meaning": "名词后缀，表示性质或身份"
+              }
+            ],
+            "origin_note": "paternity 经中古法语 paternité、古法语进入英语，来自拉丁 paternitās，由 paternus“父亲的”加 -itās 构成，最终源于 pater“父亲”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/paternity"
+            ]
+          },
+          "patriarch": {
+            "memory": "patri-（父族、父亲）+ -arch（首领）：父族的首领 → 家长、族长。",
+            "caution": "patriarch 的 patri- 来自希腊 patēr“父亲”经 patriā“父族”，与拉丁 pater 同源，但不是拉丁 pater 的直接派生；宗教语境还可指牧首。",
+            "syllables": [
+              "pa",
+              "tri",
+              "arch"
+            ],
+            "phonetic": "'peitriɑ:k",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "patri",
+                "kind": "root",
+                "meaning": "父亲；父族（希腊 patēr）"
+              },
+              {
+                "text": "arch",
+                "kind": "suffix",
+                "meaning": "首领；统治者"
+              }
+            ],
+            "origin_note": "patriarch 经中古英语 patriark、晚期拉丁 patriarcha 进入英语，最终来自希腊 patriárkhēs，由 patriā“父族、家族”与 -árkhēs“首领”构成；patriā 又源于 patēr“父亲”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/patriarch"
+            ]
+          },
+          "patron": {
+            "memory": "patr-（父亲）→ 像父亲一样庇护、资助你的人 → 保护人、赞助人。",
+            "caution": "patron 还可指“老主顾、顾客”；不要与 pattern（模式）混淆，二者虽同源于拉丁 patrōnus，现代意义已分开。",
+            "syllables": [
+              "pa",
+              "tron"
+            ],
+            "phonetic": "'peitrәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "patron",
+                "kind": "base",
+                "meaning": "保护人；赞助人（拉丁 patrōnus，源自 pater）"
+              }
+            ],
+            "origin_note": "patron 经中古英语 patroun、古法语 patron 进入英语，来自拉丁 patrōnus“保护人、庇护者”，由 pater“父亲”派生；现代英语不宜把 -on 当作可产后缀硬拆。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/patron"
+            ]
+          },
+          "patriotism": {
+            "memory": "patriot（爱国者，源自“父国”）+ -ism（主义）：对祖国的热爱。",
+            "caution": "patriotism 指对祖国的热爱与忠诚；nationalism（民族主义）有时带有本国优越于他国的意味，二者不完全等同。",
+            "syllables": [
+              "pa",
+              "tri",
+              "ot",
+              "ism"
+            ],
+            "phonetic": "'peitriәtizm",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "patriot",
+                "kind": "base",
+                "meaning": "爱国者（希腊 patriōtēs，源自 patris 父国）"
+              },
+              {
+                "text": "ism",
+                "kind": "suffix",
+                "meaning": "主义；信念"
+              }
+            ],
+            "origin_note": "patriotism 由 patriot 加 -ism 构成；patriot 经中古法语 patriote、晚期拉丁 patriōta 来自希腊 patriōtēs“同乡”，其 patris“父国”最终源于 patēr“父亲”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/patriotism",
+              "https://en.wiktionary.org/wiki/patriot"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "pater-root",
+          "nodes": [
+            {
+              "id": "pater-root",
+              "kind": "root",
+              "title": "pater / patr",
+              "meaning": "父亲 · 拉丁 pater"
+            },
+            {
+              "id": "kin-rule",
+              "kind": "rule",
+              "title": "父系亲属与身份",
+              "meaning": "patern- + -al / -ity：父亲的、父亲身份"
+            },
+            {
+              "id": "authority-rule",
+              "kind": "rule",
+              "title": "家长与保护人",
+              "meaning": "patri- / patr- + 首领、庇护"
+            },
+            {
+              "id": "fatherland-rule",
+              "kind": "rule",
+              "title": "父国与爱国",
+              "meaning": "patri-（父国）+ -ot + -ism"
+            },
+            {
+              "id": "paternal",
+              "kind": "word",
+              "word": "paternal"
+            },
+            {
+              "id": "paternity",
+              "kind": "word",
+              "word": "paternity"
+            },
+            {
+              "id": "patriarch",
+              "kind": "word",
+              "word": "patriarch"
+            },
+            {
+              "id": "patron",
+              "kind": "word",
+              "word": "patron"
+            },
+            {
+              "id": "patriotism",
+              "kind": "word",
+              "word": "patriotism"
+            }
+          ],
+          "edges": [
+            {
+              "source": "pater-root",
+              "target": "kin-rule",
+              "label": "父系亲属",
+              "explanation": "pater/patr 的核心义是“父亲”。先看由父亲词干构成的亲属称谓与法律身份词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pater-root",
+              "target": "authority-rule",
+              "label": "家长 · 庇护",
+              "explanation": "父亲在家庭中的权威与保护角色，引申出家长、族长和赞助人。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pater-root",
+              "target": "fatherland-rule",
+              "label": "父国 · 爱国",
+              "explanation": "从“父亲”到“父国”，再到爱国者与爱国主义，是另一条语义分支。",
+              "basis": "grouping"
+            },
+            {
+              "source": "kin-rule",
+              "target": "paternal",
+              "label": "patern- + -al",
+              "explanation": "pater 的词干 patern- 加形容词后缀 -al，表示父亲的、父系的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "kin-rule",
+              "target": "paternity",
+              "label": "patern- + -ity",
+              "explanation": "patern- 加名词后缀 -ity，表示父亲身份或父系关系。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "authority-rule",
+              "target": "patriarch",
+              "label": "希腊 patriā + -árkhēs",
+              "explanation": "希腊 patriā“父族”加 -árkhēs“首领”，经晚期拉丁 patriarcha 进入英语，表示家长、族长。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/patriarch"
+              ]
+            },
+            {
+              "source": "authority-rule",
+              "target": "patron",
+              "label": "拉丁 patrōnus 整体借入",
+              "explanation": "patron 经古法语借自拉丁 patrōnus“保护人”，源于 pater；-on 不是现代能产后缀，不宜硬拆。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/patron"
+              ]
+            },
+            {
+              "source": "fatherland-rule",
+              "target": "patriotism",
+              "label": "法语 patriotisme",
+              "explanation": "英语 patriotism 借自法语 patriotisme，由 patriote“爱国者”加 -isme 构成；patriot 最终来自希腊 patris“父国”、patēr“父亲”。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/patriotism"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "pater/patr 词族的核心是拉丁 pater“父亲”。paternal、paternity 经法语和拉丁进入英语，patern- 是父亲词干；patriarch 经希腊语、晚期拉丁进入英语，patri- 来自希腊 patēr“父亲”经 patriā“父族”；patron 来自拉丁 patrōnus“保护人”；patriotism 经法语来自 patriot“爱国者”，其 patris“父国”最终也源于 patēr。",
+          "stages": [
+            {
+              "label": "拉丁 pater",
+              "meaning": "父亲；家长"
+            },
+            {
+              "label": "拉丁 paternus / paternitās",
+              "meaning": "父亲的；父亲身份 → paternal、paternity"
+            },
+            {
+              "label": "希腊 patēr → patriā / patris",
+              "meaning": "父族、父国 → patriarch、patriotism"
+            },
+            {
+              "label": "拉丁 patrōnus",
+              "meaning": "保护人、庇护者 → patron"
+            },
+            {
+              "label": "现代英语借入",
+              "meaning": "五个词多经法语或拉丁整体进入英语，不都是现代英语自由构词"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/paternal",
+            "https://en.wiktionary.org/wiki/paternity",
+            "https://en.wiktionary.org/wiki/patriarch",
+            "https://en.wiktionary.org/wiki/patron",
+            "https://en.wiktionary.org/wiki/patriotism"
+          ]
+        }
+      }
+    }
+  ]
+}

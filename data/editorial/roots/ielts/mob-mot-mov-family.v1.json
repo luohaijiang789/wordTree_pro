@@ -1,0 +1,478 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "mob-mot-mov-family",
+      "version": 1,
+      "title": "mob/mot/mov：移动与推动词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 mob/mot/mov：三者是拉丁 movere“移动”在不同借词中的词形；先分清能移动、移动状态、向前推动、移开、情绪被激起和行动动机，不把同形部分当成现代英语的自由拼接。",
+      "senses": [
+        {
+          "word": "mobile",
+          "pos": "adjective",
+          "definition_zh": "可移动的；便于移动的",
+          "definition_en": "Able to move or be moved easily.",
+          "example_en": "A mobile library visits the village every Friday.",
+          "example_zh": "一辆流动图书车每周五都会来到这个村庄。",
+          "prompt": "A ___ library visits the village every Friday.",
+          "answer": [
+            "mobile"
+          ],
+          "sense_key": "mobile-movement-network",
+          "domain": "movement-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/mobile"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "motion",
+          "pos": "noun",
+          "definition_zh": "移动；动作；运动",
+          "definition_en": "The act or process of moving, or a particular movement.",
+          "example_en": "The motion of the waves rocked the small boat gently.",
+          "example_zh": "海浪的起伏轻轻摇动着小船。",
+          "prompt": "The ___ of the waves rocked the small boat gently.",
+          "answer": [
+            "motion"
+          ],
+          "sense_key": "motion-movement-network",
+          "domain": "movement-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/motion"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "promote",
+          "pos": "verb",
+          "definition_zh": "促进；推动；使晋升",
+          "definition_en": "To help something develop or succeed; to move someone to a higher position.",
+          "example_en": "The campaign aims to promote healthier eating among teenagers.",
+          "example_zh": "这项活动旨在促进青少年更健康的饮食。",
+          "prompt": "The campaign aims to ___ healthier eating among teenagers.",
+          "answer": [
+            "promote"
+          ],
+          "sense_key": "promote-movement-network",
+          "domain": "movement-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/promote"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "emotion",
+          "pos": "noun",
+          "definition_zh": "情绪；强烈的情感",
+          "definition_en": "A strong feeling such as love, anger, or fear.",
+          "example_en": "Her voice was full of emotion as she described the rescue.",
+          "example_zh": "她描述那次救援时，声音里充满情感。",
+          "prompt": "Her voice was full of ___ as she described the rescue.",
+          "answer": [
+            "emotion"
+          ],
+          "sense_key": "emotion-movement-network",
+          "domain": "movement-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/emotion"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "remove",
+          "pos": "verb",
+          "definition_zh": "移开；去除；从原来的位置拿走",
+          "definition_en": "To take something away from a place or position.",
+          "example_en": "Please remove your shoes before entering the temple.",
+          "example_zh": "进入寺庙前请把鞋脱掉。",
+          "prompt": "Please ___ your shoes before entering the temple.",
+          "answer": [
+            "remove"
+          ],
+          "sense_key": "remove-movement-network",
+          "domain": "movement-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/remove"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "motive",
+          "pos": "noun",
+          "definition_zh": "动机；推动某人行动的原因",
+          "definition_en": "A reason that makes someone act in a particular way.",
+          "example_en": "The police are still trying to establish a motive for the attack.",
+          "example_zh": "警方仍在努力确定这起袭击的动机。",
+          "prompt": "The police are still trying to establish a ___ for the attack.",
+          "answer": [
+            "motive"
+          ],
+          "sense_key": "motive-movement-network",
+          "domain": "movement-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/motive"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "mob/mot/mov：移动与推动词族",
+        "focus": "mob / mot / mov",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；mob-/mot-/mov- 是同一拉丁词根在不同借词中的词形，不把每条箭头都当成英语内部的直接派生。",
+        "nodes": [
+          {
+            "word": "mobile",
+            "label": "可移动的"
+          },
+          {
+            "word": "motion",
+            "label": "移动；动作"
+          },
+          {
+            "word": "promote",
+            "label": "促进；晋升"
+          },
+          {
+            "word": "remove",
+            "label": "移开；去除"
+          },
+          {
+            "word": "emotion",
+            "label": "情绪"
+          },
+          {
+            "word": "motive",
+            "label": "动机"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "mobile": {
+            "memory": "mob（移动）+ -ile（能……的）：能移动的、便于移动的。",
+            "caution": "mobile 的 mob- 不是英语单词 mob“人群”，而是拉丁 mobilis 中的词根形式；mob“人群”是 mobile vulgus 的缩略，虽同源但已是另一个词。英式英语里 mobile 还可指手机。",
+            "syllables": [
+              "mo",
+              "bile"
+            ],
+            "phonetic": "'mәubil",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "mob",
+                "kind": "root",
+                "meaning": "移动（mov- 的拼写变体）"
+              },
+              {
+                "text": "ile",
+                "kind": "suffix",
+                "meaning": "能……的；易于……的"
+              }
+            ],
+            "origin_note": "mobile 经古法语 mobile 进入英语，来自拉丁 mobilis“可移动的”，与 movere“移动”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/mobile"
+            ]
+          },
+          "motion": {
+            "memory": "mot（移动）+ -ion（名词）：移动这件事或一次动作。",
+            "caution": "mot- 是拉丁 movere 的分词词干，不是现代 move 直接加 -ion；拼写中没有 e。motion 还可作动词“打手势示意”，本课取名词义。",
+            "syllables": [
+              "mo",
+              "tion"
+            ],
+            "phonetic": "'mәuʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "mot",
+                "kind": "root",
+                "meaning": "移动（movere 的分词词干）"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "motion 经古法语 motion 进入英语，来自拉丁 motio“移动”，源于 movere“移动”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/motion"
+            ]
+          },
+          "promote": {
+            "memory": "pro-（向前）+ mote（移动）：向前推 → 促进、晋升。",
+            "caution": "pro- 在这里是“向前”，不是“代替”；mote 是 movere 的分词词干形式，不要按现代英语拆成 mo + te。",
+            "syllables": [
+              "pro",
+              "mote"
+            ],
+            "phonetic": "prәu'mәut",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pro",
+                "kind": "prefix",
+                "meaning": "向前"
+              },
+              {
+                "text": "mote",
+                "kind": "root",
+                "meaning": "移动（movere 的分词词干形式）"
+              }
+            ],
+            "origin_note": "promote 经古法语 promoter 进入英语，来自拉丁 promovere，pro-“向前”+ movere“移动”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/promote"
+            ]
+          },
+          "emotion": {
+            "memory": "e-（向外）+ mot（移动）+ -ion：被向外推动、被激起的心情 → 情绪。",
+            "caution": "emotion 的 e- 来自 ex-“向外”，不是现代科技词里的“电子”；不要按 e + motion 作字面理解。",
+            "syllables": [
+              "e",
+              "mo",
+              "tion"
+            ],
+            "phonetic": "i'mәuʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "e",
+                "kind": "prefix",
+                "meaning": "向外（ex- 的弱化形式）"
+              },
+              {
+                "text": "mot",
+                "kind": "root",
+                "meaning": "移动"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "emotion 经法语 émotion 进入英语，源于拉丁 emovere“移出、搅动”，由 ex-“向外”+ movere“移动”构成；“情绪”义在法语中发展。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/emotion"
+            ]
+          },
+          "remove": {
+            "memory": "re-（离开/移开）+ move（移动）：把东西移开 → 去除。",
+            "caution": "remove 的 re- 在这里侧重“移开、离开”，不是“再次”；不要解释成“再移动一次”。",
+            "syllables": [
+              "re",
+              "move"
+            ],
+            "phonetic": "ri'mu:v",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "离开；移开"
+              },
+              {
+                "text": "move",
+                "kind": "root",
+                "meaning": "移动"
+              }
+            ],
+            "origin_note": "remove 经古法语 remouvoir 进入英语，来自拉丁 removere，re-“离开”+ movere“移动”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/remove"
+            ]
+          },
+          "motive": {
+            "memory": "mot（移动）+ -ive（……的；起……作用的事物）：推动人行动的东西 → 动机。",
+            "caution": "motive 主要作名词；同族动词是 motivate，名词是 motivation。motive 也可作形容词，本课取名词义。",
+            "syllables": [
+              "mo",
+              "tive"
+            ],
+            "phonetic": "'mәutiv",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "mot",
+                "kind": "root",
+                "meaning": "移动"
+              },
+              {
+                "text": "ive",
+                "kind": "suffix",
+                "meaning": "……的；起……作用的事物"
+              }
+            ],
+            "origin_note": "motive 经古法语 motif 进入英语，来自晚期拉丁 motivus“推动的”，源于拉丁 motus，即 movere“移动”的分词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/motive"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "move-root",
+          "nodes": [
+            {
+              "id": "move-root",
+              "kind": "root",
+              "title": "mob / mot / mov",
+              "meaning": "移动 · 拉丁 movere"
+            },
+            {
+              "id": "state-rule",
+              "kind": "rule",
+              "title": "能被移动 · 移动状态",
+              "meaning": "mob / mot + 后缀"
+            },
+            {
+              "id": "direction-rule",
+              "kind": "rule",
+              "title": "向前推 · 移开",
+              "meaning": "pro- / re- + mot / move"
+            },
+            {
+              "id": "inner-rule",
+              "kind": "rule",
+              "title": "被激起 · 行动理由",
+              "meaning": "e- + mot + -ion；mot + -ive"
+            },
+            {
+              "id": "mobile",
+              "kind": "word",
+              "word": "mobile"
+            },
+            {
+              "id": "motion",
+              "kind": "word",
+              "word": "motion"
+            },
+            {
+              "id": "promote",
+              "kind": "word",
+              "word": "promote"
+            },
+            {
+              "id": "remove",
+              "kind": "word",
+              "word": "remove"
+            },
+            {
+              "id": "emotion",
+              "kind": "word",
+              "word": "emotion"
+            },
+            {
+              "id": "motive",
+              "kind": "word",
+              "word": "motive"
+            }
+          ],
+          "edges": [
+            {
+              "source": "move-root",
+              "target": "state-rule",
+              "label": "能被移动 · 移动状态",
+              "explanation": "mob- 和 mot- 都能接后缀，表示“能移动的”或“移动这件事”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "move-root",
+              "target": "direction-rule",
+              "label": "向前 · 移开",
+              "explanation": "pro- 表示向前，re- 表示离开；方向不同，核心都是 mov-“移动”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "move-root",
+              "target": "inner-rule",
+              "label": "被激起 · 行动理由",
+              "explanation": "移动的意象从外部位置转向内心：情绪被激起，动机推动行动。",
+              "basis": "grouping"
+            },
+            {
+              "source": "state-rule",
+              "target": "mobile",
+              "label": "mob + -ile",
+              "explanation": "mob- 是 mov- 在拉丁 mobilis 中的词形，-ile 表示“能……的”；mobile 即“能移动的、便于移动的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "state-rule",
+              "target": "motion",
+              "label": "mot + -ion",
+              "explanation": "mot- 是 movere 的分词词干，-ion 构成名词；motion 表示移动、动作。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "direction-rule",
+              "target": "promote",
+              "label": "pro- + mote",
+              "explanation": "pro-“向前”+ mote（movere 的分词词干形式），向前推动 → 促进、晋升。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "direction-rule",
+              "target": "remove",
+              "label": "re- + move",
+              "explanation": "re- 表示“离开、移开”，move 表示“移动”；把东西移开 → 去除。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "inner-rule",
+              "target": "emotion",
+              "label": "e- + mot + -ion",
+              "explanation": "e-（ex- 的弱化形式）表示“向外”，mot 表示“移动”；被向外激起的心情 → 情绪。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "inner-rule",
+              "target": "motive",
+              "label": "mot + -ive",
+              "explanation": "mot“移动”+ -ive，构成推动行动的事物 → 动机。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "mob/mot/mov 词族的核心是拉丁 movere“移动”。mobile 保留 mob- 的拼写，motion、promote、emotion、motive 用 mot- 词干，remove 保留 mov-；这些词多经法语或拉丁语进入英语，现代构词分析帮助记忆，不等于英语内部逐层派生。",
+          "stages": [
+            {
+              "label": "拉丁 movere",
+              "meaning": "移动；推动"
+            },
+            {
+              "label": "词干分化",
+              "meaning": "mov-、mot-、mob- 分别保留在不同借词中"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "motion、promote、emotion、remove、motive 等进入英语"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/mobile",
+            "https://en.wiktionary.org/wiki/motion",
+            "https://en.wiktionary.org/wiki/promote",
+            "https://en.wiktionary.org/wiki/emotion",
+            "https://en.wiktionary.org/wiki/remove",
+            "https://en.wiktionary.org/wiki/motive"
+          ]
+        }
+      }
+    }
+  ]
+}

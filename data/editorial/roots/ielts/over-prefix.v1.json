@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "over-prefix",
+      "version": 1,
+      "title": "over-：过度与越过前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 over-：核心是“过度、超出”与“越过、在上”两类意象；用 overwork、overestimate 看“做得过头”，用 overlook、overcome、overseas 看“越过、过去”的空间来源，同时分清哪些词是历史继承、哪些是现代构词，不把 over- 一律讲成“过度”。",
+      "senses": [
+        {
+          "word": "overwork",
+          "pos": "verb / noun",
+          "definition_zh": "工作过度；使过度劳累；（作名词）过度繁重的工作",
+          "definition_en": "To work too much or make someone work too hard; (as a noun) work that is too heavy or too much.",
+          "example_en": "He overworked himself before the deadline and had to take a week off.",
+          "example_zh": "截止日期前他过度劳累，不得不休息一周。",
+          "prompt": "Some managers ___ their staff without noticing the stress they cause.",
+          "answer": [
+            "overwork"
+          ],
+          "sense_key": "overwork-over-prefix-network",
+          "domain": "over-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/overwork"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "overestimate",
+          "pos": "verb / noun",
+          "definition_zh": "高估；把……估计或评价得过高；（作名词）过高的估计",
+          "definition_en": "To judge or calculate something as greater than it really is; (as a noun) an estimate that is too high.",
+          "example_en": "We overestimated how many guests would come and bought too much food.",
+          "example_zh": "我们高估了来宾人数，结果买了太多食物。",
+          "prompt": "It is easy to ___ how much a project will cost.",
+          "answer": [
+            "overestimate"
+          ],
+          "sense_key": "overestimate-over-prefix-network",
+          "domain": "over-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/overestimate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "overlook",
+          "pos": "verb",
+          "definition_zh": "忽略；没有注意到",
+          "definition_en": "To fail to notice or consider something.",
+          "example_en": "The proofreader overlooked a missing comma in the first paragraph.",
+          "example_zh": "校对者忽略了第一段里一个缺失的逗号。",
+          "prompt": "It is easy to ___ a small mistake when you read quickly.",
+          "answer": [
+            "overlook"
+          ],
+          "sense_key": "overlook-over-prefix-network",
+          "domain": "over-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/overlook"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "overcome",
+          "pos": "verb",
+          "definition_zh": "克服；战胜",
+          "definition_en": "To successfully deal with or defeat something difficult.",
+          "example_en": "The team overcame several technical problems before the launch.",
+          "example_zh": "团队在发布前克服了几个技术问题。",
+          "prompt": "She practised every day to ___ her fear of speaking in public.",
+          "answer": [
+            "overcome"
+          ],
+          "sense_key": "overcome-over-prefix-network",
+          "domain": "over-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/overcome"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "overseas",
+          "pos": "adjective / adverb",
+          "definition_zh": "海外的；在海外，向海外",
+          "definition_en": "In, to, or from a foreign country across the sea; foreign.",
+          "example_en": "The company sends several employees overseas each year.",
+          "example_zh": "这家公司每年派几名员工去海外。",
+          "prompt": "The company sends several employees ___ each year.",
+          "answer": [
+            "overseas"
+          ],
+          "sense_key": "overseas-over-prefix-network",
+          "domain": "over-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/overseas"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "over-：过度与越过前缀",
+        "focus": "over-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；overwork、overlook、overcome 是继承自中古英语或古英语的历史复合词，overestimate 与 overseas 的构成在边上分别说明。over- 兼有“过度”和“越过/在上”两类意象，不能一律解释为“过度”。",
+        "nodes": [
+          {
+            "word": "overwork",
+            "label": "过度工作"
+          },
+          {
+            "word": "overestimate",
+            "label": "高估"
+          },
+          {
+            "word": "overlook",
+            "label": "忽略"
+          },
+          {
+            "word": "overcome",
+            "label": "克服"
+          },
+          {
+            "word": "overseas",
+            "label": "海外的；在海外"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "overwork": {
+            "memory": "over-（过度）+ work（工作）：工作超过限度，累到影响健康。",
+            "caution": "overwork 可作动词也可作名词；现代常见义是“工作过度”，over- 取“过度”，不要按空间义理解成“在工作上方”。",
+            "syllables": [
+              "o",
+              "ver",
+              "work"
+            ],
+            "phonetic": ".әuvә'wә:k",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "over",
+                "kind": "prefix",
+                "meaning": "过度"
+              },
+              {
+                "text": "work",
+                "kind": "base",
+                "meaning": "工作"
+              }
+            ],
+            "origin_note": "动词可追溯到中古英语 overwerken，可能与古英语 oferwyrċan 有关；名词来自古英语 oferweorc。现代拼写可按 over- + work 分析，但它是继承下来的历史复合词，不是当代新造。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/overwork"
+            ]
+          },
+          "overestimate": {
+            "memory": "over-（过度）+ estimate（估计）：估得比实际高。",
+            "caution": "反义词是 underestimate；不要把 over- 一律解释成空间“在上”，这里表示程度“过度”。",
+            "syllables": [
+              "o",
+              "ver",
+              "es",
+              "ti",
+              "mate"
+            ],
+            "phonetic": ".әuvәr'estimeit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "over",
+                "kind": "prefix",
+                "meaning": "过度"
+              },
+              {
+                "text": "estimate",
+                "kind": "base",
+                "meaning": "估计"
+              }
+            ],
+            "origin_note": "由 over- 加 estimate 构成，over- 取“过度”义；over- 本身可追溯到古英语 ofer-。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/overestimate"
+            ]
+          },
+          "overlook": {
+            "memory": "over-（越过）+ look（看）：目光越过某处，结果没看见。",
+            "caution": "overlook 也可表示“俯瞰、眺望”，旧义还可表示“监督”，与“忽略”方向不同；本课取“忽略”义，需靠语境区分。",
+            "syllables": [
+              "o",
+              "ver",
+              "look"
+            ],
+            "phonetic": ".әuvә'luk",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "over",
+                "kind": "prefix",
+                "meaning": "越过"
+              },
+              {
+                "text": "look",
+                "kind": "base",
+                "meaning": "看"
+              }
+            ],
+            "origin_note": "继承自中古英语 overloken，可按 over- + look 分析；由“目光越过”发展出“没注意到、忽略”的现代常见义。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/overlook"
+            ]
+          },
+          "overcome": {
+            "memory": "over-（越过）+ come（来）：越过障碍、走到对面 → 克服。",
+            "caution": "过去式是 overcame，过去分词是 overcome，不是规则变化的 overcomed；over- 在这里偏“越过”，不是“过度”。",
+            "syllables": [
+              "o",
+              "ver",
+              "come"
+            ],
+            "phonetic": ".әuvә'kʌm",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "over",
+                "kind": "prefix",
+                "meaning": "越过"
+              },
+              {
+                "text": "come",
+                "kind": "base",
+                "meaning": "来"
+              }
+            ],
+            "origin_note": "来自中古英语 overcomen，上溯古英语 ofercuman；可按 over- + come 分析，原义与“越过、到达对面”有关，后引申为战胜、克服。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/overcome"
+            ]
+          },
+          "overseas": {
+            "memory": "over-（越过）+ seas（海）：越过大海 → 海外。",
+            "caution": "overseas 可作形容词（overseas students）也可作副词（work overseas）；over- 在这里是“越过”，不是“过度”。英式英语也见 oversea 变体。",
+            "syllables": [
+              "o",
+              "ver",
+              "seas"
+            ],
+            "phonetic": "'әuvә'si:z",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "over",
+                "kind": "prefix",
+                "meaning": "越过"
+              },
+              {
+                "text": "seas",
+                "kind": "base",
+                "meaning": "海（sea 的复数形式）"
+              }
+            ],
+            "origin_note": "由较早的 oversea 加 -s 构成；over 表示“越过、在……之上”，sea 表示“海”，字面与“越过大海”相关。现代英语作形容词或副词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/overseas"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "over-root",
+          "nodes": [
+            {
+              "id": "over-root",
+              "kind": "root",
+              "title": "over-",
+              "meaning": "过度；在上；越过（古英语 ofer-）"
+            },
+            {
+              "id": "excess-rule",
+              "kind": "rule",
+              "title": "过度 · 超出",
+              "meaning": "over- + work / estimate：超过合适程度"
+            },
+            {
+              "id": "across-rule",
+              "kind": "rule",
+              "title": "越过 · 跨过",
+              "meaning": "over- + come / seas：越过障碍或大海"
+            },
+            {
+              "id": "past-rule",
+              "kind": "rule",
+              "title": "看过 · 略过",
+              "meaning": "over- + look：目光越过，没注意到"
+            },
+            {
+              "id": "overwork",
+              "kind": "word",
+              "word": "overwork"
+            },
+            {
+              "id": "overestimate",
+              "kind": "word",
+              "word": "overestimate"
+            },
+            {
+              "id": "overlook",
+              "kind": "word",
+              "word": "overlook"
+            },
+            {
+              "id": "overcome",
+              "kind": "word",
+              "word": "overcome"
+            },
+            {
+              "id": "overseas",
+              "kind": "word",
+              "word": "overseas"
+            }
+          ],
+          "edges": [
+            {
+              "source": "over-root",
+              "target": "excess-rule",
+              "label": "过度 · 超出",
+              "explanation": "over- 加在动词或名词前，表示数量、程度超过合适界限。",
+              "basis": "grouping"
+            },
+            {
+              "source": "over-root",
+              "target": "across-rule",
+              "label": "越过 · 跨过",
+              "explanation": "over- 表示越过某个障碍或空间界限，形成“克服、海外”等意义。",
+              "basis": "grouping"
+            },
+            {
+              "source": "over-root",
+              "target": "past-rule",
+              "label": "目光越过",
+              "explanation": "over- + look 字面是目光越过某物，典型结果是“没看见、忽略”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "excess-rule",
+              "target": "overwork",
+              "label": "over- + work",
+              "explanation": "over-“过度”加 work“工作”，表示工作超过限度、使过度劳累；该词继承自中古英语 overwerken。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/overwork"
+              ]
+            },
+            {
+              "source": "excess-rule",
+              "target": "overestimate",
+              "label": "over- + estimate",
+              "explanation": "over-“过度”加 estimate“估计”，表示把数量或价值估得过高。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "across-rule",
+              "target": "overcome",
+              "label": "over- + come",
+              "explanation": "继承自中古英语 overcomen（上溯古英语 ofercuman），over- 表示越过，come 表示来，引申为克服、战胜。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/overcome"
+              ]
+            },
+            {
+              "source": "across-rule",
+              "target": "overseas",
+              "label": "over- + seas",
+              "explanation": "overseas 由较早的 oversea 加 -s 构成；按现代拼写可分析为 over-“越过”+ seas“海”，表示海外的、在海外。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "past-rule",
+              "target": "overlook",
+              "label": "over- + look",
+              "explanation": "继承自中古英语 overloken，可按 over- + look 分析；目光越过某物，引申为没注意到、忽略。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/overlook"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "over- 来自古英语 ofer-，核心意象是“在上、越过”，并发展出“过度、超出”的程度义。overwork、overlook、overcome 是继承自中古英语或古英语的复合词；overestimate 是英语内部按“过度”义构成的词；overseas 由 oversea 加 -s 构成。现代学习可按 over- + 词根理解，但不应把每条箭头都当成当代新造。",
+          "stages": [
+            {
+              "label": "古英语 ofer-",
+              "meaning": "表示“在上、越过”，并发展出“过度”用法"
+            },
+            {
+              "label": "中古英语继承",
+              "meaning": "overwork、overlook、overcome 以 over- + 动词形式沿用"
+            },
+            {
+              "label": "英语内部构词",
+              "meaning": "overestimate 按“过度”义构成；overseas 由 oversea 加 -s"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/over-",
+            "https://en.wiktionary.org/wiki/overwork",
+            "https://en.wiktionary.org/wiki/overestimate",
+            "https://en.wiktionary.org/wiki/overseas"
+          ]
+        }
+      }
+    }
+  ]
+}

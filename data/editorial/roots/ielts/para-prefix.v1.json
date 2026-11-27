@@ -1,0 +1,406 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "para-prefix",
+      "version": 1,
+      "title": "para-：旁边与超越前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 para-：核心是希腊语‘在旁边’与‘超出’。parallel、paragraph、paramedic 走‘在旁、并排、协助’一线；paradox、paranormal 走‘超出、违背常规’一线。词源上既有整体借入，也有现代构词，不把所有 para- 词硬套成同一条规则。",
+      "senses": [
+        {
+          "word": "parallel",
+          "pos": "adjective",
+          "definition_zh": "（两条线或两个事物）方向一致、保持等距的；引申为相似的、可相类比的",
+          "definition_en": "Moving in the same direction and always the same distance apart; similar or comparable in important ways.",
+          "example_en": "The two railway tracks run parallel for more than ten kilometres.",
+          "example_zh": "这两条铁轨平行延伸十多公里。",
+          "prompt": "The two railway tracks run ___ for more than ten kilometres.",
+          "answer": [
+            "parallel"
+          ],
+          "sense_key": "parallel-para-prefix-network",
+          "domain": "para-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/parallel"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "paragraph",
+          "pos": "noun",
+          "definition_zh": "段落；文章中围绕一个主题、通常另起一行的一组句子",
+          "definition_en": "A group of sentences in a piece of writing that deals with one idea, usually starting on a new line.",
+          "example_en": "The editor asked her to shorten the final paragraph.",
+          "example_zh": "编辑请她把最后一段缩短。",
+          "prompt": "The editor asked her to shorten the final ___.",
+          "answer": [
+            "paragraph"
+          ],
+          "sense_key": "paragraph-para-prefix-network",
+          "domain": "para-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/paragraph"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "paramedic",
+          "pos": "noun",
+          "definition_zh": "受过急救训练、在医院外提供紧急医疗救助的人员；急救员",
+          "definition_en": "A person trained to give emergency medical care outside a hospital, especially before a patient reaches one.",
+          "example_en": "A paramedic treated the injured cyclist at the roadside.",
+          "example_zh": "一名急救员在路边救治了受伤的骑行者。",
+          "prompt": "A ___ treated the injured cyclist at the roadside.",
+          "answer": [
+            "paramedic"
+          ],
+          "sense_key": "paramedic-para-prefix-network",
+          "domain": "para-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/paramedic"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "paradox",
+          "pos": "noun",
+          "definition_zh": "看似自相矛盾、却可能包含真理的说法；悖论",
+          "definition_en": "A statement or idea that seems contradictory but may contain a truth.",
+          "example_en": "It is a paradox that the busiest people often find time to help others.",
+          "example_zh": "最忙碌的人往往能抽出时间帮助别人，这是一个悖论。",
+          "prompt": "It is a ___ that the busiest people often find time to help others.",
+          "answer": [
+            "paradox"
+          ],
+          "sense_key": "paradox-para-prefix-network",
+          "domain": "para-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/paradox"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "paranormal",
+          "pos": "adjective",
+          "definition_zh": "超出正常范围或通常科学解释范围的；超常的",
+          "definition_en": "Beyond what is considered normal or explainable by ordinary science.",
+          "example_en": "The magazine publishes stories about paranormal events such as ghosts.",
+          "example_zh": "这本杂志刊登关于鬼魂等超常现象的故事。",
+          "prompt": "The magazine publishes stories about ___ events such as ghosts.",
+          "answer": [
+            "paranormal"
+          ],
+          "sense_key": "paranormal-para-prefix-network",
+          "domain": "para-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/paranormal"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "para-：旁边与超越前缀",
+        "focus": "para-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：parallel、paragraph、paramedic 共享‘在旁、并排、协助’的意象；paradox、paranormal 取‘超出、违背常规’。parallel 与 paradox 是整体借入，不按现代英语规则自由拆分。",
+        "nodes": [
+          {
+            "word": "parallel",
+            "label": "平行的"
+          },
+          {
+            "word": "paragraph",
+            "label": "段落"
+          },
+          {
+            "word": "paramedic",
+            "label": "急救员"
+          },
+          {
+            "word": "paradox",
+            "label": "悖论"
+          },
+          {
+            "word": "paranormal",
+            "label": "超常的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "parallel": {
+            "memory": "para-（在旁）+ 希腊语 allēlōn（彼此）：两条线彼此在旁排列 → 平行的。",
+            "caution": "本课取‘平行、相似’形容词义；parallel 还可作名词‘平行线、相似之处’和动词‘与……平行’。它是整体借入词，不要把 -llel 当成现代英语可自由组合的后缀。",
+            "syllables": [
+              "par",
+              "al",
+              "lel"
+            ],
+            "phonetic": "'pærәlel",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "parallel",
+                "kind": "base",
+                "meaning": "整体借入；希腊语‘彼此并排’"
+              }
+            ],
+            "origin_note": "parallel 经中古法语 parallèle、拉丁 parallēlus 借自希腊 παράλληλος (parállēlos)，由 παρά“在旁”与 ἀλλήλων“彼此”构成，原义是‘彼此并排’；英语把整词借入，不作现代自由拆分。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/parallel"
+            ]
+          },
+          "paragraph": {
+            "memory": "para-（在旁）+ graph（写）：古时在页边写一笔作分段标记 → 段落。",
+            "caution": "paragraph 现在主要指段落；para- 在这里是‘旁边’。不要与 parachute 的 para-（防护）或 paradox 的 para-（超出）混为一谈。",
+            "syllables": [
+              "par",
+              "a",
+              "graph"
+            ],
+            "phonetic": "'pærәgrɑ:f",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "para",
+                "kind": "prefix",
+                "meaning": "在旁"
+              },
+              {
+                "text": "graph",
+                "kind": "base",
+                "meaning": "写（希腊语 graphein）"
+              }
+            ],
+            "origin_note": "paragraph 经中古英语 paragraf、中古法语 paragraphe、拉丁 paragraphus 借自希腊 παράγραφος (parágraphos)，原指页边画的分段记号，由 παρά“在旁”与 γράφω“写”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/paragraph"
+            ]
+          },
+          "paramedic": {
+            "memory": "para-（在旁）+ medic（医护人员）：在医生旁边协助急救的人 → 急救员。",
+            "caution": "paramedic 是院前急救人员，不等同于 doctor；ECDICT 仍收有‘伞兵军医’的旧译，本课取现代通用义。para- 取‘在旁、协助’，不是‘超越’。",
+            "syllables": [
+              "par",
+              "a",
+              "med",
+              "ic"
+            ],
+            "phonetic": "'pærәmedik",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "para",
+                "kind": "prefix",
+                "meaning": "在旁；协助"
+              },
+              {
+                "text": "medic",
+                "kind": "base",
+                "meaning": "医护人员"
+              }
+            ],
+            "origin_note": "paramedic 是现代英语构词，由 para- 加 medic（医护人员）组成；Wiktionary 将 paramedic 列在 para- 的‘在旁、在旁边’义项下。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/paramedic"
+            ]
+          },
+          "paradox": {
+            "memory": "para-（超出；违背）+ 希腊语 doxa（意见）：超出通常看法 → 悖论。",
+            "caution": "paradox 是‘似非而是’的悖论，不是普通的事实错误；与 contradiction（直接矛盾）程度不同。这里 para- 取‘超出、违背’，不是‘旁边’。",
+            "syllables": [
+              "par",
+              "a",
+              "dox"
+            ],
+            "phonetic": "'pærәdɒks",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "para",
+                "kind": "prefix",
+                "meaning": "超出；违背"
+              },
+              {
+                "text": "dox",
+                "kind": "base",
+                "meaning": "意见（希腊语 doxa）"
+              }
+            ],
+            "origin_note": "paradox 经中古法语 paradoxe、拉丁 paradoxum 借自希腊 παράδοξος (parádoxos)，由 παρά“超出、违背”与 δόξα“意见”构成，原义是‘超出通常看法’。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/paradox"
+            ]
+          },
+          "paranormal": {
+            "memory": "para-（超越）+ normal（正常的）：超出正常范围 → 超常的。",
+            "caution": "paranormal 只说明‘超出常规解释范围’，不等于已被证实的超自然现象。para- 这里取‘超越’，与 parallel、paragraph 的‘在旁’不同。",
+            "syllables": [
+              "par",
+              "a",
+              "nor",
+              "mal"
+            ],
+            "phonetic": ".pærә'nɒ:mәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "para",
+                "kind": "prefix",
+                "meaning": "超越"
+              },
+              {
+                "text": "normal",
+                "kind": "base",
+                "meaning": "正常的"
+              }
+            ],
+            "origin_note": "paranormal 是现代英语构词，由 para-“超越”加 normal“正常的”组成；Wiktionary 标注其最早使用约为 1905 年。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/paranormal"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "para-root",
+          "nodes": [
+            {
+              "id": "para-root",
+              "kind": "root",
+              "title": "para-",
+              "meaning": "旁边；超越 · 希腊语 pará"
+            },
+            {
+              "id": "beside-rule",
+              "kind": "rule",
+              "title": "旁边 · 并排与在旁",
+              "meaning": "para- + 词基：parallel / paragraph / paramedic"
+            },
+            {
+              "id": "beyond-rule",
+              "kind": "rule",
+              "title": "超越 · 超出常规",
+              "meaning": "para- + 词基：paradox / paranormal"
+            },
+            {
+              "id": "parallel",
+              "kind": "word",
+              "word": "parallel"
+            },
+            {
+              "id": "paragraph",
+              "kind": "word",
+              "word": "paragraph"
+            },
+            {
+              "id": "paramedic",
+              "kind": "word",
+              "word": "paramedic"
+            },
+            {
+              "id": "paradox",
+              "kind": "word",
+              "word": "paradox"
+            },
+            {
+              "id": "paranormal",
+              "kind": "word",
+              "word": "paranormal"
+            }
+          ],
+          "edges": [
+            {
+              "source": "para-root",
+              "target": "beside-rule",
+              "label": "旁边 · 并排与在旁",
+              "explanation": "para- 的基本义是‘在旁边’。词基与它组合，表示并排、写在旁边或在旁协助。",
+              "basis": "grouping"
+            },
+            {
+              "source": "para-root",
+              "target": "beyond-rule",
+              "label": "超越 · 超出常规",
+              "explanation": "para- 还可表示‘超出、违背预期’。paradox 与 paranormal 都从‘超出通常范围’发展出意义。",
+              "basis": "grouping"
+            },
+            {
+              "source": "beside-rule",
+              "target": "parallel",
+              "label": "para- + 希腊语‘彼此’",
+              "explanation": "parallel 借自希腊 παράλληλος，由‘在旁’与‘彼此’构成，原义是两条线彼此并排；英语作整体词使用。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/parallel"
+              ]
+            },
+            {
+              "source": "beside-rule",
+              "target": "paragraph",
+              "label": "para- + graph（写）",
+              "explanation": "para-‘在旁’加希腊语 graphein‘写’，原指页边写的分段记号，现代指段落。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "beside-rule",
+              "target": "paramedic",
+              "label": "para- + medic",
+              "explanation": "para-‘在旁’加 medic‘医护人员’，指在医生旁边协助急救的人。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "beyond-rule",
+              "target": "paradox",
+              "label": "para- + 希腊语 doxa（意见）",
+              "explanation": "paradox 借自希腊 παράδοξος，由‘超出、违背’与‘意见’构成，原义是超出通常看法。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/paradox"
+              ]
+            },
+            {
+              "source": "beyond-rule",
+              "target": "paranormal",
+              "label": "para- + normal",
+              "explanation": "para-‘超越’加 normal‘正常的’，得到超出正常范围的。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "para- 源自希腊语 παρά (pará)，本义是‘在旁边’，也可表示‘超出、违背’。parallel、paragraph 经法语或拉丁语把希腊构词整体带入英语；paradox 同样经法语和拉丁语借入；paramedic 与 paranormal 是近现代英语按 para- 加词基构成的词。两条语义线要分开理解。",
+          "stages": [
+            {
+              "label": "希腊语 pará",
+              "meaning": "在旁边；超出；违背"
+            },
+            {
+              "label": "古典借入",
+              "meaning": "parallel、paragraph、paradox 经法语或拉丁语进入英语"
+            },
+            {
+              "label": "近现代构词",
+              "meaning": "paramedic、paranormal 按 para- + 词基构成"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/para-",
+            "https://en.wiktionary.org/wiki/parallel",
+            "https://en.wiktionary.org/wiki/paragraph",
+            "https://en.wiktionary.org/wiki/paramedic",
+            "https://en.wiktionary.org/wiki/paradox",
+            "https://en.wiktionary.org/wiki/paranormal"
+          ]
+        }
+      }
+    }
+  ]
+}

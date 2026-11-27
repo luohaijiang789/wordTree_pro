@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "cresc-cret-family",
+      "version": 1,
+      "title": "cresc/cret：生长词族与增积表达",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 cresc/cret：核心是拉丁 crescere“生长”，过去分词词干为 cret-。先看 in-/de- 给生长加上增、减方向，再看 cret- 如何出现在“长到一起”的 concrete 与“逐步堆积”的 accretion，最后把“正在生长”的 crescent 作为历史借入单独理解。不要把历史借入词当成现代英语可自由拼接的模板。",
+      "senses": [
+        {
+          "word": "increase",
+          "pos": "verb / noun",
+          "definition_zh": "（使）数量、程度或规模变大；增长、增加",
+          "definition_en": "To become or make something larger in amount, size, or degree.",
+          "example_en": "Many cities plan to increase spending on public transport next year.",
+          "example_zh": "许多城市计划明年增加公共交通支出。",
+          "prompt": "Many cities plan to ___ spending on public transport next year.",
+          "answer": [
+            "increase"
+          ],
+          "sense_key": "increase-cresc-cret-network",
+          "domain": "cresc-cret-growth-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/increase"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "decrease",
+          "pos": "verb / noun",
+          "definition_zh": "（使）数量、程度或规模变小；减少",
+          "definition_en": "To become or make something smaller in amount, size, or degree.",
+          "example_en": "The factory aims to decrease water use by recycling more.",
+          "example_zh": "这家工厂希望通过更多回收来减少用水量。",
+          "prompt": "The factory aims to ___ water use by recycling more.",
+          "answer": [
+            "decrease"
+          ],
+          "sense_key": "decrease-cresc-cret-network",
+          "domain": "cresc-cret-growth-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/decrease"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "crescent",
+          "pos": "noun",
+          "definition_zh": "弯钩状的新月；新月形的东西",
+          "definition_en": "The curved shape of the moon when only a thin curved part of it is lit; something shaped like this.",
+          "example_en": "A thin crescent hung above the mountains at dusk.",
+          "example_zh": "黄昏时，一弯细月挂在山峦上方。",
+          "prompt": "A thin ___ hung above the mountains at dusk.",
+          "answer": [
+            "crescent"
+          ],
+          "sense_key": "crescent-cresc-cret-network",
+          "domain": "cresc-cret-growth-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/crescent"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "concrete",
+          "pos": "adjective",
+          "definition_zh": "具体的；以事实或实际细节为依据的",
+          "definition_en": "Based on facts or actual details rather than general ideas or guesses.",
+          "example_en": "The report gives concrete examples of how the policy affects small businesses.",
+          "example_zh": "报告给出了具体例子，说明这项政策如何影响小企业。",
+          "prompt": "The report gives ___ examples of how the policy affects small businesses.",
+          "answer": [
+            "concrete"
+          ],
+          "sense_key": "concrete-cresc-cret-network",
+          "domain": "cresc-cret-growth-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/concrete"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "accretion",
+          "pos": "noun",
+          "definition_zh": "逐步累积形成的增长；堆积物",
+          "definition_en": "Growth or increase by the gradual addition of new parts or layers.",
+          "example_en": "The delta was formed by the accretion of sediment over thousands of years.",
+          "example_zh": "这片三角洲由数千年来沉积物的逐渐堆积形成。",
+          "prompt": "The delta was formed by the ___ of sediment over thousands of years.",
+          "answer": [
+            "accretion"
+          ],
+          "sense_key": "accretion-cresc-cret-network",
+          "domain": "cresc-cret-growth-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/accretion"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "cresc/cret：生长词族与增积表达",
+        "focus": "cresc/cret",
+        "note": "从左向右沿规则学习。in-/de- 与 crease 的拆分反映现代词形；crescent、concrete、accretion 是历史借入，箭头只表示词源关系，不代表现代英语可以自由拼接。",
+        "nodes": [
+          {
+            "word": "increase",
+            "label": "增加"
+          },
+          {
+            "word": "decrease",
+            "label": "减少"
+          },
+          {
+            "word": "crescent",
+            "label": "新月"
+          },
+          {
+            "word": "concrete",
+            "label": "具体的"
+          },
+          {
+            "word": "accretion",
+            "label": "逐渐堆积"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "increase": {
+            "memory": "in-（加于其上）+ crease（crescere 生长）：在原基础上长 → 增加。",
+            "caution": "crease 在这里不是现代英语的 crease“折痕”，而是拉丁 crescere 留在英语词形里的部分；increase 也可作名词。",
+            "syllables": [
+              "in",
+              "crease"
+            ],
+            "phonetic": "in'kri:s",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "加于其上；进入"
+              },
+              {
+                "text": "crease",
+                "kind": "base",
+                "meaning": "crescere 生长（英语词干形式）"
+              }
+            ],
+            "origin_note": "increase 经中古英语 encresen、盎格鲁-诺曼语 encreistre 进入英语，可回溯到拉丁 increscere，in-“向内、加于”+ crescere“生长”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/increase"
+            ]
+          },
+          "decrease": {
+            "memory": "de-（向下、变少）+ crease（crescere 生长）：把增长压下去 → 减少。",
+            "caution": "de- 在这里表示向下、减少，不是单纯的否定前缀；decrease 也可作名词。",
+            "syllables": [
+              "de",
+              "crease"
+            ],
+            "phonetic": "'di:kri:s",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "de",
+                "kind": "prefix",
+                "meaning": "向下；减少"
+              },
+              {
+                "text": "crease",
+                "kind": "base",
+                "meaning": "crescere 生长（英语词干形式）"
+              }
+            ],
+            "origin_note": "decrease 经中古英语 decresen、盎格鲁-诺曼法语 descreistre 进入英语，可回溯到拉丁 decrescere，de-“向下”+ crescere“生长”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/decrease"
+            ]
+          },
+          "crescent": {
+            "memory": "cresc（生长）+ -ent（正在……的）：正在“长大”的月亮 → 新月。",
+            "caution": "crescent 是整体借入的历史词，不能按现代英语规则随意用 cresc + ent 造新词；本课取新月/新月形义，不取“逐渐增加的”旧形容词义。",
+            "syllables": [
+              "cres",
+              "cent"
+            ],
+            "phonetic": "'kresәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "cresc",
+                "kind": "root",
+                "meaning": "生长"
+              },
+              {
+                "text": "ent",
+                "kind": "suffix",
+                "meaning": "拉丁现在分词词尾，正在……的"
+              }
+            ],
+            "origin_note": "crescent 经中古英语 cressaunt、古法语 creissant 借入，来自拉丁 crescens，是 crescere“生长”的现在分词，原指“正在生长的月亮”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/crescent"
+            ]
+          },
+          "concrete": {
+            "memory": "con-（一起）+ cret（生长，过去分词词干）：长在一起、凝成一体 → 有实在内容的、具体的。",
+            "caution": "本课只取形容词“具体的、有事实依据的”义项；名词“混凝土”与它同源，但不在本课展开。不要把 con- 当作现代英语可随意搭配的模板。",
+            "syllables": [
+              "con",
+              "crete"
+            ],
+            "phonetic": "'kɒnkri:t",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "con",
+                "kind": "prefix",
+                "meaning": "一起"
+              },
+              {
+                "text": "crete",
+                "kind": "base",
+                "meaning": "cret- 生长（拉丁过去分词词干）"
+              }
+            ],
+            "origin_note": "concrete 借自拉丁 concretus，是 concrescere“长在一起、凝固”的过去分词，由 con-“一起”+ crescere“生长”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/concrete"
+            ]
+          },
+          "accretion": {
+            "memory": "ac-（向）+ cret（生长）+ -ion（名词）：不断长上去 → 逐步积累、堆积。",
+            "caution": "accretion 强调渐进的自然堆积，不是突然增加；ac- 是 ad- 在 c 前的拼写变化，不要拆成现代英语的独立前缀 ac。",
+            "syllables": [
+              "ac",
+              "cre",
+              "tion"
+            ],
+            "phonetic": "æ'kri:ʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ac",
+                "kind": "prefix",
+                "meaning": "ad- 的拼写变体，向"
+              },
+              {
+                "text": "cret",
+                "kind": "root",
+                "meaning": "生长（拉丁过去分词词干）"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "accretion 借自拉丁 accretio“增加、增长”，源于 accrescere“生长、增加”，ad-“向”+ crescere“生长”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/accretion"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "cresc-root",
+          "nodes": [
+            {
+              "id": "cresc-root",
+              "kind": "root",
+              "title": "cresc/cret",
+              "meaning": "生长 · crescere"
+            },
+            {
+              "id": "direction-rule",
+              "kind": "rule",
+              "title": "增与减",
+              "meaning": "in- / de- + crescere：给生长加上方向"
+            },
+            {
+              "id": "together-rule",
+              "kind": "rule",
+              "title": "长到一起 · 累积",
+              "meaning": "con- / ad- + crescere 的过去分词词干 cret-"
+            },
+            {
+              "id": "moon-rule",
+              "kind": "rule",
+              "title": "正在生长的月亮",
+              "meaning": "crescens：拉丁现在分词的历史借入"
+            },
+            {
+              "id": "increase",
+              "kind": "word",
+              "word": "increase"
+            },
+            {
+              "id": "decrease",
+              "kind": "word",
+              "word": "decrease"
+            },
+            {
+              "id": "crescent",
+              "kind": "word",
+              "word": "crescent"
+            },
+            {
+              "id": "concrete",
+              "kind": "word",
+              "word": "concrete"
+            },
+            {
+              "id": "accretion",
+              "kind": "word",
+              "word": "accretion"
+            }
+          ],
+          "edges": [
+            {
+              "source": "cresc-root",
+              "target": "direction-rule",
+              "label": "方向 + 生长",
+              "explanation": "crescere 表示“生长”；in- 和 de- 分别给它加上向上、向下的方向，形成增加与减少。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cresc-root",
+              "target": "together-rule",
+              "label": "长成 · 堆积",
+              "explanation": "这一支用拉丁过去分词词干 cret-：长到一起就是 concrete，逐步长上去就是 accretion。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cresc-root",
+              "target": "moon-rule",
+              "label": "正在生长 → 新月",
+              "explanation": "crescent 来自“正在生长”的月亮，作为历史借入单独成支，不按现代前缀规则拆解。",
+              "basis": "grouping"
+            },
+            {
+              "source": "direction-rule",
+              "target": "increase",
+              "label": "in- + crease",
+              "explanation": "in- 表示“加于其上、进入”，crease 是 crescere 在英语词形中留下的部分；increase 表示数量或程度变大。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "direction-rule",
+              "target": "decrease",
+              "label": "de- + crease",
+              "explanation": "de- 表示“向下、减少”，crease 对应 crescere“生长”；decrease 表示数量或程度变小。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "together-rule",
+              "target": "concrete",
+              "label": "concretus：长在一起",
+              "explanation": "concrete 整体借自拉丁 concretus（concrescere 的过去分词），“长在一起、凝固”引申为具体、实在。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/concrete"
+              ]
+            },
+            {
+              "source": "together-rule",
+              "target": "accretion",
+              "label": "accretio：逐渐增加",
+              "explanation": "accretion 借自拉丁 accretio，源于 accrescere“生长、增加”，指逐步添加形成的增长或堆积。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/accretion"
+              ]
+            },
+            {
+              "source": "moon-rule",
+              "target": "crescent",
+              "label": "crescens：正在生长",
+              "explanation": "crescent 借自拉丁现在分词 crescens“正在生长”，原指逐渐变圆的月亮，即新月。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/crescent"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "cresc/cret 词族的核心是拉丁 crescere“生长”，过去分词词干为 cret-。英语里 increase、decrease 保留 crease 词干并可借方向前缀理解；crescent 是“正在生长”的现在分词借入；concrete、accretion 借自拉丁 cret- 词干，分别表示“长到一起”和“逐渐堆积”。不要把这些历史借入都当成现代英语的自由构词。",
+          "stages": [
+            {
+              "label": "拉丁 crescere",
+              "meaning": "生长；增大"
+            },
+            {
+              "label": "现在分词 crescens",
+              "meaning": "正在生长的 → crescent（新月）"
+            },
+            {
+              "label": "过去分词词干 cret-",
+              "meaning": "concretus、accretio 等进入英语"
+            },
+            {
+              "label": "英语方向词",
+              "meaning": "in- / de- + crease：increase、decrease"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/increase",
+            "https://en.wiktionary.org/wiki/decrease",
+            "https://en.wiktionary.org/wiki/crescent",
+            "https://en.wiktionary.org/wiki/concrete",
+            "https://en.wiktionary.org/wiki/accretion"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "mand-family",
+      "version": 1,
+      "title": "mand：命令与托付词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 mand：核心是拉丁 mandare“交托、命令”，字面是 manus“手”+ dare“给”。再分清直接命令、强烈要求、授权规定和托付推荐；command、demand 经法语借入，recommend 中的 mend- 是 mand- 在拉丁复合词里的弱化形式，不按现代英语硬拆。",
+      "senses": [
+        {
+          "word": "command",
+          "pos": "noun / verb",
+          "definition_zh": "命令；指挥；控制",
+          "definition_en": "An order that must be obeyed, or to give such an order and direct people.",
+          "example_en": "The officer gave the command to advance.",
+          "example_zh": "军官下达了前进的命令。",
+          "prompt": "The officer gave the ___ to advance.",
+          "answer": [
+            "command"
+          ],
+          "sense_key": "command-mand-network",
+          "domain": "mand-command-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/command"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "demand",
+          "pos": "verb / noun",
+          "definition_zh": "强烈要求；需求",
+          "definition_en": "To ask for something firmly, or a strong need for something.",
+          "example_en": "Customers demand clearer information about the ingredients.",
+          "example_zh": "顾客要求获得更清楚的成分信息。",
+          "prompt": "Customers ___ clearer information about the ingredients.",
+          "answer": [
+            "demand"
+          ],
+          "sense_key": "demand-mand-network",
+          "domain": "mand-command-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/demand"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "mandate",
+          "pos": "noun / verb",
+          "definition_zh": "授权；指令；委任",
+          "definition_en": "Official permission or an order to do something, especially from voters or an authority.",
+          "example_en": "The new government has a clear mandate to reform the tax system.",
+          "example_zh": "新政府获得了改革税制的明确授权。",
+          "prompt": "The new government has a clear ___ to reform the tax system.",
+          "answer": [
+            "mandate"
+          ],
+          "sense_key": "mandate-mand-network",
+          "domain": "mand-command-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/mandate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "recommend",
+          "pos": "verb",
+          "definition_zh": "推荐；建议",
+          "definition_en": "To suggest that someone or something is good or suitable.",
+          "example_en": "I recommend booking the tickets early.",
+          "example_zh": "我建议尽早订票。",
+          "prompt": "I ___ booking the tickets early.",
+          "answer": [
+            "recommend"
+          ],
+          "sense_key": "recommend-mand-network",
+          "domain": "mand-command-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/recommend"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "mandatory",
+          "pos": "adjective",
+          "definition_zh": "强制的；必须遵守的",
+          "definition_en": "Required by a rule or law; not optional.",
+          "example_en": "Safety training is mandatory for all new staff.",
+          "example_zh": "所有新员工都必须接受安全培训。",
+          "prompt": "Safety training is ___ for all new staff.",
+          "answer": [
+            "mandatory"
+          ],
+          "sense_key": "mandatory-mand-network",
+          "domain": "mand-command-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/mandatory"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "mand：命令与托付词族",
+        "focus": "mand",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；command、demand 经法语借入，recommend 中的 mend- 是 mand- 在拉丁复合词里的弱化形式，不能按现代英语硬拆成 re + com + mend。",
+        "nodes": [
+          {
+            "word": "command",
+            "label": "命令；指挥"
+          },
+          {
+            "word": "demand",
+            "label": "要求；需求"
+          },
+          {
+            "word": "mandate",
+            "label": "授权；指令"
+          },
+          {
+            "word": "recommend",
+            "label": "推荐"
+          },
+          {
+            "word": "mandatory",
+            "label": "强制的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "command": {
+            "memory": "com-（一起、加强）+ mand（命令、托付）：郑重发出指令 → 命令、指挥。",
+            "caution": "command 可作名词或动词；计算机语境里的“命令/指令”是同一“发出指令”义的延伸。它经古法语和晚期拉丁语进入英语，与 commend 是同源变体，不要把 com + mand 当成现代英语随意造词的规则。",
+            "syllables": [
+              "com",
+              "mand"
+            ],
+            "phonetic": "kә'mɑ:nd",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "com",
+                "kind": "prefix",
+                "meaning": "一起；加强"
+              },
+              {
+                "text": "mand",
+                "kind": "root",
+                "meaning": "命令；托付"
+              }
+            ],
+            "origin_note": "command 经古法语 comander 进入英语，来自晚期拉丁 commandāre，是 commendāre 的变体；再往前是 com- + mandare“托付、命令”。command 与 commend、mandate、recommend 同源。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/command"
+            ]
+          },
+          "demand": {
+            "memory": "de-（向下、彻底）+ mand（命令、托付）：把要求正式提出 → 强烈要求、需求。",
+            "caution": "demand 作动词是“强烈要求”，作名词常指“需求”；语气比 ask 强，但不等于命令别人服从。de- 在这里不宜按现代英语的“否定”理解。",
+            "syllables": [
+              "de",
+              "mand"
+            ],
+            "phonetic": "di'mɑ:nd",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "de",
+                "kind": "prefix",
+                "meaning": "向下；彻底"
+              },
+              {
+                "text": "mand",
+                "kind": "root",
+                "meaning": "命令；托付"
+              }
+            ],
+            "origin_note": "demand 经古法语 demander 来自拉丁 demandare（de- + mandare“托付、命令”），原义偏“交托、请求”，现代英语突出“要求、需求”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/demand"
+            ]
+          },
+          "mandate": {
+            "memory": "mand（命令、托付）+ -ate（名词/动词后缀）：被交托的命令 → 授权、指令。",
+            "caution": "mandate 现代常指“授权、委任、民意授权”，也可作动词“强制执行”；不要只理解成一条口头命令。",
+            "syllables": [
+              "man",
+              "date"
+            ],
+            "phonetic": "'mændeit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "mand",
+                "kind": "root",
+                "meaning": "命令；托付"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "名词/动词后缀"
+              }
+            ],
+            "origin_note": "mandate 直接借自拉丁 mandatum，是 mandare 的过去分词名词化形式；mandare 由 manus“手”+ dare“给”构成，字面是“交到手里”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/mandate"
+            ]
+          },
+          "recommend": {
+            "memory": "re-（再次、加强）+ commend（托付、称赞）：把人或物托付给你并说好话 → 推荐。",
+            "caution": "recommend 里的 commend 是“托付、称赞”，mend 不是“修理”的 mend；mand- 在拉丁复合词 commendare 中弱化为 mend-，不要硬拆成 re + com + mend。",
+            "syllables": [
+              "rec",
+              "om",
+              "mend"
+            ],
+            "phonetic": ".rekә'mend",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "再次；加强"
+              },
+              {
+                "text": "commend",
+                "kind": "base",
+                "meaning": "托付；称赞（拉丁 commendare）"
+              }
+            ],
+            "origin_note": "recommend 经古法语 recommender 来自拉丁 re- + commendare；commendare 又可回到 con- + mandare（manus“手”+ dare“给”），所以 mand- 以 mend- 的形式留在 commend 中。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/recommend"
+            ]
+          },
+          "mandatory": {
+            "memory": "mand（命令）+ -at-（mandate 的词干变化）+ -ory（形容词后缀）：按规定必须的。",
+            "caution": "拼写不是 mandate + ory 原样相加：mandate 的词干在 -ory 前变为 mandat-。mandatory 表示“按规定必须”，比 necessary 语气更强。",
+            "syllables": [
+              "man",
+              "da",
+              "to",
+              "ry"
+            ],
+            "phonetic": "'mændәtәri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "mand",
+                "kind": "root",
+                "meaning": "命令；托付"
+              },
+              {
+                "text": "at",
+                "kind": "base",
+                "meaning": "mandate 的词干变化：-ate 在 -ory 前作 -at-"
+              },
+              {
+                "text": "ory",
+                "kind": "suffix",
+                "meaning": "形容词后缀：……的"
+              }
+            ],
+            "origin_note": "mandatory 来自晚期拉丁 mandatorius，源于 mandator“下命令的人”，与 mandate、mandare 同源；现代英语可理解为 mandate 的词干加 -ory。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/mandatory"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "mand-root",
+          "nodes": [
+            {
+              "id": "mand-root",
+              "kind": "root",
+              "title": "mand",
+              "meaning": "命令 · 托付 · mandare"
+            },
+            {
+              "id": "order-rule",
+              "kind": "rule",
+              "title": "命令 · 要求",
+              "meaning": "com- / de- + mand"
+            },
+            {
+              "id": "authorize-rule",
+              "kind": "rule",
+              "title": "授权 · 规定",
+              "meaning": "mand + -ate；mandat- + -ory"
+            },
+            {
+              "id": "entrust-rule",
+              "kind": "rule",
+              "title": "托付 · 推荐",
+              "meaning": "re- + commend（mand- 的弱化形式）"
+            },
+            {
+              "id": "command",
+              "kind": "word",
+              "word": "command"
+            },
+            {
+              "id": "demand",
+              "kind": "word",
+              "word": "demand"
+            },
+            {
+              "id": "mandate",
+              "kind": "word",
+              "word": "mandate"
+            },
+            {
+              "id": "recommend",
+              "kind": "word",
+              "word": "recommend"
+            },
+            {
+              "id": "mandatory",
+              "kind": "word",
+              "word": "mandatory"
+            }
+          ],
+          "edges": [
+            {
+              "source": "mand-root",
+              "target": "order-rule",
+              "label": "命令 · 要求",
+              "explanation": "mand 的核心是“交托、命令”。先看直接发出指令和强烈提出要求的两类词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "mand-root",
+              "target": "authorize-rule",
+              "label": "授权 · 规定",
+              "explanation": "命令也可以被名词化为“授权、委任”，再由它形成“按规定必须”的形容词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "mand-root",
+              "target": "entrust-rule",
+              "label": "托付 · 推荐",
+              "explanation": "把某人或某物托付给别人并加以称赞，就发展出“推荐”；这一支的 mand- 在拉丁复合词中弱化为 mend-。",
+              "basis": "grouping"
+            },
+            {
+              "source": "order-rule",
+              "target": "command",
+              "label": "com- + mand",
+              "explanation": "com- 表示“一起、加强”，mand 表示“命令、托付”；command 是发出指令并要求服从。它经法语和晚期拉丁语借入，与 commend 同源，现代拼写仍可借 com- + mand 记忆。",
+              "basis": "modern_form",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/command"
+              ]
+            },
+            {
+              "source": "order-rule",
+              "target": "demand",
+              "label": "de- + mand",
+              "explanation": "de- 在拉丁语中可表示“向下、彻底”，与 mand“托付、命令”结合为 demandare；现代英语核心义是强烈要求、需求。",
+              "basis": "modern_form",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/demand"
+              ]
+            },
+            {
+              "source": "authorize-rule",
+              "target": "mandate",
+              "label": "mand + -ate",
+              "explanation": "mand“命令、托付”加 -ate（名词/动词后缀），得到“授权、指令、委任”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "mandate",
+              "target": "mandatory",
+              "label": "mandat- + -ory",
+              "explanation": "mandate 的词干在 -ory 前变为 mandat-，构成形容词 mandatory，表示按规定必须的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "entrust-rule",
+              "target": "recommend",
+              "label": "re- + commend",
+              "explanation": "re- 表示“再次、加强”，commend 表示“托付、称赞”；recommend 是把人或物托付给你并说好话，即推荐。commend 中的 mend 是拉丁 mandare 在复合词中的弱化形式，不是“修理”的 mend。",
+              "basis": "modern_form",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/recommend"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "mand 词族的核心是拉丁 mandare“交托、命令”，字面是 manus“手”+ dare“给”，即把事交到某人手里。command、demand 经古法语进入英语，mandate 直接借自拉丁 mandatum，recommend 经 commendare 使 mand- 弱化为 mend-；mandatory 来自晚期拉丁 mandatorius。",
+          "stages": [
+            {
+              "label": "拉丁 mandare",
+              "meaning": "交托、命令；字面“放到手里”"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "command、demand、recommend 经古法语；mandate 直接借入"
+            },
+            {
+              "label": "现代词形",
+              "meaning": "mandatory 由 mandate/拉丁 mandatorius 形成；recommend 保留 commend 词干"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/command",
+            "https://en.wiktionary.org/wiki/demand",
+            "https://en.wiktionary.org/wiki/mandate",
+            "https://en.wiktionary.org/wiki/recommend",
+            "https://en.wiktionary.org/wiki/mandatory"
+          ]
+        }
+      }
+    }
+  ]
+}

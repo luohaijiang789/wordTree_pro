@@ -1,0 +1,411 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ish-suffix",
+      "version": 1,
+      "title": "-ish：有点……的、像……的",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -ish：核心是古英语 -isc 构成的形容词后缀。加在形容词后表示“有点……的”（reddish）；加在名词后表示“像……一样的、具有某种品性的”（childish、foolish、selfish，常含贬义）；加在民族或地区名称后表示“属于……的”（British，属古英语继承形式）。finish、punish 里的 -ish 来自另一条拉丁语来源，不是本课后缀。",
+      "senses": [
+        {
+          "word": "childish",
+          "pos": "adjective",
+          "definition_zh": "孩子气的；幼稚的（常指成年人行为不成熟）",
+          "definition_en": "Behaving in a silly or immature way, like a child.",
+          "example_en": "It was childish of him to refuse to speak to her after the argument.",
+          "example_zh": "争吵之后他拒绝和她说话，这种做法很幼稚。",
+          "prompt": "It was ___ of him to refuse to speak to her after the argument.",
+          "answer": [
+            "childish"
+          ],
+          "sense_key": "childish-ish-suffix-network",
+          "domain": "ish-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/childish"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "reddish",
+          "pos": "adjective",
+          "definition_zh": "微红的；略带红色的",
+          "definition_en": "Slightly red; tending toward red.",
+          "example_en": "The leaves turn a reddish brown in late autumn.",
+          "example_zh": "深秋时，树叶变成带红的褐色。",
+          "prompt": "The leaves turn a ___ brown in late autumn.",
+          "answer": [
+            "reddish"
+          ],
+          "sense_key": "reddish-ish-suffix-network",
+          "domain": "ish-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/reddish"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "foolish",
+          "pos": "adjective",
+          "definition_zh": "愚蠢的；缺乏判断力的",
+          "definition_en": "Showing a lack of good sense or judgment.",
+          "example_en": "It was foolish to leave the windows open during the storm.",
+          "example_zh": "暴风雨期间还开着窗户，真是愚蠢。",
+          "prompt": "It was ___ to leave the windows open during the storm.",
+          "answer": [
+            "foolish"
+          ],
+          "sense_key": "foolish-ish-suffix-network",
+          "domain": "ish-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/foolish"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "British",
+          "pos": "adjective",
+          "definition_zh": "英国的；与英国或其人民有关的",
+          "definition_en": "Relating to the United Kingdom, its people, or their culture.",
+          "example_en": "She became a British citizen after living in London for ten years.",
+          "example_zh": "在伦敦生活十年后，她成为了英国公民。",
+          "prompt": "She became a ___ citizen after living in London for ten years.",
+          "answer": [
+            "British"
+          ],
+          "sense_key": "british-ish-suffix-network",
+          "domain": "ish-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/British"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "selfish",
+          "pos": "adjective",
+          "definition_zh": "自私的；只关心自己而不顾他人的",
+          "definition_en": "Caring only about yourself and not about other people.",
+          "example_en": "His selfish decision cost the team its best chance to win.",
+          "example_zh": "他自私的决定让队伍失去了最好的获胜机会。",
+          "prompt": "His ___ decision cost the team its best chance to win.",
+          "answer": [
+            "selfish"
+          ],
+          "sense_key": "selfish-ish-suffix-network",
+          "domain": "ish-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/selfish"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-ish：有点……的、像……的",
+        "focus": "-ish",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：reddish 走“有点……的”；childish、foolish、selfish 走“像……一样、具有某种品性”；British 的 -ish 属古英语继承形式，按历史关系标注。",
+        "nodes": [
+          {
+            "word": "childish",
+            "label": "幼稚的"
+          },
+          {
+            "word": "reddish",
+            "label": "微红的"
+          },
+          {
+            "word": "foolish",
+            "label": "愚蠢的"
+          },
+          {
+            "word": "British",
+            "label": "英国的"
+          },
+          {
+            "word": "selfish",
+            "label": "自私的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "childish": {
+            "memory": "child（孩子）+ -ish（像……一样的）：像孩子一样 → 幼稚的。",
+            "caution": "childish 常带贬义，指成年人行为不成熟；childlike 常带褒义，表示天真可爱。两者不能互换。",
+            "syllables": [
+              "child",
+              "ish"
+            ],
+            "phonetic": "'tʃaildiʃ",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "child",
+                "kind": "base",
+                "meaning": "孩子"
+              },
+              {
+                "text": "ish",
+                "kind": "suffix",
+                "meaning": "像……一样的；具有……性质的"
+              }
+            ],
+            "origin_note": "childish 来自中古英语 childisch，上溯到古英语 ċildisċ；按现代形式可拆作 child + -ish。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/childish"
+            ]
+          },
+          "reddish": {
+            "memory": "red（红）+ -ish（有点……的）：有点红 → 微红的。",
+            "caution": "reddish 表示“微红、偏红”，不是纯红；拼写中 d 双写，写作 redd- + -ish。这里的 -ish 是“有点……的”，与 British 中表示归属的 -ish 属不同用法分支。",
+            "syllables": [
+              "red",
+              "dish"
+            ],
+            "phonetic": "'rediʃ",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "redd",
+                "kind": "base",
+                "meaning": "red 的词干变化：加 -ish 时末尾 d 双写"
+              },
+              {
+                "text": "ish",
+                "kind": "suffix",
+                "meaning": "有点……的；略带……的"
+              }
+            ],
+            "origin_note": "reddish 来自中古英语 redisch，由 red 加 -ish 构成；现代拼写中 d 双写。-ish 表示“有点……的、略带……的”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/reddish"
+            ]
+          },
+          "foolish": {
+            "memory": "fool（傻瓜）+ -ish（像……一样的）：像傻瓜一样 → 愚蠢的。",
+            "caution": "foolish 形容人或行为缺乏判断力；silly 语气更轻，有时带亲昵，不能完全等同。",
+            "syllables": [
+              "fool",
+              "ish"
+            ],
+            "phonetic": "'fu:liʃ",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "fool",
+                "kind": "base",
+                "meaning": "傻瓜"
+              },
+              {
+                "text": "ish",
+                "kind": "suffix",
+                "meaning": "像……一样的；具有……性质的"
+              }
+            ],
+            "origin_note": "foolish 来自中古英语 folisch，由 fool 加 -ish 构成；-ish 表示“像……一样的、具有……性质的”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/foolish"
+            ]
+          },
+          "british": {
+            "memory": "Brit-（不列颠人）+ -ish（属于……的）：属于不列颠的 → 英国的。",
+            "caution": "British 首字母大写；它指英国（UK）整体，English 只指英格兰或英语；Scottish、Welsh 等也不等于 English。",
+            "syllables": [
+              "Brit",
+              "ish"
+            ],
+            "phonetic": "'britiʃ",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "Brit",
+                "kind": "base",
+                "meaning": "不列颠人的词干（历史形式）"
+              },
+              {
+                "text": "ish",
+                "kind": "suffix",
+                "meaning": "属于……的"
+              }
+            ],
+            "origin_note": "British 经中古英语 Brittish 上溯到古英语 Brettisċ；其中的 -ish 与古英语 -isc 同源。现代英语中不能把 Brit 当作自由词根随意加 -ish 造词，本词按历史继承形式处理。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/British"
+            ]
+          },
+          "selfish": {
+            "memory": "self（自己）+ -ish（具有……性质的）：只想着自己 → 自私的。",
+            "caution": "selfish 是贬义，指只顾自己；selfless 才是“无私的”，注意 -ish 与 -less 的区别。",
+            "syllables": [
+              "self",
+              "ish"
+            ],
+            "phonetic": "'selfiʃ",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "self",
+                "kind": "base",
+                "meaning": "自己"
+              },
+              {
+                "text": "ish",
+                "kind": "suffix",
+                "meaning": "具有……性质的"
+              }
+            ],
+            "origin_note": "selfish 由 self 加 -ish 构成；-ish 表示“具有……性质的”。比较丹麦语 selvisk、瑞典语 självisk 的类似构词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/selfish"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ish-root",
+          "nodes": [
+            {
+              "id": "ish-root",
+              "kind": "root",
+              "title": "-ish",
+              "meaning": "形容词后缀：具有……性质的；有点……的；属于……的"
+            },
+            {
+              "id": "near-rule",
+              "kind": "rule",
+              "title": "有点…… · 近似",
+              "meaning": "形容词 + -ish：略带某种性质或颜色"
+            },
+            {
+              "id": "quality-rule",
+              "kind": "rule",
+              "title": "像……一样 · 品性",
+              "meaning": "名词 + -ish：具有某类人或事物的品性（常含贬义）"
+            },
+            {
+              "id": "origin-rule",
+              "kind": "rule",
+              "title": "归属 · 民族/地区",
+              "meaning": "民族或地区名称 + -ish：属于……的（历史继承）"
+            },
+            {
+              "id": "childish",
+              "kind": "word",
+              "word": "childish"
+            },
+            {
+              "id": "reddish",
+              "kind": "word",
+              "word": "reddish"
+            },
+            {
+              "id": "foolish",
+              "kind": "word",
+              "word": "foolish"
+            },
+            {
+              "id": "british",
+              "kind": "word",
+              "word": "British"
+            },
+            {
+              "id": "selfish",
+              "kind": "word",
+              "word": "selfish"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ish-root",
+              "target": "near-rule",
+              "label": "有点……的",
+              "explanation": "加在形容词后，-ish 表示“有点……的、略微……的”，如 reddish。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ish-root",
+              "target": "quality-rule",
+              "label": "像……一样",
+              "explanation": "加在名词后，-ish 表示“像……一样的、具有……品性的”；这一支在现代英语中常带贬义，如 childish、foolish、selfish。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ish-root",
+              "target": "origin-rule",
+              "label": "属于……的",
+              "explanation": "加在民族或地区名称后，-ish 表示“属于……的”；British 是这一用法的古英语继承词，不按现代自由构词处理。",
+              "basis": "grouping"
+            },
+            {
+              "source": "near-rule",
+              "target": "reddish",
+              "label": "red + -ish",
+              "explanation": "red“红”加 -ish“有点……的”，得到“微红的、略带红色的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "quality-rule",
+              "target": "childish",
+              "label": "child + -ish",
+              "explanation": "child“孩子”加 -ish“像……一样的”，得到“孩子气的、幼稚的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "quality-rule",
+              "target": "foolish",
+              "label": "fool + -ish",
+              "explanation": "fool“傻瓜”加 -ish，得到“像傻瓜一样的、愚蠢的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "quality-rule",
+              "target": "selfish",
+              "label": "self + -ish",
+              "explanation": "self“自己”加 -ish“具有……性质的”，得到“只顾自己的、自私的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "origin-rule",
+              "target": "british",
+              "label": "古英语 Brettisċ",
+              "explanation": "British 经中古英语 Brittish 上溯到古英语 Brettisċ，其中 -isċ 即 -ish 的古英语形式；现代英语不能把 Brit 当作自由词根随意加 -ish 造词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/British"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-ish 来自古英语 -isc（更早可追溯到原始日耳曼语 *-iskaz、原始印欧语 *-iskos），主要加在名词或形容词后构成形容词：加形容词表示“有点……的”，加名词表示“像……一样的、具有某种品性的”（常含贬义），加民族或地区名称表示“属于……的”。reddish、childish、foolish、selfish 可按这些现代用法理解；British 是古英语 Brettisċ 的继承形式。finish、punish 里的 -ish 来自另一条拉丁语来源，不属于本课后缀。",
+          "stages": [
+            {
+              "label": "古英语 -isc",
+              "meaning": "构成形容词：具有……性质、属于……"
+            },
+            {
+              "label": "中古英语 -ish",
+              "meaning": "childish、foolish、reddish 等词形沿用并定型"
+            },
+            {
+              "label": "现代英语 -ish",
+              "meaning": "可加在名词、形容词、数字和地名后；口语中还能表示“大约”"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-ish",
+            "https://en.wiktionary.org/wiki/British",
+            "https://en.wiktionary.org/wiki/childish"
+          ]
+        }
+      }
+    }
+  ]
+}

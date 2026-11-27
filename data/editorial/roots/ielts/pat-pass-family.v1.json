@@ -1,0 +1,444 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "pat-pass-family",
+      "version": 1,
+      "title": "pat/pass：感觉与承受词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 pat/pass：核心是拉丁 pati“承受、感受”，再分清 patient 的“承受者/有耐性的”、passion 的“强烈感受”、compatible 的“共同承受”，以及走希腊同源 pathos 分支的 sympathy、pathetic；表示“通过、经过”的 pass 词族另有来源，不并入本族。",
+      "senses": [
+        {
+          "word": "patient",
+          "pos": "adjective / noun",
+          "definition_zh": "能耐心承受等待或困难的；接受医疗照护的人",
+          "definition_en": "Able to wait or deal with difficulty calmly; a person receiving medical care.",
+          "example_en": "The patient waited calmly while the nurse checked the test results.",
+          "example_zh": "护士核对化验结果时，那位病人平静地等待着。",
+          "prompt": "The ___ waited calmly while the nurse checked the test results.",
+          "answer": [
+            "patient"
+          ],
+          "sense_key": "patient-pat-pass-network",
+          "domain": "pat-pass-feel-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/patient"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "passion",
+          "pos": "noun",
+          "definition_zh": "非常强烈的情感；对某事物的酷爱",
+          "definition_en": "A very strong feeling, especially of love, enthusiasm, or anger.",
+          "example_en": "Her passion for marine biology began during a school trip to the coast.",
+          "example_zh": "她对海洋生物学的热爱始于一次去海边的学校旅行。",
+          "prompt": "Her ___ for marine biology began during a school trip to the coast.",
+          "answer": [
+            "passion"
+          ],
+          "sense_key": "passion-pat-pass-network",
+          "domain": "pat-pass-feel-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/passion"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "sympathy",
+          "pos": "noun",
+          "definition_zh": "对他人不幸的同情、理解与关切",
+          "definition_en": "The feeling of being sorry for someone who is in a difficult situation, and understanding their feelings.",
+          "example_en": "We felt deep sympathy for the families who lost their homes in the fire.",
+          "example_zh": "我们对在火灾中失去家园的家庭深感同情。",
+          "prompt": "We felt deep ___ for the families who lost their homes in the fire.",
+          "answer": [
+            "sympathy"
+          ],
+          "sense_key": "sympathy-pat-pass-network",
+          "domain": "pat-pass-feel-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/sympathy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "pathetic",
+          "pos": "adjective",
+          "definition_zh": "令人怜悯、可悲的",
+          "definition_en": "Causing feelings of pity or sadness.",
+          "example_en": "The injured bird made a pathetic attempt to fly.",
+          "example_zh": "那只受伤的鸟可怜地试着飞起来。",
+          "prompt": "The injured bird made a ___ attempt to fly.",
+          "answer": [
+            "pathetic"
+          ],
+          "sense_key": "pathetic-pat-pass-network",
+          "domain": "pat-pass-feel-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/pathetic"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "compatible",
+          "pos": "adjective",
+          "definition_zh": "能够共存或一起使用而不冲突的；相容的、兼容的",
+          "definition_en": "Able to exist or be used together without problems.",
+          "example_en": "The new app is compatible with most phones and tablets.",
+          "example_zh": "这款新应用与大多数手机和平板电脑兼容。",
+          "prompt": "The new app is ___ with most phones and tablets.",
+          "answer": [
+            "compatible"
+          ],
+          "sense_key": "compatible-pat-pass-network",
+          "domain": "pat-pass-feel-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/compatible"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "pat/pass：感觉与承受词族",
+        "focus": "pat/pass",
+        "note": "从左向右沿规则学习。箭头表示现代词形或学习分支；sympathy、pathetic 走希腊语 pathos“感受、痛苦”的同源分支，不当作拉丁 pati 的直接派生。表示“通过、经过”的 pass 词族另有来源，不并入本树。",
+        "nodes": [
+          {
+            "word": "patient",
+            "label": "病人；有耐性的"
+          },
+          {
+            "word": "passion",
+            "label": "激情；酷爱"
+          },
+          {
+            "word": "sympathy",
+            "label": "同情"
+          },
+          {
+            "word": "pathetic",
+            "label": "令人怜悯的"
+          },
+          {
+            "word": "compatible",
+            "label": "相容的；兼容的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "patient": {
+            "memory": "pati（承受、感受）+ -ent（……的/人）：能承受的 → 有耐性的；承受病痛的人 → 病人。",
+            "caution": "patient 的形容词义和名词义来自同一个拉丁分词，不是两套拼写；不要按现代英语把 -ent 单独当成“人”的后缀随意套用。",
+            "syllables": [
+              "pa",
+              "tient"
+            ],
+            "phonetic": "'peiʃәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pati",
+                "kind": "root",
+                "meaning": "承受；感受（拉丁 pati）"
+              },
+              {
+                "text": "ent",
+                "kind": "suffix",
+                "meaning": "形容词/名词词尾"
+              }
+            ],
+            "origin_note": "经古法语 pacient 进入英语，来自拉丁 patiens、patientem，是 pati“承受”的现在分词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/patient"
+            ]
+          },
+          "passion": {
+            "memory": "pass（承受、感受）+ -ion（名词形式）：强烈到让人承受的情感 → 激情、酷爱。",
+            "caution": "passion 的 pass- 来自拉丁 pati“承受”，与 passage、passport 中表示“通过、经过”的 pass 同形不同源，不要混为一族。",
+            "syllables": [
+              "pas",
+              "sion"
+            ],
+            "phonetic": "'pæʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pass",
+                "kind": "root",
+                "meaning": "承受；感受（拉丁 pati 的分词词干）"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "经古法语 passion 来自拉丁 passio、passionem“受苦、强烈情感”，源于 pati“承受”；“耶稣受难”是较早的宗教义。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/passion"
+            ]
+          },
+          "sympathy": {
+            "memory": "sym-（共同）+ path（感受、痛苦）+ -y（名词）：与他人共同感受 → 同情。",
+            "caution": "sympathy 的 path- 来自希腊语 pathos，与拉丁 pati 有共同印欧语来源，但不是拉丁 pati 的英语派生；sym- 是 syn- 在 p 前的拼写形式。",
+            "syllables": [
+              "sym",
+              "pa",
+              "thy"
+            ],
+            "phonetic": "'simpәθi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sym",
+                "kind": "prefix",
+                "meaning": "共同；一起（希腊 syn- 在 p 前的形式）"
+              },
+              {
+                "text": "path",
+                "kind": "root",
+                "meaning": "感受；痛苦（希腊 pathos）"
+              },
+              {
+                "text": "y",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "经中古法语、晚期拉丁语借入，来自希腊语 sympatheia，由 syn-“共同”和 pathos“感受、痛苦”组成；pathos 与拉丁 pati“承受”同源。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/sympathy"
+            ]
+          },
+          "pathetic": {
+            "memory": "path（感受、痛苦）+ -etic（形容词形式）：引发怜悯感受的 → 可怜的、可悲的。",
+            "caution": "现代口语里 pathetic 还可表示“差劲的、可鄙的”，那是从“可悲”引申的贬义；本课取“令人怜悯”的核心义，词源仍走希腊 pathos 分支。",
+            "syllables": [
+              "pa",
+              "thet",
+              "ic"
+            ],
+            "phonetic": "pә'θetik",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "path",
+                "kind": "root",
+                "meaning": "感受；痛苦（希腊 pathos）"
+              },
+              {
+                "text": "etic",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ],
+            "origin_note": "经法语 pathétique、拉丁 patheticus 来自希腊 pathētikos“易感受的、能打动情感的”，与 pathos“感受、痛苦”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/pathetic"
+            ]
+          },
+          "compatible": {
+            "memory": "com-（共同）+ pat（承受）+ -ible（能……的）：能共同承受、放在一起不冲突 → 相容的。",
+            "caution": "compatible 的 -ible 不是 -able；com- 在 p 前仍写作 com-。不要与 comparable“可比较的”混淆。",
+            "syllables": [
+              "com",
+              "pat",
+              "i",
+              "ble"
+            ],
+            "phonetic": "kәm'pætәbl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "com",
+                "kind": "prefix",
+                "meaning": "共同；一起"
+              },
+              {
+                "text": "pat",
+                "kind": "root",
+                "meaning": "承受；感受（拉丁 pati）"
+              },
+              {
+                "text": "ible",
+                "kind": "suffix",
+                "meaning": "能……的"
+              }
+            ],
+            "origin_note": "经中古法语 compatible 来自中世纪拉丁 compatibilis，源于拉丁 compati“共同承受、与人同感”，由 com-“共同”和 pati“承受”组成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/compatible"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "pat-pass-root",
+          "nodes": [
+            {
+              "id": "pat-pass-root",
+              "kind": "root",
+              "title": "pat/pass",
+              "meaning": "承受；感受 · 拉丁 pati"
+            },
+            {
+              "id": "endure-rule",
+              "kind": "rule",
+              "title": "承受 · 忍耐",
+              "meaning": "pati + -ent：承受者 / 有耐性的"
+            },
+            {
+              "id": "feeling-rule",
+              "kind": "rule",
+              "title": "强烈感受",
+              "meaning": "pass- + -ion：激情、酷爱"
+            },
+            {
+              "id": "shared-rule",
+              "kind": "rule",
+              "title": "共同承受",
+              "meaning": "com- + pat + -ible：相容、兼容"
+            },
+            {
+              "id": "greek-path-rule",
+              "kind": "rule",
+              "title": "希腊同源 path-",
+              "meaning": "pathos“感受、痛苦”：sympathy / pathetic"
+            },
+            {
+              "id": "patient",
+              "kind": "word",
+              "word": "patient"
+            },
+            {
+              "id": "passion",
+              "kind": "word",
+              "word": "passion"
+            },
+            {
+              "id": "sympathy",
+              "kind": "word",
+              "word": "sympathy"
+            },
+            {
+              "id": "pathetic",
+              "kind": "word",
+              "word": "pathetic"
+            },
+            {
+              "id": "compatible",
+              "kind": "word",
+              "word": "compatible"
+            }
+          ],
+          "edges": [
+            {
+              "source": "pat-pass-root",
+              "target": "endure-rule",
+              "label": "承受 · 忍耐",
+              "explanation": "pati 的核心是“承受、忍受”。承受病痛的人成为“病人”，能承受等待和困难则是“有耐性的”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pat-pass-root",
+              "target": "feeling-rule",
+              "label": "强烈感受",
+              "explanation": "pass- 是 pati 的分词词干，passion 从“受苦、强烈情感”发展为“激情、酷爱”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pat-pass-root",
+              "target": "shared-rule",
+              "label": "共同承受",
+              "explanation": "com- 表示“共同”，compati 是“共同承受、与人同感”，由此发展出“相容、兼容”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pat-pass-root",
+              "target": "greek-path-rule",
+              "label": "希腊同源分支",
+              "explanation": "sympathy、pathetic 的 path- 来自希腊语 pathos“感受、痛苦”，与拉丁 pati“承受”有共同印欧语来源；它们不是拉丁 pati 的英语派生，单独按同源分支处理。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/sympathy",
+                "https://en.wiktionary.org/wiki/pathetic"
+              ]
+            },
+            {
+              "source": "endure-rule",
+              "target": "patient",
+              "label": "pati + -ent",
+              "explanation": "拉丁分词 patiens 进入英语，表示“能承受的”；同一词名词化后指承受病痛的人。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "feeling-rule",
+              "target": "passion",
+              "label": "pass- + -ion",
+              "explanation": "pass-“承受、感受”加 -ion 构成名词，表示强烈的情感或酷爱。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "shared-rule",
+              "target": "compatible",
+              "label": "com- + pat + -ible",
+              "explanation": "com-“共同”+ pat“承受”+ -ible“能……的”，表示能共同存在、一起使用而不冲突。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "greek-path-rule",
+              "target": "sympathy",
+              "label": "sym- + path + -y",
+              "explanation": "sym-“共同”+ path“感受、痛苦”+ -y，表示与他人共同感受、对他人不幸的同情。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "greek-path-rule",
+              "target": "pathetic",
+              "label": "path + -etic",
+              "explanation": "path“感受、痛苦”+ -etic 构成形容词，表示引发怜悯感受的、可怜的。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "pat/pass 词族的核心是拉丁 pati“承受、忍受、感受”。patient、passion、compatible 经法语或拉丁语进入英语，分别围绕“承受者”“强烈感受”“共同承受”发展；sympathy、pathetic 的 path- 来自希腊语 pathos，与 pati 同源但不是其拉丁派生。表示“通过、经过”的 pass 来自另一条“步”的词源，不并入本族。",
+          "stages": [
+            {
+              "label": "拉丁 pati",
+              "meaning": "承受、忍受、感受"
+            },
+            {
+              "label": "拉丁派生",
+              "meaning": "patiens“承受的”、passio“受苦、强烈情感”、compati“共同承受”"
+            },
+            {
+              "label": "希腊同源 pathos",
+              "meaning": "sympathy、pathetic 走希腊语“感受、痛苦”分支"
+            },
+            {
+              "label": "现代英语词形",
+              "meaning": "patient、passion、sympathy、pathetic、compatible"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/patient",
+            "https://en.wiktionary.org/wiki/passion",
+            "https://en.wiktionary.org/wiki/compatible",
+            "https://en.wiktionary.org/wiki/sympathy"
+          ]
+        }
+      }
+    }
+  ]
+}

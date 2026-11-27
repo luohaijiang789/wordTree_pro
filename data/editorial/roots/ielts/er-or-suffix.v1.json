@@ -1,0 +1,418 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "er-or-suffix",
+      "version": 1,
+      "title": "-er/-or：做……的人/物（施事后缀）",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -er/-or：两者都能构成表示“做……的人/物”的名词，但来源和拼写习惯不同。-er 可追溯到古英语 -ere，能产性强，也可从指人扩展到指工具；-or 主要经法语和拉丁语进入英语。teacher 直接加 -er，driver 和 computer 要去掉词尾 e，actor 直接加 -or，creator 要去掉 create 的词尾 e；注意 -er 与 -or 不是可以随意互换的拼写变体。",
+      "senses": [
+        {
+          "word": "teacher",
+          "pos": "noun",
+          "definition_zh": "在学校等场所向学生传授知识、指导学习的人；教师",
+          "definition_en": "A person whose job is to teach students in a school or another place of learning.",
+          "example_en": "Our history teacher turned the lesson into a debate about local heritage.",
+          "example_zh": "我们的历史老师把这堂课变成了关于本地遗产的辩论。",
+          "prompt": "Our history ___ turned the lesson into a debate about local heritage.",
+          "answer": [
+            "teacher"
+          ],
+          "sense_key": "teacher-er-or-suffix-network",
+          "domain": "er-or-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/teacher"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "actor",
+          "pos": "noun",
+          "definition_zh": "在戏剧、电影等表演中扮演角色的人；演员",
+          "definition_en": "A person who performs a role in a play, film, or other dramatic work.",
+          "example_en": "The actor spent two months learning the accent for the role.",
+          "example_zh": "这位演员花了两个月为这个角色学习口音。",
+          "prompt": "The ___ spent two months learning the accent for the role.",
+          "answer": [
+            "actor"
+          ],
+          "sense_key": "actor-er-or-suffix-network",
+          "domain": "er-or-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/actor"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "computer",
+          "pos": "noun",
+          "definition_zh": "能按指令自动存取和处理数据的电子设备；计算机、电脑",
+          "definition_en": "An electronic device that stores and processes data according to instructions.",
+          "example_en": "The lab replaced every old computer with a faster model.",
+          "example_zh": "实验室把每台旧电脑都换成了更快的型号。",
+          "prompt": "The lab replaced every old ___ with a faster model.",
+          "answer": [
+            "computer"
+          ],
+          "sense_key": "computer-er-or-suffix-network",
+          "domain": "er-or-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/computer"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "driver",
+          "pos": "noun",
+          "definition_zh": "驾驶汽车、火车等交通工具的人；驾驶员、司机",
+          "definition_en": "A person who drives a car, train, or other vehicle.",
+          "example_en": "The driver stopped at the crossing to let the children pass.",
+          "example_zh": "司机在路口停下，让孩子们先过。",
+          "prompt": "The ___ stopped at the crossing to let the children pass.",
+          "answer": [
+            "driver"
+          ],
+          "sense_key": "driver-er-or-suffix-network",
+          "domain": "er-or-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/driver"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "creator",
+          "pos": "noun",
+          "definition_zh": "创造出某种事物的人；创作者、创造者",
+          "definition_en": "A person who makes or produces something new.",
+          "example_en": "The creator of the app still answers user emails herself.",
+          "example_zh": "这款应用的创作者仍亲自回复用户邮件。",
+          "prompt": "The ___ of the app still answers user emails herself.",
+          "answer": [
+            "creator"
+          ],
+          "sense_key": "creator-er-or-suffix-network",
+          "domain": "er-or-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/creator"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-er/-or：做……的人/物（施事后缀）",
+        "focus": "-er/-or",
+        "note": "从左向右沿规则学习。根节点是表示“做……的人/物”的 -er/-or 后缀；先看 -er 指人的用法，再看 -er 指工具的扩展，最后看来自拉丁语的 -or。箭头表示现代可理解的构词或学习分支；-er 与 -or 来源不同，不是可以随意互换的拼写变体，也不把每个含 -er/-or 的词都追溯为同一条历史派生链。",
+        "nodes": [
+          {
+            "word": "teacher",
+            "label": "教师"
+          },
+          {
+            "word": "actor",
+            "label": "演员"
+          },
+          {
+            "word": "computer",
+            "label": "计算机"
+          },
+          {
+            "word": "driver",
+            "label": "驾驶员"
+          },
+          {
+            "word": "creator",
+            "label": "创作者"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "teacher": {
+            "memory": "teach（教）+ -er（做事的人）：教书的人 → 教师。",
+            "caution": "teacher 是施事者，-er 在这里指人；同一个后缀在 computer 里指工具。teach 直接加 -er，拼写不变。",
+            "syllables": [
+              "teach",
+              "er"
+            ],
+            "phonetic": "'ti:tʃә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "teach",
+                "kind": "base",
+                "meaning": "教"
+              },
+              {
+                "text": "er",
+                "kind": "suffix",
+                "meaning": "做事的人"
+              }
+            ],
+            "origin_note": "teacher 由动词 teach 加施事后缀 -er 构成；-er 可追溯到古英语 -ere，teach 源自古英语 tǣċan“指示、教导”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/teacher",
+              "https://en.wiktionary.org/wiki/teach",
+              "https://en.wiktionary.org/wiki/-er"
+            ]
+          },
+          "actor": {
+            "memory": "act（行动、表演）+ -or（做事的人）：表演的人 → 演员。",
+            "caution": "actor 用 -or，不是 -er；-or 多见于经法语或拉丁语进入英语的词。act 直接加 -or，拼写不变。本课取“演员”义，不取“行动者”的抽象义。",
+            "syllables": [
+              "ac",
+              "tor"
+            ],
+            "phonetic": "'æktә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "act",
+                "kind": "base",
+                "meaning": "行动；表演"
+              },
+              {
+                "text": "or",
+                "kind": "suffix",
+                "meaning": "做事的人"
+              }
+            ],
+            "origin_note": "actor 经中古英语和盎格鲁-诺曼语、中古法语进入英语，来自拉丁 āctor“做事的人、表演者”，与 agere“做”的过去分词词干 act- 相关；-or 是拉丁施事后缀。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/actor",
+              "https://en.wiktionary.org/wiki/-or"
+            ]
+          },
+          "computer": {
+            "memory": "compute（计算）+ -er（做事的人/物）：执行计算的设备 → 计算机。",
+            "caution": "computer 里的 -er 指工具，不指人，这是 -er 从“做事的人”扩展到“做事的物”的例子。compute 加 -er 时要去掉词尾 e，拼写是 comput- + -er。",
+            "syllables": [
+              "com",
+              "pu",
+              "ter"
+            ],
+            "phonetic": "kәm'pju:tә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "comput",
+                "kind": "base",
+                "meaning": "计算（compute 去尾 e 的词干）"
+              },
+              {
+                "text": "er",
+                "kind": "suffix",
+                "meaning": "做事的人/物"
+              }
+            ],
+            "origin_note": "computer 由 compute 加 -er 构成；compute 经法语进入英语，来自拉丁 computō/computare“计算”。该词早期指“计算的人”，19 世纪末起也用来指计算设备。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/computer",
+              "https://en.wiktionary.org/wiki/compute"
+            ]
+          },
+          "driver": {
+            "memory": "drive（驾驶）+ -er（做事的人）：驾驶车辆的人 → 驾驶员。",
+            "caution": "drive 加 -er 时要去掉词尾 e，拼写是 driv- + -er。driver 在计算机语境还可指“驱动程序”，那是同一“驱动”意象的扩展，本课取驾驶员义。",
+            "syllables": [
+              "dri",
+              "ver"
+            ],
+            "phonetic": "'draivә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "driv",
+                "kind": "base",
+                "meaning": "驾驶（drive 去尾 e 的词干）"
+              },
+              {
+                "text": "er",
+                "kind": "suffix",
+                "meaning": "做事的人"
+              }
+            ],
+            "origin_note": "driver 由动词 drive 加 -er 构成；drive 源自古英语 drīfan“驱赶、推动”。-er 可追溯到古英语 -ere。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/driver",
+              "https://en.wiktionary.org/wiki/drive",
+              "https://en.wiktionary.org/wiki/-er"
+            ]
+          },
+          "creator": {
+            "memory": "create（创造）+ -or（做事的人）：创造事物的人 → 创作者。",
+            "caution": "create 加 -or 时要去掉词尾 e，拼写是 creat- + -or。首字母大写的 Creator 常指“造物主”，本课取一般义“创造者”。注意 -or 不是可以随意替换 -er 的拼写变体。",
+            "syllables": [
+              "cre",
+              "a",
+              "tor"
+            ],
+            "phonetic": "kri:'eitә(r)",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "creat",
+                "kind": "base",
+                "meaning": "创造（create 去尾 e 的词干）"
+              },
+              {
+                "text": "or",
+                "kind": "suffix",
+                "meaning": "做事的人"
+              }
+            ],
+            "origin_note": "creator 经中古英语和古法语进入英语，来自拉丁 creātor，是 creō“创造、产生”的施事名词；-or 表示做事的人。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/creator",
+              "https://en.wiktionary.org/wiki/-or"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "er-or-root",
+          "nodes": [
+            {
+              "id": "er-or-root",
+              "kind": "root",
+              "title": "-er/-or",
+              "meaning": "做……的人/物 · 古英语 -ere / 拉丁 -or"
+            },
+            {
+              "id": "person-er-rule",
+              "kind": "rule",
+              "title": "人称 -er",
+              "meaning": "动词 + -er：做事的人（teach、drive）"
+            },
+            {
+              "id": "thing-er-rule",
+              "kind": "rule",
+              "title": "工具 -er",
+              "meaning": "动词 + -er：做事的物（compute）"
+            },
+            {
+              "id": "person-or-rule",
+              "kind": "rule",
+              "title": "人称 -or",
+              "meaning": "动词 + -or：做事的人（act、create）"
+            },
+            {
+              "id": "teacher",
+              "kind": "word",
+              "word": "teacher"
+            },
+            {
+              "id": "actor",
+              "kind": "word",
+              "word": "actor"
+            },
+            {
+              "id": "computer",
+              "kind": "word",
+              "word": "computer"
+            },
+            {
+              "id": "driver",
+              "kind": "word",
+              "word": "driver"
+            },
+            {
+              "id": "creator",
+              "kind": "word",
+              "word": "creator"
+            }
+          ],
+          "edges": [
+            {
+              "source": "er-or-root",
+              "target": "person-er-rule",
+              "label": "人 + -er",
+              "explanation": "-er 加在动词后，表示做这个动作的人；这是本课后缀最典型的人称用法。",
+              "basis": "grouping"
+            },
+            {
+              "source": "er-or-root",
+              "target": "thing-er-rule",
+              "label": "物 + -er",
+              "explanation": "-er 也可指执行动作的工具或设备；computer 就是“执行计算的设备”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "er-or-root",
+              "target": "person-or-rule",
+              "label": "人 + -or",
+              "explanation": "-or 同样表示做事的人，但主要出现在经法语或拉丁语进入英语的词里。",
+              "basis": "grouping"
+            },
+            {
+              "source": "person-er-rule",
+              "target": "teacher",
+              "label": "teach + -er",
+              "explanation": "teach“教”加 -er“做事的人”，得到“教师”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "person-er-rule",
+              "target": "driver",
+              "label": "driv- + -er（去尾 e）",
+              "explanation": "drive“驾驶”去掉词尾 e，加 -er“做事的人”，得到“驾驶员”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "thing-er-rule",
+              "target": "computer",
+              "label": "comput- + -er（去尾 e）",
+              "explanation": "compute“计算”去掉词尾 e，加 -er，表示执行计算的设备。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "person-or-rule",
+              "target": "actor",
+              "label": "act + -or",
+              "explanation": "act“行动、表演”加 -or“做事的人”，得到“演员”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "person-or-rule",
+              "target": "creator",
+              "label": "creat- + -or（去尾 e）",
+              "explanation": "create“创造”去掉词尾 e，加 -or“做事的人”，得到“创作者”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-er 与 -or 都是施事后缀，都能表示“做……的人/物”，但来源不同。-er 可追溯到古英语 -ere，能产性强，也可从指人扩展到指工具；-or 经古法语和拉丁语进入英语，来自拉丁 -ātor/-tor，多见于拉丁来源的词。teacher 直接加 -er，driver、computer 去尾 e 加 -er；actor 直接加 -or，creator 去尾 e 加 -or。",
+          "stages": [
+            {
+              "label": "古英语 -ere",
+              "meaning": "施事后缀，构成做某事的人"
+            },
+            {
+              "label": "拉丁 -ātor / -tor",
+              "meaning": "经古法语进入英语，形成 -or 施事后缀"
+            },
+            {
+              "label": "现代英语分工",
+              "meaning": "-er 能产并可指工具；-or 多保留在借词中"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-er",
+            "https://en.wiktionary.org/wiki/-or",
+            "https://en.wiktionary.org/wiki/teacher",
+            "https://en.wiktionary.org/wiki/actor"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "rad-ras-family",
+      "version": 1,
+      "title": "rad/ras：根与刮擦两个来源",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 rad/ras：radical、eradicate、radish 来自拉丁 radix（属格 radicis）“根”；erase、abrade 来自拉丁 radere“刮、擦”，其过去分词词干是 ras-。两组拼写相近但词源不同，本课用两条规则分支分开；不要把 radish 的 -ish 当现代后缀，也不要把两组当成同一条派生链。",
+      "senses": [
+        {
+          "word": "eradicate",
+          "pos": "verb",
+          "definition_zh": "彻底根除；消灭（问题、疾病等）",
+          "definition_en": "To remove or destroy something completely, especially a problem or disease.",
+          "example_en": "The campaign aims to eradicate malaria from the region within ten years.",
+          "example_zh": "这项运动的目标是在十年内从该地区根除疟疾。",
+          "prompt": "The campaign aims to ___ malaria from the region within ten years.",
+          "answer": [
+            "eradicate"
+          ],
+          "sense_key": "eradicate-rad-root-network",
+          "domain": "rad-root-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/eradicate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "radical",
+          "pos": "adjective",
+          "definition_zh": "根本性的；彻底的，影响事物基本性质的",
+          "definition_en": "Fundamental and far-reaching; affecting the basic nature of something.",
+          "example_en": "The report calls for radical changes to the way the city manages waste.",
+          "example_zh": "报告呼吁彻底改变这座城市的垃圾处理方式。",
+          "prompt": "The report calls for ___ changes to the way the city manages waste.",
+          "answer": [
+            "radical"
+          ],
+          "sense_key": "radical-rad-root-network",
+          "domain": "rad-root-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/radical"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "erase",
+          "pos": "verb",
+          "definition_zh": "擦掉；抹去（字迹、痕迹或数据）",
+          "definition_en": "To remove writing, marks, or data completely.",
+          "example_en": "Please erase the wrong answer before writing the correct one.",
+          "example_zh": "请先擦掉错误答案，再写正确答案。",
+          "prompt": "Please ___ the wrong answer before writing the correct one.",
+          "answer": [
+            "erase"
+          ],
+          "sense_key": "erase-ras-scrape-network",
+          "domain": "ras-scrape-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/erase"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "abrade",
+          "pos": "verb",
+          "definition_zh": "磨损；擦伤（表面）",
+          "definition_en": "To wear away or damage a surface by rubbing or friction.",
+          "example_en": "Wind-blown sand can abrade the surface of the stone over many years.",
+          "example_zh": "风吹来的沙子经年累月会磨损石头表面。",
+          "prompt": "Wind-blown sand can ___ the surface of the stone over many years.",
+          "answer": [
+            "abrade"
+          ],
+          "sense_key": "abrade-ras-scrape-network",
+          "domain": "ras-scrape-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/abrade"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "radish",
+          "pos": "noun",
+          "definition_zh": "小萝卜；萝卜（一种根菜）",
+          "definition_en": "A small root vegetable, usually red or white, with a sharp, slightly hot taste.",
+          "example_en": "He added a sliced radish to the salad for extra crunch.",
+          "example_zh": "他往沙拉里加了一片小萝卜，增加爽脆口感。",
+          "prompt": "He added a sliced ___ to the salad for extra crunch.",
+          "answer": [
+            "radish"
+          ],
+          "sense_key": "radish-rad-root-network",
+          "domain": "rad-root-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/radish"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "rad/ras：根与刮擦两个来源",
+        "focus": "rad/ras",
+        "note": "从左向右沿规则学习。rad- 既出现在表示“根”的 radix 词族，也出现在表示“刮”的 radere 词族（过去分词词干 ras-）；两条分支词源不同，箭头只表示现代学习分组与构词，不代表同一条历史派生链。",
+        "nodes": [
+          {
+            "word": "eradicate",
+            "label": "根除"
+          },
+          {
+            "word": "radical",
+            "label": "根本的"
+          },
+          {
+            "word": "erase",
+            "label": "抹去"
+          },
+          {
+            "word": "abrade",
+            "label": "磨损"
+          },
+          {
+            "word": "radish",
+            "label": "小萝卜"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "eradicate": {
+            "memory": "e-（出）+ radic-（根）+ -ate（动词）：把根拔出来 → 彻底根除。",
+            "caution": "e- 是 ex- 的变体，不是“电子”的 e-；eradicate 比 remove 更强调彻底、连根清除，常搭配 disease、poverty 等。",
+            "syllables": [
+              "e",
+              "rad",
+              "i",
+              "cate"
+            ],
+            "phonetic": "i'rædikeit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "e",
+                "kind": "prefix",
+                "meaning": "出；去掉（ex- 的变体）"
+              },
+              {
+                "text": "radic",
+                "kind": "root",
+                "meaning": "根（拉丁 radix 的词干）"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词后缀"
+              }
+            ],
+            "origin_note": "来自拉丁 eradicare，ex-（e-）“出”+ radix/radic-“根”，原意是连根拔除。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/eradicate"
+            ]
+          },
+          "radical": {
+            "memory": "radic-（根）+ -al（……的）：从根上来的 → 根本的、彻底的。",
+            "caution": "radical 也常作名词“激进分子”；本课取形容词“根本的、彻底的”。它与 radish 同源，但现代语义已分化。",
+            "syllables": [
+              "rad",
+              "i",
+              "cal"
+            ],
+            "phonetic": "'rædikl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "radic",
+                "kind": "root",
+                "meaning": "根（拉丁 radix 的词干）"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "形容词后缀"
+              }
+            ],
+            "origin_note": "来自晚期拉丁 radicalis，源于拉丁 radix/radic-“根”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/radical"
+            ]
+          },
+          "erase": {
+            "memory": "e-（去掉）+ rase（刮）：刮掉字迹 → 抹去。",
+            "caution": "erase 不是 e- + race；rase 与拉丁 radere“刮”相关，不要按“比赛”理解。计算机语境也可指擦除数据。",
+            "syllables": [
+              "e",
+              "rase"
+            ],
+            "phonetic": "i'reis",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "e",
+                "kind": "prefix",
+                "meaning": "出；去掉（ex- 的变体）"
+              },
+              {
+                "text": "rase",
+                "kind": "root",
+                "meaning": "刮、擦（拉丁 radere 的词干 ras-）"
+              }
+            ],
+            "origin_note": "来自拉丁 erasus（eradere 的过去分词），e-“出、去掉”+ radere“刮”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/erase"
+            ]
+          },
+          "abrade": {
+            "memory": "ab-（离开）+ rade（刮）：把表面刮走 → 磨损。",
+            "caution": "abrade 重音在第二音节；不要与 braid“辫子”混淆。名词 abrasion 中 rad- 拼作 ras-。",
+            "syllables": [
+              "a",
+              "brade"
+            ],
+            "phonetic": "ә'breid",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ab",
+                "kind": "prefix",
+                "meaning": "离开"
+              },
+              {
+                "text": "rade",
+                "kind": "root",
+                "meaning": "刮、擦（拉丁 radere）"
+              }
+            ],
+            "origin_note": "来自拉丁 abradere，ab-“离开”+ radere“刮”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/abrade"
+            ]
+          },
+          "radish": {
+            "memory": "radish 是根菜，整词可追到拉丁 radix“根”；先记“萝卜是根”这个意象。",
+            "caution": "不要把 radish 拆成 rad + -ish：这里的 -ish 不是英语后缀，radish 是经古英语 rædic 整体借入的词。",
+            "syllables": [
+              "rad",
+              "ish"
+            ],
+            "phonetic": "'rædiʃ",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "radish",
+                "kind": "base",
+                "meaning": "整体借入；源自拉丁 radix“根”"
+              }
+            ],
+            "origin_note": "古英语 rædic 借自拉丁 radix（属格 radicis）“根”，现代形式为 radish；词尾不是英语后缀 -ish。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/radish"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "rad-ras-root",
+          "nodes": [
+            {
+              "id": "rad-ras-root",
+              "kind": "root",
+              "title": "rad/ras",
+              "meaning": "根 · 刮（两个拉丁来源）"
+            },
+            {
+              "id": "root-rule",
+              "kind": "rule",
+              "title": "根 · radix",
+              "meaning": "radic-：根 → 根本、根除、根菜"
+            },
+            {
+              "id": "scrape-rule",
+              "kind": "rule",
+              "title": "刮 · radere",
+              "meaning": "ras-/rad-：刮、擦 → 抹去、磨损"
+            },
+            {
+              "id": "eradicate",
+              "kind": "word",
+              "word": "eradicate"
+            },
+            {
+              "id": "radical",
+              "kind": "word",
+              "word": "radical"
+            },
+            {
+              "id": "erase",
+              "kind": "word",
+              "word": "erase"
+            },
+            {
+              "id": "abrade",
+              "kind": "word",
+              "word": "abrade"
+            },
+            {
+              "id": "radish",
+              "kind": "word",
+              "word": "radish"
+            }
+          ],
+          "edges": [
+            {
+              "source": "rad-ras-root",
+              "target": "root-rule",
+              "label": "根 · radix",
+              "explanation": "eradicate、radical、radish 都回到拉丁 radix（属格 radicis）“根”；这条分支表示从“根”发展出的意义。",
+              "basis": "grouping"
+            },
+            {
+              "source": "rad-ras-root",
+              "target": "scrape-rule",
+              "label": "刮 · radere",
+              "explanation": "erase、abrade 回到拉丁 radere（过去分词词干 ras-）“刮、擦”。它与 radix“根”是两个不同词源，只是拼写相近，不能合成一条派生链。",
+              "basis": "grouping"
+            },
+            {
+              "source": "root-rule",
+              "target": "eradicate",
+              "label": "e- + radic- + -ate",
+              "explanation": "e- 是 ex- 的变体，表示“出”；radic- 表示“根”；-ate 构成动词。把根拔出来，就是彻底根除。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "root-rule",
+              "target": "radical",
+              "label": "radic- + -al",
+              "explanation": "拉丁词干 radic-（根）加 -al（……的），得到“根本的”；现代英语中也可引申为“彻底的、激进的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "root-rule",
+              "target": "radish",
+              "label": "radix → rædic → radish",
+              "explanation": "radish 经古英语 rædic 从拉丁 radix“根”整体借入；现代词尾不是英语后缀 -ish，不能拆成 rad + -ish 的现代派生。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/radish"
+              ]
+            },
+            {
+              "source": "scrape-rule",
+              "target": "erase",
+              "label": "e- + rase（刮）",
+              "explanation": "e-（ex- 的变体）表示“去掉”；rase 来自拉丁 radere 的过去分词词干 ras-，意为“刮”。刮掉字迹就是抹去。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "scrape-rule",
+              "target": "abrade",
+              "label": "ab- + rade（刮）",
+              "explanation": "ab- 表示“离开”；rade 来自拉丁 radere“刮”。把表面刮走，就是磨损、擦伤。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "rad/ras 课把两个拉丁来源放在一起：radix（属格 radicis）“根”产生 radical、eradicate、radish；radere（过去分词词干 ras-）“刮、擦”产生 erase、abrade。英语通过法语或拉丁语借入这些词，现代拼写可借助 radic-/ras-/rad- 识别，但不能把两组当成同一个词根。",
+          "stages": [
+            {
+              "label": "拉丁 radix",
+              "meaning": "根（属格 radicis）"
+            },
+            {
+              "label": "拉丁 radere",
+              "meaning": "刮、擦（过去分词词干 ras-）"
+            },
+            {
+              "label": "英语借入",
+              "meaning": "两组词分别进入英语，现代拼写仍可辨认 radic-/ras-"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/eradicate",
+            "https://en.wiktionary.org/wiki/radical",
+            "https://en.wiktionary.org/wiki/erase",
+            "https://en.wiktionary.org/wiki/abrade",
+            "https://en.wiktionary.org/wiki/radish"
+          ]
+        }
+      }
+    }
+  ]
+}

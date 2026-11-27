@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "dom-suffix",
+      "version": 1,
+      "title": "-dom：状态与领域的后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -dom：它是英语本土的古英语后缀 -dōm，与名词 doom 同源，加在形容词、动词或名词后构成抽象名词。free、wise、bore 走“状态/性质”分支，king、official 走“领域/群体”分支；boredom、officialdom 说明这个后缀在现代英语里仍能构成新词。",
+      "senses": [
+        {
+          "word": "freedom",
+          "pos": "noun",
+          "definition_zh": "自由；不受控制、限制或监禁的状态",
+          "definition_en": "The state of being free, not controlled, limited, or imprisoned by others.",
+          "example_en": "The new law gave citizens more freedom to choose where they work.",
+          "example_zh": "新法律赋予公民更多选择工作地点的自由。",
+          "prompt": "The new law gave citizens more ___ to choose where they work.",
+          "answer": [
+            "freedom"
+          ],
+          "sense_key": "freedom-dom-suffix-network",
+          "domain": "dom-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/freedom"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "kingdom",
+          "pos": "noun",
+          "definition_zh": "王国；由国王或女王统治的国家",
+          "definition_en": "A country or state ruled by a king or queen.",
+          "example_en": "The kingdom was known for its strong navy and busy ports.",
+          "example_zh": "这个王国以强大的海军和繁忙的港口闻名。",
+          "prompt": "The ___ was known for its strong navy and busy ports.",
+          "answer": [
+            "kingdom"
+          ],
+          "sense_key": "kingdom-dom-suffix-network",
+          "domain": "dom-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/kingdom"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "wisdom",
+          "pos": "noun",
+          "definition_zh": "智慧；运用知识和经验作出明智判断的能力",
+          "definition_en": "The ability to use knowledge and experience to make sensible judgments.",
+          "example_en": "She questioned the wisdom of buying a car she could not afford.",
+          "example_zh": "她质疑买一辆自己负担不起的汽车是否明智。",
+          "prompt": "She questioned the ___ of buying a car she could not afford.",
+          "answer": [
+            "wisdom"
+          ],
+          "sense_key": "wisdom-dom-suffix-network",
+          "domain": "dom-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/wisdom"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "boredom",
+          "pos": "noun",
+          "definition_zh": "厌倦；感到无聊、无事可做的状态",
+          "definition_en": "The state of feeling bored or tired because nothing interests you.",
+          "example_en": "The long lecture filled the audience with boredom.",
+          "example_zh": "漫长的讲座让听众感到厌倦。",
+          "prompt": "The long lecture filled the audience with ___.",
+          "answer": [
+            "boredom"
+          ],
+          "sense_key": "boredom-dom-suffix-network",
+          "domain": "dom-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/boredom"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "officialdom",
+          "pos": "noun",
+          "definition_zh": "官场；官员群体，尤指被视为官僚体系的官员",
+          "definition_en": "Officials as a group, especially when considered as a slow or self-interested bureaucracy.",
+          "example_en": "The reform was slowed by resistance from officialdom.",
+          "example_zh": "改革因官僚体系的阻力而放缓。",
+          "prompt": "The reform was slowed by resistance from ___.",
+          "answer": [
+            "officialdom"
+          ],
+          "sense_key": "officialdom-dom-suffix-network",
+          "domain": "dom-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/officialdom"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-dom：状态与领域的后缀",
+        "focus": "-dom",
+        "note": "从左向右沿规则学习。箭头表示现代形式分解与学习分支：free、wis、king 是词干加 -dom；boredom、officialdom 是近代继续使用同一后缀构成的新词。-dom 是本土日耳曼语后缀，不按拉丁借词后缀处理。",
+        "nodes": [
+          {
+            "word": "freedom",
+            "label": "自由"
+          },
+          {
+            "word": "kingdom",
+            "label": "王国"
+          },
+          {
+            "word": "wisdom",
+            "label": "智慧"
+          },
+          {
+            "word": "boredom",
+            "label": "厌倦"
+          },
+          {
+            "word": "officialdom",
+            "label": "官场；官僚群体"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "freedom": {
+            "memory": "free（自由的）+ -dom（状态）：处于自由的状态。",
+            "caution": "freedom 通常不可数；指多项具体自由时可用复数 freedoms，如 press freedoms。",
+            "syllables": [
+              "free",
+              "dom"
+            ],
+            "phonetic": "'fri:dәm",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "free",
+                "kind": "base",
+                "meaning": "自由的"
+              },
+              {
+                "text": "dom",
+                "kind": "suffix",
+                "meaning": "状态；性质"
+              }
+            ],
+            "origin_note": "freedom 来自古英语 frēodōm，由 frēo“自由的”加 -dōm“状态、法令”构成；-dōm 与名词 doom 同源。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/freedom"
+            ]
+          },
+          "kingdom": {
+            "memory": "king（国王）+ -dom（领域、身份）：国王统治的领域。",
+            "caution": "kingdom 还可指生物分类的“界”，也可引申指某个领域；本课取“王国”义。",
+            "syllables": [
+              "king",
+              "dom"
+            ],
+            "phonetic": "'kiŋdәm",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "king",
+                "kind": "base",
+                "meaning": "国王"
+              },
+              {
+                "text": "dom",
+                "kind": "suffix",
+                "meaning": "领域；身份"
+              }
+            ],
+            "origin_note": "kingdom 来自古英语 cyningdōm，由 cyning“国王”加 -dōm 构成；现代拼写把 cyning 变为 king。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/kingdom"
+            ]
+          },
+          "wisdom": {
+            "memory": "wise（明智的）的词干 wis- + -dom（性质）：明智的性质 → 智慧。",
+            "caution": "拼写是 wis + dom；wise 加后缀时词尾 e 脱落，不要写成 wisedom。",
+            "syllables": [
+              "wis",
+              "dom"
+            ],
+            "phonetic": "'wizdәm",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "wis",
+                "kind": "base",
+                "meaning": "wise 去掉词尾 e 的词干"
+              },
+              {
+                "text": "dom",
+                "kind": "suffix",
+                "meaning": "性质；状态"
+              }
+            ],
+            "origin_note": "wisdom 来自古英语 wīsdōm，由 wīs“明智的”加 -dōm 构成；现代拼写中 wise 的词尾 e 不出现。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/wisdom"
+            ]
+          },
+          "boredom": {
+            "memory": "bore（使厌烦）+ -dom（状态）：被厌倦占据的状态。",
+            "caution": "boredom 是名词；boring 是形容词，bore 是动词/名词，不要把 boring 放在名词位置。",
+            "syllables": [
+              "bore",
+              "dom"
+            ],
+            "phonetic": "'bɒ:dәm",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "bore",
+                "kind": "base",
+                "meaning": "使厌烦"
+              },
+              {
+                "text": "dom",
+                "kind": "suffix",
+                "meaning": "状态"
+              }
+            ],
+            "origin_note": "boredom 是近代由动词 bore“使厌烦”加 -dom 构成的抽象名词；bore 这一义项本身的来源不确定，本课只确认现代构词关系。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/boredom"
+            ]
+          },
+          "officialdom": {
+            "memory": "official（官员）+ -dom（群体、领域）：官员群体 → 官场、官僚体系。",
+            "caution": "officialdom 是集合名词，通常不用复数；常带贬义，指官僚群体而非单个官员。",
+            "syllables": [
+              "of",
+              "fi",
+              "cial",
+              "dom"
+            ],
+            "phonetic": "ә'fiʃәldәm",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "official",
+                "kind": "base",
+                "meaning": "官员；官方的"
+              },
+              {
+                "text": "dom",
+                "kind": "suffix",
+                "meaning": "群体；领域"
+              }
+            ],
+            "origin_note": "officialdom 由 official 加 -dom 构成，是近代英语中表示官员群体或官僚体系的集合名词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/officialdom"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "dom-root",
+          "nodes": [
+            {
+              "id": "dom-root",
+              "kind": "root",
+              "title": "-dom",
+              "meaning": "状态；领域 · 古英语 -dōm"
+            },
+            {
+              "id": "state-rule",
+              "kind": "rule",
+              "title": "状态 · 性质",
+              "meaning": "-dom 加在形容词或动词后：处于某种状态"
+            },
+            {
+              "id": "domain-rule",
+              "kind": "rule",
+              "title": "领域 · 群体",
+              "meaning": "-dom 加在名词后：领域、身份或群体"
+            },
+            {
+              "id": "freedom",
+              "kind": "word",
+              "word": "freedom"
+            },
+            {
+              "id": "wisdom",
+              "kind": "word",
+              "word": "wisdom"
+            },
+            {
+              "id": "boredom",
+              "kind": "word",
+              "word": "boredom"
+            },
+            {
+              "id": "kingdom",
+              "kind": "word",
+              "word": "kingdom"
+            },
+            {
+              "id": "officialdom",
+              "kind": "word",
+              "word": "officialdom"
+            }
+          ],
+          "edges": [
+            {
+              "source": "dom-root",
+              "target": "state-rule",
+              "label": "状态 · 性质",
+              "explanation": "把 -dom 加在形容词或动词后，表示处于某种状态或具有某种性质。",
+              "basis": "grouping"
+            },
+            {
+              "source": "dom-root",
+              "target": "domain-rule",
+              "label": "领域 · 群体",
+              "explanation": "把 -dom 加在名词后，表示领域、身份或一群人。",
+              "basis": "grouping"
+            },
+            {
+              "source": "state-rule",
+              "target": "freedom",
+              "label": "free + -dom",
+              "explanation": "free“自由的”加 -dom“状态”，得到自由这一状态；该词继承自古英语 frēodōm。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "state-rule",
+              "target": "wisdom",
+              "label": "wis- + -dom",
+              "explanation": "wise“明智的”加 -dom“性质”，拼写中词尾 e 脱落，得到智慧。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "state-rule",
+              "target": "boredom",
+              "label": "bore + -dom",
+              "explanation": "bore“使厌烦”加 -dom“状态”，得到厌倦；这是近代用同一后缀构成的名词。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "domain-rule",
+              "target": "kingdom",
+              "label": "king + -dom",
+              "explanation": "king“国王”加 -dom“领域”，得到国王统治的王国；该词继承自古英语 cyningdōm。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "domain-rule",
+              "target": "officialdom",
+              "label": "official + -dom",
+              "explanation": "official“官员”加 -dom“群体”，得到官员群体、官场；这是近代构成的名词。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-dom 是英语本土的日耳曼语后缀，来自古英语 -dōm，与名词 dōm“判断、法令、状态”（现代 doom）同源。它加在形容词、动词或名词后构成抽象名词，表示状态与性质（freedom、wisdom、boredom）或领域与群体（kingdom、officialdom）；与拉丁借词后缀不同，-dom 在现代英语中仍有构词能力。",
+          "stages": [
+            {
+              "label": "古英语 -dōm",
+              "meaning": "与 dōm“判断、法令”相关，构成表示状态、身份的抽象名词"
+            },
+            {
+              "label": "中古英语 -dom",
+              "meaning": "延续状态、身份与领域义，freedom、kingdom、wisdom 等沿用至今"
+            },
+            {
+              "label": "现代英语 -dom",
+              "meaning": "仍可构成新词，如 boredom、officialdom"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-dom",
+            "https://en.wiktionary.org/wiki/freedom",
+            "https://en.wiktionary.org/wiki/kingdom",
+            "https://en.wiktionary.org/wiki/wisdom"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,439 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "uni-prefix",
+      "version": 1,
+      "title": "uni-：一与单一前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 uni-：核心是拉丁 unus“一”，前缀形式 uni- 表示“一、单一”。uniform 把“一”用在形式上，指同一形式、统一；unite 来自拉丁 unire“使成为一”，指联合；universe 借自拉丁 universum“转合为一”，指宇宙这个整体；unilateral 把“一”用在边上，指只涉及一方；unicorn 把“一”用在角上，指独角兽。五词共享“一”的核心，但借入路径不同：unite、universe、unicorn 是整词借入，不要硬套现代 uni- 加词根的拼装规则。",
+      "senses": [
+        {
+          "word": "uniform",
+          "pos": "adjective",
+          "definition_zh": "形状、大小或标准一致的；统一的、一律的",
+          "definition_en": "Having the same form, size, or standard as others; not varying.",
+          "example_en": "The new boxes are uniform in size, so they stack easily.",
+          "example_zh": "新盒子尺寸一致，因此很容易堆叠。",
+          "prompt": "The new boxes are ___ in size, so they stack easily.",
+          "answer": [
+            "uniform"
+          ],
+          "sense_key": "uniform-uni-prefix-network",
+          "domain": "uni-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/uniform"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "unite",
+          "pos": "verb",
+          "definition_zh": "使结合成一个整体；联合、团结",
+          "definition_en": "To join people or things together so that they form one whole.",
+          "example_en": "The two neighborhoods united to rebuild the damaged playground.",
+          "example_zh": "两个社区联合起来重建受损的游乐场。",
+          "prompt": "The two neighborhoods ___ to rebuild the damaged playground.",
+          "answer": [
+            "unite"
+          ],
+          "sense_key": "unite-uni-prefix-network",
+          "domain": "uni-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/unite"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "universe",
+          "pos": "noun",
+          "definition_zh": "宇宙；一切空间及其中事物的总体",
+          "definition_en": "All of space and everything in it, including the earth and the stars.",
+          "example_en": "Astronomers study how the universe has changed over time.",
+          "example_zh": "天文学家研究宇宙如何随时间变化。",
+          "prompt": "Astronomers study how the ___ has changed over time.",
+          "answer": [
+            "universe"
+          ],
+          "sense_key": "universe-uni-prefix-network",
+          "domain": "uni-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/universe"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "unilateral",
+          "pos": "adjective",
+          "definition_zh": "由一方单独作出或实施的；单方面的、单边的",
+          "definition_en": "Done by one person, group, or country without the agreement of the others involved.",
+          "example_en": "The landlord made a unilateral decision to raise the rent.",
+          "example_zh": "房东单方面决定提高租金。",
+          "prompt": "The landlord made a ___ decision to raise the rent.",
+          "answer": [
+            "unilateral"
+          ],
+          "sense_key": "unilateral-uni-prefix-network",
+          "domain": "uni-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/unilateral"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "unicorn",
+          "pos": "noun",
+          "definition_zh": "神话中形似马、额前长着一只角的动物；独角兽",
+          "definition_en": "A mythical animal that looks like a horse with a single horn on its forehead.",
+          "example_en": "The children drew a unicorn standing beside a rainbow.",
+          "example_zh": "孩子们画了一只站在彩虹旁的独角兽。",
+          "prompt": "The children drew a ___ standing beside a rainbow.",
+          "answer": [
+            "unicorn"
+          ],
+          "sense_key": "unicorn-uni-prefix-network",
+          "domain": "uni-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/unicorn"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "uni-：一与单一前缀",
+        "focus": "uni-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；unite、universe、unicorn 是历史借入，边上标注来源，不把它们当成现代英语用 uni- 自由拼装的新词。uniform 与 unilateral 可按现代形式理解。",
+        "nodes": [
+          {
+            "word": "uniform",
+            "label": "统一的；一律的"
+          },
+          {
+            "word": "unite",
+            "label": "联合；使成为一"
+          },
+          {
+            "word": "universe",
+            "label": "宇宙"
+          },
+          {
+            "word": "unilateral",
+            "label": "单方面的"
+          },
+          {
+            "word": "unicorn",
+            "label": "独角兽"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "uniform": {
+            "memory": "uni-（一）+ form（形式）：只有一种形式 → 统一的；制服也是“统一着装”。",
+            "caution": "uniform 作名词是“制服”，作形容词是“统一的”；本课取形容词义。不要把它拆成 un- + -iform。",
+            "syllables": [
+              "u",
+              "ni",
+              "form"
+            ],
+            "phonetic": "'ju:nifɒ:m",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "uni",
+                "kind": "prefix",
+                "meaning": "一；单一"
+              },
+              {
+                "text": "form",
+                "kind": "root",
+                "meaning": "形式 · 拉丁 forma"
+              }
+            ],
+            "origin_note": "uniform 经中古法语 uniforme 来自拉丁 uniformis，由 uni-“一”+ forma“形式”构成；“同一形式”引申为统一、一律，名词“制服”是同源的后来用法。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/uniform"
+            ]
+          },
+          "unite": {
+            "memory": "uni-/un- 来自拉丁 unus“一”：把分散的人或事物合成一个整体 → 联合。",
+            "caution": "unite 不是现代英语用 uni- 加 -ite 拼出来的，也不是“unit + e”的规则派生；它来自拉丁 unire，本课把 unite 作为整体词基。",
+            "syllables": [
+              "u",
+              "nite"
+            ],
+            "phonetic": "ju:'nait",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "unite",
+                "kind": "base",
+                "meaning": "整体词基，来自拉丁 unire“使成为一”"
+              }
+            ],
+            "origin_note": "unite 经古法语进入英语，来自拉丁 unire“使成为一”，其词根是 unus“一”；同源的过去分词 unitus 也是 unit 的来源。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/unite"
+            ]
+          },
+          "universe": {
+            "memory": "uni-（一）+ vers（转）：转合为一个整体 → 宇宙。",
+            "caution": "universe 里的 vers 是拉丁 vertere“转”的词干，不是“诗句”verse；英语是整词借入，不要当作现代 uni- + verse 的自由新造词。",
+            "syllables": [
+              "u",
+              "ni",
+              "verse"
+            ],
+            "phonetic": "'ju:nivә:s",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "uni",
+                "kind": "prefix",
+                "meaning": "一；单一"
+              },
+              {
+                "text": "verse",
+                "kind": "root",
+                "meaning": "转 · 拉丁 vertere"
+              }
+            ],
+            "origin_note": "universe 借自拉丁 universum“全部事物、世界”，由 unus“一”+ versus“转向”构成，字面是“转合为一”；英语经古法语进入，属于整词借入。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/universe"
+            ]
+          },
+          "unilateral": {
+            "memory": "uni-（一）+ later（边、侧）+ -al（……的）：只涉及一边 → 单方面的。",
+            "caution": "unilateral 指“一方单独做的”，常带未经他方同意的意味；不要与 uniform“统一的”混淆。",
+            "syllables": [
+              "u",
+              "ni",
+              "lat",
+              "er",
+              "al"
+            ],
+            "phonetic": ".ju:ni'lætәrәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "uni",
+                "kind": "prefix",
+                "meaning": "一；单一"
+              },
+              {
+                "text": "later",
+                "kind": "root",
+                "meaning": "边；侧 · 拉丁 latus"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ],
+            "origin_note": "unilateral 由 uni-“一”加 lateral“边的”构成；lateral 来自拉丁 latus（later-）“边、侧”。现代多形容只由一方作出、不涉及他方同意的决定或行动。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/unilateral"
+            ]
+          },
+          "unicorn": {
+            "memory": "uni-（一）+ corn（角，拉丁 cornu）：只有一只角的动物 → 独角兽。",
+            "caution": "unicorn 里的 corn 是拉丁 cornu“角”，不是现代英语“玉米”；英语经古法语整词借入。",
+            "syllables": [
+              "u",
+              "ni",
+              "corn"
+            ],
+            "phonetic": "'ju:nikɔ:n",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "uni",
+                "kind": "prefix",
+                "meaning": "一；单一"
+              },
+              {
+                "text": "corn",
+                "kind": "root",
+                "meaning": "角 · 拉丁 cornu"
+              }
+            ],
+            "origin_note": "unicorn 经古法语 unicorne 来自拉丁 unicornis，由 uni-“一”+ cornu“角”构成；英语把它作为表示神话动物的整词借入。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/unicorn"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "uni-root",
+          "nodes": [
+            {
+              "id": "uni-root",
+              "kind": "root",
+              "title": "uni-",
+              "meaning": "一；单一 · 拉丁 unus"
+            },
+            {
+              "id": "same-form-rule",
+              "kind": "rule",
+              "title": "同一形式",
+              "meaning": "uni- + form：形式归一 → 统一"
+            },
+            {
+              "id": "one-whole-rule",
+              "kind": "rule",
+              "title": "合为一体 · 整体",
+              "meaning": "拉丁 unire / universum：成为一个整体"
+            },
+            {
+              "id": "one-side-rule",
+              "kind": "rule",
+              "title": "单边 · 一侧",
+              "meaning": "uni- + later-：只涉及一边"
+            },
+            {
+              "id": "one-horn-rule",
+              "kind": "rule",
+              "title": "单角",
+              "meaning": "uni- + corn（角）：一只角"
+            },
+            {
+              "id": "uniform",
+              "kind": "word",
+              "word": "uniform"
+            },
+            {
+              "id": "unite",
+              "kind": "word",
+              "word": "unite"
+            },
+            {
+              "id": "universe",
+              "kind": "word",
+              "word": "universe"
+            },
+            {
+              "id": "unilateral",
+              "kind": "word",
+              "word": "unilateral"
+            },
+            {
+              "id": "unicorn",
+              "kind": "word",
+              "word": "unicorn"
+            }
+          ],
+          "edges": [
+            {
+              "source": "uni-root",
+              "target": "same-form-rule",
+              "label": "同一形式",
+              "explanation": "uni- 表示“一”。把“一”用在形式上，就是同一种形式、标准一致。",
+              "basis": "grouping"
+            },
+            {
+              "source": "uni-root",
+              "target": "one-whole-rule",
+              "label": "合为一体 · 整体",
+              "explanation": "把“一”用在整体上：使分散的人或物成为一个，或把万物看成一个转合的整体。",
+              "basis": "grouping"
+            },
+            {
+              "source": "uni-root",
+              "target": "one-side-rule",
+              "label": "单边 · 一侧",
+              "explanation": "把“一”用在边或方上：只涉及一侧、一方。",
+              "basis": "grouping"
+            },
+            {
+              "source": "uni-root",
+              "target": "one-horn-rule",
+              "label": "单角",
+              "explanation": "把“一”用在角上：只有一只角。",
+              "basis": "grouping"
+            },
+            {
+              "source": "same-form-rule",
+              "target": "uniform",
+              "label": "uni- + form",
+              "explanation": "uni-“一”加 form“形式”，得到“同一形式的、统一的”；英语 uniform 经中古法语来自拉丁 uniformis。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "one-whole-rule",
+              "target": "unite",
+              "label": "拉丁 unire（使成为一）",
+              "explanation": "unite 来自拉丁 unire“使成为一”，源于 unus“一”；不是现代英语用 uni- 加后缀新造的，本课按历史借入标注。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/unite"
+              ]
+            },
+            {
+              "source": "one-whole-rule",
+              "target": "universe",
+              "label": "拉丁 universum（转合为一）",
+              "explanation": "universe 借自拉丁 universum，由 unus“一”+ versus“转向”构成，字面是“转合为一”；英语整词借入。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/universe"
+              ]
+            },
+            {
+              "source": "one-side-rule",
+              "target": "unilateral",
+              "label": "uni- + later- + -al",
+              "explanation": "uni-“一”加拉丁 latus（later-）“边、侧”再加 -al，指只涉及一侧或一方的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "one-horn-rule",
+              "target": "unicorn",
+              "label": "拉丁 unicornis（一角）",
+              "explanation": "unicorn 经古法语来自拉丁 unicornis，由 uni-“一”+ cornu“角”构成；英语整词借入。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/unicorn"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "uni- 的核心是拉丁 unus“一、单一”。uniform 经法语来自拉丁 uniformis（uni- + forma）；unite 来自拉丁 unire“使成为一”；universe 借自拉丁 universum（unus + versus“转”）；unilateral 由 uni- 加 lateral 构成；unicorn 经古法语来自拉丁 unicornis（uni- + cornu“角”）。五词共享“一”的核心，但借入与构词路径不同。",
+          "stages": [
+            {
+              "label": "拉丁 unus",
+              "meaning": "一；单一 · uni- 的词源起点"
+            },
+            {
+              "label": "拉丁与法语借入",
+              "meaning": "uniform、unite、universe、unicorn 作为整体词进入英语"
+            },
+            {
+              "label": "现代组合",
+              "meaning": "unilateral 由 uni- 加 lateral 构成"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/uni-",
+            "https://en.wiktionary.org/wiki/uniform",
+            "https://en.wiktionary.org/wiki/unite",
+            "https://en.wiktionary.org/wiki/universe",
+            "https://en.wiktionary.org/wiki/unilateral",
+            "https://en.wiktionary.org/wiki/unicorn"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "hab-hibit-family",
+      "version": 1,
+      "title": "hab/hibit：持有与拥有词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 hab/hibit：核心是拉丁 habēre“持有、拥有”。habit 来自 habitus“状态、举止”，经中古英语整体借入；inhabit 走 habitāre“居住”；inhibit、exhibit、prohibit 则是 in-、ex-、prō- 与 habēre 的复合，复合词中词干写作 -hibēre。注意 inhabit“居住”与 inhibit“抑制”只差一个字母。",
+      "senses": [
+        {
+          "word": "habit",
+          "pos": "noun",
+          "definition_zh": "因反复而形成、往往不自觉的行为方式或倾向",
+          "definition_en": "A settled way of behaving that is repeated regularly, often without conscious thought.",
+          "example_en": "Checking her phone first thing in the morning has become a habit she wants to break.",
+          "example_zh": "一早醒来就看手机，已成为她想改掉的习惯。",
+          "prompt": "Checking her phone first thing in the morning has become a ___ she wants to break.",
+          "answer": [
+            "habit"
+          ],
+          "sense_key": "habit-hab-network",
+          "domain": "hab-hold-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/habit"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "inhabit",
+          "pos": "verb",
+          "definition_zh": "（人或动物）生活在某个地方；栖居于",
+          "definition_en": "To live in a particular place, especially as a person, animal, or group.",
+          "example_en": "Several species of bats inhabit the caves above the valley.",
+          "example_zh": "几种蝙蝠栖息在山谷上方的洞穴里。",
+          "prompt": "Several species of bats ___ the caves above the valley.",
+          "answer": [
+            "inhabit"
+          ],
+          "sense_key": "inhabit-hab-network",
+          "domain": "hab-hold-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/inhabit"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "inhibit",
+          "pos": "verb",
+          "definition_zh": "抑制、阻碍某种过程、反应或行为",
+          "definition_en": "To prevent or slow down a process, reaction, or behavior.",
+          "example_en": "High levels of stress can inhibit the body's ability to recover.",
+          "example_zh": "压力过大会抑制身体的恢复能力。",
+          "prompt": "High levels of stress can ___ the body's ability to recover.",
+          "answer": [
+            "inhibit"
+          ],
+          "sense_key": "inhibit-hab-network",
+          "domain": "hab-hold-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/inhibit"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "exhibit",
+          "pos": "verb",
+          "definition_zh": "公开展示物品，或表现出某种特征、行为或症状",
+          "definition_en": "To show something publicly, or to display a quality, behavior, or symptom.",
+          "example_en": "Patients with the condition may exhibit mild memory loss.",
+          "example_zh": "患有这种疾病的人可能表现出轻度记忆减退。",
+          "prompt": "Patients with the condition may ___ mild memory loss.",
+          "answer": [
+            "exhibit"
+          ],
+          "sense_key": "exhibit-hab-network",
+          "domain": "hab-hold-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/exhibit"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "prohibit",
+          "pos": "verb",
+          "definition_zh": "（以法律、规定等）正式禁止",
+          "definition_en": "To officially forbid something, especially by law or rule.",
+          "example_en": "The new rules prohibit visitors from taking photographs inside the gallery.",
+          "example_zh": "新规定禁止参观者在画廊内拍照。",
+          "prompt": "The new rules ___ visitors from taking photographs inside the gallery.",
+          "answer": [
+            "prohibit"
+          ],
+          "sense_key": "prohibit-hab-network",
+          "domain": "hab-hold-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/prohibit"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "hab/hibit：持有与拥有词族",
+        "focus": "hab/hibit",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；habit 经中古英语整体借入，单独用历史边说明；hibit 是 hab 在拉丁复合词中的词干变体，不按现代英语自由拆分。",
+        "nodes": [
+          {
+            "word": "habit",
+            "label": "习惯"
+          },
+          {
+            "word": "inhabit",
+            "label": "居住于；栖息"
+          },
+          {
+            "word": "inhibit",
+            "label": "抑制"
+          },
+          {
+            "word": "exhibit",
+            "label": "展示；表现出"
+          },
+          {
+            "word": "prohibit",
+            "label": "禁止"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "habit": {
+            "memory": "hab（持有）+ 拉丁词尾 -itus（见 habitus）：长期“持有”的行为状态 → 习惯。",
+            "caution": "现代英语里 habit 是整体词，不能再把 -it 当作能产后缀；作动词的 habit（给……穿衣）陈旧少见，本课只取名词“习惯”义。",
+            "syllables": [
+              "hab",
+              "it"
+            ],
+            "phonetic": "'hæbit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "hab",
+                "kind": "root",
+                "meaning": "持有"
+              },
+              {
+                "text": "it",
+                "kind": "base",
+                "meaning": "拉丁 habitus 的词尾部分，不单独作现代后缀"
+              }
+            ],
+            "origin_note": "habit 来自中古英语 habit，源自拉丁 habitus“状态、举止、衣着”，与 habēre“持有”相关；古法语 abit 也来自同一拉丁来源。“习惯”义由“惯常状态”发展而来。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/habit"
+            ]
+          },
+          "inhabit": {
+            "memory": "in-（在内）+ habit（拉丁 habitāre“居住”）：住在里面 → 居住、栖息。",
+            "caution": "inhabit 是及物动词，后面直接接地点，不说 inhabit in；它与 inhibit“抑制”只差一个字母，注意区分。",
+            "syllables": [
+              "in",
+              "hab",
+              "it"
+            ],
+            "phonetic": "in'hæbit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "在内"
+              },
+              {
+                "text": "habit",
+                "kind": "base",
+                "meaning": "拉丁 habitāre“居住”的词干，不是英语名词 habit"
+              }
+            ],
+            "origin_note": "inhabit 借自古法语 enhabiter，源自拉丁 inhabitāre，由 in-“在内”+ habitāre“居住”构成；habitāre 是 habēre“持有”的反复动词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/inhabit"
+            ]
+          },
+          "inhibit": {
+            "memory": "in-（向内）+ hibit（持有、按住；hab 的变体）：往里按住 → 抑制。",
+            "caution": "inhibit 与 inhabit“居住”拼写相近但意义不同；hibit 是复合词中的词干变体，不要当成独立单词。",
+            "syllables": [
+              "in",
+              "hi",
+              "bit"
+            ],
+            "phonetic": "in'hibit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "向内"
+              },
+              {
+                "text": "hibit",
+                "kind": "root",
+                "meaning": "持有；按住（hab 的变体）"
+              }
+            ],
+            "origin_note": "inhibit 来自拉丁 inhibitus，是 inhibēre“按住、阻止”的过去分词，由 in-“向内”+ habēre“持有”构成；复合词中词干写作 -hibēre。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/inhibit"
+            ]
+          },
+          "exhibit": {
+            "memory": "ex-（向外）+ hibit（持有）：把东西持到外面给人看 → 展出、表现出。",
+            "caution": "exhibit 作名词时可指展品或展览，本课取动词义；名词“展览”更常用 exhibition，注意词性区别。",
+            "syllables": [
+              "ex",
+              "hi",
+              "bit"
+            ],
+            "phonetic": "ig'zibit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ex",
+                "kind": "prefix",
+                "meaning": "向外"
+              },
+              {
+                "text": "hibit",
+                "kind": "root",
+                "meaning": "持有；持出（hab 的变体）"
+              }
+            ],
+            "origin_note": "exhibit 来自拉丁 exhibitus，是 exhibēre“拿出、呈现”的过去分词，由 ex-“向外”+ habēre“持有”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/exhibit"
+            ]
+          },
+          "prohibit": {
+            "memory": "pro-（在前）+ hibit（持有、挡住）：在前面挡住 → 禁止。",
+            "caution": "prohibit 的常见搭配是 prohibit sb from doing sth，不用 prohibit sb to do；pro- 在这里表示“在前”，不是“支持”。",
+            "syllables": [
+              "pro",
+              "hi",
+              "bit"
+            ],
+            "phonetic": "prә'hibit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pro",
+                "kind": "prefix",
+                "meaning": "在前；向前"
+              },
+              {
+                "text": "hibit",
+                "kind": "root",
+                "meaning": "持有；挡住（hab 的变体）"
+              }
+            ],
+            "origin_note": "prohibit 来自中古英语 prohibiten，源自拉丁 prohibēre“挡住、防止、禁止”，由 prō-“在前”+ habēre“持有”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/prohibit"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "hab-root",
+          "nodes": [
+            {
+              "id": "hab-root",
+              "kind": "root",
+              "title": "hab / hibit",
+              "meaning": "持有；拥有 · habēre"
+            },
+            {
+              "id": "habit-rule",
+              "kind": "rule",
+              "title": "惯常状态 · 习惯",
+              "meaning": "拉丁 habitus：状态、惯常举止"
+            },
+            {
+              "id": "dwell-rule",
+              "kind": "rule",
+              "title": "在内居住",
+              "meaning": "in- + habitāre：住在里面"
+            },
+            {
+              "id": "restrain-rule",
+              "kind": "rule",
+              "title": "向内按住 · 抑制",
+              "meaning": "in- + hibit：往里按住"
+            },
+            {
+              "id": "outward-rule",
+              "kind": "rule",
+              "title": "向外持出 · 展示",
+              "meaning": "ex- + hibit：持到外面"
+            },
+            {
+              "id": "forbid-rule",
+              "kind": "rule",
+              "title": "向前挡住 · 禁止",
+              "meaning": "prō- + hibit：在前面挡住"
+            },
+            {
+              "id": "habit",
+              "kind": "word",
+              "word": "habit"
+            },
+            {
+              "id": "inhabit",
+              "kind": "word",
+              "word": "inhabit"
+            },
+            {
+              "id": "inhibit",
+              "kind": "word",
+              "word": "inhibit"
+            },
+            {
+              "id": "exhibit",
+              "kind": "word",
+              "word": "exhibit"
+            },
+            {
+              "id": "prohibit",
+              "kind": "word",
+              "word": "prohibit"
+            }
+          ],
+          "edges": [
+            {
+              "source": "hab-root",
+              "target": "habit-rule",
+              "label": "惯常状态 · 习惯",
+              "explanation": "habēre 的核心是“持有”。拉丁 habitus 指持续的状态、举止或衣着，英语 habit 由此发展出“习惯”义。",
+              "basis": "grouping"
+            },
+            {
+              "source": "hab-root",
+              "target": "dwell-rule",
+              "label": "在内居住",
+              "explanation": "住在某处可以理解为“在一个地方持续待着”。拉丁 habitāre“居住”正是 habēre 的反复动词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "hab-root",
+              "target": "restrain-rule",
+              "label": "向内按住 · 抑制",
+              "explanation": "in- 表示“向内”，与 habēre“持有、按住”结合，形成“往里按住、约束”的方向。",
+              "basis": "grouping"
+            },
+            {
+              "source": "hab-root",
+              "target": "outward-rule",
+              "label": "向外持出 · 展示",
+              "explanation": "ex- 表示“向外”，把东西持到外面给人看，就是展示、呈现。",
+              "basis": "grouping"
+            },
+            {
+              "source": "hab-root",
+              "target": "forbid-rule",
+              "label": "向前挡住 · 禁止",
+              "explanation": "prō- 表示“在前”，在前面把路挡住、拦住，引申为禁止。",
+              "basis": "grouping"
+            },
+            {
+              "source": "habit-rule",
+              "target": "habit",
+              "label": "拉丁 habitus → habit",
+              "explanation": "habit 经中古英语整体借入，源自拉丁 habitus；不能当作现代英语 hab + it 的自由组合。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/habit"
+              ]
+            },
+            {
+              "source": "dwell-rule",
+              "target": "inhabit",
+              "label": "in- + habit(āre)",
+              "explanation": "in-“在内”+ 拉丁 habitāre“居住”，得到“住在里面、栖居”；现代英语把 inhabit 作整体动词使用。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "restrain-rule",
+              "target": "inhibit",
+              "label": "in- + hibit",
+              "explanation": "in-“向内”+ hibit“持有、按住”，得到“按住、抑制”。hibit 是 hab 在复合词中的词干变体。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "outward-rule",
+              "target": "exhibit",
+              "label": "ex- + hibit",
+              "explanation": "ex-“向外”+ hibit“持有”，得到“持出、展示”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "forbid-rule",
+              "target": "prohibit",
+              "label": "pro- + hibit",
+              "explanation": "prō-“在前”+ hibit“持有、挡住”，得到“在前挡住、禁止”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "hab/hibit 词族的核心是拉丁 habēre“持有、拥有”。habit 来自拉丁 habitus“状态、举止”，经中古英语整体借入；inhabit 借自古法语 enhabiter，源自拉丁 habitāre“居住”；inhibit、exhibit、prohibit 分别是 in-、ex-、prō- 与 habēre 的复合，复合词中词干写作 -hibēre。现代英语中这些词多作为整体词使用，词缀分析主要用于理解和记忆，不等于英语内部新造。",
+          "stages": [
+            {
+              "label": "拉丁 habēre",
+              "meaning": "持有；拥有；保持"
+            },
+            {
+              "label": "拉丁派生与复合",
+              "meaning": "habitus“状态”、habitāre“居住”、inhibere / exhibere / prohibere 等"
+            },
+            {
+              "label": "中古英语与现代词形",
+              "meaning": "habit 经中古英语、inhabit 经古法语借入；inhibit、exhibit、prohibit 经拉丁形式进入英语"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/habit",
+            "https://en.wiktionary.org/wiki/inhabit",
+            "https://en.wiktionary.org/wiki/inhibit",
+            "https://en.wiktionary.org/wiki/exhibit",
+            "https://en.wiktionary.org/wiki/prohibit"
+          ]
+        }
+      }
+    }
+  ]
+}

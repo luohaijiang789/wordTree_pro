@@ -1,0 +1,514 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "fer-family",
+      "version": 1,
+      "title": "fer：携带与承受词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 fer：核心是拉丁 ferre“携带、承受”。先分清 trans- 跨越、ob- 朝向、prae- 在前、re- 回、sub- 在下这五个方向，再看 fertile 的历史词干 fert-；不要把每个含 fer 的词都按现代英语自由拼接。",
+      "senses": [
+        {
+          "word": "transfer",
+          "pos": "verb / noun",
+          "definition_zh": "把人、货物、资金或信息从一处移到另一处；转移、转乘",
+          "definition_en": "To move a person, thing, money, or information from one place, job, or system to another.",
+          "example_en": "She transferred the files to a shared folder before the meeting.",
+          "example_zh": "开会前，她把文件转到了共享文件夹。",
+          "prompt": "Please ___ the files to a shared folder before the meeting.",
+          "answer": [
+            "transfer"
+          ],
+          "sense_key": "transfer-fer-network",
+          "domain": "fer-carry-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/transfer"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "offer",
+          "pos": "verb / noun",
+          "definition_zh": "主动提出给予某物、提供帮助或建议；提供、提议",
+          "definition_en": "To present something for someone to accept or refuse; to propose something.",
+          "example_en": "The company offered him a place on the training programme.",
+          "example_zh": "公司给了他一个参加培训项目的名额。",
+          "prompt": "The company will ___ him a place on the training programme.",
+          "answer": [
+            "offer"
+          ],
+          "sense_key": "offer-fer-network",
+          "domain": "fer-carry-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/offer"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "prefer",
+          "pos": "verb",
+          "definition_zh": "更喜欢；宁愿选择",
+          "definition_en": "To like or want one thing more than another.",
+          "example_en": "I prefer walking to work when the weather is fine.",
+          "example_zh": "天气好的时候，我更喜欢步行上班。",
+          "prompt": "I ___ walking to work when the weather is fine.",
+          "answer": [
+            "prefer"
+          ],
+          "sense_key": "prefer-fer-network",
+          "domain": "fer-carry-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/prefer"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "refer",
+          "pos": "verb",
+          "definition_zh": "提到、指向某人或某事物；查阅（资料）",
+          "definition_en": "To mention or point to someone or something; to look at a source for information.",
+          "example_en": "The report refers to several recent studies on sleep.",
+          "example_zh": "这份报告提到了几项关于睡眠的近期研究。",
+          "prompt": "Please ___ to the notes at the end of the chapter.",
+          "answer": [
+            "refer"
+          ],
+          "sense_key": "refer-fer-network",
+          "domain": "fer-carry-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/refer"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "suffer",
+          "pos": "verb",
+          "definition_zh": "经历痛苦、疾病、损失等不利情况；遭受、忍受",
+          "definition_en": "To experience something painful, harmful, or unpleasant.",
+          "example_en": "Many small businesses suffered during the economic downturn.",
+          "example_zh": "经济低迷期间，许多小企业遭受了损失。",
+          "prompt": "Small businesses often ___ when demand falls sharply.",
+          "answer": [
+            "suffer"
+          ],
+          "sense_key": "suffer-fer-network",
+          "domain": "fer-carry-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/suffer"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "fertile",
+          "pos": "adjective",
+          "definition_zh": "（土地）肥沃的，能出产丰富作物的",
+          "definition_en": "Able to produce healthy plants or crops; rich in nutrients.",
+          "example_en": "The fertile soil along the river supports several crops each year.",
+          "example_zh": "河边的肥沃土壤每年能供养几轮作物。",
+          "prompt": "The ___ soil along the river supports several crops each year.",
+          "answer": [
+            "fertile"
+          ],
+          "sense_key": "fertile-fer-network",
+          "domain": "fer-carry-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/fertile"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "fer：携带与承受词族",
+        "focus": "fer",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；fertile 的 fert- 是历史词干变化，单独用 historical 标注，不把同源词都当作现代英语的自由组合。",
+        "nodes": [
+          {
+            "word": "transfer",
+            "label": "转移；转乘"
+          },
+          {
+            "word": "offer",
+            "label": "提供；提议"
+          },
+          {
+            "word": "prefer",
+            "label": "更喜欢"
+          },
+          {
+            "word": "refer",
+            "label": "提到；查阅"
+          },
+          {
+            "word": "suffer",
+            "label": "遭受；承受"
+          },
+          {
+            "word": "fertile",
+            "label": "肥沃的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "transfer": {
+            "memory": "trans-（跨越）+ fer（携带）：把人和物从一处带过另一处。",
+            "caution": "transfer 可作动词或名词；本课记音按动词重音记录，名词重音在英式英语中常前移，这里不展开。词尾 fer 不是现代英语里能自由造词的成分。",
+            "syllables": [
+              "trans",
+              "fer"
+            ],
+            "phonetic": "træns'fә:",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "trans",
+                "kind": "prefix",
+                "meaning": "跨越"
+              },
+              {
+                "text": "fer",
+                "kind": "root",
+                "meaning": "携带"
+              }
+            ],
+            "origin_note": "transfer 经古法语 transferer 进入英语，源头是拉丁 transferre，trans-“跨越”+ ferre“携带”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/transfer"
+            ]
+          },
+          "offer": {
+            "memory": "of-（ob- 的拼写变化，朝向）+ fer（携带、呈上）：把东西带到别人面前 → 提供、提议。",
+            "caution": "offer 的 of- 不是英语介词 of，而是拉丁 ob- 在 f 前的拼写变化；不要按现代英语 of + fer 理解。",
+            "syllables": [
+              "of",
+              "fer"
+            ],
+            "phonetic": "'ɒfә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "of",
+                "kind": "prefix",
+                "meaning": "ob- 的拼写变化，表示朝向"
+              },
+              {
+                "text": "fer",
+                "kind": "root",
+                "meaning": "携带；呈上"
+              }
+            ],
+            "origin_note": "offer 经古法语 offrir 来自拉丁 offerre，ob-（在 f 前写作 of-）“朝向”+ ferre“携带、呈上”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/offer"
+            ]
+          },
+          "prefer": {
+            "memory": "pre-（在前）+ fer（携带）：把某物放在前面 → 更喜欢。",
+            "caution": "pre- 在这里源于拉丁 prae-“在前”，不是简单的“预先”；prefer 的现代义是“更喜欢”，不是“提前携带”。",
+            "syllables": [
+              "pre",
+              "fer"
+            ],
+            "phonetic": "pri'fә:",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pre",
+                "kind": "prefix",
+                "meaning": "在前（拉丁 prae-）"
+              },
+              {
+                "text": "fer",
+                "kind": "root",
+                "meaning": "携带"
+              }
+            ],
+            "origin_note": "prefer 来自拉丁 praeferre，prae-“在前”+ ferre“携带”，原意是把某物放在前面、优先看待。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/prefer"
+            ]
+          },
+          "refer": {
+            "memory": "re-（回）+ fer（携带）：把话头带回某人或某事物 → 提到、指向。",
+            "caution": "refer 常与 to 搭配；refer to 可表示“提到”“指的是”“查阅”，具体义由上下文决定。本课取“提到、指向”这一组相关用法，不把“转诊”等专门义拆开。",
+            "syllables": [
+              "re",
+              "fer"
+            ],
+            "phonetic": "ri'fә:",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "回"
+              },
+              {
+                "text": "fer",
+                "kind": "root",
+                "meaning": "携带"
+              }
+            ],
+            "origin_note": "refer 经古法语 referer 来自拉丁 referre，re-“回”+ ferre“携带”，原意是带回、把事物归到某处。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/refer"
+            ]
+          },
+          "suffer": {
+            "memory": "suf-（sub- 的拼写变化，在下）+ fer（承受）：在重压之下承担 → 遭受。",
+            "caution": "suf- 不是独立前缀，而是 sub- 在 f 前的拼写变化；不要把 suffer 讲成现代英语里可以随意替换前缀的自由构词。",
+            "syllables": [
+              "suf",
+              "fer"
+            ],
+            "phonetic": "'sʌfә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "suf",
+                "kind": "prefix",
+                "meaning": "sub- 的拼写变化，表示在下"
+              },
+              {
+                "text": "fer",
+                "kind": "root",
+                "meaning": "携带；承受"
+              }
+            ],
+            "origin_note": "suffer 经古法语 souffrir 来自拉丁 sufferre，sub-“在下”+ ferre“携带、承受”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/suffer"
+            ]
+          },
+          "fertile": {
+            "memory": "fert-（ferre 的词干变化，承载、生育）+ -ile（能……的）：能孕育出产物的 → 肥沃的。",
+            "caution": "fertile 与 fer 词族同源，但现代英语不能简单拆成 fer + tile；fert- 是历史词干变化，所以用 base 标注。fertile 还可指能生育的或（想象力）丰富的，本课取土地肥沃义。",
+            "syllables": [
+              "fer",
+              "tile"
+            ],
+            "phonetic": "'fә:tail",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "fert",
+                "kind": "base",
+                "meaning": "ferre 的词干变化：承载、生育"
+              },
+              {
+                "text": "ile",
+                "kind": "suffix",
+                "meaning": "能……的"
+              }
+            ],
+            "origin_note": "fertile 来自拉丁 fertilis“能出产的、肥沃的”，与 ferre“携带、生育”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/fertile"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "fer-root",
+          "nodes": [
+            {
+              "id": "fer-root",
+              "kind": "root",
+              "title": "fer",
+              "meaning": "携带；承受 · ferre"
+            },
+            {
+              "id": "trans-rule",
+              "kind": "rule",
+              "title": "跨越 · 转移",
+              "meaning": "trans- + fer：把人和物带过去"
+            },
+            {
+              "id": "ob-rule",
+              "kind": "rule",
+              "title": "朝向 · 提供",
+              "meaning": "ob-/of- + fer：带到他人面前"
+            },
+            {
+              "id": "prae-rule",
+              "kind": "rule",
+              "title": "在前 · 优先",
+              "meaning": "prae-/pre- + fer：放在前面"
+            },
+            {
+              "id": "re-rule",
+              "kind": "rule",
+              "title": "带回 · 指向",
+              "meaning": "re- + fer：把话头带回"
+            },
+            {
+              "id": "sub-rule",
+              "kind": "rule",
+              "title": "在下 · 承受",
+              "meaning": "sub-/suf- + fer：在重压下承担"
+            },
+            {
+              "id": "fert-rule",
+              "kind": "rule",
+              "title": "承载 · 出产",
+              "meaning": "fert- + -ile：能孕育出产"
+            },
+            {
+              "id": "transfer",
+              "kind": "word",
+              "word": "transfer"
+            },
+            {
+              "id": "offer",
+              "kind": "word",
+              "word": "offer"
+            },
+            {
+              "id": "prefer",
+              "kind": "word",
+              "word": "prefer"
+            },
+            {
+              "id": "refer",
+              "kind": "word",
+              "word": "refer"
+            },
+            {
+              "id": "suffer",
+              "kind": "word",
+              "word": "suffer"
+            },
+            {
+              "id": "fertile",
+              "kind": "word",
+              "word": "fertile"
+            }
+          ],
+          "edges": [
+            {
+              "source": "fer-root",
+              "target": "trans-rule",
+              "label": "带过一处",
+              "explanation": "trans- 表示“跨越”。先看把人和物从一处带到另一处的用法。",
+              "basis": "grouping"
+            },
+            {
+              "source": "fer-root",
+              "target": "ob-rule",
+              "label": "带到面前",
+              "explanation": "ob- 在 f 前写作 of-，表示朝向；把东西带到别人面前，就是提供、提议。",
+              "basis": "grouping"
+            },
+            {
+              "source": "fer-root",
+              "target": "prae-rule",
+              "label": "放在前面",
+              "explanation": "prae- 在法语和英语中写作 pre-，表示“在前”；把某物放在前面，引申为更喜欢。",
+              "basis": "grouping"
+            },
+            {
+              "source": "fer-root",
+              "target": "re-rule",
+              "label": "带回话头",
+              "explanation": "re- 表示“回”。把话头或事物带回某处，就是提到、指向。",
+              "basis": "grouping"
+            },
+            {
+              "source": "fer-root",
+              "target": "sub-rule",
+              "label": "在重压下",
+              "explanation": "sub- 在 f 前写作 suf-，表示“在下”；在重压之下承担，就是遭受、忍受。",
+              "basis": "grouping"
+            },
+            {
+              "source": "fer-root",
+              "target": "fert-rule",
+              "label": "孕育出产",
+              "explanation": "fert- 是 ferre 的词干变化，带“承载、生育”之意；与 -ile 结合表示能出产的。这是历史词干关系，不是现代 fer + tile 的自由拼接。",
+              "basis": "grouping"
+            },
+            {
+              "source": "trans-rule",
+              "target": "transfer",
+              "label": "trans- + fer",
+              "explanation": "trans-“跨越”+ fer“携带”，表示把人、物或信息从一处转移到另一处。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "ob-rule",
+              "target": "offer",
+              "label": "of- + fer",
+              "explanation": "of- 是 ob- 在 f 前的拼写变化，意为“朝向”；fer 为“携带、呈上”，合起来是提供、提议。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "prae-rule",
+              "target": "prefer",
+              "label": "pre- + fer",
+              "explanation": "pre- 源于拉丁 prae-“在前”，加 fer“携带”，原意是放在前面、优先看待，现代义为更喜欢。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "re-rule",
+              "target": "refer",
+              "label": "re- + fer",
+              "explanation": "re-“回”+ fer“携带”，原意是带回；把话头带回某人或某事物，就是提到、指向。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "sub-rule",
+              "target": "suffer",
+              "label": "suf- + fer",
+              "explanation": "suf- 是 sub- 在 f 前的拼写变化，意为“在下”；在下面承担重压，就是遭受、忍受。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "fert-rule",
+              "target": "fertile",
+              "label": "fert- + -ile",
+              "explanation": "fert- 是拉丁 ferre 的词干变化，带“承载、生育”之意；-ile 表示“能……的”。fertile 即能出产的、肥沃的；现代英语不把它按 fer + tile 自由拆分。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/fertile"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "fer 词族的核心是拉丁 ferre“携带、承受”。transfer、offer、prefer、refer、suffer 经法语或拉丁语进入英语，现代拼写仍能辨认方向前缀 + fer 的结构；fertile 来自拉丁 fertilis，词干变为 fert-，与 ferre 同源，但不宜按现代 fer + tile 硬拆。",
+          "stages": [
+            {
+              "label": "拉丁 ferre",
+              "meaning": "携带、承受；也用于“生育、出产”"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "transfer、offer、prefer、refer、suffer 等进入英语"
+            },
+            {
+              "label": "现代词形",
+              "meaning": "方向前缀 + fer 的关联仍可辨认；fertile 保留历史词干 fert-"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/transfer",
+            "https://en.wiktionary.org/wiki/offer",
+            "https://en.wiktionary.org/wiki/prefer",
+            "https://en.wiktionary.org/wiki/refer",
+            "https://en.wiktionary.org/wiki/suffer",
+            "https://en.wiktionary.org/wiki/fertile"
+          ]
+        }
+      }
+    }
+  ]
+}

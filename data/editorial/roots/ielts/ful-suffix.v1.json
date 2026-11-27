@@ -1,0 +1,402 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ful-suffix",
+      "version": 1,
+      "title": "-ful：充满……的形容词后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -ful：它源自古英语 -ful / -full，与 full“充满”同源，加在名词或动词后构成形容词，表示“充满……的、具有……性质的”。use、help、care、power 直接加 -ful；beauty 加 -ful 时 y 变 i，写作 beautiful。full 是独立单词，-ful 是构词后缀，两者同源但用法不同。",
+      "senses": [
+        {
+          "word": "useful",
+          "pos": "adjective",
+          "definition_zh": "有用的；能帮助达到目的的",
+          "definition_en": "Helpful for doing something or achieving a purpose.",
+          "example_en": "This app is useful for learning new words on the bus.",
+          "example_zh": "这个应用适合在公交车上学习新单词。",
+          "prompt": "This app is ___ for learning new words on the bus.",
+          "answer": [
+            "useful"
+          ],
+          "sense_key": "useful-ful-suffix-network",
+          "domain": "ful-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/useful"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "helpful",
+          "pos": "adjective",
+          "definition_zh": "有帮助的；愿意提供帮助的",
+          "definition_en": "Giving help or making it easier for someone to do something.",
+          "example_en": "The librarian gave me some helpful advice about finding sources.",
+          "example_zh": "图书管理员给了我一些关于查找资料的有用建议。",
+          "prompt": "The librarian gave me some ___ advice about finding sources.",
+          "answer": [
+            "helpful"
+          ],
+          "sense_key": "helpful-ful-suffix-network",
+          "domain": "ful-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/helpful"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "beautiful",
+          "pos": "adjective",
+          "definition_zh": "美丽的；令人愉悦的",
+          "definition_en": "Very attractive to look at or listen to.",
+          "example_en": "The garden looks beautiful in the early morning light.",
+          "example_zh": "清晨的光线里，花园看起来很美。",
+          "prompt": "The garden looks ___ in the early morning light.",
+          "answer": [
+            "beautiful"
+          ],
+          "sense_key": "beautiful-ful-suffix-network",
+          "domain": "ful-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/beautiful"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "careful",
+          "pos": "adjective",
+          "definition_zh": "小心的；仔细的",
+          "definition_en": "Giving attention to what you are doing so that you avoid mistakes or danger.",
+          "example_en": "Be careful when you carry the hot soup.",
+          "example_zh": "端热汤时要小心。",
+          "prompt": "Be ___ when you carry the hot soup.",
+          "answer": [
+            "careful"
+          ],
+          "sense_key": "careful-ful-suffix-network",
+          "domain": "ful-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/careful"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "powerful",
+          "pos": "adjective",
+          "definition_zh": "强大的；有影响力的",
+          "definition_en": "Having great strength, force, or influence.",
+          "example_en": "The small device has a powerful battery that lasts for two days.",
+          "example_zh": "这个小设备有一块能续航两天的强劲电池。",
+          "prompt": "The small device has a ___ battery that lasts for two days.",
+          "answer": [
+            "powerful"
+          ],
+          "sense_key": "powerful-ful-suffix-network",
+          "domain": "ful-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/powerful"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-ful：充满……的形容词后缀",
+        "focus": "-ful",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：use、help、care、power 直接加 -ful；beauty 加 -ful 时 y 变 i。full 是独立单词，-ful 是后缀，两者同源但不在同一节点。",
+        "nodes": [
+          {
+            "word": "useful",
+            "label": "有用的"
+          },
+          {
+            "word": "helpful",
+            "label": "有帮助的"
+          },
+          {
+            "word": "beautiful",
+            "label": "美丽的"
+          },
+          {
+            "word": "careful",
+            "label": "小心的"
+          },
+          {
+            "word": "powerful",
+            "label": "强大的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "useful": {
+            "memory": "use（使用；用途）+ -ful（充满……的）：有用途的 → 有用的。",
+            "caution": "useful 是形容词；不要按字面拆成“充满使用”。-ful 在这里表示“具有……性质、充满……的”，不是“装满具体物品”。",
+            "syllables": [
+              "use",
+              "ful"
+            ],
+            "phonetic": "'ju:sful",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "use",
+                "kind": "base",
+                "meaning": "使用；用途"
+              },
+              {
+                "text": "ful",
+                "kind": "suffix",
+                "meaning": "充满……的"
+              }
+            ],
+            "origin_note": "由 use 加 -ful 构成；-ful 源自古英语 -ful / -full，与 full“充满”同源。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/useful",
+              "https://en.wiktionary.org/wiki/-ful"
+            ]
+          },
+          "helpful": {
+            "memory": "help（帮助）+ -ful（充满……的）：愿意给出帮助的 → 有帮助的。",
+            "caution": "helpful 与 helpless 方向相反：-ful 表示“充满……的”，-less 表示“缺少……的”，不要混用。",
+            "syllables": [
+              "help",
+              "ful"
+            ],
+            "phonetic": "'helpful",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "help",
+                "kind": "base",
+                "meaning": "帮助"
+              },
+              {
+                "text": "ful",
+                "kind": "suffix",
+                "meaning": "充满……的"
+              }
+            ],
+            "origin_note": "由 help 加 -ful 构成；中古英语已见 helpful，-ful 源自古英语 -ful / -full。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/helpful",
+              "https://en.wiktionary.org/wiki/-ful"
+            ]
+          },
+          "beautiful": {
+            "memory": "beauty（美）+ -ful（充满……的）：充满美的 → 美丽的。",
+            "caution": "拼写不是 beautyful：beauty 以 y 结尾，加 -ful 时 y 变 i，写作 beauti- + -ful；beautiful 是形容词，beautifully 是副词。",
+            "syllables": [
+              "beau",
+              "ti",
+              "ful"
+            ],
+            "phonetic": "'bju:tiful",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "beauti",
+                "kind": "base",
+                "meaning": "beauty 的词干变化：y → i"
+              },
+              {
+                "text": "ful",
+                "kind": "suffix",
+                "meaning": "充满……的"
+              }
+            ],
+            "origin_note": "由 beauty 加 -ful 构成，拼写中 y 变 i；中古英语已见 bewteful。beauty 经古法语 beauté 进入英语，-ful 源自古英语 -ful / -full。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/beautiful",
+              "https://en.wiktionary.org/wiki/-ful"
+            ]
+          },
+          "careful": {
+            "memory": "care（小心；关心）+ -ful（充满……的）：充满小心的 → 谨慎的。",
+            "caution": "careful 是“小心的、仔细的”；careless 是“粗心的”。不要因为 care 有“关心”义就理解成“充满关爱的”。",
+            "syllables": [
+              "care",
+              "ful"
+            ],
+            "phonetic": "'kєәful",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "care",
+                "kind": "base",
+                "meaning": "小心；关心"
+              },
+              {
+                "text": "ful",
+                "kind": "suffix",
+                "meaning": "充满……的"
+              }
+            ],
+            "origin_note": "中古英语 careful 可追溯到古英语 carful；由 care 加 -ful 构成，-ful 源自古英语 -ful / -full。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/careful",
+              "https://en.wiktionary.org/wiki/-ful"
+            ]
+          },
+          "powerful": {
+            "memory": "power（力量）+ -ful（充满……的）：充满力量的 → 强大的。",
+            "caution": "powerful 可指人或事物“有力量、有影响力”；反义词是 powerless，后缀方向相反。",
+            "syllables": [
+              "pow",
+              "er",
+              "ful"
+            ],
+            "phonetic": "'pauәful",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "power",
+                "kind": "base",
+                "meaning": "力量"
+              },
+              {
+                "text": "ful",
+                "kind": "suffix",
+                "meaning": "充满……的"
+              }
+            ],
+            "origin_note": "由 power 加 -ful 构成；中古英语已见 pouerful / powarfull，-ful 源自古英语 -ful / -full。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/powerful",
+              "https://en.wiktionary.org/wiki/-ful"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ful-root",
+          "nodes": [
+            {
+              "id": "ful-root",
+              "kind": "root",
+              "title": "-ful",
+              "meaning": "充满……的 · 古英语 -ful"
+            },
+            {
+              "id": "direct-rule",
+              "kind": "rule",
+              "title": "直接加 -ful",
+              "meaning": "词基拼写不变：use / help / care / power + -ful"
+            },
+            {
+              "id": "y-change-rule",
+              "kind": "rule",
+              "title": "y 变 i 再加 -ful",
+              "meaning": "beauty → beauti- + -ful"
+            },
+            {
+              "id": "useful",
+              "kind": "word",
+              "word": "useful"
+            },
+            {
+              "id": "helpful",
+              "kind": "word",
+              "word": "helpful"
+            },
+            {
+              "id": "careful",
+              "kind": "word",
+              "word": "careful"
+            },
+            {
+              "id": "powerful",
+              "kind": "word",
+              "word": "powerful"
+            },
+            {
+              "id": "beautiful",
+              "kind": "word",
+              "word": "beautiful"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ful-root",
+              "target": "direct-rule",
+              "label": "直接加 -ful",
+              "explanation": "use、help、care、power 的词基拼写保持不变，直接加 -ful 构成形容词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ful-root",
+              "target": "y-change-rule",
+              "label": "y 变 i 再加 -ful",
+              "explanation": "beauty 以 y 结尾，加 -ful 时 y 变为 i，写作 beautiful。",
+              "basis": "grouping"
+            },
+            {
+              "source": "direct-rule",
+              "target": "useful",
+              "label": "use + -ful",
+              "explanation": "use“使用、用途”加 -ful，得到“有用的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "direct-rule",
+              "target": "helpful",
+              "label": "help + -ful",
+              "explanation": "help“帮助”加 -ful，得到“有帮助的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "direct-rule",
+              "target": "careful",
+              "label": "care + -ful",
+              "explanation": "care“小心、关心”加 -ful，得到“小心的、仔细的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "direct-rule",
+              "target": "powerful",
+              "label": "power + -ful",
+              "explanation": "power“力量”加 -ful，得到“强大的、有影响力的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "y-change-rule",
+              "target": "beautiful",
+              "label": "beauti- + -ful（y → i）",
+              "explanation": "beauty 加 -ful 时 y 变 i，beauti- 加 -ful 得到“美丽的”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-ful 源自古英语 -ful / -full，与 full“充满”同源，加在名词或动词后构成形容词，表示“充满……的、具有……性质的”。本课五词中，use、help、care、power 直接加 -ful；beauty 加 -ful 时 y 变 i。",
+          "stages": [
+            {
+              "label": "古英语 -ful / -full",
+              "meaning": "由 full“充满”演变来的形容词后缀"
+            },
+            {
+              "label": "中古英语",
+              "meaning": "helpful、careful、beautiful、powerful 等形式已出现"
+            },
+            {
+              "label": "现代英语",
+              "meaning": "构成表示“充满……的、具有……性质的”形容词"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-ful",
+            "https://en.wiktionary.org/wiki/beautiful",
+            "https://en.wiktionary.org/wiki/careful"
+          ]
+        }
+      }
+    }
+  ]
+}

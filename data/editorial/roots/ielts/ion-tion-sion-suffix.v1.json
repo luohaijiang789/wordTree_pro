@@ -1,0 +1,400 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ion-tion-sion-suffix",
+      "version": 1,
+      "title": "-ion/-tion/-sion：行为与状态名词后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -ion/-tion/-sion：核心后缀是 -ion，加在动词或词干后构成表示行为、状态或结果的名词；词基以 t 结尾时书面连写成 -tion（action、education、invention），词基以 s/ss 结尾时连写成 -sion（decision、discussion）。拆构词时仍还原为词基 + -ion，词干拼写变化要按词记忆。",
+      "senses": [
+        {
+          "word": "action",
+          "pos": "noun",
+          "definition_zh": "行动；行为——为达成某个目的而做的一件事或一系列举动",
+          "definition_en": "The process of doing something, especially in order to achieve a goal.",
+          "example_en": "The rescue team took quick action when the storm hit the coast.",
+          "example_zh": "暴风雨袭击海岸时，救援队迅速采取了行动。",
+          "prompt": "The rescue team took quick ___ when the storm hit the coast.",
+          "answer": [
+            "action"
+          ],
+          "sense_key": "action-ion-tion-sion-suffix-network",
+          "domain": "ion-tion-sion-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/action"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "education",
+          "pos": "noun",
+          "definition_zh": "教育；培养——系统传授知识与技能的过程，也可指这一领域",
+          "definition_en": "The process of teaching and learning, especially in schools or colleges.",
+          "example_en": "Access to quality education can change a child's future.",
+          "example_zh": "获得优质教育可以改变一个孩子的未来。",
+          "prompt": "Access to quality ___ can change a child's future.",
+          "answer": [
+            "education"
+          ],
+          "sense_key": "education-ion-tion-sion-suffix-network",
+          "domain": "ion-tion-sion-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/education"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "decision",
+          "pos": "noun",
+          "definition_zh": "决定；决断——在考虑多个可能选项后作出的选择",
+          "definition_en": "A choice that you make after thinking about the possibilities.",
+          "example_en": "She made a difficult decision to leave her job and study abroad.",
+          "example_zh": "她做出了一个艰难的决定：辞去工作出国留学。",
+          "prompt": "She made a difficult ___ to leave her job and study abroad.",
+          "answer": [
+            "decision"
+          ],
+          "sense_key": "decision-ion-tion-sion-suffix-network",
+          "domain": "ion-tion-sion-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/decision"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "invention",
+          "pos": "noun",
+          "definition_zh": "发明；发明物——创造出前所未有的东西的行为，或由此产生的事物",
+          "definition_en": "The act of creating something new, or the thing that is created.",
+          "example_en": "The invention of the bicycle gave people a cheap way to travel.",
+          "example_zh": "自行车的发明为人们提供了一种廉价的出行方式。",
+          "prompt": "The ___ of the bicycle gave people a cheap way to travel.",
+          "answer": [
+            "invention"
+          ],
+          "sense_key": "invention-ion-tion-sion-suffix-network",
+          "domain": "ion-tion-sion-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/invention"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "discussion",
+          "pos": "noun",
+          "definition_zh": "讨论——多人围绕某一话题交换看法",
+          "definition_en": "A conversation in which people exchange ideas about a subject.",
+          "example_en": "The class had a lively discussion about climate change.",
+          "example_zh": "班上就气候变化展开了热烈的讨论。",
+          "prompt": "The class had a lively ___ about climate change.",
+          "answer": [
+            "discussion"
+          ],
+          "sense_key": "discussion-ion-tion-sion-suffix-network",
+          "domain": "ion-tion-sion-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/discussion"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-ion/-tion/-sion：行为与状态名词后缀",
+        "focus": "-ion/-tion/-sion",
+        "note": "从左向右沿规则学习。根节点是表示“行为、状态”的 -ion 后缀；-tion 与 -sion 是它与词基末尾 t 或 s/ss 的连写形式，不是三个互不相干的后缀。拆构词时仍还原为词基 + -ion，词干拼写变化在边上说明。",
+        "nodes": [
+          {
+            "word": "action",
+            "label": "行动；行为"
+          },
+          {
+            "word": "education",
+            "label": "教育"
+          },
+          {
+            "word": "decision",
+            "label": "决定"
+          },
+          {
+            "word": "invention",
+            "label": "发明；发明物"
+          },
+          {
+            "word": "discussion",
+            "label": "讨论"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "action": {
+            "memory": "act（做、行动）+ -ion（行为）：做出来的事 → 行动。",
+            "caution": "action 是名词，act 可作动词或名词；action 还可指“作用、诉讼”等，本课取“行动、行为”。拼写是 act + ion，不是 act + tion。",
+            "syllables": [
+              "ac",
+              "tion"
+            ],
+            "phonetic": "'ækʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "act",
+                "kind": "base",
+                "meaning": "做；行动"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "行为；状态"
+              }
+            ],
+            "origin_note": "action 经古法语 action 进入英语，可追溯到拉丁 actio，源于 agere“做、驱动”；-io 是构成行为名词的后缀。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/action"
+            ]
+          },
+          "education": {
+            "memory": "educate（教育）去掉词尾 e，加 -ion（行为）：教育这件事。",
+            "caution": "拼写是 educat + ion，不是 educate + ion；education 指教育过程或领域，educator 才指教育者。",
+            "syllables": [
+              "ed",
+              "u",
+              "ca",
+              "tion"
+            ],
+            "phonetic": ".edju'keiʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "educat",
+                "kind": "base",
+                "meaning": "educate 去 e 后的词干"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "行为；状态"
+              }
+            ],
+            "origin_note": "education 经中古法语进入英语，可追溯到拉丁 educatio，源于 educare“培养、教育”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/education"
+            ]
+          },
+          "decision": {
+            "memory": "decide（决定）的词干变为 decis-，加 -ion：决定、决断。",
+            "caution": "拼写是 decis + ion，decide 的 cide 变为 cis；不要写成 decidion。decision 是名词，decide 是动词。",
+            "syllables": [
+              "de",
+              "ci",
+              "sion"
+            ],
+            "phonetic": "di'siʒәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "decis",
+                "kind": "base",
+                "meaning": "decide 的词干变化"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "行为；状态"
+              }
+            ],
+            "origin_note": "decision 经中古法语进入英语，可追溯到拉丁 decisio，源于 decidere“切断、决定”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/decision"
+            ]
+          },
+          "invention": {
+            "memory": "invent（发明）+ -ion（行为或结果）：发明这件事，也可指发明物。",
+            "caution": "invention 可指发明行为或发明物；inventor 指发明者。拼写是 invent + ion，直接相连。",
+            "syllables": [
+              "in",
+              "ven",
+              "tion"
+            ],
+            "phonetic": "in'venʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "invent",
+                "kind": "base",
+                "meaning": "发明"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "行为；状态"
+              }
+            ],
+            "origin_note": "invention 经古法语进入英语，可追溯到拉丁 inventio，源于 invenire“找到、发现”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/invention"
+            ]
+          },
+          "discussion": {
+            "memory": "discuss（讨论）+ -ion（行为）：讨论这件事。",
+            "caution": "拼写保留 discuss 的双 s，再加 -ion，写成 -ssion；discussion 是名词，discuss 是动词。",
+            "syllables": [
+              "dis",
+              "cus",
+              "sion"
+            ],
+            "phonetic": "dis'kʌʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "discuss",
+                "kind": "base",
+                "meaning": "讨论"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "行为；状态"
+              }
+            ],
+            "origin_note": "discussion 经古法语进入英语，可追溯到拉丁 discussio，源于 discutere“摇散、审查”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/discussion"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ion-suffix-root",
+          "nodes": [
+            {
+              "id": "ion-suffix-root",
+              "kind": "root",
+              "title": "-ion / -tion / -sion",
+              "meaning": "行为；状态 · 拉丁 -io / -tio / -sio"
+            },
+            {
+              "id": "tion-rule",
+              "kind": "rule",
+              "title": "-tion 连写",
+              "meaning": "词基以 t 结尾：act、educat-、invent + -ion"
+            },
+            {
+              "id": "sion-rule",
+              "kind": "rule",
+              "title": "-sion 连写",
+              "meaning": "词基以 s/ss 结尾：decis-、discuss + -ion"
+            },
+            {
+              "id": "action",
+              "kind": "word",
+              "word": "action"
+            },
+            {
+              "id": "education",
+              "kind": "word",
+              "word": "education"
+            },
+            {
+              "id": "decision",
+              "kind": "word",
+              "word": "decision"
+            },
+            {
+              "id": "invention",
+              "kind": "word",
+              "word": "invention"
+            },
+            {
+              "id": "discussion",
+              "kind": "word",
+              "word": "discussion"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ion-suffix-root",
+              "target": "tion-rule",
+              "label": "-tion 连写",
+              "explanation": "词基以 t 结尾时，-ion 与词基末尾的 t 在书面上连写成 -tion：act + -ion → action，educat- + -ion → education，invent + -ion → invention。拆构词时仍还原为词基 + -ion。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ion-suffix-root",
+              "target": "sion-rule",
+              "label": "-sion 连写",
+              "explanation": "词基以 s 或 ss 结尾时，-ion 连写成 -sion：decide 的词干变为 decis-，加 -ion 得 decision；discuss 加 -ion 得 discussion。拆构词时仍还原为词基 + -ion。",
+              "basis": "grouping"
+            },
+            {
+              "source": "tion-rule",
+              "target": "action",
+              "label": "act + -ion",
+              "explanation": "act“做、行动”加 -ion“行为”，得到“行动、行为”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "tion-rule",
+              "target": "education",
+              "label": "educat- + -ion",
+              "explanation": "educate“教育”去掉词尾 e，得到词干 educat-，再加 -ion“行为”，成为“教育”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "tion-rule",
+              "target": "invention",
+              "label": "invent + -ion",
+              "explanation": "invent“发明”加 -ion，表示发明行为或发明物。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "sion-rule",
+              "target": "decision",
+              "label": "decis- + -ion",
+              "explanation": "decide“决定”的词干发生拼写变化，cide 变为 cis，再加 -ion，得到“决定”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "sion-rule",
+              "target": "discussion",
+              "label": "discuss + -ion",
+              "explanation": "discuss“讨论”加 -ion，双 s 与后缀连写成 -ssion，得到“讨论”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-ion/-tion/-sion 的核心是拉丁名词后缀 -io（属格 -ionis）及其变体 -tio/-sio，加在动词词干后构成表示行为、状态或结果的名词。英语中的 action、education、decision、invention、discussion 经古法语或中古法语借入；现代书面形式随词基末尾字母呈现 -tion 或 -sion，但拆构词时仍还原为词基 + -ion。",
+          "stages": [
+            {
+              "label": "拉丁 -io / -tio / -sio",
+              "meaning": "加在动词词干后，构成行为、状态或结果名词"
+            },
+            {
+              "label": "法语借入",
+              "meaning": "action、education、decision、invention、discussion 经古法语或中古法语进入英语"
+            },
+            {
+              "label": "现代书面形式",
+              "meaning": "后缀写作 -ion，与词基末尾 t 或 s/ss 连写为 -tion / -sion"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-ion",
+            "https://en.wiktionary.org/wiki/action",
+            "https://en.wiktionary.org/wiki/decision"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "oper-family",
+      "version": 1,
+      "title": "oper：工作与运作词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 oper：核心是拉丁 opus/opera“工作”和动词 operari“工作、操作”，由此看 operate、operation、operational 的运转义和 cooperate 的共同工作义；opera“歌剧”是意大利语整词借入，历史同源但不按现代英语规则硬拆。",
+      "senses": [
+        {
+          "word": "operate",
+          "pos": "verb",
+          "definition_zh": "（机器、系统等）运转；操作并使其工作",
+          "definition_en": "To work or function, especially of a machine or system; to control a machine so that it works.",
+          "example_en": "The new heating system operates quietly even at night.",
+          "example_zh": "新的供暖系统即使在夜间也运行得很安静。",
+          "prompt": "The new heating system ___ quietly even at night.",
+          "answer": [
+            "operate"
+          ],
+          "sense_key": "operate-oper-network",
+          "domain": "oper-work-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/operate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "operation",
+          "pos": "noun",
+          "definition_zh": "运作；操作过程；（系统或机器的）运行方式",
+          "definition_en": "The process of working or being used, or the act of making a machine or system work.",
+          "example_en": "The operation of the new system requires special training.",
+          "example_zh": "新系统的操作运行需要专门培训。",
+          "prompt": "The ___ of the new system requires special training.",
+          "answer": [
+            "operation"
+          ],
+          "sense_key": "operation-oper-network",
+          "domain": "oper-work-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/operation"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "cooperate",
+          "pos": "verb",
+          "definition_zh": "合作；协力完成共同目标",
+          "definition_en": "To work together with someone in order to achieve a shared goal.",
+          "example_en": "The two universities cooperate on climate research.",
+          "example_zh": "两所大学在气候研究上开展合作。",
+          "prompt": "The two universities ___ on climate research.",
+          "answer": [
+            "cooperate"
+          ],
+          "sense_key": "cooperate-oper-network",
+          "domain": "oper-work-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/cooperate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "opera",
+          "pos": "noun",
+          "definition_zh": "歌剧；以音乐演唱推动剧情的舞台作品",
+          "definition_en": "A dramatic work set to music and sung by performers, usually staged in a theatre.",
+          "example_en": "They went to the opera in Vienna during their holiday.",
+          "example_zh": "他们度假时去维也纳看了歌剧。",
+          "prompt": "They went to the ___ in Vienna during their holiday.",
+          "answer": [
+            "opera"
+          ],
+          "sense_key": "opera-oper-network",
+          "domain": "oper-work-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/opera"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "operational",
+          "pos": "adjective",
+          "definition_zh": "运作方面的；已可运转、可投入使用的",
+          "definition_en": "Relating to how something works; ready to be used or in working order.",
+          "example_en": "The new factory became operational last month.",
+          "example_zh": "新工厂上个月投入运行。",
+          "prompt": "The new factory became ___ last month.",
+          "answer": [
+            "operational"
+          ],
+          "sense_key": "operational-oper-network",
+          "domain": "oper-work-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/operational"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "oper：工作与运作词族",
+        "focus": "oper",
+        "note": "从左向右沿规则学习。oper 表示“工作”：operate、operation、operational 走“运转、操作”线，cooperate 走“共同工作”线。opera 是意大利语整词借入，用 historical 边单独标注，不按现代英语拼接。",
+        "nodes": [
+          {
+            "word": "operate",
+            "label": "运转；操作"
+          },
+          {
+            "word": "operation",
+            "label": "运作；操作过程"
+          },
+          {
+            "word": "cooperate",
+            "label": "合作"
+          },
+          {
+            "word": "opera",
+            "label": "歌剧"
+          },
+          {
+            "word": "operational",
+            "label": "运作的；可使用的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "operate": {
+            "memory": "oper（工作）+ -ate（动词后缀）：让机器工作起来 → 运转、操作。",
+            "caution": "operate 还可指“动手术”（operate on a patient）和“操作某台设备”；本课取机器或系统运转这一核心义。",
+            "syllables": [
+              "op",
+              "er",
+              "ate"
+            ],
+            "phonetic": "'ɒpәreit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "oper",
+                "kind": "root",
+                "meaning": "工作"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词后缀"
+              }
+            ],
+            "origin_note": "operate 来自拉丁 operari“工作、劳作”，与拉丁 opus/opera“工作”同源；经拉丁进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/operate"
+            ]
+          },
+          "operation": {
+            "memory": "operate 的名词形式：oper（工作）+ -ation（名词后缀）→ 运作、操作过程。",
+            "caution": "operation 还可指“手术”“运算”和“业务、行动”；本课取“运作、操作过程”这一核心义。",
+            "syllables": [
+              "op",
+              "er",
+              "a",
+              "tion"
+            ],
+            "phonetic": ".ɒpә'reiʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "oper",
+                "kind": "root",
+                "meaning": "工作"
+              },
+              {
+                "text": "ation",
+                "kind": "suffix",
+                "meaning": "名词后缀"
+              }
+            ],
+            "origin_note": "operation 来自拉丁 operatio，源于 operari“工作”；现代英语拼写为 oper + ation。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/operation"
+            ]
+          },
+          "cooperate": {
+            "memory": "co-（共同）+ oper（工作）+ -ate（动词后缀）：一起工作 → 合作。",
+            "caution": "co- 在这里表示“共同”，不是否定；英式英语也常写作 co-operate，含义相同。",
+            "syllables": [
+              "co",
+              "op",
+              "er",
+              "ate"
+            ],
+            "phonetic": "kәu'ɒpәreit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "co",
+                "kind": "prefix",
+                "meaning": "共同"
+              },
+              {
+                "text": "oper",
+                "kind": "root",
+                "meaning": "工作"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词后缀"
+              }
+            ],
+            "origin_note": "cooperate 来自拉丁 cooperari，co-“共同”+ operari“工作”；英语经拉丁形式进入。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/cooperate"
+            ]
+          },
+          "opera": {
+            "memory": "opera 借自意大利语，本义就是“作品”：一部被搬上舞台的音乐作品 → 歌剧。",
+            "caution": "英语 opera 是意大利语整词借入，不要按现代英语把 oper + -a 硬拆来造词；它偶尔也可作 opus 的复数，但本课只取歌剧义。",
+            "syllables": [
+              "op",
+              "er",
+              "a"
+            ],
+            "phonetic": "'ɒpәrә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "opera",
+                "kind": "base",
+                "meaning": "意大利语借词，意为“作品”"
+              }
+            ],
+            "origin_note": "英语 opera 借自意大利语 opera“作品”，最终来自拉丁 opera“工作、作品”；属于整词借入，不是现代英语派生。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/opera"
+            ]
+          },
+          "operational": {
+            "memory": "operation（运作）+ -al（形容词后缀）：与运作有关的；进而指已可运转的。",
+            "caution": "operational 常指“已投入使用、可正常运转”（如 fully operational），不只是“操作上的”。",
+            "syllables": [
+              "op",
+              "er",
+              "a",
+              "tion",
+              "al"
+            ],
+            "phonetic": ".ɒpә'reiʃәnl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "oper",
+                "kind": "root",
+                "meaning": "工作"
+              },
+              {
+                "text": "ation",
+                "kind": "suffix",
+                "meaning": "名词后缀"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "形容词后缀"
+              }
+            ],
+            "origin_note": "由 operation 加 -al 构成；operation 来自拉丁 operatio，词根仍是 oper“工作”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/operational"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "oper-root",
+          "nodes": [
+            {
+              "id": "oper-root",
+              "kind": "root",
+              "title": "oper",
+              "meaning": "工作 · opus/opera"
+            },
+            {
+              "id": "work-rule",
+              "kind": "rule",
+              "title": "工作 · 运转",
+              "meaning": "oper + -ate / -ation / -al"
+            },
+            {
+              "id": "together-rule",
+              "kind": "rule",
+              "title": "共同工作",
+              "meaning": "co- + oper + -ate"
+            },
+            {
+              "id": "borrowed-rule",
+              "kind": "rule",
+              "title": "历史借入",
+              "meaning": "意大利语 opera，整体借入"
+            },
+            {
+              "id": "operate",
+              "kind": "word",
+              "word": "operate"
+            },
+            {
+              "id": "operation",
+              "kind": "word",
+              "word": "operation"
+            },
+            {
+              "id": "operational",
+              "kind": "word",
+              "word": "operational"
+            },
+            {
+              "id": "cooperate",
+              "kind": "word",
+              "word": "cooperate"
+            },
+            {
+              "id": "opera",
+              "kind": "word",
+              "word": "opera"
+            }
+          ],
+          "edges": [
+            {
+              "source": "oper-root",
+              "target": "work-rule",
+              "label": "工作 · 运转",
+              "explanation": "oper 的核心是拉丁 opus/opera“工作、劳作”；先看“运转、操作”这条线。",
+              "basis": "grouping"
+            },
+            {
+              "source": "oper-root",
+              "target": "together-rule",
+              "label": "共同工作",
+              "explanation": "co- 表示“共同”，几个人一起工作就是合作。",
+              "basis": "grouping"
+            },
+            {
+              "source": "oper-root",
+              "target": "borrowed-rule",
+              "label": "历史借入",
+              "explanation": "opera 是意大利语整词借入；虽然最终与拉丁 opera“工作、作品”同源，但不能按现代英语规则硬拆。",
+              "basis": "grouping"
+            },
+            {
+              "source": "work-rule",
+              "target": "operate",
+              "label": "oper + -ate",
+              "explanation": "oper“工作”加 -ate 动词后缀，表示运转、操作。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "operate",
+              "target": "operation",
+              "label": "operate → -ation",
+              "explanation": "operate 的名词形式是 operation；拼写中去掉词尾 e，加 -ation，表示运作、操作过程。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "operation",
+              "target": "operational",
+              "label": "operation + -al",
+              "explanation": "operation 加 -al 构成形容词，表示运作的、已可投入使用的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "together-rule",
+              "target": "cooperate",
+              "label": "co- + oper + -ate",
+              "explanation": "co-“共同”+ oper“工作”+ -ate，表示一起工作、合作。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "borrowed-rule",
+              "target": "opera",
+              "label": "意大利语整体借入",
+              "explanation": "英语 opera 借自意大利语 opera“作品”，最终来自拉丁 opera；不是现代英语用 oper + -a 新造的词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/opera"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "oper 词族的核心是拉丁 opus/opera“工作”及动词 operari“工作、操作”。operate、operation、operational、cooperate 都围绕“工作”发展；opera“歌剧”经意大利语整词借入，历史同源但不能当作现代英语的派生模板。",
+          "stages": [
+            {
+              "label": "拉丁 opus / opera",
+              "meaning": "工作、劳作；opera 也有“作品、努力”之义"
+            },
+            {
+              "label": "拉丁 operari",
+              "meaning": "工作、操作；词干 oper- 由此进入派生词"
+            },
+            {
+              "label": "英语词族",
+              "meaning": "operate、operation、cooperate、operational 形成“工作/运作”词族"
+            },
+            {
+              "label": "意大利语借入",
+              "meaning": "opera“歌剧”从意大利语整词进入英语"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/operate",
+            "https://en.wiktionary.org/wiki/operation",
+            "https://en.wiktionary.org/wiki/cooperate",
+            "https://en.wiktionary.org/wiki/opera"
+          ]
+        }
+      }
+    }
+  ]
+}

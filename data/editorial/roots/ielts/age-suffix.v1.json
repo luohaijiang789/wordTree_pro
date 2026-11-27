@@ -1,0 +1,415 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "age-suffix",
+      "version": 1,
+      "title": "-age：行为、状态与场所名词后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -age：它经古法语 -age 可追溯到拉丁 -aticum，主要加在动词或形容词后构成名词，表示行为、结果、状态、场所或数量。marriage 是 marry 的词干 marri- 加 -age（词尾 y 变为 i），package 是 pack + -age，storage 是 store 去 e 加 -age，shortage 是 short + -age；voyage 则是古法语整词借入，只作历史说明，不能按现代英语规则拆成 voy + -age。",
+      "senses": [
+        {
+          "word": "marriage",
+          "pos": "noun",
+          "definition_zh": "婚姻；结婚的状态或关系",
+          "definition_en": "The state or relationship of being married to someone.",
+          "example_en": "Their marriage has lasted for more than thirty years.",
+          "example_zh": "他们的婚姻已经持续了三十多年。",
+          "prompt": "Their ___ has lasted for more than thirty years.",
+          "answer": [
+            "marriage"
+          ],
+          "sense_key": "marriage-age-suffix-network",
+          "domain": "age-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/marriage"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "package",
+          "pos": "noun",
+          "definition_zh": "包裹；打包好待寄送或携带的物品",
+          "definition_en": "Something wrapped or packed, especially for sending or carrying.",
+          "example_en": "A package arrived at the office this morning.",
+          "example_zh": "今天上午办公室收到了一个包裹。",
+          "prompt": "A ___ arrived at the office this morning.",
+          "answer": [
+            "package"
+          ],
+          "sense_key": "package-age-suffix-network",
+          "domain": "age-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/package"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "shortage",
+          "pos": "noun",
+          "definition_zh": "短缺；不足；缺少的数量",
+          "definition_en": "A situation in which there is not enough of something.",
+          "example_en": "The city faces a serious shortage of affordable housing.",
+          "example_zh": "这座城市面临严重的可负担住房短缺。",
+          "prompt": "The city faces a serious ___ of affordable housing.",
+          "answer": [
+            "shortage"
+          ],
+          "sense_key": "shortage-age-suffix-network",
+          "domain": "age-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/shortage"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "storage",
+          "pos": "noun",
+          "definition_zh": "储存；存放；储存空间",
+          "definition_en": "The act of keeping something until it is needed, or the space used for this.",
+          "example_en": "The attic provides extra storage for winter clothes.",
+          "example_zh": "阁楼为冬季衣物提供了额外的储存空间。",
+          "prompt": "The attic provides extra ___ for winter clothes.",
+          "answer": [
+            "storage"
+          ],
+          "sense_key": "storage-age-suffix-network",
+          "domain": "age-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/storage"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "voyage",
+          "pos": "noun",
+          "definition_zh": "航行；航海；长途旅行",
+          "definition_en": "A long journey, especially by sea or through space.",
+          "example_en": "The voyage across the Pacific took nearly three weeks.",
+          "example_zh": "横渡太平洋的航行花了将近三周。",
+          "prompt": "The ___ across the Pacific took nearly three weeks.",
+          "answer": [
+            "voyage"
+          ],
+          "sense_key": "voyage-age-suffix-network",
+          "domain": "age-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/voyage"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-age：行为、状态与场所名词后缀",
+        "focus": "-age",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：marriage、package、storage 由动词词基加 -age，shortage 由形容词 short 加 -age；voyage 是整体借入，单独放在历史分支，不按现代英语规则拆成 voy + -age。",
+        "nodes": [
+          {
+            "word": "marriage",
+            "label": "婚姻；结婚"
+          },
+          {
+            "word": "package",
+            "label": "包裹"
+          },
+          {
+            "word": "shortage",
+            "label": "短缺"
+          },
+          {
+            "word": "storage",
+            "label": "储存；储存空间"
+          },
+          {
+            "word": "voyage",
+            "label": "航行；航程"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "marriage": {
+            "memory": "marry（结婚）+ -age（行为；状态）：结婚这件事或婚姻状态。",
+            "caution": "marry 加 -age 时词尾 y 变为 i，写成 marri- + -age，不要写成 marryage。marriage 也可指婚礼，本课取婚姻状态义。",
+            "syllables": [
+              "mar",
+              "riage"
+            ],
+            "phonetic": "'mæridʒ",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "marri",
+                "kind": "base",
+                "meaning": "marry 的词干变化（y 变 i）"
+              },
+              {
+                "text": "age",
+                "kind": "suffix",
+                "meaning": "行为；状态"
+              }
+            ],
+            "origin_note": "marriage 经古法语 mariage 进入英语，源自动词 marier“结婚”加 -age；现代英语可分析为 marry 的词干 marri- 加 -age。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/marriage",
+              "https://en.wiktionary.org/wiki/-age"
+            ]
+          },
+          "package": {
+            "memory": "pack（打包）+ -age（行为的结果）：打包好的东西 → 包裹。",
+            "caution": "package 也可指“一揽子计划、软件包”，本课取“包裹”义；作动词时意为“把……打包”。",
+            "syllables": [
+              "pack",
+              "age"
+            ],
+            "phonetic": "'pækidʒ",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pack",
+                "kind": "base",
+                "meaning": "打包；包装"
+              },
+              {
+                "text": "age",
+                "kind": "suffix",
+                "meaning": "行为；结果"
+              }
+            ],
+            "origin_note": "package 由 pack 加 -age 构成；-age 先表示“打包”这一行为，后指打包好的物品。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/package",
+              "https://en.wiktionary.org/wiki/-age"
+            ]
+          },
+          "shortage": {
+            "memory": "short（不足的）+ -age（状态；数量）：短缺的状态或数量。",
+            "caution": "shortage 通常作可数名词，常见搭配是 a shortage of；不要与 shortcoming“缺点”混淆。",
+            "syllables": [
+              "short",
+              "age"
+            ],
+            "phonetic": "'ʃɒ:tidʒ",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "short",
+                "kind": "base",
+                "meaning": "不足的；短的"
+              },
+              {
+                "text": "age",
+                "kind": "suffix",
+                "meaning": "状态；数量"
+              }
+            ],
+            "origin_note": "shortage 由形容词 short 加 -age 构成，表示数量不足或短缺的状态。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/shortage",
+              "https://en.wiktionary.org/wiki/-age"
+            ]
+          },
+          "storage": {
+            "memory": "store（储存）+ -age（行为；场所）：储存这件事，也指储存空间。",
+            "caution": "store 加 -age 时词尾 e 去掉，写成 stor- + -age；storage 可指储存行为或储存空间，计算机语境还指“存储”。",
+            "syllables": [
+              "stor",
+              "age"
+            ],
+            "phonetic": "'stɒ:ridʒ",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "stor",
+                "kind": "base",
+                "meaning": "store 的词干变化（去 e）"
+              },
+              {
+                "text": "age",
+                "kind": "suffix",
+                "meaning": "行为；场所"
+              }
+            ],
+            "origin_note": "storage 由 store 加 -age 构成；-age 在这里既表示储存的行为，也可表示储存的空间。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/storage",
+              "https://en.wiktionary.org/wiki/-age"
+            ]
+          },
+          "voyage": {
+            "memory": "voyage 是整体借入的词：一次长途航行。可以把它和 -age 名词后缀联系起来记，但不要在现代英语里拆成 voy + -age 使用。",
+            "caution": "voyage 经古法语整体进入英语，不能按现代英语规则拆成“voy + -age”；它的 -age 属于历史来源，不当作现代构词模板。",
+            "syllables": [
+              "voy",
+              "age"
+            ],
+            "phonetic": "'vɒiidʒ",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "voyage",
+                "kind": "base",
+                "meaning": "整体借入词，不按现代英语硬拆"
+              }
+            ],
+            "origin_note": "voyage 约在中古英语时期借自古法语 voiage“旅程”，更早可追溯到拉丁 viaticum“旅途所需”；英语把整词借入，不按现代 -age 规则派生。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/voyage",
+              "https://en.wiktionary.org/wiki/-age"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "age-root",
+          "nodes": [
+            {
+              "id": "age-root",
+              "kind": "root",
+              "title": "-age",
+              "meaning": "行为；状态；场所 · 古法语 -age / 拉丁 -aticum"
+            },
+            {
+              "id": "act-result",
+              "kind": "rule",
+              "title": "动词 + -age：行为、结果与场所",
+              "meaning": "marry / pack / store + -age"
+            },
+            {
+              "id": "state-amount",
+              "kind": "rule",
+              "title": "形容词 + -age：状态与数量",
+              "meaning": "short + -age"
+            },
+            {
+              "id": "history-rule",
+              "kind": "rule",
+              "title": "历史整体借入",
+              "meaning": "voyage 来自古法语，不按现代规则硬拆"
+            },
+            {
+              "id": "marriage",
+              "kind": "word",
+              "word": "marriage"
+            },
+            {
+              "id": "package",
+              "kind": "word",
+              "word": "package"
+            },
+            {
+              "id": "shortage",
+              "kind": "word",
+              "word": "shortage"
+            },
+            {
+              "id": "storage",
+              "kind": "word",
+              "word": "storage"
+            },
+            {
+              "id": "voyage",
+              "kind": "word",
+              "word": "voyage"
+            }
+          ],
+          "edges": [
+            {
+              "source": "age-root",
+              "target": "act-result",
+              "label": "行为 · 结果 · 场所",
+              "explanation": "-age 加在动词后，可以表示行为本身、行为的结果或进行该行为的场所。",
+              "basis": "grouping"
+            },
+            {
+              "source": "age-root",
+              "target": "state-amount",
+              "label": "状态 · 数量",
+              "explanation": "-age 加在形容词后，表示某种状态或数量上的欠缺。",
+              "basis": "grouping"
+            },
+            {
+              "source": "age-root",
+              "target": "history-rule",
+              "label": "历史形式",
+              "explanation": "voyage 是整体借入词，-age 只作历史来源说明，不当作现代英语的构词模板。",
+              "basis": "grouping"
+            },
+            {
+              "source": "act-result",
+              "target": "marriage",
+              "label": "marri- + -age",
+              "explanation": "marry 的词干 marri- 加 -age，表示结婚这一行为或婚姻状态。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "act-result",
+              "target": "package",
+              "label": "pack + -age",
+              "explanation": "pack“打包”加 -age，表示打包行为的结果，即包裹。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "act-result",
+              "target": "storage",
+              "label": "stor- + -age",
+              "explanation": "store“储存”去掉词尾 e 后加 -age，表示储存行为或储存空间。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "state-amount",
+              "target": "shortage",
+              "label": "short + -age",
+              "explanation": "short“不足的”加 -age，表示短缺的状态或数量。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "history-rule",
+              "target": "voyage",
+              "label": "古法语整体借入",
+              "explanation": "voyage 借自古法语 voiage，英语整体借入，不能按现代规则拆成 voy + -age。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/voyage",
+                "https://en.wiktionary.org/wiki/-age"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-age 经古法语进入英语，可追溯到拉丁 -aticum，主要加在动词或形容词后构成名词，表示行为、结果、状态、场所或数量。本课五词中，marriage、package、storage 是动词词基加 -age，shortage 是形容词 short 加 -age；voyage 是古法语整词借入，只作历史说明。",
+          "stages": [
+            {
+              "label": "拉丁 -aticum",
+              "meaning": "形容词性后缀，经法语发展为 -age"
+            },
+            {
+              "label": "古法语 -age",
+              "meaning": "构成表示行为、状态或场所的名词；voyage 等词整体进入英语"
+            },
+            {
+              "label": "现代英语 -age",
+              "meaning": "marry、pack、store、short 等词基加 -age 构成名词"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-age",
+            "https://en.wiktionary.org/wiki/marriage",
+            "https://en.wiktionary.org/wiki/package",
+            "https://en.wiktionary.org/wiki/shortage",
+            "https://en.wiktionary.org/wiki/storage",
+            "https://en.wiktionary.org/wiki/voyage"
+          ]
+        }
+      }
+    }
+  ]
+}

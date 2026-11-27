@@ -1,0 +1,455 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "med-family",
+      "version": 1,
+      "title": "med：中间与居间词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 med/medi：核心是拉丁 medius“中间的”，再分清居中的媒介、居间调停、位于两端之间的层级、中间的时代与统计学的中位数；这些词多为拉丁或法语借入，可按现代词形辅助记忆，但不能都当作英语内部新造的派生词。",
+      "senses": [
+        {
+          "word": "medium",
+          "pos": "noun",
+          "definition_zh": "媒介；传播信息、思想或艺术的手段或载体",
+          "definition_en": "A channel or means through which information, ideas, or art are communicated.",
+          "example_en": "Television is still a powerful medium for advertising.",
+          "example_zh": "电视仍然是强有力的广告媒介。",
+          "prompt": "Television is still a powerful ___ for advertising.",
+          "answer": [
+            "medium"
+          ],
+          "sense_key": "medium-med-network",
+          "domain": "med-middle-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/medium"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "mediate",
+          "pos": "verb",
+          "definition_zh": "调停；斡旋；居间促成双方达成一致",
+          "definition_en": "To try to end a disagreement between two people or groups by talking to both sides.",
+          "example_en": "A senior diplomat was asked to mediate between the two governments.",
+          "example_zh": "一位资深外交官受命在两国政府之间斡旋。",
+          "prompt": "A senior diplomat was asked to ___ between the two governments.",
+          "answer": [
+            "mediate"
+          ],
+          "sense_key": "mediate-med-network",
+          "domain": "med-middle-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/mediate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "medieval",
+          "pos": "adjective",
+          "definition_zh": "中世纪的；中古时期的（尤指欧洲约 5 至 15 世纪）",
+          "definition_en": "Relating to the Middle Ages in Europe, roughly from the fifth to the fifteenth century.",
+          "example_en": "The town is famous for its medieval walls and narrow streets.",
+          "example_zh": "这座小镇以中世纪的城墙和狭窄街道闻名。",
+          "prompt": "The town is famous for its ___ walls and narrow streets.",
+          "answer": [
+            "medieval"
+          ],
+          "sense_key": "medieval-med-network",
+          "domain": "med-middle-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/medieval"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "intermediate",
+          "pos": "adjective",
+          "definition_zh": "中间的；中级的；处于两个阶段或水平之间的",
+          "definition_en": "Coming between two stages, levels, or points; at a middle level.",
+          "example_en": "She joined an intermediate English class after finishing the beginner course.",
+          "example_zh": "完成初级课程后，她报读了一个中级英语班。",
+          "prompt": "She joined an ___ English class after finishing the beginner course.",
+          "answer": [
+            "intermediate"
+          ],
+          "sense_key": "intermediate-med-network",
+          "domain": "med-middle-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/intermediate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "median",
+          "pos": "noun",
+          "definition_zh": "中位数；把一组数据按大小排列后位于正中间的数",
+          "definition_en": "The middle value in a set of numbers arranged in order.",
+          "example_en": "The median is less affected by extreme values than the mean.",
+          "example_zh": "与平均数相比，中位数受极端值的影响较小。",
+          "prompt": "The ___ is less affected by extreme values than the mean.",
+          "answer": [
+            "median"
+          ],
+          "sense_key": "median-med-network",
+          "domain": "med-middle-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/median"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "med：中间与居间词族",
+        "focus": "med",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；medium、medieval 等整体借入的历史来源单独标注，不把所有含 med/medi 的词都当作现代英语的自由组合。",
+        "nodes": [
+          {
+            "word": "medium",
+            "label": "媒介"
+          },
+          {
+            "word": "mediate",
+            "label": "调停"
+          },
+          {
+            "word": "medieval",
+            "label": "中世纪的"
+          },
+          {
+            "word": "intermediate",
+            "label": "中级的"
+          },
+          {
+            "word": "median",
+            "label": "中位数"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "medium": {
+            "memory": "medi（中间）+ -um（拉丁词尾）：处在中间、起传递作用的东西 → 媒介。",
+            "caution": "本课取名词“媒介、手段”义；medium 还可作形容词“中等的”，复数形式是 media，而 media 也常作集合名词指“媒体”。",
+            "syllables": [
+              "me",
+              "di",
+              "um"
+            ],
+            "phonetic": "'mi:diәm",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "medi",
+                "kind": "root",
+                "meaning": "中间（拉丁 medius）"
+              },
+              {
+                "text": "um",
+                "kind": "base",
+                "meaning": "拉丁中性词尾"
+              }
+            ],
+            "origin_note": "medium 直接借自拉丁 medium，是 medius“中间的”的中性形式，原义为“中间之物”，后引申为“媒介、手段”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/medium"
+            ]
+          },
+          "mediate": {
+            "memory": "medi（中间）+ -ate（动词后缀）：站在双方中间 → 调停。",
+            "caution": "本课取动词“调停”义；mediate 也可作形容词表示“间接的”，但不如动词常见。",
+            "syllables": [
+              "me",
+              "di",
+              "ate"
+            ],
+            "phonetic": "'mi:dieit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "medi",
+                "kind": "root",
+                "meaning": "中间（拉丁 medius）"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词后缀"
+              }
+            ],
+            "origin_note": "mediate 经晚期拉丁 mediatus 进入英语，源自 mediare“处于中间、调停”，词根是 medius“中间的”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/mediate"
+            ]
+          },
+          "medieval": {
+            "memory": "medi（中间）+ ev（时代）+ -al（形容词后缀）：属于中间时代的 → 中世纪的。",
+            "caution": "medieval 指欧洲中世纪（约 5–15 世纪），不是泛指“中间”；旧拼写 mediaeval 仍可见，含义相同。",
+            "syllables": [
+              "me",
+              "di",
+              "e",
+              "val"
+            ],
+            "phonetic": ".medi'i:vl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "medi",
+                "kind": "root",
+                "meaning": "中间（拉丁 medius）"
+              },
+              {
+                "text": "ev",
+                "kind": "base",
+                "meaning": "时代（拉丁 aevum 的缩合形式）"
+              },
+              {
+                "text": "al",
+                "kind": "suffix",
+                "meaning": "形容词后缀"
+              }
+            ],
+            "origin_note": "medieval 由现代拉丁 medium aevum“中间的时代”加 -al 构成，经法语 médiéval 进入英语；mediaeval 更接近拉丁拼写，medieval 是常见缩合形式。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/medieval"
+            ]
+          },
+          "intermediate": {
+            "memory": "inter-（在……之间）+ medi（中间）+ -ate：处在两端之间 → 中间的、中级的。",
+            "caution": "intermediate 可作形容词，也可作名词指“中级学习者”；不要与 international 混淆，这里的 inter- 是“在两者之间”。",
+            "syllables": [
+              "in",
+              "ter",
+              "me",
+              "di",
+              "ate"
+            ],
+            "phonetic": ".intә'mi:diәt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "inter",
+                "kind": "prefix",
+                "meaning": "在……之间"
+              },
+              {
+                "text": "medi",
+                "kind": "root",
+                "meaning": "中间"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "形容词/动词后缀"
+              }
+            ],
+            "origin_note": "intermediate 经中世纪拉丁 intermediatus 进入英语，由 inter-“在……之间”与 mediare“居间”构成，词根是 medius“中间的”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/intermediate"
+            ]
+          },
+          "median": {
+            "memory": "medi（中间）+ -an（形容词/名词后缀）：位于中间的那个 → 中位数。",
+            "caution": "统计学中 median（中位数）不同于 mean（平均数）；median 还可作形容词，表示“中间的、中位的”。",
+            "syllables": [
+              "me",
+              "di",
+              "an"
+            ],
+            "phonetic": "'mi:diәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "medi",
+                "kind": "root",
+                "meaning": "中间（拉丁 medius）"
+              },
+              {
+                "text": "an",
+                "kind": "suffix",
+                "meaning": "形容词/名词后缀"
+              }
+            ],
+            "origin_note": "median 经法语 médian 来自拉丁 medianus“中间的”，词根是 medius；统计学的“中位数”义由“中间的数值”扩展而来。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/median"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "med-root",
+          "nodes": [
+            {
+              "id": "med-root",
+              "kind": "root",
+              "title": "med",
+              "meaning": "中间 · medius"
+            },
+            {
+              "id": "medium-rule",
+              "kind": "rule",
+              "title": "居中之物",
+              "meaning": "medium：中间的载体 → 媒介"
+            },
+            {
+              "id": "mediate-rule",
+              "kind": "rule",
+              "title": "居间调停",
+              "meaning": "medi + -ate；inter- 加在 medi 前"
+            },
+            {
+              "id": "medieval-rule",
+              "kind": "rule",
+              "title": "中间的时代",
+              "meaning": "medium aevum → 中世纪"
+            },
+            {
+              "id": "median-rule",
+              "kind": "rule",
+              "title": "中间位置",
+              "meaning": "medi + -an：中位数"
+            },
+            {
+              "id": "medium",
+              "kind": "word",
+              "word": "medium"
+            },
+            {
+              "id": "mediate",
+              "kind": "word",
+              "word": "mediate"
+            },
+            {
+              "id": "medieval",
+              "kind": "word",
+              "word": "medieval"
+            },
+            {
+              "id": "intermediate",
+              "kind": "word",
+              "word": "intermediate"
+            },
+            {
+              "id": "median",
+              "kind": "word",
+              "word": "median"
+            }
+          ],
+          "edges": [
+            {
+              "source": "med-root",
+              "target": "medium-rule",
+              "label": "中间之物",
+              "explanation": "med/medi 的核心义是“中间”。处在中间、起传递作用的东西，就是 medium 的媒介义来源。",
+              "basis": "grouping"
+            },
+            {
+              "source": "medium-rule",
+              "target": "medium",
+              "label": "拉丁 medium 整体借入",
+              "explanation": "medium 直接借自拉丁 medium（medius 的中性形式），不是现代英语用 medi + -um 新造的词；学习时可按“中间之物”理解其媒介义。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/medium"
+              ]
+            },
+            {
+              "source": "med-root",
+              "target": "mediate-rule",
+              "label": "站在双方之间",
+              "explanation": "medi 表示“中间”；站在两方之间进行斡旋，就是 mediate 的核心意象。",
+              "basis": "grouping"
+            },
+            {
+              "source": "mediate-rule",
+              "target": "mediate",
+              "label": "medi + -ate",
+              "explanation": "medi“中间”加 -ate 构成动词，表示居间、调停；词源上经拉丁 mediare 进入英语。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "mediate-rule",
+              "target": "intermediate",
+              "label": "inter- + medi + -ate",
+              "explanation": "inter-“在……之间”加 medi“中间”再加 -ate，表示处在两端之间的、中级的；词源经中世纪拉丁 intermediatus。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "med-root",
+              "target": "medieval-rule",
+              "label": "中间的时代",
+              "explanation": "把“中间”用于历史分期，就是“中间的时代”；medieval 由此表示中世纪。",
+              "basis": "grouping"
+            },
+            {
+              "source": "medieval-rule",
+              "target": "medieval",
+              "label": "medium aevum → medieval",
+              "explanation": "medieval 由现代拉丁 medium aevum“中间的时代”加 -al 构成，经缩合拼写作 medieval；这是历史借入，不是现代英语按 medi + ev + al 自由造词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/medieval"
+              ]
+            },
+            {
+              "source": "med-root",
+              "target": "median-rule",
+              "label": "中间位置",
+              "explanation": "medi 表示“中间”。把一组数据按大小排列，位于中间的数就是中位数。",
+              "basis": "grouping"
+            },
+            {
+              "source": "median-rule",
+              "target": "median",
+              "label": "medi + -an",
+              "explanation": "medi“中间”加 -an 构成 median，表示中间的、中位的；统计学中名词化为“中位数”。词源上经拉丁 medianus 进入英语。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "med/medi 词族的核心是拉丁 medius“中间的”。medium 直接借自拉丁 medium；mediate、intermediate、median 分别经晚期拉丁 mediatus、中世纪拉丁 intermediatus、拉丁 medianus 进入英语；medieval 由现代拉丁 medium aevum“中间的时代”加 -al 构成。现代英语中可按 medi + 后缀理解这些词，但不能把它们都当成英语内部新造的派生词。",
+          "stages": [
+            {
+              "label": "拉丁 medius",
+              "meaning": "中间的；正中"
+            },
+            {
+              "label": "拉丁 medium",
+              "meaning": "中间之物、手段 → medium"
+            },
+            {
+              "label": "拉丁 mediare / intermediatus",
+              "meaning": "居间、调停 → mediate、intermediate"
+            },
+            {
+              "label": "现代拉丁 medium aevum",
+              "meaning": "中间的时代 → medieval"
+            },
+            {
+              "label": "拉丁 medianus",
+              "meaning": "中间的 → median"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/medium",
+            "https://en.wiktionary.org/wiki/mediate",
+            "https://en.wiktionary.org/wiki/medieval",
+            "https://en.wiktionary.org/wiki/intermediate",
+            "https://en.wiktionary.org/wiki/median"
+          ]
+        }
+      }
+    }
+  ]
+}

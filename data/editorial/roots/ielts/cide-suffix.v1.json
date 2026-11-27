@@ -1,0 +1,434 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "cide-suffix",
+      "version": 1,
+      "title": "-cide：杀……的名词后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -cide：核心是拉丁语“杀”，-cīda 指杀……的人，-cīdium 指杀害行为。suicide 把对象指向自己，homicide 指向他人，fratricide 特指兄弟，genocide 指向一个民族或族群，pesticide 指向害虫。现代英语中 -cide 仍有构词力，但这些词进入英语的时代和路径不同，不能把整棵树当成同一条古代派生链。",
+      "senses": [
+        {
+          "word": "suicide",
+          "pos": "noun",
+          "definition_zh": "故意结束自己生命的行为",
+          "definition_en": "The act of deliberately ending one's own life.",
+          "example_en": "The helpline offers free, confidential support to anyone experiencing thoughts of suicide.",
+          "example_zh": "这条求助热线为任何出现自杀念头的人提供免费、保密的支持。",
+          "prompt": "The helpline offers free, confidential support to anyone experiencing thoughts of ___.",
+          "answer": [
+            "suicide"
+          ],
+          "sense_key": "suicide-cide-suffix-network",
+          "domain": "cide-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/suicide"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "homicide",
+          "pos": "noun",
+          "definition_zh": "一人杀害另一人的行为，常作法律用语",
+          "definition_en": "The killing of one person by another, especially as a legal category.",
+          "example_en": "Detectives opened a homicide investigation after the body was found near the river.",
+          "example_zh": "在河边发现尸体后，侦探们启动了凶杀案调查。",
+          "prompt": "Detectives opened a ___ investigation after the body was found near the river.",
+          "answer": [
+            "homicide"
+          ],
+          "sense_key": "homicide-cide-suffix-network",
+          "domain": "cide-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/homicide"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "pesticide",
+          "pos": "noun",
+          "definition_zh": "用于杀灭害虫等有害生物的药剂；农药的统称",
+          "definition_en": "A substance used to kill organisms that damage crops or spread disease.",
+          "example_en": "The farm cut its pesticide use by planting crops that resist common diseases.",
+          "example_zh": "这家农场通过种植抗常见病害的作物来减少农药的使用。",
+          "prompt": "The farm cut its ___ use by planting crops that resist common diseases.",
+          "answer": [
+            "pesticide"
+          ],
+          "sense_key": "pesticide-cide-suffix-network",
+          "domain": "cide-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/pesticide"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "genocide",
+          "pos": "noun",
+          "definition_zh": "蓄意、系统地杀害某一民族或族群、意图将其毁灭的行为",
+          "definition_en": "The deliberate, systematic killing of a people or ethnic group with the aim of destroying it.",
+          "example_en": "The museum preserves survivors' testimonies so that the genocide is never forgotten.",
+          "example_zh": "博物馆保存幸存者的证词，让这场种族灭绝永远不被遗忘。",
+          "prompt": "The museum preserves survivors' testimonies so that the ___ is never forgotten.",
+          "answer": [
+            "genocide"
+          ],
+          "sense_key": "genocide-cide-suffix-network",
+          "domain": "cide-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/genocide"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "fratricide",
+          "pos": "noun",
+          "definition_zh": "杀害自己兄弟的行为；也指实施者",
+          "definition_en": "The killing of one's brother; also a person who commits such a killing.",
+          "example_en": "The play ends with an act of fratricide that shocks the court.",
+          "example_zh": "这部剧以一场震惊宫廷的兄弟相残收场。",
+          "prompt": "The play ends with an act of ___ that shocks the court.",
+          "answer": [
+            "fratricide"
+          ],
+          "sense_key": "fratricide-cide-suffix-network",
+          "domain": "cide-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/fratricide"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-cide：杀……的名词后缀",
+        "focus": "-cide",
+        "note": "从左向右沿规则学习。箭头表示现代构词与学习分支：先按“杀”的对象分组，再看各词的拉丁或希腊词基。suicide、homicide、fratricide 经拉丁语或法语进入英语，pesticide 和 genocide 是近现代构词；示意图不表示同一时代的连续派生。-cide 只作后缀，不是可独立使用的英语单词。",
+        "nodes": [
+          {
+            "word": "suicide",
+            "label": "自杀"
+          },
+          {
+            "word": "homicide",
+            "label": "杀人"
+          },
+          {
+            "word": "pesticide",
+            "label": "杀虫剂"
+          },
+          {
+            "word": "genocide",
+            "label": "种族灭绝"
+          },
+          {
+            "word": "fratricide",
+            "label": "杀害兄弟"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "suicide": {
+            "memory": "sui（自己，拉丁 suī）+ -cide（杀）：杀害自己 → 自杀。",
+            "caution": "本课取“自杀行为”这一名词义；suicide 也可罕见地指人。讨论这一话题时应使用关怀、非评判的表达。",
+            "syllables": [
+              "su",
+              "i",
+              "cide"
+            ],
+            "phonetic": "'sjuisaid",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "sui",
+                "kind": "base",
+                "meaning": "自己 · 拉丁 suī"
+              },
+              {
+                "text": "cide",
+                "kind": "suffix",
+                "meaning": "杀；杀害行为"
+              }
+            ],
+            "origin_note": "suicide 由拉丁 suī“自己”与 -cīda/-cīdium（杀……的人／杀害行为）构成，17 世纪起在英语中使用，不是古英语固有词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/suicide",
+              "https://en.wiktionary.org/wiki/-cide"
+            ]
+          },
+          "homicide": {
+            "memory": "homi（人，拉丁 homō / homin-）+ -cide（杀）：杀害他人 → 杀人。",
+            "caution": "homicide 是“杀人”的正式或法律用语，不等于 murder：并非所有 homicide 都构成谋杀，例如正当防卫。",
+            "syllables": [
+              "hom",
+              "i",
+              "cide"
+            ],
+            "phonetic": "'hɒmisaid",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "homi",
+                "kind": "base",
+                "meaning": "人 · 拉丁 homō / homin-"
+              },
+              {
+                "text": "cide",
+                "kind": "suffix",
+                "meaning": "杀；杀害行为"
+              }
+            ],
+            "origin_note": "homicide 经古法语进入英语，可追溯到拉丁 homicīdium（杀害行为）与 homicīda（杀人者），来自 homō“人”+ -cīda。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/homicide",
+              "https://en.wiktionary.org/wiki/-cide"
+            ]
+          },
+          "pesticide": {
+            "memory": "pest（害虫）+ -icide（-cide 的连写形式）：杀害虫的药剂 → 杀虫剂。",
+            "caution": "pesticide 是农药的统称，不只杀虫剂；严格说还包括除草剂、杀菌剂等。它指药剂，不指“自杀者”。",
+            "syllables": [
+              "pes",
+              "ti",
+              "cide"
+            ],
+            "phonetic": "'pestisaid",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pest",
+                "kind": "base",
+                "meaning": "害虫"
+              },
+              {
+                "text": "icide",
+                "kind": "suffix",
+                "meaning": "杀……的药剂（-cide 在词基后的连写形式）"
+              }
+            ],
+            "origin_note": "pesticide 是现代英语用 pest“害虫”加 -cide“杀”构成的词，20 世纪起使用；pest 源自拉丁 pestis“瘟疫、有害物”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/pesticide",
+              "https://en.wiktionary.org/wiki/-cide"
+            ]
+          },
+          "genocide": {
+            "memory": "geno（种族，希腊 genos）+ -cide（杀）：杀害一个民族或族群 → 种族灭绝。",
+            "caution": "genocide 是 1944 年才出现的现代词，有特定法律含义，指意图毁灭一个民族或族群的系统性杀害；不要泛化用来指任何死亡。",
+            "syllables": [
+              "gen",
+              "o",
+              "cide"
+            ],
+            "phonetic": "'dʒenәu,said",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "geno",
+                "kind": "base",
+                "meaning": "种族；族群 · 希腊 genos"
+              },
+              {
+                "text": "cide",
+                "kind": "suffix",
+                "meaning": "杀；杀害行为"
+              }
+            ],
+            "origin_note": "genocide 由 Raphael Lemkin 于 1944 年创制，用希腊语 genos“种族、族群”加拉丁语 -cīdium“杀害”；它不是古代拉丁词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/genocide",
+              "https://en.wiktionary.org/wiki/-cide"
+            ]
+          },
+          "fratricide": {
+            "memory": "fratri（兄弟，拉丁 frāter / frātr-）+ -cide（杀）：杀害兄弟。",
+            "caution": "fratricide 指杀害兄弟，也可指实施者；不要与 patricide（杀父）、matricide（杀母）混淆。",
+            "syllables": [
+              "frat",
+              "ri",
+              "cide"
+            ],
+            "phonetic": "'freitrisaid",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "fratri",
+                "kind": "base",
+                "meaning": "兄弟 · 拉丁 frāter / frātr-"
+              },
+              {
+                "text": "cide",
+                "kind": "suffix",
+                "meaning": "杀；杀害行为"
+              }
+            ],
+            "origin_note": "fratricide 可追溯到拉丁 frāter“兄弟”与 -cīda（杀……的人）／-cīdium（杀害行为）。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/fratricide",
+              "https://en.wiktionary.org/wiki/-cide"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "cide-root",
+          "nodes": [
+            {
+              "id": "cide-root",
+              "kind": "root",
+              "title": "-cide",
+              "meaning": "杀…… · 拉丁 -cīda / -cīdium"
+            },
+            {
+              "id": "self-rule",
+              "kind": "rule",
+              "title": "对自己",
+              "meaning": "suī + -cide：杀害自己"
+            },
+            {
+              "id": "other-rule",
+              "kind": "rule",
+              "title": "对他人与亲属",
+              "meaning": "homō / frāter + -cide：杀人、杀害兄弟"
+            },
+            {
+              "id": "group-rule",
+              "kind": "rule",
+              "title": "对群体",
+              "meaning": "genos + -cide：毁灭民族或族群"
+            },
+            {
+              "id": "pest-rule",
+              "kind": "rule",
+              "title": "对害虫",
+              "meaning": "pest + -icide：杀灭有害生物"
+            },
+            {
+              "id": "suicide",
+              "kind": "word",
+              "word": "suicide"
+            },
+            {
+              "id": "homicide",
+              "kind": "word",
+              "word": "homicide"
+            },
+            {
+              "id": "fratricide",
+              "kind": "word",
+              "word": "fratricide"
+            },
+            {
+              "id": "genocide",
+              "kind": "word",
+              "word": "genocide"
+            },
+            {
+              "id": "pesticide",
+              "kind": "word",
+              "word": "pesticide"
+            }
+          ],
+          "edges": [
+            {
+              "source": "cide-root",
+              "target": "self-rule",
+              "label": "杀自己",
+              "explanation": "把“杀”的对象指向自己：拉丁 suī 表示“自己”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cide-root",
+              "target": "other-rule",
+              "label": "杀他人 · 杀兄弟",
+              "explanation": "把“杀”的对象指向另一个人；homicide 泛指杀人，fratricide 特指杀害兄弟。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cide-root",
+              "target": "group-rule",
+              "label": "杀群体",
+              "explanation": "把“杀”的对象扩大到一个民族或族群，形成 genocide。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cide-root",
+              "target": "pest-rule",
+              "label": "杀害虫",
+              "explanation": "把“杀”的对象指向害虫等有害生物，形成 pesticide。",
+              "basis": "grouping"
+            },
+            {
+              "source": "self-rule",
+              "target": "suicide",
+              "label": "suī + -cide",
+              "explanation": "拉丁 suī“自己”与 -cīda/-cīdium“杀”结合，表示自杀行为。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "other-rule",
+              "target": "homicide",
+              "label": "homō + -cide",
+              "explanation": "拉丁 homō“人”与 -cīda/-cīdium“杀”结合，表示杀人行为。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "other-rule",
+              "target": "fratricide",
+              "label": "frāter + -cide",
+              "explanation": "拉丁 frāter“兄弟”与 -cīda/-cīdium“杀”结合，表示杀害兄弟。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "group-rule",
+              "target": "genocide",
+              "label": "genos + -cide",
+              "explanation": "希腊语 genos“种族、族群”与 -cide 组合，表示毁灭一个民族或族群的杀害。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "pest-rule",
+              "target": "pesticide",
+              "label": "pest + -icide",
+              "explanation": "pest“害虫”加 -cide 的连写形式 -icide，表示杀害虫的药剂。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-cide 的核心是拉丁语“杀”：-cīda 表示“杀……的人”，-cīdium 表示“杀害行为”，都与 caedere“切、击、杀”有关。homicide、fratricide 经拉丁语或法语进入英语；suicide 是 17 世纪用拉丁词素构成的词；pesticide 是 20 世纪的科技构词；genocide 由 Raphael Lemkin 在 1944 年用希腊语 genos 加拉丁语 -cīdium 创制。现代 -cide 仍能构成新词，但各词来源时代不同。",
+          "stages": [
+            {
+              "label": "拉丁 caedere",
+              "meaning": "切、击、杀；由此形成 -cīda（杀……的人）与 -cīdium（杀害行为）"
+            },
+            {
+              "label": "借入与近代构词",
+              "meaning": "homicide、fratricide 经拉丁语或法语进入英语；suicide 于 17 世纪用拉丁词素构成"
+            },
+            {
+              "label": "现当代新词",
+              "meaning": "pesticide 于 20 世纪、genocide 于 1944 年先后用 -cide 构成"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-cide",
+            "https://en.wiktionary.org/wiki/suicide",
+            "https://en.wiktionary.org/wiki/homicide",
+            "https://en.wiktionary.org/wiki/pesticide",
+            "https://en.wiktionary.org/wiki/genocide",
+            "https://en.wiktionary.org/wiki/fratricide"
+          ]
+        }
+      }
+    }
+  ]
+}

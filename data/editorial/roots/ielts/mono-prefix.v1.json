@@ -1,0 +1,418 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "mono-prefix",
+      "version": 1,
+      "title": "mono-：单一与独一前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 mono-：核心是希腊 monos“单一、独自”。monologue 是“一个人说的话”，monotone 是“只有一个调”；monopoly 的 -poly 来自希腊“卖”，指只有一个卖家；monorail 借自法语，指单条轨道；monoculture 是 mono- 加 culture 的现代构词，指只种一种作物。五词共享前缀，但不是同一条历史派生链。注意 monopoly 的 -poly 与 poly-“多”无关，monoculture 也不是“单一文化”。",
+      "senses": [
+        {
+          "word": "monologue",
+          "pos": "noun",
+          "definition_zh": "一个人独自说出的长篇话；戏剧中角色独自吐露心事的段落，即独白",
+          "definition_en": "A long speech by one person, especially a passage in a play in which a character speaks alone.",
+          "example_en": "The actor delivered the final monologue under a single spotlight.",
+          "example_zh": "演员在唯一一束聚光灯下念完了最后的独白。",
+          "prompt": "The actor delivered the final ___ under a single spotlight.",
+          "answer": [
+            "monologue"
+          ],
+          "sense_key": "monologue-mono-prefix-network",
+          "domain": "mono-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/monologue"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "monopoly",
+          "pos": "noun",
+          "definition_zh": "一个卖家或一家企业独占某种商品或服务的市场；垄断、专卖权",
+          "definition_en": "Exclusive control of the supply of a product or service by one seller or company.",
+          "example_en": "The company was accused of using its monopoly to keep prices high.",
+          "example_zh": "这家公司被指利用其垄断地位维持高价。",
+          "prompt": "The company was accused of using its ___ to keep prices high.",
+          "answer": [
+            "monopoly"
+          ],
+          "sense_key": "monopoly-mono-prefix-network",
+          "domain": "mono-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/monopoly"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "monotone",
+          "pos": "adjective / noun",
+          "definition_zh": "声音或语调缺少高低变化的；单调的；也指单调的声音、语调",
+          "definition_en": "A sound or way of speaking that stays at the same level without variation; not varied in tone.",
+          "example_en": "The lecturer spoke in a monotone that made the room sleepy.",
+          "example_zh": "讲师用单调的语调讲话，让教室里的人都困了。",
+          "prompt": "The lecturer spoke in a ___ that made the room sleepy.",
+          "answer": [
+            "monotone"
+          ],
+          "sense_key": "monotone-mono-prefix-network",
+          "domain": "mono-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/monotone"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "monorail",
+          "pos": "noun",
+          "definition_zh": "列车沿单条轨道行驶的铁路系统；单轨铁路，也可指这种列车",
+          "definition_en": "A railway system in which trains run along a single rail or track, or a train used on such a system.",
+          "example_en": "The airport monorail carries passengers between the terminals every few minutes.",
+          "example_zh": "机场单轨列车每隔几分钟就在航站楼之间运送乘客。",
+          "prompt": "The airport ___ carries passengers between the terminals every few minutes.",
+          "answer": [
+            "monorail"
+          ],
+          "sense_key": "monorail-mono-prefix-network",
+          "domain": "mono-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/monorail"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "monoculture",
+          "pos": "noun",
+          "definition_zh": "在同一片土地上长期只种植一种作物或养殖一种生物的农业生产方式；单作、单一栽培",
+          "definition_en": "The agricultural practice of growing only one crop or raising only one kind of organism in an area.",
+          "example_en": "Years of monoculture left the soil vulnerable to disease.",
+          "example_zh": "多年的单一栽培使土壤容易受到病害侵袭。",
+          "prompt": "Years of ___ left the soil vulnerable to disease.",
+          "answer": [
+            "monoculture"
+          ],
+          "sense_key": "monoculture-mono-prefix-network",
+          "domain": "mono-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/monoculture"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "mono-：单一与独一前缀",
+        "focus": "mono-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：mono- 的核心是希腊 monos“单一、独自”；monologue 与 monotone 都围绕单一的声音或音调；monopoly 的 -poly 来自希腊“卖”；monorail 与 monoculture 用 mono- 加现代英语词构成。历史借入写在 teaching 中，不把五个词当成同一条派生链。",
+        "nodes": [
+          {
+            "word": "monologue",
+            "label": "独白"
+          },
+          {
+            "word": "monopoly",
+            "label": "垄断；专卖"
+          },
+          {
+            "word": "monotone",
+            "label": "单调的；单调"
+          },
+          {
+            "word": "monorail",
+            "label": "单轨铁路"
+          },
+          {
+            "word": "monoculture",
+            "label": "单一栽培；单作"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "monologue": {
+            "memory": "mono-（单一、独自）+ -logue（言语）：一个人说的话 → 独白。",
+            "caution": "monologue 是独白，不是两人对话 dialogue；日常也可指一个人滔滔不绝的长篇讲话。",
+            "syllables": [
+              "mon",
+              "o",
+              "logue"
+            ],
+            "phonetic": "'mɔnәlɔ^",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "mono",
+                "kind": "prefix",
+                "meaning": "单一；独自"
+              },
+              {
+                "text": "logue",
+                "kind": "root",
+                "meaning": "言语 · 希腊 logos"
+              }
+            ],
+            "origin_note": "monologue 约 1550 年经中古法语 monologue 进入英语，可追溯到中世纪希腊语 monólogos，由 mónos“独自”与 lógos“言语”构成；现代仍可按 mono- + -logue 识别。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/monologue"
+            ]
+          },
+          "monopoly": {
+            "memory": "mono-（单一）+ -poly（卖，希腊 pōlein）：只有一个卖家 → 垄断。",
+            "caution": "monopoly 里的 -poly 表示“卖”，与 poly-“多”不是同一个语素；不要把 monopoly 理解成“多卖”。",
+            "syllables": [
+              "mon",
+              "o",
+              "po",
+              "ly"
+            ],
+            "phonetic": "mә'nɒpәli",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "mono",
+                "kind": "prefix",
+                "meaning": "单一；唯一"
+              },
+              {
+                "text": "poly",
+                "kind": "root",
+                "meaning": "卖 · 希腊 pōlein"
+              }
+            ],
+            "origin_note": "monopoly 经拉丁 monopolium 来自希腊 monopōlion“专卖权”，由 mónos“唯一”与 pōleō“出售”构成；现代构词分析为 mono- + -poly。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/monopoly"
+            ]
+          },
+          "monotone": {
+            "memory": "mono-（单一）+ tone（音调）：只有一个调 → 单调。",
+            "caution": "monotone 可作形容词或名词；日常常放在 in a monotone 里，一般不把它当动词使用。",
+            "syllables": [
+              "mon",
+              "o",
+              "tone"
+            ],
+            "phonetic": "'mɒnәtәun",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "mono",
+                "kind": "prefix",
+                "meaning": "单一"
+              },
+              {
+                "text": "tone",
+                "kind": "base",
+                "meaning": "音调"
+              }
+            ],
+            "origin_note": "monotone 可追溯到后古典拉丁 monotonus 和希腊 monótonos“单一音调的”，由 mónos“单一”与 tónos“音调”构成；英语中与更早借入的 monotony 同源。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/monotone"
+            ]
+          },
+          "monorail": {
+            "memory": "mono-（单一）+ rail（轨道）：只有一条轨道的铁路。",
+            "caution": "monorail 指单轨系统或单轨列车，不是“只有一节车厢的火车”；也不等于普通铁路的单线运行。",
+            "syllables": [
+              "mon",
+              "o",
+              "rail"
+            ],
+            "phonetic": "'mɒnәreil",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "mono",
+                "kind": "prefix",
+                "meaning": "单一"
+              },
+              {
+                "text": "rail",
+                "kind": "base",
+                "meaning": "轨道；钢轨"
+              }
+            ],
+            "origin_note": "monorail 借自法语 monorail，由 mono- 与 rail“轨道”构成；不是现代英语里临时拼接的新词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/monorail"
+            ]
+          },
+          "monoculture": {
+            "memory": "mono-（单一）+ culture（栽培）：只种一种作物 → 单作。",
+            "caution": "monoculture 是农业与生态用语；不要理解成“只有一种文化”，那通常要用别的表达。",
+            "syllables": [
+              "mon",
+              "o",
+              "cul",
+              "ture"
+            ],
+            "phonetic": "'mɒnәkʌltʃә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "mono",
+                "kind": "prefix",
+                "meaning": "单一"
+              },
+              {
+                "text": "culture",
+                "kind": "base",
+                "meaning": "栽培；养殖"
+              }
+            ],
+            "origin_note": "monoculture 由 mono-“单一”加 culture“栽培、养殖”构成；culture 经中古法语进入英语，其农业义与拉丁 cultura 相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/monoculture"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "mono-root",
+          "nodes": [
+            {
+              "id": "mono-root",
+              "kind": "root",
+              "title": "mono-",
+              "meaning": "一个；单一 · 希腊 monos"
+            },
+            {
+              "id": "sound-rule",
+              "kind": "rule",
+              "title": "单一声音 · 独白与单调",
+              "meaning": "mono- + -logue / tone：一个人的话、单一的调"
+            },
+            {
+              "id": "sell-rule",
+              "kind": "rule",
+              "title": "单一占有 · 垄断",
+              "meaning": "mono- + 希腊 pōlein“卖”：只有一个卖家"
+            },
+            {
+              "id": "structure-rule",
+              "kind": "rule",
+              "title": "单一结构 · 单轨与单作",
+              "meaning": "mono- + rail / culture：只有一条轨、一种作物"
+            },
+            {
+              "id": "monologue",
+              "kind": "word",
+              "word": "monologue"
+            },
+            {
+              "id": "monopoly",
+              "kind": "word",
+              "word": "monopoly"
+            },
+            {
+              "id": "monotone",
+              "kind": "word",
+              "word": "monotone"
+            },
+            {
+              "id": "monorail",
+              "kind": "word",
+              "word": "monorail"
+            },
+            {
+              "id": "monoculture",
+              "kind": "word",
+              "word": "monoculture"
+            }
+          ],
+          "edges": [
+            {
+              "source": "mono-root",
+              "target": "sound-rule",
+              "label": "单一声音",
+              "explanation": "mono- 表示“单一、独自”。这一支把“单一”用在言语和音调上：一个人说话，或只有一个调。",
+              "basis": "grouping"
+            },
+            {
+              "source": "mono-root",
+              "target": "sell-rule",
+              "label": "单一占有",
+              "explanation": "把“单一”用在买卖上：市场只有一个卖家，就形成垄断。",
+              "basis": "grouping"
+            },
+            {
+              "source": "mono-root",
+              "target": "structure-rule",
+              "label": "单一结构",
+              "explanation": "把“单一”用在具体结构或生产上：只有一条轨道，或只种一种作物。",
+              "basis": "grouping"
+            },
+            {
+              "source": "sound-rule",
+              "target": "monologue",
+              "label": "mono- + -logue",
+              "explanation": "mono-“独自”+ -logue“言语”，指一个人说出的长篇话。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "sound-rule",
+              "target": "monotone",
+              "label": "mono- + tone",
+              "explanation": "mono-“单一”+ tone“音调”，指缺少高低变化的语调或声音。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "sell-rule",
+              "target": "monopoly",
+              "label": "mono- + -poly（卖）",
+              "explanation": "mono-“唯一”+ 希腊 pōlein“出售”，指只有一个卖家的专卖或垄断。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "structure-rule",
+              "target": "monorail",
+              "label": "mono- + rail",
+              "explanation": "mono-“单一”+ rail“轨道”，指列车沿单条轨道行驶的系统。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "structure-rule",
+              "target": "monoculture",
+              "label": "mono- + culture",
+              "explanation": "mono-“单一”+ culture“栽培”，指同一片土地只种一种作物的单作方式。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "mono- 的核心是希腊 monos“单一、独自”。monologue、monotone 沿着“单一声音”发展；monopoly 的 -poly 来自希腊“卖”，指只有一个卖家；monorail 借自法语，monoculture 由 mono- 加 culture 构成。五词共享前缀，但借入路径和现代构词方式不同。",
+          "stages": [
+            {
+              "label": "希腊 monos",
+              "meaning": "单一、独自；mono- 的词源起点"
+            },
+            {
+              "label": "希腊与拉丁借入",
+              "meaning": "monologue、monopoly、monotone 经法语或拉丁语进入英语"
+            },
+            {
+              "label": "现代前缀构词",
+              "meaning": "monorail 借自法语，monoculture 由 mono- 加 culture 构成"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/mono-",
+            "https://en.wiktionary.org/wiki/monologue",
+            "https://en.wiktionary.org/wiki/monopoly",
+            "https://en.wiktionary.org/wiki/monotone",
+            "https://en.wiktionary.org/wiki/monorail",
+            "https://en.wiktionary.org/wiki/monoculture"
+          ]
+        }
+      }
+    }
+  ]
+}

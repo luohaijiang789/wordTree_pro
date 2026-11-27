@@ -1,0 +1,525 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "pel-puls-family",
+      "version": 1,
+      "title": "pel/puls：推与驱动词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 pel/puls：核心是拉丁 pellere“推、驱”。expel、compel、propel 用 pel- 加方向前缀，pulse、impulse、repulsive 用过去分词词干 puls-；分清前缀方向与词义扩展，不把 pulse 的“豆类”义混进来。",
+      "senses": [
+        {
+          "word": "expel",
+          "pos": "verb",
+          "definition_zh": "把某人从学校、组织或国家强制逐出",
+          "definition_en": "To force someone to leave a school, organization, or country.",
+          "example_en": "The university may expel the student after the investigation.",
+          "example_zh": "调查结束后，大学可能会开除这名学生。",
+          "prompt": "The university may ___ the student after the investigation.",
+          "answer": [
+            "expel"
+          ],
+          "sense_key": "expel-pel-puls-network",
+          "domain": "pel-puls-drive-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/expel"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "compel",
+          "pos": "verb",
+          "definition_zh": "迫使某人做某事；使不得不",
+          "definition_en": "To force someone to do something.",
+          "example_en": "Rising rents compel many young workers to move to the suburbs.",
+          "example_zh": "不断上涨的房租迫使许多年轻劳动者搬到郊区。",
+          "prompt": "Rising rents ___ many young workers to move to the suburbs.",
+          "answer": [
+            "compel"
+          ],
+          "sense_key": "compel-pel-puls-network",
+          "domain": "pel-puls-drive-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/compel"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "propel",
+          "pos": "verb",
+          "definition_zh": "推动某人或某物向前；驱使",
+          "definition_en": "To move or push someone or something forward.",
+          "example_en": "Strong winds can propel a small boat across the lake in minutes.",
+          "example_zh": "强风能在几分钟内把一艘小船推过湖面。",
+          "prompt": "Strong winds can ___ a small boat across the lake in minutes.",
+          "answer": [
+            "propel"
+          ],
+          "sense_key": "propel-pel-puls-network",
+          "domain": "pel-puls-drive-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/propel"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "pulse",
+          "pos": "noun",
+          "definition_zh": "心脏搏动在血管中形成的规律跳动；脉搏",
+          "definition_en": "The regular beating of blood in the body, especially at the wrist or neck.",
+          "example_en": "The nurse checked his pulse after the race.",
+          "example_zh": "比赛结束后，护士检查了他的脉搏。",
+          "prompt": "The nurse checked his ___ after the race.",
+          "answer": [
+            "pulse"
+          ],
+          "sense_key": "pulse-pel-puls-network",
+          "domain": "pel-puls-drive-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/pulse"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "impulse",
+          "pos": "noun",
+          "definition_zh": "突然想做某事的强烈念头；冲动",
+          "definition_en": "A sudden strong wish to do something.",
+          "example_en": "She resisted the impulse to interrupt him during the meeting.",
+          "example_zh": "会议中她忍住了打断他的冲动。",
+          "prompt": "She resisted the ___ to interrupt him during the meeting.",
+          "answer": [
+            "impulse"
+          ],
+          "sense_key": "impulse-pel-puls-network",
+          "domain": "pel-puls-drive-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/impulse"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "repulsive",
+          "pos": "adjective",
+          "definition_zh": "令人强烈厌恶的；使人反感的",
+          "definition_en": "Extremely unpleasant or disgusting.",
+          "example_en": "The decaying food in the fridge gave off a repulsive smell.",
+          "example_zh": "冰箱里腐烂的食物散发出一股令人作呕的气味。",
+          "prompt": "The decaying food in the fridge gave off a ___ smell.",
+          "answer": [
+            "repulsive"
+          ],
+          "sense_key": "repulsive-pel-puls-network",
+          "domain": "pel-puls-drive-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/repulsive"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "pel/puls：推与驱动词族",
+        "focus": "pel/puls",
+        "note": "从左向右沿规则学习。pel- 多与现在词干相关，puls- 是过去分词词干；箭头表示现代拼写与学习分支，不表示英语内部有一条统一的派生链。",
+        "nodes": [
+          {
+            "word": "expel",
+            "label": "驱逐；开除"
+          },
+          {
+            "word": "compel",
+            "label": "迫使"
+          },
+          {
+            "word": "propel",
+            "label": "推进"
+          },
+          {
+            "word": "pulse",
+            "label": "脉搏"
+          },
+          {
+            "word": "impulse",
+            "label": "冲动"
+          },
+          {
+            "word": "repulsive",
+            "label": "令人厌恶的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "expel": {
+            "memory": "ex-（向外）+ pel（推、驱）：把人推出去 → 驱逐、开除。",
+            "caution": "expel 的过去式和过去分词双写 l：expelled；也可指排出气体或液体，方向仍是“向外推”。",
+            "syllables": [
+              "ex",
+              "pel"
+            ],
+            "phonetic": "ik'spel",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ex",
+                "kind": "prefix",
+                "meaning": "向外"
+              },
+              {
+                "text": "pel",
+                "kind": "root",
+                "meaning": "推；驱动"
+              }
+            ],
+            "origin_note": "来自拉丁 expellere，ex-“向外”+ pellere“推、驱”；英语中 pel- 是现在词干在复合词里的常见拼写。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/expel"
+            ]
+          },
+          "compel": {
+            "memory": "com-（一起）+ pel（推）：把人推到一处、使其不得不从 → 迫使。",
+            "caution": "compel 常说 compel somebody to do something，过去式和过去分词双写 l：compelled；它强调迫使，不要与 propel（向前推进）混用。",
+            "syllables": [
+              "com",
+              "pel"
+            ],
+            "phonetic": "kәm'pel",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "com",
+                "kind": "prefix",
+                "meaning": "共同；一起（con- 在 p 前的拼写变体）"
+              },
+              {
+                "text": "pel",
+                "kind": "root",
+                "meaning": "推；驱动"
+              }
+            ],
+            "origin_note": "来自拉丁 compellere，com-（con- 的拼写变体）“一起”+ pellere“推、驱”，原意有“赶到一处、迫使”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/compel"
+            ]
+          },
+          "propel": {
+            "memory": "pro-（向前）+ pel（推）：向前推 → 推进。",
+            "caution": "propel 的过去式和过去分词双写 l：propelled；除物理推动外，也可比喻“使某人迅速成名”。",
+            "syllables": [
+              "pro",
+              "pel"
+            ],
+            "phonetic": "prәu'pel",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pro",
+                "kind": "prefix",
+                "meaning": "向前"
+              },
+              {
+                "text": "pel",
+                "kind": "root",
+                "meaning": "推；驱动"
+              }
+            ],
+            "origin_note": "来自拉丁 propellere，pro-“向前”+ pellere“推、驱”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/propel"
+            ]
+          },
+          "pulse": {
+            "memory": "puls（推、击打）+ -e：心脏一下一下的搏动 → 脉搏。",
+            "caution": "本课取脉搏义；pulse 还可指物理或信号中的脉冲。表示“豆类”的 pulse 来自另一个拉丁词 puls“粥”，与本词族无关。",
+            "syllables": [
+              "pulse"
+            ],
+            "phonetic": "pʌls",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "puls",
+                "kind": "root",
+                "meaning": "推；击打（pellere 的过去分词词干）"
+              },
+              {
+                "text": "e",
+                "kind": "base",
+                "meaning": "英语拼写词尾，不单独表义"
+              }
+            ],
+            "origin_note": "来自拉丁 pulsus“搏动、脉冲”，是 pellere“推、击打”的过去分词形式；英语整体借入。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/pulse"
+            ]
+          },
+          "impulse": {
+            "memory": "im-（向内）+ puls（推）：从内部推动 → 冲动。",
+            "caution": "impulse 是名词，动词形式是 impel；常见搭配 on impulse 表示“一时冲动”。不要与 pulse（脉搏）混为一谈。",
+            "syllables": [
+              "im",
+              "pulse"
+            ],
+            "phonetic": "'impʌls",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "im",
+                "kind": "prefix",
+                "meaning": "向内（in- 在 p 前的拼写变体）"
+              },
+              {
+                "text": "puls",
+                "kind": "root",
+                "meaning": "推；驱动（pellere 的过去分词词干）"
+              },
+              {
+                "text": "e",
+                "kind": "base",
+                "meaning": "英语拼写词尾，不单独表义"
+              }
+            ],
+            "origin_note": "来自拉丁 impulsus，是 impellere 的过去分词；in-（在 p 前写作 im-）“向内、向”+ pellere“推、驱”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/impulse"
+            ]
+          },
+          "repulsive": {
+            "memory": "re-（向后）+ puls（推）+ -ive：让人想推开的 → 令人厌恶的。",
+            "caution": "本课取“令人厌恶”义；物理语境中的 repulsive 还可表示“排斥的”，如 repulsive force。它与 repellent 同源，但拼写不同。",
+            "syllables": [
+              "re",
+              "pul",
+              "sive"
+            ],
+            "phonetic": "ri'pʌlsiv",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "re",
+                "kind": "prefix",
+                "meaning": "向后；回"
+              },
+              {
+                "text": "puls",
+                "kind": "root",
+                "meaning": "推；驱动（pellere 的过去分词词干）"
+              },
+              {
+                "text": "ive",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 repulsus，是 repellere 的过去分词；re-“向后”+ pellere“推、驱”，原意“被推回的”，后引申为令人排斥、厌恶的。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/repulsive"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "pel-puls-root",
+          "nodes": [
+            {
+              "id": "pel-puls-root",
+              "kind": "root",
+              "title": "pel / puls",
+              "meaning": "推；驱动 · pellere / pulsus"
+            },
+            {
+              "id": "out-rule",
+              "kind": "rule",
+              "title": "向外推",
+              "meaning": "ex- + pel：推出去、逐出"
+            },
+            {
+              "id": "together-rule",
+              "kind": "rule",
+              "title": "推到一起 · 迫使",
+              "meaning": "com- + pel：共同推、迫使"
+            },
+            {
+              "id": "forward-rule",
+              "kind": "rule",
+              "title": "向前推",
+              "meaning": "pro- + pel：向前推进"
+            },
+            {
+              "id": "inward-rule",
+              "kind": "rule",
+              "title": "向内推动 · 冲动",
+              "meaning": "im- + puls：从内部推动"
+            },
+            {
+              "id": "back-rule",
+              "kind": "rule",
+              "title": "推回 · 排斥",
+              "meaning": "re- + puls + -ive：被推回、令人排斥"
+            },
+            {
+              "id": "beat-rule",
+              "kind": "rule",
+              "title": "搏动 · 脉冲",
+              "meaning": "puls：击打、搏动"
+            },
+            {
+              "id": "expel",
+              "kind": "word",
+              "word": "expel"
+            },
+            {
+              "id": "compel",
+              "kind": "word",
+              "word": "compel"
+            },
+            {
+              "id": "propel",
+              "kind": "word",
+              "word": "propel"
+            },
+            {
+              "id": "pulse",
+              "kind": "word",
+              "word": "pulse"
+            },
+            {
+              "id": "impulse",
+              "kind": "word",
+              "word": "impulse"
+            },
+            {
+              "id": "repulsive",
+              "kind": "word",
+              "word": "repulsive"
+            }
+          ],
+          "edges": [
+            {
+              "source": "pel-puls-root",
+              "target": "out-rule",
+              "label": "向外推 · 逐出",
+              "explanation": "ex- 表示“向外”。把“推”的方向指向外，就是把人或物推出去、驱逐。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pel-puls-root",
+              "target": "together-rule",
+              "label": "推到一起 · 迫使",
+              "explanation": "com- 表示“一起”。把人或形势推向某处，引申为迫使、使不得不从。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pel-puls-root",
+              "target": "forward-rule",
+              "label": "向前推 · 推进",
+              "explanation": "pro- 表示“向前”，推动物体向前就是推进。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pel-puls-root",
+              "target": "inward-rule",
+              "label": "向内推 · 冲动",
+              "explanation": "im- 是 in- 的拼写变体，表示“向里”。从内部推动，引申为一时冲动。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pel-puls-root",
+              "target": "back-rule",
+              "label": "推回 · 排斥",
+              "explanation": "re- 表示“向后”。把东西推回去，引申为排斥、令人厌恶。",
+              "basis": "grouping"
+            },
+            {
+              "source": "pel-puls-root",
+              "target": "beat-rule",
+              "label": "搏动 · 脉冲",
+              "explanation": "puls- 是“推、击打”的过去分词词干；心脏一下一下的搏动就是脉搏。",
+              "basis": "grouping"
+            },
+            {
+              "source": "out-rule",
+              "target": "expel",
+              "label": "ex- + pel",
+              "explanation": "ex-“向外”+ pel“推、驱”：把人推出去，得到驱逐、开除。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "together-rule",
+              "target": "compel",
+              "label": "com- + pel",
+              "explanation": "com- 是 con- 在 p 前的拼写变体，表示“一起”；推到一处、使人不得不从，得到迫使。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "forward-rule",
+              "target": "propel",
+              "label": "pro- + pel",
+              "explanation": "pro-“向前”+ pel“推、驱”：向前推动，得到推进。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "inward-rule",
+              "target": "impulse",
+              "label": "im- + puls + -e",
+              "explanation": "im- 是 in- 在 p 前的拼写变体；puls 是过去分词词干。impulse 原指被推动，现代常指突然的冲动。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "back-rule",
+              "target": "repulsive",
+              "label": "re- + puls + -ive",
+              "explanation": "re-“向后”+ puls“推”+ -ive 形容词后缀：被推回的、令人想推开的，得到令人厌恶的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "beat-rule",
+              "target": "pulse",
+              "label": "puls + -e（整体借入）",
+              "explanation": "puls 是 pellere“推、击打”的过去分词词干；pulse 作为整体借入英语，指脉搏或脉冲。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "pel/puls 词族的核心是拉丁 pellere“推；驱动”。expel、compel、propel 用 pel- 加方向前缀，pulse、impulse、repulsive 用过去分词词干 puls-。这些词多经法语或拉丁整体借入英语；前缀方向可以帮助理解和记忆，但不要把每条箭头都当成现代英语的自由造词规则。pulse 的“豆类”义另有来源，不并入本族。",
+          "stages": [
+            {
+              "label": "拉丁 pellere",
+              "meaning": "推；驱动、击打"
+            },
+            {
+              "label": "过去分词 pulsus",
+              "meaning": "被推动；搏动、脉冲"
+            },
+            {
+              "label": "前缀组合",
+              "meaning": "ex-、com-、pro-、im-、re- 分别表示向外、一起、向前、向内、向后"
+            },
+            {
+              "label": "借入英语",
+              "meaning": "expel、compel、propel、pulse、impulse、repulsive 形成现代词形"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/expel",
+            "https://en.wiktionary.org/wiki/compel",
+            "https://en.wiktionary.org/wiki/propel",
+            "https://en.wiktionary.org/wiki/pulse",
+            "https://en.wiktionary.org/wiki/impulse",
+            "https://en.wiktionary.org/wiki/repulsive"
+          ]
+        }
+      }
+    }
+  ]
+}

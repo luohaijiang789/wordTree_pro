@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ment-suffix",
+      "version": 1,
+      "title": "-ment：行为与结果名词后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -ment：它经古法语 -ment 来自拉丁 -mentum，加在动词后构成名词，表示该动作或它的结果。develop、govern、agree、move 的词基直接加 -ment；argue 加 -ment 时去掉词尾不发音的 e，写作 argu- + -ment。本课五词都经法语进入英语，箭头表示现代拼写与学习分支，不表示英语内部新造词的时间线。",
+      "senses": [
+        {
+          "word": "development",
+          "pos": "noun",
+          "definition_zh": "发展；逐步成长或开发的过程",
+          "definition_en": "The gradual process of growing, changing, or being made more advanced.",
+          "example_en": "The city has invested in the development of its public transport network.",
+          "example_zh": "这座城市投资发展公共交通网络。",
+          "prompt": "The city has invested in the ___ of its public transport network.",
+          "answer": [
+            "development"
+          ],
+          "sense_key": "development-ment-suffix-network",
+          "domain": "ment-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/development"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "government",
+          "pos": "noun",
+          "definition_zh": "政府；管理国家或地区的机构",
+          "definition_en": "The group of people who officially control and manage a country or region.",
+          "example_en": "The government announced new funding for rural schools.",
+          "example_zh": "政府宣布为农村学校提供新的资金。",
+          "prompt": "The ___ announced new funding for rural schools.",
+          "answer": [
+            "government"
+          ],
+          "sense_key": "government-ment-suffix-network",
+          "domain": "ment-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/government"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "agreement",
+          "pos": "noun",
+          "definition_zh": "协议；双方达成的正式约定",
+          "definition_en": "A formal arrangement or decision reached by two or more people or groups.",
+          "example_en": "The two companies signed an agreement to share research data.",
+          "example_zh": "两家公司签署协议，共享研究数据。",
+          "prompt": "The two companies signed an ___ to share research data.",
+          "answer": [
+            "agreement"
+          ],
+          "sense_key": "agreement-ment-suffix-network",
+          "domain": "ment-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/agreement"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "movement",
+          "pos": "noun",
+          "definition_zh": "移动；位置或身体动作的变化",
+          "definition_en": "The act of changing position or of moving from one place to another.",
+          "example_en": "The gentle movement of the leaves showed that a breeze had started.",
+          "example_zh": "树叶轻轻摇动，说明起了一阵微风。",
+          "prompt": "The gentle ___ of the leaves showed that a breeze had started.",
+          "answer": [
+            "movement"
+          ],
+          "sense_key": "movement-ment-suffix-network",
+          "domain": "ment-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/movement"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "argument",
+          "pos": "noun",
+          "definition_zh": "论证；支持某一看法的理由或论点",
+          "definition_en": "A reason or set of reasons given to support an opinion.",
+          "example_en": "The report presents a strong argument for improving public transport.",
+          "example_zh": "这份报告为改善公共交通提出了有力的论证。",
+          "prompt": "The report presents a strong ___ for improving public transport.",
+          "answer": [
+            "argument"
+          ],
+          "sense_key": "argument-ment-suffix-network",
+          "domain": "ment-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/argument"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-ment：行为与结果名词后缀",
+        "focus": "-ment",
+        "note": "从左向右沿规则学习。箭头表示现代拼写与学习分支：develop、govern、agree、move 直接加 -ment；argue 去 e 加 -ment。各词均经法语进入英语，箭头不表示英语内部新造词的时间线。",
+        "nodes": [
+          {
+            "word": "development",
+            "label": "发展"
+          },
+          {
+            "word": "government",
+            "label": "政府"
+          },
+          {
+            "word": "agreement",
+            "label": "协议"
+          },
+          {
+            "word": "movement",
+            "label": "移动；动作"
+          },
+          {
+            "word": "argument",
+            "label": "论证；论据"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "development": {
+            "memory": "develop（发展；开发）+ -ment（行为；结果）：发展、开发的过程或结果。",
+            "caution": "development 也可指具体的开发项目或新建住宅区；本课取“发展过程”义。词基 develop 直接加 -ment，末尾的 p 保留。",
+            "syllables": [
+              "de",
+              "vel",
+              "op",
+              "ment"
+            ],
+            "phonetic": "di'velәpmәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "develop",
+                "kind": "base",
+                "meaning": "发展；开发"
+              },
+              {
+                "text": "ment",
+                "kind": "suffix",
+                "meaning": "行为；结果"
+              }
+            ],
+            "origin_note": "development 经法语 développement 进入英语，可追溯到古法语 desvelopemens“展开”；现代拼写可分析为 develop + -ment，-ment 来自拉丁 -mentum。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/development",
+              "https://en.wiktionary.org/wiki/-ment"
+            ]
+          },
+          "government": {
+            "memory": "govern（治理）+ -ment（行为；结果）：治理的机构 → 政府。",
+            "caution": "government 也可指“治理、统治”这一行为；本课取“政府机构”义。口语中第一个 n 常弱化，但书写保留 govern + -ment。",
+            "syllables": [
+              "gov",
+              "ern",
+              "ment"
+            ],
+            "phonetic": "'gʌvәnmәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "govern",
+                "kind": "base",
+                "meaning": "治理"
+              },
+              {
+                "text": "ment",
+                "kind": "suffix",
+                "meaning": "行为；结果"
+              }
+            ],
+            "origin_note": "government 经中古英语 governement、古法语 governement 进入英语，由 governer（与 govern 相关）加 -ment 构成；-ment 可追溯到拉丁 -mentum。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/government",
+              "https://en.wiktionary.org/wiki/-ment"
+            ]
+          },
+          "agreement": {
+            "memory": "agree（同意）+ -ment（行为；结果）：同意的结果 → 协议。",
+            "caution": "agreement 也可指“同意”这一状态；本课取“协议”义。拼写保留 agree 的两个 e，再加 -ment。",
+            "syllables": [
+              "a",
+              "gree",
+              "ment"
+            ],
+            "phonetic": "ә'gri:mәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "agree",
+                "kind": "base",
+                "meaning": "同意"
+              },
+              {
+                "text": "ment",
+                "kind": "suffix",
+                "meaning": "行为；结果"
+              }
+            ],
+            "origin_note": "agreement 经中古英语、古法语 agrement 进入英语，由 agreer（同意）加 -ment 构成；-ment 来自拉丁 -mentum。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/agreement",
+              "https://en.wiktionary.org/wiki/-ment"
+            ]
+          },
+          "movement": {
+            "memory": "move（移动）+ -ment（行为；结果）：移动这一动作。",
+            "caution": "movement 也可指社会运动或乐曲的乐章；本课取“移动、动作”义。move 直接加 -ment，词尾的 e 保留。",
+            "syllables": [
+              "move",
+              "ment"
+            ],
+            "phonetic": "'mu:vmәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "move",
+                "kind": "base",
+                "meaning": "移动"
+              },
+              {
+                "text": "ment",
+                "kind": "suffix",
+                "meaning": "行为；结果"
+              }
+            ],
+            "origin_note": "movement 经中古英语 mevement、古法语 movement 进入英语，由 movoir（移动）加 -ment 构成；-ment 可追溯到拉丁 -mentum。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/movement",
+              "https://en.wiktionary.org/wiki/-ment"
+            ]
+          },
+          "argument": {
+            "memory": "argue（论证；争论）去 e 加 -ment（行为；结果）：论证或论据。",
+            "caution": "不是 argue + ment 直接相加：要去掉 argue 词尾不发音的 e，写作 argu- + -ment。argument 也可指“争论”，本课取“论证、论据”义；计算机里的“参数”义不取。",
+            "syllables": [
+              "ar",
+              "gu",
+              "ment"
+            ],
+            "phonetic": "'ɑ:gjumәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "argu",
+                "kind": "base",
+                "meaning": "argue 的词干变化：去 e"
+              },
+              {
+                "text": "ment",
+                "kind": "suffix",
+                "meaning": "行为；结果"
+              }
+            ],
+            "origin_note": "argument 经中古英语、古法语 arguement 来自拉丁 argumentum；拉丁词由 arguere（论证）加 -mentum 构成。现代英语拼写可按 argu(e) + -ment 分析，但它是历史借入词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/argument",
+              "https://en.wiktionary.org/wiki/-ment"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ment-root",
+          "nodes": [
+            {
+              "id": "ment-root",
+              "kind": "root",
+              "title": "-ment",
+              "meaning": "行为；结果 · 拉丁 -mentum"
+            },
+            {
+              "id": "direct-rule",
+              "kind": "rule",
+              "title": "直接加 -ment",
+              "meaning": "词基拼写不变：develop / govern / agree / move + -ment"
+            },
+            {
+              "id": "drop-e-rule",
+              "kind": "rule",
+              "title": "去 e 加 -ment",
+              "meaning": "argue → argu- + -ment"
+            },
+            {
+              "id": "development",
+              "kind": "word",
+              "word": "development"
+            },
+            {
+              "id": "government",
+              "kind": "word",
+              "word": "government"
+            },
+            {
+              "id": "agreement",
+              "kind": "word",
+              "word": "agreement"
+            },
+            {
+              "id": "movement",
+              "kind": "word",
+              "word": "movement"
+            },
+            {
+              "id": "argument",
+              "kind": "word",
+              "word": "argument"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ment-root",
+              "target": "direct-rule",
+              "label": "直接加 -ment",
+              "explanation": "develop、govern、agree、move 的词基拼写保持不变，直接加 -ment 构成名词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ment-root",
+              "target": "drop-e-rule",
+              "label": "去 e 加 -ment",
+              "explanation": "argue 以不发音的 e 结尾，加 -ment 时去掉 e，写作 argu- + -ment。",
+              "basis": "grouping"
+            },
+            {
+              "source": "direct-rule",
+              "target": "development",
+              "label": "develop + -ment",
+              "explanation": "develop“发展、开发”加 -ment，得到表示发展过程或结果的 development。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "direct-rule",
+              "target": "government",
+              "label": "govern + -ment",
+              "explanation": "govern“治理”加 -ment，得到表示治理机构或治理行为的 government。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "direct-rule",
+              "target": "agreement",
+              "label": "agree + -ment",
+              "explanation": "agree“同意”加 -ment，得到表示同意或协议的 agreement。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "direct-rule",
+              "target": "movement",
+              "label": "move + -ment",
+              "explanation": "move“移动”加 -ment，得到表示移动或动作的 movement。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "drop-e-rule",
+              "target": "argument",
+              "label": "argu(e) + -ment（去 e）",
+              "explanation": "argue 加 -ment 时去掉词尾不发音的 e，argu- + -ment 得到 argument。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-ment 是名词后缀，经中古英语和古法语 -ment 来自拉丁 -mentum，加在动词后表示该动作或结果。本课五词都经法语进入英语：develop、govern、agree、move 的词基直接加 -ment；argue 在现代拼写上要去 e 再加 -ment。",
+          "stages": [
+            {
+              "label": "拉丁 -mentum",
+              "meaning": "加在动词后构成表示行为或结果的名词"
+            },
+            {
+              "label": "古法语 -ment",
+              "meaning": "经法语名词形式进入中古英语"
+            },
+            {
+              "label": "现代英语 -ment",
+              "meaning": "作为能产后缀，用于识别和构成行为/结果名词"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-ment",
+            "https://en.wiktionary.org/wiki/development",
+            "https://en.wiktionary.org/wiki/argument"
+          ]
+        }
+      }
+    }
+  ]
+}

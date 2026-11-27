@@ -1,0 +1,433 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "magn-family",
+      "version": 1,
+      "title": "magn：大与宏大词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 magn：核心是拉丁 magnus“大”。magnify、magnitude、magnificent 可按词根加后缀分析；magnate 与 magnum 是从拉丁整体借入的名词，分别指大人物与大物；不要把同形的 magnet 或拉丁短语 magnum opus 混入本课的构词。",
+      "senses": [
+        {
+          "word": "magnify",
+          "pos": "verb",
+          "definition_zh": "使（某物）看起来更大；放大",
+          "definition_en": "To make something appear larger, especially by using a lens or an instrument.",
+          "example_en": "The microscope can magnify a cell until its structure becomes visible.",
+          "example_zh": "显微镜能把细胞放大，直到其结构清晰可见。",
+          "prompt": "The microscope can ___ a cell until its structure becomes visible.",
+          "answer": [
+            "magnify"
+          ],
+          "sense_key": "magnify-magn-network",
+          "domain": "magn-great-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/magnify"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "magnitude",
+          "pos": "noun",
+          "definition_zh": "规模、数量或重要性之大；量级",
+          "definition_en": "The great size, extent, or importance of something.",
+          "example_en": "The engineers underestimated the magnitude of the repair work.",
+          "example_zh": "工程师们低估了这项维修工作的规模。",
+          "prompt": "The engineers underestimated the ___ of the repair work.",
+          "answer": [
+            "magnitude"
+          ],
+          "sense_key": "magnitude-magn-network",
+          "domain": "magn-great-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/magnitude"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "magnificent",
+          "pos": "adjective",
+          "definition_zh": "宏伟壮丽的；极其华美的",
+          "definition_en": "Extremely beautiful, impressive, or splendid in appearance or scale.",
+          "example_en": "The hotel lobby is decorated with a magnificent chandelier.",
+          "example_zh": "酒店大堂装饰着一盏华丽的枝形吊灯。",
+          "prompt": "The hotel lobby is decorated with a ___ chandelier.",
+          "answer": [
+            "magnificent"
+          ],
+          "sense_key": "magnificent-magn-network",
+          "domain": "magn-great-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/magnificent"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "magnate",
+          "pos": "noun",
+          "definition_zh": "（工商界的）巨头、大亨",
+          "definition_en": "A wealthy and powerful person, especially in business or industry.",
+          "example_en": "The shipping magnate bought a private island last year.",
+          "example_zh": "这位航运巨头去年买下了一座私人岛屿。",
+          "prompt": "The shipping ___ bought a private island last year.",
+          "answer": [
+            "magnate"
+          ],
+          "sense_key": "magnate-magn-network",
+          "domain": "magn-great-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/magnate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "magnum",
+          "pos": "noun",
+          "definition_zh": "大号酒瓶（容量约为普通瓶的两倍，尤用于葡萄酒或香槟）",
+          "definition_en": "A large bottle for wine or champagne, usually holding twice the standard amount.",
+          "example_en": "They opened a magnum of champagne when the results were announced.",
+          "example_zh": "结果公布时，他们开了一瓶大号香槟。",
+          "prompt": "They opened a ___ of champagne when the results were announced.",
+          "answer": [
+            "magnum"
+          ],
+          "sense_key": "magnum-magn-network",
+          "domain": "magn-great-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/magnum"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "magn：大与宏大词族",
+        "focus": "magn",
+        "note": "从左向右沿规则学习。magnify、magnitude、magnificent 的箭头表示现代可分析的词根加后缀；magnate 与 magnum 是从拉丁整体借入的名词，标为历史关系，不能按现代英语自由拼接。",
+        "nodes": [
+          {
+            "word": "magnify",
+            "label": "放大"
+          },
+          {
+            "word": "magnitude",
+            "label": "规模；量级"
+          },
+          {
+            "word": "magnificent",
+            "label": "宏伟的"
+          },
+          {
+            "word": "magnate",
+            "label": "巨头"
+          },
+          {
+            "word": "magnum",
+            "label": "大号酒瓶"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "magnify": {
+            "memory": "magn（大）+ -ify（使……）：使变大 → 放大。",
+            "caution": "本课取光学上的“放大”义；magnify 还可表示“夸大”（magnify a problem）和较旧的“赞美”义。-ify 来自拉丁 -ificare（facere“做”），不要把整词再拆成 magn + i + fy 随意解释。",
+            "syllables": [
+              "mag",
+              "ni",
+              "fy"
+            ],
+            "phonetic": "'mægnifai",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "magn",
+                "kind": "root",
+                "meaning": "大"
+              },
+              {
+                "text": "ify",
+                "kind": "suffix",
+                "meaning": "使……；使成为"
+              }
+            ],
+            "origin_note": "经古法语 magnifier 来自拉丁 magnificāre“使变大、推崇”，由 magnus“大”与 facere“做”构成；英语的“放大”义由此发展。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/magnify"
+            ]
+          },
+          "magnitude": {
+            "memory": "magn（大）+ -itude（性质、程度）：大的程度 → 规模、量级。",
+            "caution": "magnitude 在科学语境也可指地震震级或恒星星等；本课取更通用的“规模、重要性”义。拼写是 magni- + -tude，不要与 latitude（纬度）混淆。",
+            "syllables": [
+              "mag",
+              "ni",
+              "tude"
+            ],
+            "phonetic": "'mægnitju:d",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "magn",
+                "kind": "root",
+                "meaning": "大"
+              },
+              {
+                "text": "itude",
+                "kind": "suffix",
+                "meaning": "性质、程度（名词词尾）"
+              }
+            ],
+            "origin_note": "来自拉丁 magnitūdō“大小、伟大”，由 magnus“大”加 -tūdō（表示性质的名词词尾）构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/magnitude"
+            ]
+          },
+          "magnificent": {
+            "memory": "magni-（大）+ -fic-（做）+ -ent（形容词）：做得宏大 → 宏伟壮丽的。",
+            "caution": "magnificent 是从拉丁 magnificus 一系整体进入英语的形容词，拼写是 magnific- + -ent，不要硬拆成 magn + ificent，也不要把它当成 modern 英语自由拼接的新词。",
+            "syllables": [
+              "mag",
+              "nif",
+              "i",
+              "cent"
+            ],
+            "phonetic": "mæg'nifisnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "magni",
+                "kind": "root",
+                "meaning": "大（magnus 的词干 magni-）"
+              },
+              {
+                "text": "fic",
+                "kind": "base",
+                "meaning": "拉丁 facere“做”的词干"
+              },
+              {
+                "text": "ent",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ],
+            "origin_note": "经古法语进入英语，来自拉丁 magnificus“伟大的、辉煌的”，由 magnus“大”与 -ficus（facere“做”）构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/magnificent"
+            ]
+          },
+          "magnate": {
+            "memory": "magn（大）+ -ate（人）：大人物 → 工商界巨头。",
+            "caution": "magnate 指有钱有势的工商界人物；不要与 magnet（磁铁）拼混。-ate 在这里是拉丁名词词尾，不是现代英语能产的动词或形容词后缀。",
+            "syllables": [
+              "mag",
+              "nate"
+            ],
+            "phonetic": "'mægneit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "magn",
+                "kind": "root",
+                "meaning": "大"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "人（拉丁名词词尾 -ās / -āt-）"
+              }
+            ],
+            "origin_note": "来自晚期拉丁 magnās（属格 magnātis）“大人物、显贵”，源于 magnus“大”；英语整体借入，现代多指工商界巨头。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/magnate"
+            ]
+          },
+          "magnum": {
+            "memory": "magnum 是拉丁 magnus“大”的中性形式“大物”；英语借来表示大号酒瓶。",
+            "caution": "本课取“大号酒瓶”义；ECDICT 另收 [医]“头状骨”（os magnum），那是解剖学专名义，不是本课义。magnum opus 是拉丁短语“巨著”，其中的 magnum 也不是瓶子。",
+            "syllables": [
+              "mag",
+              "num"
+            ],
+            "phonetic": "'mæ^nәm",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，其中 ^ 代表 g；尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "magnum",
+                "kind": "base",
+                "meaning": "拉丁 magnum“大物”，整体借入形式"
+              }
+            ],
+            "origin_note": "借自拉丁 magnum，是 magnus“大”的中性形式；英语名词指容量约为普通瓶两倍的大酒瓶，尤用于葡萄酒和香槟。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/magnum"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "magn-root",
+          "nodes": [
+            {
+              "id": "magn-root",
+              "kind": "root",
+              "title": "magn",
+              "meaning": "大 · magnus"
+            },
+            {
+              "id": "enlarge-rule",
+              "kind": "rule",
+              "title": "使变大 · 放大",
+              "meaning": "magn + -ify：使变大"
+            },
+            {
+              "id": "measure-rule",
+              "kind": "rule",
+              "title": "大小 · 量级",
+              "meaning": "magn + -itude：性质与程度"
+            },
+            {
+              "id": "splendour-rule",
+              "kind": "rule",
+              "title": "宏伟 · 壮丽",
+              "meaning": "magni- + -fic- + -ent：做得宏大"
+            },
+            {
+              "id": "great-one-rule",
+              "kind": "rule",
+              "title": "大人物 · 大物",
+              "meaning": "拉丁 magnus 作名词的整体借入"
+            },
+            {
+              "id": "magnify",
+              "kind": "word",
+              "word": "magnify"
+            },
+            {
+              "id": "magnitude",
+              "kind": "word",
+              "word": "magnitude"
+            },
+            {
+              "id": "magnificent",
+              "kind": "word",
+              "word": "magnificent"
+            },
+            {
+              "id": "magnate",
+              "kind": "word",
+              "word": "magnate"
+            },
+            {
+              "id": "magnum",
+              "kind": "word",
+              "word": "magnum"
+            }
+          ],
+          "edges": [
+            {
+              "source": "magn-root",
+              "target": "enlarge-rule",
+              "label": "使变大 · 放大",
+              "explanation": "magn 的核心是“大”。先看把事物变大的动作：加上动词后缀 -ify，得到“使变大、放大”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "magn-root",
+              "target": "measure-rule",
+              "label": "大小 · 量级",
+              "explanation": "“大”也可以是一种可衡量的性质。加名词词尾 -itude，表示大小的程度、规模或量级。",
+              "basis": "grouping"
+            },
+            {
+              "source": "magn-root",
+              "target": "splendour-rule",
+              "label": "宏伟 · 壮丽",
+              "explanation": "把“大”用在景观、建筑或气派上，就是宏伟、壮丽；magnificent 保留了拉丁“做得宏大”的构词成分。",
+              "basis": "grouping"
+            },
+            {
+              "source": "magn-root",
+              "target": "great-one-rule",
+              "label": "大人物 · 大物",
+              "explanation": "拉丁 magnus 也能直接指“伟大的人或物”。英语把这类名词整体借入，不能再按现代英语后缀规则自由拆分。",
+              "basis": "grouping"
+            },
+            {
+              "source": "enlarge-rule",
+              "target": "magnify",
+              "label": "magn + -ify",
+              "explanation": "magn“大”加 -ify“使……”，得到“使变大”；现代英语中常用于透镜或仪器使物体看起来更大。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "measure-rule",
+              "target": "magnitude",
+              "label": "magn + -itude",
+              "explanation": "magn“大”加 -itude“性质、程度”，表示大小、规模或重要性。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "splendour-rule",
+              "target": "magnificent",
+              "label": "magni- + -fic- + -ent",
+              "explanation": "magni-“大”与 -fic-（facere“做”）组合，再加 -ent 构成形容词，表示“做得宏大的、宏伟壮丽的”；这是拉丁词形的整体借入。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "great-one-rule",
+              "target": "magnate",
+              "label": "晚期拉丁 magnās 借入",
+              "explanation": "magnate 来自晚期拉丁 magnās / magnātem“大人物、显贵”，源于 magnus“大”；英语是整词借入，-ate 不是现代能产的“人”后缀。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/magnate"
+              ]
+            },
+            {
+              "source": "great-one-rule",
+              "target": "magnum",
+              "label": "拉丁 magnum 借入",
+              "explanation": "magnum 是拉丁 magnus 的中性形式“大物”，英语借来表示大号酒瓶；它不参与现代英语的 magn + 后缀构词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/magnum"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "magn 词族的核心是拉丁 magnus“大”。magnify、magnitude、magnificent 可按“大”与后缀的组合理解；magnate 与 magnum 是从拉丁整体借入的名词，分别指大人物和大物（大酒瓶）。",
+          "stages": [
+            {
+              "label": "拉丁 magnus",
+              "meaning": "大的；伟大的"
+            },
+            {
+              "label": "拉丁派生",
+              "meaning": "magnificāre、magnitūdō、magnificus 等以 magn- 构成"
+            },
+            {
+              "label": "英语借入与固化",
+              "meaning": "magnify、magnitude、magnificent 进入英语；magnate、magnum 作为名词整体借入"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/magnify",
+            "https://en.wiktionary.org/wiki/magnitude",
+            "https://en.wiktionary.org/wiki/magnificent",
+            "https://en.wiktionary.org/wiki/magnate",
+            "https://en.wiktionary.org/wiki/magnum"
+          ]
+        }
+      }
+    }
+  ]
+}

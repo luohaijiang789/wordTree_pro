@@ -1,0 +1,513 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "rupt-family",
+      "version": 1,
+      "title": "rupt：破裂词族与方向前缀",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 rupt：核心是拉丁 rumpere“破裂”，再分清从中间打断、分开扰乱、向外喷出、彻底败坏和破裂本身；bankrupt 经意大利语“断掉的柜台”整体借入，不按现代 bank + rupt 自由拆分。",
+      "senses": [
+        {
+          "word": "interrupt",
+          "pos": "verb",
+          "definition_zh": "打断别人的谈话或动作；使正在进行的事情暂时中断",
+          "definition_en": "To stop someone who is speaking or doing something, or to break the continuous progress of an activity.",
+          "example_en": "Please do not interrupt the speaker while she is answering a question.",
+          "example_zh": "请不要在演讲者回答问题的时候打断她。",
+          "prompt": "Please do not ___ the speaker while she is answering a question.",
+          "answer": [
+            "interrupt"
+          ],
+          "sense_key": "interrupt-rupt-network",
+          "domain": "rupt-break-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/interrupt"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "disrupt",
+          "pos": "verb",
+          "definition_zh": "扰乱、打断某个过程或系统，使其无法正常进行",
+          "definition_en": "To interrupt and prevent something from continuing in its normal way.",
+          "example_en": "Heavy snow disrupted train services across the region.",
+          "example_zh": "大雪扰乱了整个地区的铁路服务。",
+          "prompt": "Heavy snow ___ train services across the region.",
+          "answer": [
+            "disrupt"
+          ],
+          "sense_key": "disrupt-rupt-network",
+          "domain": "rupt-break-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/disrupt"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "erupt",
+          "pos": "verb",
+          "definition_zh": "（火山）喷发；突然爆发",
+          "definition_en": "To send out lava, ash, or gas suddenly, especially of a volcano; to start suddenly and violently.",
+          "example_en": "The volcano could erupt again at any time, scientists warn.",
+          "example_zh": "科学家警告，这座火山随时可能再次喷发。",
+          "prompt": "The volcano could ___ again at any time, scientists warn.",
+          "answer": [
+            "erupt"
+          ],
+          "sense_key": "erupt-rupt-network",
+          "domain": "rupt-break-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/erupt"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "corrupt",
+          "pos": "adjective",
+          "definition_zh": "腐败的；利用职权贪污、收受贿赂的",
+          "definition_en": "Dishonest and willing to use power or position for personal gain.",
+          "example_en": "The investigation showed that several corrupt officials had taken bribes.",
+          "example_zh": "调查显示，几名腐败官员收受了贿赂。",
+          "prompt": "The investigation showed that several ___ officials had taken bribes.",
+          "answer": [
+            "corrupt"
+          ],
+          "sense_key": "corrupt-rupt-network",
+          "domain": "rupt-break-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/corrupt"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "rupture",
+          "pos": "noun",
+          "definition_zh": "破裂；断裂；关系或协议的决裂",
+          "definition_en": "A sudden break or burst in something; a serious break in a relationship or agreement.",
+          "example_en": "A rupture in the pipe sent water flooding into the basement.",
+          "example_zh": "管道破裂，水涌进了地下室。",
+          "prompt": "A ___ in the pipe sent water flooding into the basement.",
+          "answer": [
+            "rupture"
+          ],
+          "sense_key": "rupture-rupt-network",
+          "domain": "rupt-break-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/rupture"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "bankrupt",
+          "pos": "adjective",
+          "definition_zh": "破产的；无力偿还债务的",
+          "definition_en": "Unable to pay what you owe, and officially declared unable to continue business.",
+          "example_en": "The company went bankrupt after losing its biggest customer.",
+          "example_zh": "这家公司在失去最大的客户后破产了。",
+          "prompt": "The company went ___ after losing its biggest customer.",
+          "answer": [
+            "bankrupt"
+          ],
+          "sense_key": "bankrupt-rupt-network",
+          "domain": "rupt-break-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/bankrupt"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "rupt：破裂词族与方向前缀",
+        "focus": "rupt",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；bankrupt 是历史借入，单独标注来源，不当作现代英语 bank + rupt 的自由组合。",
+        "nodes": [
+          {
+            "word": "interrupt",
+            "label": "打断；中断"
+          },
+          {
+            "word": "disrupt",
+            "label": "扰乱；使中断"
+          },
+          {
+            "word": "erupt",
+            "label": "喷发；爆发"
+          },
+          {
+            "word": "corrupt",
+            "label": "腐败的"
+          },
+          {
+            "word": "rupture",
+            "label": "破裂；决裂"
+          },
+          {
+            "word": "bankrupt",
+            "label": "破产的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "interrupt": {
+            "memory": "inter-（在……之间）+ rupt（破裂）：从中间破开正在进行的事 → 打断、中断。",
+            "caution": "interrupt 常用于打断别人的话，也可指设备或流程中断；与 disrupt 相比，它更强调从中间插入、插话。",
+            "syllables": [
+              "in",
+              "ter",
+              "rupt"
+            ],
+            "phonetic": ".intә'rʌpt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "inter",
+                "kind": "prefix",
+                "meaning": "在……之间"
+              },
+              {
+                "text": "rupt",
+                "kind": "root",
+                "meaning": "破裂"
+              }
+            ],
+            "origin_note": "interrupt 经法语进入英语，可回溯到拉丁 interrumpere，由 inter-“在……之间”和 rumpere“破裂”组成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/interrupt"
+            ]
+          },
+          "disrupt": {
+            "memory": "dis-（分开）+ rupt（破裂）：把整体破开 → 扰乱、使中断。",
+            "caution": "现代常用义是动词“扰乱、使中断”；ECDICT 所列“分裂的”形容词义古旧少用，本课不取。",
+            "syllables": [
+              "dis",
+              "rupt"
+            ],
+            "phonetic": "dis'rʌpt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dis",
+                "kind": "prefix",
+                "meaning": "分开"
+              },
+              {
+                "text": "rupt",
+                "kind": "root",
+                "meaning": "破裂"
+              }
+            ],
+            "origin_note": "来自拉丁 disruptus / disrumpere，dis-“分开”+ rumpere“破裂”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/disrupt"
+            ]
+          },
+          "erupt": {
+            "memory": "e-（ex- 的拼写变体，向外）+ rupt（破裂）：从内部破开、向外喷出 → 爆发。",
+            "caution": "erupt 最常见的主语是火山，也可用于冲突、欢呼等突然爆发；这里的 e- 是“向外”，不是现代英语里表示“电子”的 e-。",
+            "syllables": [
+              "e",
+              "rupt"
+            ],
+            "phonetic": "i'rʌpt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "e",
+                "kind": "prefix",
+                "meaning": "ex- 的拼写变体，表示向外"
+              },
+              {
+                "text": "rupt",
+                "kind": "root",
+                "meaning": "破裂"
+              }
+            ],
+            "origin_note": "来自拉丁 eruptus / erumpere，ex-“向外”+ rumpere“破裂”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/erupt"
+            ]
+          },
+          "corrupt": {
+            "memory": "cor-（com- 的拼写变体，表示“完全”）+ rupt（破裂）：彻底败坏 → 腐败的。",
+            "caution": "cor- 在这里取加强义“完全”，不是普通表示“共同”的 com-。corrupt 也可作动词“使腐化、使讹误”，本课取形容词义。",
+            "syllables": [
+              "cor",
+              "rupt"
+            ],
+            "phonetic": "kә'rʌpt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "cor",
+                "kind": "prefix",
+                "meaning": "com- 的拼写变体，表示完全"
+              },
+              {
+                "text": "rupt",
+                "kind": "root",
+                "meaning": "破裂"
+              }
+            ],
+            "origin_note": "来自拉丁 corruptus / corrumpere，com- 作加强成分表示“完全”，加 rumpere“破裂”，原意是彻底毁坏。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/corrupt"
+            ]
+          },
+          "rupture": {
+            "memory": "rupt（破裂）+ -ure（名词后缀）：破裂这件事或裂口。",
+            "caution": "rupture 可指管道、器官的物理破裂，也可指关系、谈判的决裂；本课取“破裂”这一核心义，不扩展到医学专义。",
+            "syllables": [
+              "rup",
+              "ture"
+            ],
+            "phonetic": "'rʌptʃә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "rupt",
+                "kind": "root",
+                "meaning": "破裂"
+              },
+              {
+                "text": "ure",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 ruptura，源于 rumpere“破裂”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/rupture"
+            ]
+          },
+          "bankrupt": {
+            "memory": "bank（长凳；银行柜台）+ rupt（破裂）：柜台被砸断 → 无力偿债、破产。",
+            "caution": "bankrupt 不是现代英语里随意用 bank + rupt 造的新词；它经意大利语 banca rotta（断掉的柜台）整体借入，拼写和词义都要按历史词处理。",
+            "syllables": [
+              "bank",
+              "rupt"
+            ],
+            "phonetic": "'bæŋkrʌpt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "bank",
+                "kind": "base",
+                "meaning": "长凳；银行柜台（意大利语 banca）"
+              },
+              {
+                "text": "rupt",
+                "kind": "root",
+                "meaning": "破裂"
+              }
+            ],
+            "origin_note": "bankrupt 经中古法语 banqueroute 进入英语，来源是意大利语 banca rotta，字面义为“断掉的长凳/柜台”，后指无力偿债。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/bankrupt"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "rupt-root",
+          "nodes": [
+            {
+              "id": "rupt-root",
+              "kind": "root",
+              "title": "rupt",
+              "meaning": "破裂 · rumpere"
+            },
+            {
+              "id": "between-rule",
+              "kind": "rule",
+              "title": "从中间打断",
+              "meaning": "inter- + rupt"
+            },
+            {
+              "id": "apart-rule",
+              "kind": "rule",
+              "title": "分开 · 扰乱",
+              "meaning": "dis- + rupt"
+            },
+            {
+              "id": "out-rule",
+              "kind": "rule",
+              "title": "向外喷出",
+              "meaning": "e-（ex-）+ rupt"
+            },
+            {
+              "id": "thorough-rule",
+              "kind": "rule",
+              "title": "彻底败坏",
+              "meaning": "cor-（com-）+ rupt"
+            },
+            {
+              "id": "rupture-rule",
+              "kind": "rule",
+              "title": "破裂本身",
+              "meaning": "rupt + -ure"
+            },
+            {
+              "id": "bank-rule",
+              "kind": "rule",
+              "title": "历史借入：断掉的柜台",
+              "meaning": "banca rotta → bankrupt"
+            },
+            {
+              "id": "interrupt",
+              "kind": "word",
+              "word": "interrupt"
+            },
+            {
+              "id": "disrupt",
+              "kind": "word",
+              "word": "disrupt"
+            },
+            {
+              "id": "erupt",
+              "kind": "word",
+              "word": "erupt"
+            },
+            {
+              "id": "corrupt",
+              "kind": "word",
+              "word": "corrupt"
+            },
+            {
+              "id": "rupture",
+              "kind": "word",
+              "word": "rupture"
+            },
+            {
+              "id": "bankrupt",
+              "kind": "word",
+              "word": "bankrupt"
+            }
+          ],
+          "edges": [
+            {
+              "source": "rupt-root",
+              "target": "between-rule",
+              "label": "在中间破开",
+              "explanation": "inter- 表示“在……之间”；从中间破开正在进行的事，就是打断、中断。",
+              "basis": "grouping"
+            },
+            {
+              "source": "rupt-root",
+              "target": "apart-rule",
+              "label": "分开破开",
+              "explanation": "dis- 表示“分开”；把整体破开、打散，就是扰乱、使中断。",
+              "basis": "grouping"
+            },
+            {
+              "source": "rupt-root",
+              "target": "out-rule",
+              "label": "向外破开",
+              "explanation": "e- 是 ex- 的拼写变体，表示“向外”；从内部破开并向外喷出，就是喷发、爆发。",
+              "basis": "grouping"
+            },
+            {
+              "source": "rupt-root",
+              "target": "thorough-rule",
+              "label": "彻底破开",
+              "explanation": "cor- 是 com- 的拼写变体，在这里作加强成分表示“完全”；彻底败坏就是腐败。",
+              "basis": "grouping"
+            },
+            {
+              "source": "rupt-root",
+              "target": "rupture-rule",
+              "label": "破裂本身",
+              "explanation": "rupt 加名词后缀 -ure，直接表示破裂这件事或裂口。",
+              "basis": "grouping"
+            },
+            {
+              "source": "rupt-root",
+              "target": "bank-rule",
+              "label": "历史形式",
+              "explanation": "bankrupt 不是现代英语的自由构词，而是经意大利语 banca rotta“断掉的柜台”整体借入；单独放在历史分支。",
+              "basis": "grouping"
+            },
+            {
+              "source": "between-rule",
+              "target": "interrupt",
+              "label": "inter- + rupt",
+              "explanation": "inter-“在……之间”+ rupt“破裂”，得到从中间打断、使中断。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "apart-rule",
+              "target": "disrupt",
+              "label": "dis- + rupt",
+              "explanation": "dis-“分开”+ rupt“破裂”，得到扰乱、使正常过程中断。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "out-rule",
+              "target": "erupt",
+              "label": "e- + rupt",
+              "explanation": "e-（ex-）“向外”+ rupt“破裂”，得到火山喷发或突然爆发。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "thorough-rule",
+              "target": "corrupt",
+              "label": "cor- + rupt",
+              "explanation": "cor-（com-，加强义“完全”）+ rupt“破裂”，得到彻底败坏、腐败的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "rupture-rule",
+              "target": "rupture",
+              "label": "rupt + -ure",
+              "explanation": "rupt“破裂”加 -ure 构成名词，表示破裂、裂口或决裂。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "bank-rule",
+              "target": "bankrupt",
+              "label": "意大利语整体借入",
+              "explanation": "bankrupt 经中古法语 banqueroute 借入，来源是意大利语 banca rotta“断掉的柜台”，不是现代英语 bank + rupt 的自由组合。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/bankrupt"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "rupt 词族的核心是拉丁 rumpere“破裂”。inter-、dis-、ex-、com- 等前缀改变破裂的方式；rupture 直接由 rupt 加名词后缀构成；bankrupt 则是经意大利语 banca rotta“断掉的柜台”借入的历史词，不能按现代英语自由拆分。",
+          "stages": [
+            {
+              "label": "拉丁 rumpere",
+              "meaning": "破裂；破开"
+            },
+            {
+              "label": "前缀组合",
+              "meaning": "inter-、dis-、ex-、com- 与 rupt 组合，形成不同方向的“破开”"
+            },
+            {
+              "label": "现代英语与历史借入",
+              "meaning": "interrupt、disrupt、erupt、corrupt、rupture 形成词族；bankrupt 经意大利语借入"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/interrupt",
+            "https://en.wiktionary.org/wiki/disrupt",
+            "https://en.wiktionary.org/wiki/erupt",
+            "https://en.wiktionary.org/wiki/bankrupt"
+          ]
+        }
+      }
+    }
+  ]
+}

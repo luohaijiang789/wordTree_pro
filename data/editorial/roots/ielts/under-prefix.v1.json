@@ -1,0 +1,404 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "under-prefix",
+      "version": 1,
+      "title": "under-：不足与在下前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 under-：核心是古英语的空间义“在下”，现代英语又引申出“低于标准、不足”的程度义。先分清 underground、underwear 的空间用法，再理解 underpay、underestimate、underdeveloped 的程度不足用法，不把两种用法硬套成同一条构词规则。",
+      "senses": [
+        {
+          "word": "underpay",
+          "pos": "verb",
+          "definition_zh": "支付给某人的报酬低于其应得或法定的水平",
+          "definition_en": "To pay someone less than they deserve or less than the minimum required.",
+          "example_en": "The report found that some farms underpay their seasonal workers.",
+          "example_zh": "报告发现，一些农场给季节性工人的报酬过低。",
+          "prompt": "The report found that some farms ___ their seasonal workers.",
+          "answer": [
+            "underpay"
+          ],
+          "sense_key": "underpay-under-prefix-network",
+          "domain": "under-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/underpay"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "underestimate",
+          "pos": "verb / noun",
+          "definition_zh": "把数量、难度或能力估计得低于实际；看轻",
+          "definition_en": "To think that something is smaller, less difficult, or less capable than it really is.",
+          "example_en": "Drivers often underestimate how long the journey will take.",
+          "example_zh": "司机常常低估这段路程需要的时间。",
+          "prompt": "Drivers often ___ how long the journey will take.",
+          "answer": [
+            "underestimate"
+          ],
+          "sense_key": "underestimate-under-prefix-network",
+          "domain": "under-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/underestimate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "underground",
+          "pos": "adjective / adverb",
+          "definition_zh": "在地面以下的；地下的",
+          "definition_en": "Below the surface of the ground.",
+          "example_en": "Most of the shopping centre is built underground.",
+          "example_zh": "这个购物中心的大部分建在地下。",
+          "prompt": "Most of the shopping centre is built ___.",
+          "answer": [
+            "underground"
+          ],
+          "sense_key": "underground-under-prefix-network",
+          "domain": "under-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/underground"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "underwear",
+          "pos": "noun",
+          "definition_zh": "穿在外衣里面、贴身的衣物；内衣",
+          "definition_en": "Clothing worn next to the skin or under other clothes.",
+          "example_en": "She packed enough underwear for the week-long trip.",
+          "example_zh": "她为这趟一周的旅行带足了内衣。",
+          "prompt": "She packed enough ___ for the week-long trip.",
+          "answer": [
+            "underwear"
+          ],
+          "sense_key": "underwear-under-prefix-network",
+          "domain": "under-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/underwear"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "underdeveloped",
+          "pos": "adjective",
+          "definition_zh": "发展程度不足的；不发达的",
+          "definition_en": "Not having grown or developed as much as is normal or needed.",
+          "example_en": "The programme brings medical supplies to underdeveloped regions.",
+          "example_zh": "该项目向不发达地区运送医疗物资。",
+          "prompt": "The programme brings medical supplies to ___ regions.",
+          "answer": [
+            "underdeveloped"
+          ],
+          "sense_key": "underdeveloped-under-prefix-network",
+          "domain": "under-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/underdeveloped"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "under-：不足与在下前缀",
+        "focus": "under-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：under- 的空间义“在下”与程度义“不足”分开呈现；本课不把这些词追溯到同一条具体历史派生链。",
+        "nodes": [
+          {
+            "word": "underpay",
+            "label": "报酬过低"
+          },
+          {
+            "word": "underestimate",
+            "label": "低估"
+          },
+          {
+            "word": "underground",
+            "label": "地下的"
+          },
+          {
+            "word": "underwear",
+            "label": "内衣"
+          },
+          {
+            "word": "underdeveloped",
+            "label": "不发达的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "underpay": {
+            "memory": "under-（低于标准）+ pay（支付）：付的钱低于应得水平。",
+            "caution": "underpay 的宾语通常是人或群体；说“工资过低”也可用 be underpaid。不要把这个 under- 理解成“在下面支付”。",
+            "syllables": [
+              "un",
+              "der",
+              "pay"
+            ],
+            "phonetic": "'ʌndә'pei",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "under",
+                "kind": "prefix",
+                "meaning": "低于标准；不足"
+              },
+              {
+                "text": "pay",
+                "kind": "base",
+                "meaning": "支付"
+              }
+            ],
+            "origin_note": "由 under-（低于、不足）加 pay（支付）构成，现代英语构词关系清楚。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/underpay"
+            ]
+          },
+          "underestimate": {
+            "memory": "under-（低于）+ estimate（估计）：把数量或程度估低了。",
+            "caution": "underestimate 也可作名词；常见搭配是 underestimate the difficulty/risk。不要与 overestimate“高估”混淆。",
+            "syllables": [
+              "un",
+              "der",
+              "es",
+              "ti",
+              "mate"
+            ],
+            "phonetic": ".ʌndәr'estimeit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "under",
+                "kind": "prefix",
+                "meaning": "低于；不足"
+              },
+              {
+                "text": "estimate",
+                "kind": "base",
+                "meaning": "估计"
+              }
+            ],
+            "origin_note": "由 under-（低于、不足）加 estimate（估计）构成，表示估计低于实际水平。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/underestimate"
+            ]
+          },
+          "underground": {
+            "memory": "under-（在下）+ ground（地面）：在地面之下。",
+            "caution": "underground 还可作名词指“地铁”（英式），也可表示“秘密的、地下的”；本课取“地面以下”的核心义。",
+            "syllables": [
+              "un",
+              "der",
+              "ground"
+            ],
+            "phonetic": "'ʌndәgraund",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "under",
+                "kind": "prefix",
+                "meaning": "在下"
+              },
+              {
+                "text": "ground",
+                "kind": "base",
+                "meaning": "地面"
+              }
+            ],
+            "origin_note": "由 under-（在下）加 ground（地面）构成；现代英语中既可指地面以下，也可引申指秘密的。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/underground"
+            ]
+          },
+          "underwear": {
+            "memory": "under-（在下）+ wear（穿着物）：穿在外衣下面的衣物。",
+            "caution": "underwear 通常作不可数名词，用 a pair of underwear 表示一件；不要写成 an underwear 或 underwears。",
+            "syllables": [
+              "un",
+              "der",
+              "wear"
+            ],
+            "phonetic": "'ʌndәwєә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "under",
+                "kind": "prefix",
+                "meaning": "在下"
+              },
+              {
+                "text": "wear",
+                "kind": "base",
+                "meaning": "穿着物；衣物"
+              }
+            ],
+            "origin_note": "由 under-（在下）加 wear（穿着物）构成，指贴身穿着的衣物。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/underwear"
+            ]
+          },
+          "underdeveloped": {
+            "memory": "under-（不足）+ developed（已发展的）：发展程度不够的。",
+            "caution": "描述国家或地区时 underdeveloped 可能显得直接或带贬义，正式写作常用 developing countries；本课取“发展不足”义。",
+            "syllables": [
+              "un",
+              "der",
+              "de",
+              "vel",
+              "oped"
+            ],
+            "phonetic": ".ʌndәdi'velәpt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "under",
+                "kind": "prefix",
+                "meaning": "不足；低于标准"
+              },
+              {
+                "text": "developed",
+                "kind": "base",
+                "meaning": "已发展的（develop 的过去分词）"
+              }
+            ],
+            "origin_note": "由 under-（不足）加 developed（develop 的过去分词）构成，表示发展程度低于一般水平。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/underdeveloped"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "under-root",
+          "nodes": [
+            {
+              "id": "under-root",
+              "kind": "root",
+              "title": "under-",
+              "meaning": "在下；不足（古英语前缀）"
+            },
+            {
+              "id": "below-rule",
+              "kind": "rule",
+              "title": "在下 · 下方",
+              "meaning": "under- + 名词：地面或衣物之下"
+            },
+            {
+              "id": "less-rule",
+              "kind": "rule",
+              "title": "不足 · 低于标准",
+              "meaning": "under- + 动词/分词：数量或程度不够"
+            },
+            {
+              "id": "underpay",
+              "kind": "word",
+              "word": "underpay"
+            },
+            {
+              "id": "underestimate",
+              "kind": "word",
+              "word": "underestimate"
+            },
+            {
+              "id": "underground",
+              "kind": "word",
+              "word": "underground"
+            },
+            {
+              "id": "underwear",
+              "kind": "word",
+              "word": "underwear"
+            },
+            {
+              "id": "underdeveloped",
+              "kind": "word",
+              "word": "underdeveloped"
+            }
+          ],
+          "edges": [
+            {
+              "source": "under-root",
+              "target": "below-rule",
+              "label": "位置在下",
+              "explanation": "under- 最基本的空间义是“在……之下”，先带出地面之下与衣物之下两个词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "under-root",
+              "target": "less-rule",
+              "label": "低于标准 · 不足",
+              "explanation": "由“在下”引申为“低于某个标准”，表示数量、程度或发展水平不够。",
+              "basis": "grouping"
+            },
+            {
+              "source": "below-rule",
+              "target": "underground",
+              "label": "under- + ground",
+              "explanation": "under-“在下”+ ground“地面”，得到“在地面以下”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "below-rule",
+              "target": "underwear",
+              "label": "under- + wear",
+              "explanation": "under-“在下”+ wear“穿着物”，得到穿在外衣下面的内衣。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "less-rule",
+              "target": "underpay",
+              "label": "under- + pay",
+              "explanation": "under-“不足”+ pay“支付”，得到“支付低于应得水平”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "less-rule",
+              "target": "underestimate",
+              "label": "under- + estimate",
+              "explanation": "under-“低于”+ estimate“估计”，得到“把数量或程度估低”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "less-rule",
+              "target": "underdeveloped",
+              "label": "under- + developed",
+              "explanation": "under-“不足”+ developed“已发展的”，得到“发展程度不足的”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "under- 是英语本土的古英语前缀，核心义为“在下”。现代英语中由空间位置引申出“低于标准、不足”的程度义：underground、underwear 保留空间义，underpay、underestimate、underdeveloped 表示程度不足。两种用法在现代构词中都可独立产词，具体历史形成时间需按词核对，本课不编造时间线。",
+          "stages": [
+            {
+              "label": "古英语 under-",
+              "meaning": "在下；低于"
+            },
+            {
+              "label": "空间义",
+              "meaning": "underground、underwear：地面或衣物之下"
+            },
+            {
+              "label": "程度义",
+              "meaning": "underpay、underestimate、underdeveloped：低于标准、不足"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/under-",
+            "https://en.wiktionary.org/wiki/underpay",
+            "https://en.wiktionary.org/wiki/underground"
+          ]
+        }
+      }
+    }
+  ]
+}

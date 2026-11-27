@@ -1,0 +1,432 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "tri-prefix",
+      "version": 1,
+      "title": "tri-：三与三倍前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 tri-：核心是拉丁与希腊的“三”。triangle 数的是三条边、三个角；tricycle 数的是三个轮子；trilogy 数的是三部相关作品；triple 表示三倍或增至三倍；trilingual 表示会使用三种语言。五词共享“三”的核心，但计数对象和借入路径不同；不要把 trilogy 当成任意“三个一组”，也不要把 trilingual 与 tricycle 混为一谈。",
+      "senses": [
+        {
+          "word": "triangle",
+          "pos": "noun",
+          "definition_zh": "有三条直边和三个角的平面图形；三角形",
+          "definition_en": "A flat shape with three straight sides and three angles.",
+          "example_en": "The children arranged the tiles into a large triangle on the floor.",
+          "example_zh": "孩子们把瓷砖在地板上摆成一个大三角形。",
+          "prompt": "The children arranged the tiles into a large ___ on the floor.",
+          "answer": [
+            "triangle"
+          ],
+          "sense_key": "triangle-tri-prefix-network",
+          "domain": "tri-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/triangle"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "tricycle",
+          "pos": "noun",
+          "definition_zh": "有三个轮子、通常靠脚踏驱动的小型车辆；三轮车",
+          "definition_en": "A small vehicle with three wheels, usually moved by pedalling.",
+          "example_en": "My niece rides her tricycle around the garden every afternoon.",
+          "example_zh": "我侄女每天下午都骑着她的三轮车在花园里转。",
+          "prompt": "My niece rides her ___ around the garden every afternoon.",
+          "answer": [
+            "tricycle"
+          ],
+          "sense_key": "tricycle-tri-prefix-network",
+          "domain": "tri-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/tricycle"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "trilogy",
+          "pos": "noun",
+          "definition_zh": "由三部相互关联的作品组成的系列，如三部小说、三部电影或三部剧作；三部曲",
+          "definition_en": "A series of three related works, such as three novels, films, or plays.",
+          "example_en": "The director plans to finish the trilogy with a film set in the desert.",
+          "example_zh": "导演计划用一部以大漠为背景的电影来完成这个三部曲。",
+          "prompt": "The director plans to finish the ___ with a film set in the desert.",
+          "answer": [
+            "trilogy"
+          ],
+          "sense_key": "trilogy-tri-prefix-network",
+          "domain": "tri-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/trilogy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "triple",
+          "pos": "adjective / verb / noun",
+          "definition_zh": "三倍的；由三个部分组成的；使增至三倍，或增至三倍；也可作名词指三倍数或三个一组",
+          "definition_en": "Three times as much, or consisting of three parts; to become or make something three times as large; also a noun meaning a threefold amount or a set of three.",
+          "example_en": "The company plans to triple its spending on renewable energy.",
+          "example_zh": "这家公司计划把可再生能源方面的支出增至三倍。",
+          "prompt": "The company plans to ___ its spending on renewable energy.",
+          "answer": [
+            "triple"
+          ],
+          "sense_key": "triple-tri-prefix-network",
+          "domain": "tri-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/triple"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "trilingual",
+          "pos": "adjective",
+          "definition_zh": "会使用三种语言的；用三种语言表达或编写的",
+          "definition_en": "Able to use three languages, or expressed or written in three languages.",
+          "example_en": "The museum offers a trilingual guide for visitors from different countries.",
+          "example_zh": "博物馆为来自不同国家的参观者提供三种语言的导览。",
+          "prompt": "The museum offers a ___ guide for visitors from different countries.",
+          "answer": [
+            "trilingual"
+          ],
+          "sense_key": "trilingual-tri-prefix-network",
+          "domain": "tri-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/trilingual"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "tri-：三与三倍前缀",
+        "focus": "tri-",
+        "note": "从左向右沿规则学习。箭头表示现代构词分析或学习分支：tri- 的核心是“三”，五个词分别数角、轮子、作品、倍数和语言；triangle、trilogy、tricycle、triple 的借入路径写在 teaching 中，不把它们当成同一条派生链。",
+        "nodes": [
+          {
+            "word": "triangle",
+            "label": "三角形"
+          },
+          {
+            "word": "tricycle",
+            "label": "三轮车"
+          },
+          {
+            "word": "trilogy",
+            "label": "三部曲"
+          },
+          {
+            "word": "triple",
+            "label": "三倍的；增至三倍"
+          },
+          {
+            "word": "trilingual",
+            "label": "三种语言的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "triangle": {
+            "memory": "tri-（三）+ angle（角）：三个角、三条边 → 三角形。",
+            "caution": "triangle 本课取几何图形义；它还可指三角关系或三个一组的事物。不要因为 tri- 是“三”就把所有含 tri- 的词都解释成“三个角”。",
+            "syllables": [
+              "tri",
+              "an",
+              "gle"
+            ],
+            "phonetic": "'traiæŋgl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "tri",
+                "kind": "prefix",
+                "meaning": "三"
+              },
+              {
+                "text": "angle",
+                "kind": "base",
+                "meaning": "角 · 拉丁 angulus"
+              }
+            ],
+            "origin_note": "triangle 经中古英语和古法语 triangle 来自拉丁 triangulum，由 tri-“三”与 angulus“角”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/triangle"
+            ]
+          },
+          "tricycle": {
+            "memory": "tri-（三）+ -cycle（轮）：三个轮子的脚踏车。",
+            "caution": "tricycle 通常指脚踏三轮车；机动三轮车常用其他说法。cycle 在这里与“轮、圆圈”有关，不是“循环”的动作义。",
+            "syllables": [
+              "tri",
+              "cy",
+              "cle"
+            ],
+            "phonetic": "'traisikl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "tri",
+                "kind": "prefix",
+                "meaning": "三"
+              },
+              {
+                "text": "cycle",
+                "kind": "base",
+                "meaning": "轮；圆圈 · 希腊 kyklos"
+              }
+            ],
+            "origin_note": "tricycle 19 世纪经法语 tricycle 进入英语，表示三轮脚踏车；tri- 表示“三”，-cycle 与希腊 kyklos“轮、圆圈”有关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/tricycle"
+            ]
+          },
+          "trilogy": {
+            "memory": "tri-（三）+ -logy（言语、故事）：三部相关作品 → 三部曲。",
+            "caution": "trilogy 指三部相互关联的作品，不是任意“三个一组”；这里的 -logy 来自希腊 logos“言语、故事”，不是学科后缀“-logy（……学）”。ECDICT 还收有医学义“三联、三联症”，本课不取。",
+            "syllables": [
+              "tril",
+              "o",
+              "gy"
+            ],
+            "phonetic": "'trilәdʒi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "tri",
+                "kind": "prefix",
+                "meaning": "三"
+              },
+              {
+                "text": "logy",
+                "kind": "suffix",
+                "meaning": "言语；故事 · 希腊 logos"
+              }
+            ],
+            "origin_note": "trilogy 源自希腊 trilogia，原指在雅典戏剧节上演的三部相关剧作；由 tri-“三”与 logos“言语、故事”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/trilogy"
+            ]
+          },
+          "triple": {
+            "memory": "tri-（三）+ -ple（倍、折）：三倍 → 增至三倍。",
+            "caution": "triple 可作形容词、动词或名词；作名词可指三倍数或三个一组。现代英语里 -ple 不是能产后缀，tri- + -ple 是词源分析，不要据此造新词。",
+            "syllables": [
+              "tri",
+              "ple"
+            ],
+            "phonetic": "'tripl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "tri",
+                "kind": "prefix",
+                "meaning": "三"
+              },
+              {
+                "text": "ple",
+                "kind": "suffix",
+                "meaning": "倍；折 · 拉丁 -plus"
+              }
+            ],
+            "origin_note": "triple 经古法语 triple（或直接来自拉丁语 triplus）进入英语，由 tri-“三”与 -plus“倍、折”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/triple"
+            ]
+          },
+          "trilingual": {
+            "memory": "tri-（三）+ lingual（语言的）：会三种语言。",
+            "caution": "trilingual 是形容词，修饰人、文本或活动；指人时可说 a trilingual speaker。不要把它与 tricycle（三轮车）或 triple（三倍）混为一谈。",
+            "syllables": [
+              "tri",
+              "lin",
+              "gual"
+            ],
+            "phonetic": ".trai'liŋgwәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考（保留原字符串），尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "tri",
+                "kind": "prefix",
+                "meaning": "三"
+              },
+              {
+                "text": "lingual",
+                "kind": "base",
+                "meaning": "语言的 · 拉丁 lingua"
+              }
+            ],
+            "origin_note": "trilingual 由 tri-“三”加 lingual 构成（法语有同构词 trilingue）；lingual 与拉丁 lingua“舌头、语言”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/trilingual"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "tri-root",
+          "nodes": [
+            {
+              "id": "tri-root",
+              "kind": "root",
+              "title": "tri-",
+              "meaning": "三 · 拉丁 trēs / 希腊 tri-"
+            },
+            {
+              "id": "parts-rule",
+              "kind": "rule",
+              "title": "三个部件",
+              "meaning": "tri- + angle / cycle：三条边、三个轮子"
+            },
+            {
+              "id": "series-rule",
+              "kind": "rule",
+              "title": "三部成套",
+              "meaning": "tri- + -logy：三部相关作品"
+            },
+            {
+              "id": "times-rule",
+              "kind": "rule",
+              "title": "三倍",
+              "meaning": "tri- + -ple：三倍；增至三倍"
+            },
+            {
+              "id": "languages-rule",
+              "kind": "rule",
+              "title": "三种语言",
+              "meaning": "tri- + lingual：会使用三种语言"
+            },
+            {
+              "id": "triangle",
+              "kind": "word",
+              "word": "triangle"
+            },
+            {
+              "id": "tricycle",
+              "kind": "word",
+              "word": "tricycle"
+            },
+            {
+              "id": "trilogy",
+              "kind": "word",
+              "word": "trilogy"
+            },
+            {
+              "id": "triple",
+              "kind": "word",
+              "word": "triple"
+            },
+            {
+              "id": "trilingual",
+              "kind": "word",
+              "word": "trilingual"
+            }
+          ],
+          "edges": [
+            {
+              "source": "tri-root",
+              "target": "parts-rule",
+              "label": "三个部件",
+              "explanation": "tri- 表示“三”。这一支把“三”用在具体事物的组成上：三条边、三个角，或三个轮子。",
+              "basis": "grouping"
+            },
+            {
+              "source": "tri-root",
+              "target": "series-rule",
+              "label": "三部成套",
+              "explanation": "把“三”用在作品上：三部相互关联的小说、电影或剧作组成一套。",
+              "basis": "grouping"
+            },
+            {
+              "source": "tri-root",
+              "target": "times-rule",
+              "label": "三倍",
+              "explanation": "把“三”用在数量上：达到原来的三倍，或使数量增至三倍。",
+              "basis": "grouping"
+            },
+            {
+              "source": "tri-root",
+              "target": "languages-rule",
+              "label": "三种语言",
+              "explanation": "把“三”用在语言能力上：会使用三种语言，或用三种语言表达。",
+              "basis": "grouping"
+            },
+            {
+              "source": "parts-rule",
+              "target": "triangle",
+              "label": "tri- + angle",
+              "explanation": "tri-“三”加 angle“角”，指有三条边和三个角的平面图形；英语经法语来自拉丁 triangulum。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "parts-rule",
+              "target": "tricycle",
+              "label": "tri- + -cycle（轮）",
+              "explanation": "tri-“三”加 -cycle（与希腊 kyklos“轮、圆圈”有关），指有三个轮子的脚踏车；该词 19 世纪经法语进入英语。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "series-rule",
+              "target": "trilogy",
+              "label": "tri- + -logy",
+              "explanation": "tri-“三”加 -logy（与希腊 logos“言语、故事”有关），指三部相互关联的作品；英语词源自希腊 trilogia。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "times-rule",
+              "target": "triple",
+              "label": "tri- + -ple（倍）",
+              "explanation": "tri-“三”加 -ple（与拉丁 -plus“倍、折”有关），表示三倍或使增至三倍；英语经法语或直接来自拉丁 triplus。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "languages-rule",
+              "target": "trilingual",
+              "label": "tri- + lingual",
+              "explanation": "tri-“三”加 lingual（与拉丁 lingua“舌头、语言”有关），表示会使用三种语言的。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "tri- 来自拉丁 trēs/tria 与希腊 tri-“三”，是英语中能产的“三”前缀。triangle 经法语来自拉丁 triangulum；trilogy 源自希腊 trilogia，指三部相关剧作；tricycle 是 19 世纪法语借词；triple 经法语或直接来自拉丁 triplus；trilingual 由 tri- 加 lingual 构成。五词共享前缀，但计数对象和借入路径不同。",
+          "stages": [
+            {
+              "label": "拉丁与希腊的“三”",
+              "meaning": "tri- 在拉丁语和希腊语中都表示“三”，进入英语后成为能产前缀"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "triangle、triple 经法语或拉丁语进入英语；tricycle 是 19 世纪法语借词"
+            },
+            {
+              "label": "希腊作品术语",
+              "meaning": "trilogy 源自希腊 trilogia，指三部相关的剧作"
+            },
+            {
+              "label": "现代组合",
+              "meaning": "trilingual 由 tri- 加 lingual 构成"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/tri-",
+            "https://en.wiktionary.org/wiki/triangle",
+            "https://en.wiktionary.org/wiki/tricycle",
+            "https://en.wiktionary.org/wiki/trilogy",
+            "https://en.wiktionary.org/wiki/triple",
+            "https://en.wiktionary.org/wiki/trilingual"
+          ]
+        }
+      }
+    }
+  ]
+}

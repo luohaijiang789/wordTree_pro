@@ -1,0 +1,443 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "epi-prefix",
+      "version": 1,
+      "title": "epi-：在上与附加前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 epi-：核心是希腊语 epi“在上、在……之中；附加”。epidermis 是覆在皮肤表面的表皮，epidemic 是在人群中传开的流行病，epigraph 是写在表面上的文字，epilogue 是正文后附加的话，episode 是插入戏剧段落之间的一集或插曲。episode 的后半保留历史缩合，不按现代英语硬拆。",
+      "senses": [
+        {
+          "word": "epidemic",
+          "pos": "noun / adjective",
+          "definition_zh": "在人群中迅速传播的传染病；作形容词时指（疾病）广泛流行的",
+          "definition_en": "A disease that spreads quickly among many people; (as an adjective) spreading widely through a population.",
+          "example_en": "The city closed its schools when the flu epidemic spread through the neighbourhood.",
+          "example_zh": "流感疫情在社区蔓延时，这座城市关闭了学校。",
+          "prompt": "The city closed its schools when the flu ___ spread through the neighbourhood.",
+          "answer": [
+            "epidemic"
+          ],
+          "sense_key": "epidemic-epi-prefix-network",
+          "domain": "epi-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/epidemic"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "epidermis",
+          "pos": "noun",
+          "definition_zh": "皮肤的最外层；表皮",
+          "definition_en": "The outer layer of the skin.",
+          "example_en": "The epidermis protects the body from water loss and infection.",
+          "example_zh": "表皮保护身体，防止水分流失和感染。",
+          "prompt": "The ___ protects the body from water loss and infection.",
+          "answer": [
+            "epidermis"
+          ],
+          "sense_key": "epidermis-epi-prefix-network",
+          "domain": "epi-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/epidermis"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "epilogue",
+          "pos": "noun",
+          "definition_zh": "书、戏剧或演讲结尾处的结语、尾声；收场白",
+          "definition_en": "A concluding section at the end of a book, play, or speech.",
+          "example_en": "In the epilogue, the author describes what happened to the family ten years later.",
+          "example_zh": "在尾声里，作者讲述了这家人十年后的经历。",
+          "prompt": "In the ___, the author describes what happened to the family ten years later.",
+          "answer": [
+            "epilogue"
+          ],
+          "sense_key": "epilogue-epi-prefix-network",
+          "domain": "epi-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/epilogue"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "epigraph",
+          "pos": "noun",
+          "definition_zh": "刻在纪念碑、建筑等表面的碑文、题铭；也可指卷首或章节前的题词",
+          "definition_en": "An inscription on a monument or building, or a short quotation placed at the beginning of a book or chapter.",
+          "example_en": "The epigraph on the monument lists the names of the soldiers.",
+          "example_zh": "纪念碑上的碑文列出了士兵们的名字。",
+          "prompt": "The ___ on the monument lists the names of the soldiers.",
+          "answer": [
+            "epigraph"
+          ],
+          "sense_key": "epigraph-epi-prefix-network",
+          "domain": "epi-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/epigraph"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "episode",
+          "pos": "noun",
+          "definition_zh": "系列剧或故事中的一集、一段情节；也指生活中的一段插曲或事件",
+          "definition_en": "One part of a television series or story; a single event or period in someone's life.",
+          "example_en": "The final episode of the series attracted millions of viewers.",
+          "example_zh": "这部剧的最后一集吸引了数百万观众。",
+          "prompt": "The final ___ of the series attracted millions of viewers.",
+          "answer": [
+            "episode"
+          ],
+          "sense_key": "episode-epi-prefix-network",
+          "domain": "epi-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/episode"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "epi-：在上与附加前缀",
+        "focus": "epi-",
+        "note": "从左向右沿规则学习。箭头表示现代形式分析或历史借入：epi- 表示“在上、在……之中”或“附加”；episode 的后半是希腊语 eisodos“进入”的缩合残留，按历史关系说明，不硬拆成现代英语部件。",
+        "nodes": [
+          {
+            "word": "epidemic",
+            "label": "流行病"
+          },
+          {
+            "word": "epidermis",
+            "label": "表皮"
+          },
+          {
+            "word": "epilogue",
+            "label": "结语；尾声"
+          },
+          {
+            "word": "epigraph",
+            "label": "碑文；题铭"
+          },
+          {
+            "word": "episode",
+            "label": "一集；插曲"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "epidemic": {
+            "memory": "epi-（在……之中）+ dem（民众）+ -ic：在人群之中传开的 → 流行病。",
+            "caution": "epidemic 可作名词或形容词；与 pandemic（跨地区大流行）程度不同，不要混用。dem 部分来自希腊 dēmos“民众”，现代英语不能单独成词。",
+            "syllables": [
+              "ep",
+              "i",
+              "dem",
+              "ic"
+            ],
+            "phonetic": ".epi'demik",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "epi",
+                "kind": "prefix",
+                "meaning": "在……之上；在……之中"
+              },
+              {
+                "text": "dem",
+                "kind": "root",
+                "meaning": "民众（希腊 dēmos）"
+              },
+              {
+                "text": "ic",
+                "kind": "suffix",
+                "meaning": "形容词后缀"
+              }
+            ],
+            "origin_note": "epidemic 经法语或拉丁语进入英语，源自希腊 epidēmios“在民众中流行的”，由 epi-“在……之上、在……之中”与 dēmos“民众”构成；现代义指在人群中广泛传播的疾病。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/epidemic"
+            ]
+          },
+          "epidermis": {
+            "memory": "epi-（在上）+ dermis（皮肤）：覆在皮肤表面的一层 → 表皮。",
+            "caution": "dermis 指皮肤下面的真皮，epidermis 才是最外层表皮；日常英语通常直接说 skin。",
+            "syllables": [
+              "ep",
+              "i",
+              "der",
+              "mis"
+            ],
+            "phonetic": ".epi'dә:mis",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "epi",
+                "kind": "prefix",
+                "meaning": "在上"
+              },
+              {
+                "text": "dermis",
+                "kind": "root",
+                "meaning": "皮肤（希腊 derma）"
+              }
+            ],
+            "origin_note": "epidermis 经拉丁语借自希腊 epidermís，由 epi-“在上”与 derma“皮肤”构成，指皮肤的最外层。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/epidermis"
+            ]
+          },
+          "epilogue": {
+            "memory": "epi-（附加）+ logue（言说）：正文说完后附加的话 → 结语、尾声。",
+            "caution": "epilogue 与 prologue（序言）相对；logue 来自希腊 logos“言说”，现代英语不能单独使用。",
+            "syllables": [
+              "ep",
+              "i",
+              "logue"
+            ],
+            "phonetic": "'epilɒg",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "epi",
+                "kind": "prefix",
+                "meaning": "附加"
+              },
+              {
+                "text": "logue",
+                "kind": "root",
+                "meaning": "言说；话语（希腊 logos）"
+              }
+            ],
+            "origin_note": "epilogue 经拉丁语 epilogus 借自希腊 epilogos，由 epi-“附加”与 logos“言说、话语”构成；原指演讲结尾附加的部分，后指书、戏剧的尾声。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/epilogue"
+            ]
+          },
+          "epigraph": {
+            "memory": "epi-（在上）+ graph（写）：写在物体表面上的文字 → 碑文、题铭。",
+            "caution": "epigraph 指碑文或卷首题词；epigram 是警句、讽刺短诗，拼写只差一个字母，注意区分。graph 来自希腊 graphein“写”，现代英语中 graph 另有“图表”义，不要混淆。",
+            "syllables": [
+              "ep",
+              "i",
+              "graph"
+            ],
+            "phonetic": "'epigræf",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "epi",
+                "kind": "prefix",
+                "meaning": "在上"
+              },
+              {
+                "text": "graph",
+                "kind": "root",
+                "meaning": "写（希腊 graphein）"
+              }
+            ],
+            "origin_note": "epigraph 经拉丁语借自希腊 epigraphē“铭文”，由 epi-“在上”与 graphein“写”构成；指刻在石头、金属等表面的文字，也指书前的题词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/epigraph"
+            ]
+          },
+          "episode": {
+            "memory": "epi-（附加）+ 希腊语 eisodos（进入）：插进两段之间的部分 → 一集、一段插曲。",
+            "caution": "现代英语的 episode 不能按 epi- + 独立单词随意拆分；后半 sode 是希腊 eisodos“进入”的缩合残留。",
+            "syllables": [
+              "ep",
+              "i",
+              "sode"
+            ],
+            "phonetic": "'episәud",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "epi",
+                "kind": "prefix",
+                "meaning": "附加"
+              },
+              {
+                "text": "sode",
+                "kind": "base",
+                "meaning": "希腊 eisodos“进入”的缩合残留"
+              }
+            ],
+            "origin_note": "episode 经拉丁语 episodium 借自希腊 epeisodion，原指古希腊戏剧中两段合唱之间插入的对白，来自 epi-“附加”与 eisodos“进入”（eis“进入”+ hodos“路”）；现代义扩展为剧集的一集或生活中的一段插曲。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/episode"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "epi-root",
+          "nodes": [
+            {
+              "id": "epi-root",
+              "kind": "root",
+              "title": "epi-",
+              "meaning": "在上；附加 · 希腊语 epi"
+            },
+            {
+              "id": "surface-rule",
+              "kind": "rule",
+              "title": "覆于表面",
+              "meaning": "epi-“在上” + derma“皮肤”"
+            },
+            {
+              "id": "people-rule",
+              "kind": "rule",
+              "title": "在人群之中",
+              "meaning": "epi-“在……之中” + dēmos“民众”"
+            },
+            {
+              "id": "add-rule",
+              "kind": "rule",
+              "title": "附加在言语与文字上",
+              "meaning": "epi-“附加” + logos“言说”、graphein“写”"
+            },
+            {
+              "id": "insert-rule",
+              "kind": "rule",
+              "title": "插入戏剧段落",
+              "meaning": "希腊 epeisodion：epi-“附加” + eisodos“进入”"
+            },
+            {
+              "id": "epidemic",
+              "kind": "word",
+              "word": "epidemic"
+            },
+            {
+              "id": "epidermis",
+              "kind": "word",
+              "word": "epidermis"
+            },
+            {
+              "id": "epilogue",
+              "kind": "word",
+              "word": "epilogue"
+            },
+            {
+              "id": "epigraph",
+              "kind": "word",
+              "word": "epigraph"
+            },
+            {
+              "id": "episode",
+              "kind": "word",
+              "word": "episode"
+            }
+          ],
+          "edges": [
+            {
+              "source": "epi-root",
+              "target": "surface-rule",
+              "label": "在上 · 表皮",
+              "explanation": "epi- 表示“在上”；覆在身体表面的皮肤层就是表皮。",
+              "basis": "grouping"
+            },
+            {
+              "source": "epi-root",
+              "target": "people-rule",
+              "label": "在……之中 · 流行",
+              "explanation": "epi- 也可表示“在……之上、在……之中”；疾病在人群之中传开，就是流行病。",
+              "basis": "grouping"
+            },
+            {
+              "source": "epi-root",
+              "target": "add-rule",
+              "label": "附加 · 言语与文字",
+              "explanation": "epi- 表示“附加”，可以指说完之后附加的话，也可以指写在物体表面上的文字。",
+              "basis": "grouping"
+            },
+            {
+              "source": "epi-root",
+              "target": "insert-rule",
+              "label": "附加 · 插入段",
+              "explanation": "希腊语 epeisodion 原指插入两段合唱之间的对白，现代 episode 由此而来。",
+              "basis": "grouping"
+            },
+            {
+              "source": "surface-rule",
+              "target": "epidermis",
+              "label": "epi- + dermis（皮肤）",
+              "explanation": "epi-“在上”+ dermis“皮肤”，得到皮肤最外层的表皮。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "people-rule",
+              "target": "epidemic",
+              "label": "epi- + dem（民众）+ -ic",
+              "explanation": "epi-“在……之中”+ 希腊 dēmos“民众”+ -ic，得到在人群中流行的（疾病）。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "add-rule",
+              "target": "epilogue",
+              "label": "epi- + logue（言说）",
+              "explanation": "epi-“附加”+ 希腊 logos“言说”，得到正文后附加的结语、尾声。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "add-rule",
+              "target": "epigraph",
+              "label": "epi- + graph（写）",
+              "explanation": "epi-“在上”+ 希腊 graphein“写”，得到写在表面的碑文、题铭。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "insert-rule",
+              "target": "episode",
+              "label": "希腊语 epeisodion",
+              "explanation": "episode 来自希腊 epeisodion，原指插入两段合唱之间的对白；后半是 eisodos“进入”的缩合，不能按现代英语硬拆。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/episode"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "epi- 源自希腊语 epi“在上、在……之中；附加”，经拉丁语和法语进入英语，成为能产前缀。epidemic、epidermis、epigraph、epilogue 都来自希腊语复合词，可按 epi- + 词基理解；episode 来自希腊 epeisodion，后半是 eisodos 的缩合，需要单独说明。",
+          "stages": [
+            {
+              "label": "希腊语 epi",
+              "meaning": "在上；在……之中；附加"
+            },
+            {
+              "label": "希腊语复合词",
+              "meaning": "epidēmios、epidermís、epigraphē、epilogos 等形成"
+            },
+            {
+              "label": "拉丁语与法语借入",
+              "meaning": "这些词经拉丁语或法语进入英语"
+            },
+            {
+              "label": "现代形式分析",
+              "meaning": "按 epi- + 词基理解，但不等同于英语内部新造"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/epi-",
+            "https://en.wiktionary.org/wiki/epidemic",
+            "https://en.wiktionary.org/wiki/epidermis",
+            "https://en.wiktionary.org/wiki/epigraph",
+            "https://en.wiktionary.org/wiki/epilogue",
+            "https://en.wiktionary.org/wiki/episode"
+          ]
+        }
+      }
+    }
+  ]
+}

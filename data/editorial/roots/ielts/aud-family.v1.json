@@ -1,0 +1,426 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "aud-family",
+      "version": 1,
+      "title": "aud：听与听觉词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 aud/audi：核心是拉丁 audīre“听”，再分清声音与音频、听者、听觉与审听、以及否定形式“听不见”；audio 是现代截短形式，audience 经古法语借入，不能都当成英语内部的自由拼接。",
+      "senses": [
+        {
+          "word": "audio",
+          "pos": "adjective / noun",
+          "definition_zh": "与录制或播放的声音有关的；声音信号、音频",
+          "definition_en": "Relating to recorded or broadcast sound; sound itself, especially as a signal.",
+          "example_en": "The course includes audio files so learners can practise listening anywhere.",
+          "example_zh": "这门课程包含音频文件，学习者可以随时练习听力。",
+          "prompt": "The course includes ___ files so learners can practise listening anywhere.",
+          "answer": [
+            "audio"
+          ],
+          "sense_key": "audio-aud-network",
+          "domain": "aud-hearing-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/audio"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "audience",
+          "pos": "noun",
+          "definition_zh": "收听、观看或阅读某节目、演讲、作品的人群；听众、观众、读者",
+          "definition_en": "The group of people who watch, listen to, or read a performance, broadcast, or publication.",
+          "example_en": "The speaker paused to let the audience absorb the final point.",
+          "example_zh": "演讲者停顿了一下，让听众消化最后一点。",
+          "prompt": "The speaker paused to let the ___ absorb the final point.",
+          "answer": [
+            "audience"
+          ],
+          "sense_key": "audience-aud-network",
+          "domain": "aud-hearing-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/audience"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "audit",
+          "pos": "verb / noun",
+          "definition_zh": "对账目、记录或流程作正式检查；审计、查账",
+          "definition_en": "To officially examine accounts, records, or processes; such an examination.",
+          "example_en": "An independent firm will audit the company's accounts next month.",
+          "example_zh": "一家独立公司下个月将审计该公司的账目。",
+          "prompt": "An independent firm will ___ the company's accounts next month.",
+          "answer": [
+            "audit"
+          ],
+          "sense_key": "audit-aud-network",
+          "domain": "aud-hearing-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/audit"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "auditory",
+          "pos": "adjective",
+          "definition_zh": "与听觉或听觉器官有关的",
+          "definition_en": "Relating to hearing or the organs of hearing.",
+          "example_en": "The study compares visual and auditory memory in young children.",
+          "example_zh": "这项研究比较幼儿的视觉记忆与听觉记忆。",
+          "prompt": "The study compares visual and ___ memory in young children.",
+          "answer": [
+            "auditory"
+          ],
+          "sense_key": "auditory-aud-network",
+          "domain": "aud-hearing-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/auditory"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "inaudible",
+          "pos": "adjective",
+          "definition_zh": "声音太轻或太远而听不见的",
+          "definition_en": "Too quiet or distant to be heard.",
+          "example_en": "The announcement was inaudible over the noise of the crowd.",
+          "example_zh": "在人群的嘈杂声中，广播通知听不见。",
+          "prompt": "The announcement was ___ over the noise of the crowd.",
+          "answer": [
+            "inaudible"
+          ],
+          "sense_key": "inaudible-aud-network",
+          "domain": "aud-hearing-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/inaudible"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "aud：听与听觉词族",
+        "focus": "aud",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；audio 的截短、audience 经古法语借入、audit 的“审听→查账”语义变化都在边上说明，不把同形词当成同一条历史派生链。",
+        "nodes": [
+          {
+            "word": "audio",
+            "label": "音频；声音的"
+          },
+          {
+            "word": "audience",
+            "label": "听众；观众"
+          },
+          {
+            "word": "audit",
+            "label": "审计；查账"
+          },
+          {
+            "word": "auditory",
+            "label": "听觉的"
+          },
+          {
+            "word": "inaudible",
+            "label": "听不见的"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "audio": {
+            "memory": "audi（听）+ -o：来自拉丁 audiō“我听”，现代英语截短为“音频”。",
+            "caution": "audio 是从 audio- 前缀截短而来的现代形式，不是古代独立的英语名词；不要把 audi + o 当成现代自由造词规则。",
+            "syllables": [
+              "au",
+              "di",
+              "o"
+            ],
+            "phonetic": "'ɒ:diou",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "audi",
+                "kind": "root",
+                "meaning": "听"
+              },
+              {
+                "text": "o",
+                "kind": "base",
+                "meaning": "拉丁动词词尾 -ō（audiō）"
+              }
+            ],
+            "origin_note": "audio 是 audio- 前缀的截短，源自拉丁 audiō“我听、听见”；现代英语中作形容词或名词，指声音、音频。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/audio"
+            ]
+          },
+          "audience": {
+            "memory": "audi（听）+ -ence（名词）：听的人 → 听众、观众。",
+            "caution": "audience 可指听众、观众、读者；本课取“接收内容的人群”义，不取“正式觐见”的旧义。",
+            "syllables": [
+              "au",
+              "di",
+              "ence"
+            ],
+            "phonetic": "'ɒ:diәns",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "audi",
+                "kind": "root",
+                "meaning": "听"
+              },
+              {
+                "text": "ence",
+                "kind": "suffix",
+                "meaning": "名词后缀"
+              }
+            ],
+            "origin_note": "经中古英语和古法语进入英语，上溯拉丁 audientia，来自 audiēns“听见的”，源于 audiō“听”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/audience"
+            ]
+          },
+          "audit": {
+            "memory": "audi + -t：拉丁 audītus 是“听见、听审”；查账要听人报账，所以 audit 是审计。",
+            "caution": "audit 还有“旁听课程”义，仍保留“听”的旧义；本课取审计、查账义。",
+            "syllables": [
+              "au",
+              "dit"
+            ],
+            "phonetic": "'ɒ:dit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "audi",
+                "kind": "root",
+                "meaning": "听"
+              },
+              {
+                "text": "t",
+                "kind": "base",
+                "meaning": "拉丁分词词干 -t-（audītus）"
+              }
+            ],
+            "origin_note": "来自拉丁 audītus“听见、听审”，源于 audiō“听”；查账义与早年当面听人报账的做法有关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/audit"
+            ]
+          },
+          "auditory": {
+            "memory": "audi（听）+ -tory（与……有关的）：与听觉有关的。",
+            "caution": "auditory 是形容词，指“听觉的”；不要与 audience“听众”、audio“音频”混用。",
+            "syllables": [
+              "au",
+              "di",
+              "to",
+              "ry"
+            ],
+            "phonetic": "'ɒ:ditәri",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "audi",
+                "kind": "root",
+                "meaning": "听"
+              },
+              {
+                "text": "tory",
+                "kind": "suffix",
+                "meaning": "与……有关的（形容词）"
+              }
+            ],
+            "origin_note": "借自拉丁 audītōrius“与听者或听觉有关的”，由 audiō“听”加形容词后缀 -tōrius 构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/auditory"
+            ]
+          },
+          "inaudible": {
+            "memory": "in-（不）+ aud（听）+ -ible（能……的）：不能听见的。",
+            "caution": "inaudible 是“听不见的”；反义词是 audible“听得见的”。这里的 aud 是 audi- 在 -ible 前的短形式。",
+            "syllables": [
+              "in",
+              "au",
+              "di",
+              "ble"
+            ],
+            "phonetic": "in'ɒ:dәbl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "否定"
+              },
+              {
+                "text": "aud",
+                "kind": "root",
+                "meaning": "听（audi- 的短形式）"
+              },
+              {
+                "text": "ible",
+                "kind": "suffix",
+                "meaning": "能……的"
+              }
+            ],
+            "origin_note": "英语由 in- 加 audible 构成；audible 经中古法语、晚期拉丁 audibilis 上溯拉丁 audīre“听”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/inaudible",
+              "https://en.wiktionary.org/wiki/audible"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "aud-root",
+          "nodes": [
+            {
+              "id": "aud-root",
+              "kind": "root",
+              "title": "aud",
+              "meaning": "听 · audīre"
+            },
+            {
+              "id": "sound-rule",
+              "kind": "rule",
+              "title": "声音 · 听众",
+              "meaning": "audi + -o / -ence"
+            },
+            {
+              "id": "hearing-rule",
+              "kind": "rule",
+              "title": "听觉 · 审听",
+              "meaning": "audi + -tory / -t"
+            },
+            {
+              "id": "negate-rule",
+              "kind": "rule",
+              "title": "听不见",
+              "meaning": "in- + aud + -ible"
+            },
+            {
+              "id": "audio",
+              "kind": "word",
+              "word": "audio"
+            },
+            {
+              "id": "audience",
+              "kind": "word",
+              "word": "audience"
+            },
+            {
+              "id": "audit",
+              "kind": "word",
+              "word": "audit"
+            },
+            {
+              "id": "auditory",
+              "kind": "word",
+              "word": "auditory"
+            },
+            {
+              "id": "inaudible",
+              "kind": "word",
+              "word": "inaudible"
+            }
+          ],
+          "edges": [
+            {
+              "source": "aud-root",
+              "target": "sound-rule",
+              "label": "声音 · 听众",
+              "explanation": "audi 表示“听”。audio 指声音、音频；audience 指听的人。",
+              "basis": "grouping"
+            },
+            {
+              "source": "aud-root",
+              "target": "hearing-rule",
+              "label": "听觉 · 审听",
+              "explanation": "拉丁分词词干 audīt- 也进入英语：auditory 指听觉的，audit 指审听、查账。",
+              "basis": "grouping"
+            },
+            {
+              "source": "aud-root",
+              "target": "negate-rule",
+              "label": "否定 · 听不见",
+              "explanation": "in- 表示否定，加在 aud + -ible 前，表示声音不能被听见。",
+              "basis": "grouping"
+            },
+            {
+              "source": "sound-rule",
+              "target": "audio",
+              "label": "audi + -o（截短）",
+              "explanation": "audio 是 audio- 前缀的截短，来自拉丁 audiō“我听”；现代英语指声音、音频。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "sound-rule",
+              "target": "audience",
+              "label": "audi + -ence",
+              "explanation": "audience 经古法语来自拉丁 audientia，audi- 表示“听”，-ence 构成名词，指听的人。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "hearing-rule",
+              "target": "audit",
+              "label": "audi + -t（audītus）",
+              "explanation": "audit 来自拉丁 audītus“听见、听审”；查账要听人报账，现代义为审计、查账。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "hearing-rule",
+              "target": "auditory",
+              "label": "audi + -tory",
+              "explanation": "auditory 来自拉丁 audītōrius，表示“与听觉有关的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "negate-rule",
+              "target": "inaudible",
+              "label": "in- + audible",
+              "explanation": "in- 表示否定，加在 audible“听得见的”前，构成“听不见的”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "aud/audi 词族的核心是拉丁 audīre“听”。audio 是现代 audio- 前缀的截短，audience 经古法语来自 audientia，audit 与 auditory 来自拉丁分词词干 audīt-，inaudible 由否定前缀 in- 加 audible 构成。",
+          "stages": [
+            {
+              "label": "拉丁 audīre",
+              "meaning": "听、听见"
+            },
+            {
+              "label": "分词词干 audīt-",
+              "meaning": "audītus“听见、听审”、audītōrius“听觉的”"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "audience 经古法语；audit、auditory 直接借自拉丁"
+            },
+            {
+              "label": "现代截短",
+              "meaning": "audio 由 audio- 前缀截短，成为日常“音频”"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/audio",
+            "https://en.wiktionary.org/wiki/audience",
+            "https://en.wiktionary.org/wiki/audit",
+            "https://en.wiktionary.org/wiki/auditory",
+            "https://en.wiktionary.org/wiki/inaudible"
+          ]
+        }
+      }
+    }
+  ]
+}

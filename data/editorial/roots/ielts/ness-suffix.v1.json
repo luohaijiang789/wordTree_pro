@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ness-suffix",
+      "version": 1,
+      "title": "-ness：状态与性质名词后缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -ness：它源自古英语 -nes(s)，是英语本土的日耳曼语后缀，加在形容词后构成抽象名词，表示“状态、性质或程度”。dark、kind、weak、aware 直接加 -ness，拼写不变；happy 的词尾 y 在加 -ness 时变为 i，得到 happiness。注意 -ness 是后缀而不是独立单词，它的作用是把形容词变成名词，不要与 -less“没有……的”或 -ment 等后缀混用。本课五个词都取最常见的抽象名词义。",
+      "senses": [
+        {
+          "word": "happiness",
+          "pos": "noun",
+          "definition_zh": "快乐；幸福感；处于满足、愉快的状态",
+          "definition_en": "The state of feeling happy, satisfied, or pleased.",
+          "example_en": "The children's happiness was obvious when the first snow arrived.",
+          "example_zh": "第一场雪落下时，孩子们的快乐显而易见。",
+          "prompt": "The children's ___ was obvious when the first snow arrived.",
+          "answer": [
+            "happiness"
+          ],
+          "sense_key": "happiness-ness-suffix-network",
+          "domain": "ness-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/happiness"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "darkness",
+          "pos": "noun",
+          "definition_zh": "黑暗；没有光的状态",
+          "definition_en": "The state of having little or no light.",
+          "example_en": "The power cut left the whole street in darkness.",
+          "example_zh": "停电让整条街陷入黑暗。",
+          "prompt": "The power cut left the whole street in ___.",
+          "answer": [
+            "darkness"
+          ],
+          "sense_key": "darkness-ness-suffix-network",
+          "domain": "ness-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/darkness"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "kindness",
+          "pos": "noun",
+          "definition_zh": "仁慈；亲切；友善的品质",
+          "definition_en": "The quality of being kind and caring towards others.",
+          "example_en": "She thanked her neighbours for their kindness during her illness.",
+          "example_zh": "她感谢邻居们在她生病期间的关照。",
+          "prompt": "She thanked her neighbours for their ___ during her illness.",
+          "answer": [
+            "kindness"
+          ],
+          "sense_key": "kindness-ness-suffix-network",
+          "domain": "ness-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/kindness"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "weakness",
+          "pos": "noun",
+          "definition_zh": "虚弱；薄弱；缺乏力量的状态",
+          "definition_en": "The state of being weak or lacking strength.",
+          "example_en": "The illness left him with a lasting weakness in his legs.",
+          "example_zh": "这场病让他的双腿留下了长久的虚弱。",
+          "prompt": "The illness left him with a lasting ___ in his legs.",
+          "answer": [
+            "weakness"
+          ],
+          "sense_key": "weakness-ness-suffix-network",
+          "domain": "ness-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/weakness"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "awareness",
+          "pos": "noun",
+          "definition_zh": "意识；认识；对某事物存在的察觉",
+          "definition_en": "Knowledge or understanding that something exists or is happening.",
+          "example_en": "The campaign raised public awareness of food waste.",
+          "example_zh": "这场活动提高了公众对食物浪费的认识。",
+          "prompt": "The campaign raised public ___ of food waste.",
+          "answer": [
+            "awareness"
+          ],
+          "sense_key": "awareness-ness-suffix-network",
+          "domain": "ness-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/awareness"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-ness：状态与性质名词后缀",
+        "focus": "-ness",
+        "note": "从左向右沿规则学习。箭头表示现代构词与学习分支：dark、kind、weak、aware 直接加 -ness，拼写不变；happy 以 y 结尾，加 -ness 时 y 变为 i，写成 happi- + -ness。所有分支都是形容词构成抽象名词的现代构词规则，不涉及历史借入。",
+        "nodes": [
+          {
+            "word": "happiness",
+            "label": "快乐；幸福感"
+          },
+          {
+            "word": "darkness",
+            "label": "黑暗"
+          },
+          {
+            "word": "kindness",
+            "label": "仁慈；亲切"
+          },
+          {
+            "word": "weakness",
+            "label": "虚弱；薄弱"
+          },
+          {
+            "word": "awareness",
+            "label": "意识；认识"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "happiness": {
+            "memory": "happy（快乐的）→ happi- + -ness（状态）：快乐的状态。",
+            "caution": "happy 加 -ness 时词尾 y 变为 i，不要写成 happyness；happiness 通常作不可数名词。ECDICT 还列有“幸运”旧义，本课取“快乐、幸福感”的常用义。",
+            "syllables": [
+              "hap",
+              "pi",
+              "ness"
+            ],
+            "phonetic": "'hæpinis",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "happi",
+                "kind": "base",
+                "meaning": "happy 的词干变化（y 变 i）"
+              },
+              {
+                "text": "ness",
+                "kind": "suffix",
+                "meaning": "状态；性质"
+              }
+            ],
+            "origin_note": "由 happy 加 -ness 构成，拼写中 happy 的词尾 y 变为 i；-ness 源自古英语 -nes(s)，表示状态或性质。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/happiness",
+              "https://en.wiktionary.org/wiki/-ness"
+            ]
+          },
+          "darkness": {
+            "memory": "dark（黑暗的）+ -ness（状态）：黑暗的状态。",
+            "caution": "darkness 通常不可数；本课取“没有光”的具体义，不展开“隐秘、蒙昧”等引申义。",
+            "syllables": [
+              "dark",
+              "ness"
+            ],
+            "phonetic": "'dɑ:knis",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "dark",
+                "kind": "base",
+                "meaning": "黑暗的"
+              },
+              {
+                "text": "ness",
+                "kind": "suffix",
+                "meaning": "状态；性质"
+              }
+            ],
+            "origin_note": "由 dark 加 -ness 构成；-ness 源自古英语 -nes(s)，表示状态或性质。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/darkness",
+              "https://en.wiktionary.org/wiki/-ness"
+            ]
+          },
+          "kindness": {
+            "memory": "kind（仁慈的、友善的）+ -ness（性质）：仁慈的品质。",
+            "caution": "kindness 表示“仁慈的品质”时不可数，表示“善举”时可数；本课取品质义。",
+            "syllables": [
+              "kind",
+              "ness"
+            ],
+            "phonetic": "'kaindnis",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "kind",
+                "kind": "base",
+                "meaning": "仁慈的；友善的"
+              },
+              {
+                "text": "ness",
+                "kind": "suffix",
+                "meaning": "状态；性质"
+              }
+            ],
+            "origin_note": "由 kind 加 -ness 构成；-ness 源自古英语 -nes(s)，表示状态或性质。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/kindness",
+              "https://en.wiktionary.org/wiki/-ness"
+            ]
+          },
+          "weakness": {
+            "memory": "weak（虚弱的）+ -ness（状态）：虚弱的状态。",
+            "caution": "weakness 既可指身体“虚弱”，也可指“弱点、缺陷”；本课取“虚弱、薄弱”义，注意与可数义区分。",
+            "syllables": [
+              "weak",
+              "ness"
+            ],
+            "phonetic": "'wi:knis",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "weak",
+                "kind": "base",
+                "meaning": "虚弱的"
+              },
+              {
+                "text": "ness",
+                "kind": "suffix",
+                "meaning": "状态；性质"
+              }
+            ],
+            "origin_note": "由 weak 加 -ness 构成；-ness 源自古英语 -nes(s)，表示状态或性质。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/weakness",
+              "https://en.wiktionary.org/wiki/-ness"
+            ]
+          },
+          "awareness": {
+            "memory": "aware（意识到的）+ -ness（状态）：意识到的状态 → 意识、认识。",
+            "caution": "awareness 通常不可数，常见搭配是 raise awareness of；不要与 conscience“良心、良知”混淆。",
+            "syllables": [
+              "a",
+              "ware",
+              "ness"
+            ],
+            "phonetic": "ә'weәnis",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "aware",
+                "kind": "base",
+                "meaning": "意识到的"
+              },
+              {
+                "text": "ness",
+                "kind": "suffix",
+                "meaning": "状态；性质"
+              }
+            ],
+            "origin_note": "由 aware 加 -ness 构成；aware 源自古英语 gewær“警觉的”，-ness 表示状态或性质。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/awareness",
+              "https://en.wiktionary.org/wiki/-ness"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ness-root",
+          "nodes": [
+            {
+              "id": "ness-root",
+              "kind": "root",
+              "title": "-ness",
+              "meaning": "状态；性质 · 古英语 -nes(s)"
+            },
+            {
+              "id": "direct-rule",
+              "kind": "rule",
+              "title": "直接加 -ness",
+              "meaning": "dark / kind / weak / aware + -ness，拼写不变"
+            },
+            {
+              "id": "y-change-rule",
+              "kind": "rule",
+              "title": "y 变 i 再加",
+              "meaning": "happy → happi- + -ness"
+            },
+            {
+              "id": "happiness",
+              "kind": "word",
+              "word": "happiness"
+            },
+            {
+              "id": "darkness",
+              "kind": "word",
+              "word": "darkness"
+            },
+            {
+              "id": "kindness",
+              "kind": "word",
+              "word": "kindness"
+            },
+            {
+              "id": "weakness",
+              "kind": "word",
+              "word": "weakness"
+            },
+            {
+              "id": "awareness",
+              "kind": "word",
+              "word": "awareness"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ness-root",
+              "target": "direct-rule",
+              "label": "直接附加",
+              "explanation": "词基以辅音结尾，或本身以 -e 结尾的形容词，直接加 -ness，拼写不变。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ness-root",
+              "target": "y-change-rule",
+              "label": "词尾变化",
+              "explanation": "happy 以“辅音字母 + y”结尾，加 -ness 时 y 变为 i，写成 happi- + -ness。",
+              "basis": "grouping"
+            },
+            {
+              "source": "direct-rule",
+              "target": "darkness",
+              "label": "dark + -ness",
+              "explanation": "dark“黑暗的”加 -ness“状态”，得到“黑暗这一状态”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "direct-rule",
+              "target": "kindness",
+              "label": "kind + -ness",
+              "explanation": "kind“仁慈的、友善的”加 -ness“性质”，得到“仁慈、亲切的品质”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "direct-rule",
+              "target": "weakness",
+              "label": "weak + -ness",
+              "explanation": "weak“虚弱的”加 -ness“状态”，得到“虚弱、薄弱的状态”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "direct-rule",
+              "target": "awareness",
+              "label": "aware + -ness",
+              "explanation": "aware“意识到的”加 -ness“状态”，得到“意识、认识”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "y-change-rule",
+              "target": "happiness",
+              "label": "happy → happi- + -ness",
+              "explanation": "happy“快乐的”加 -ness 时，词尾 y 变为 i，得到 happiness。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-ness 源自古英语 -nes(s)，是英语本土的日耳曼语后缀，加在形容词后构成抽象名词，表示某种状态、性质或程度。本课五词都由形容词加 -ness 构成：dark、kind、weak、aware 直接附加，拼写不变；happy 加 -ness 时词尾 y 变为 i，写成 happiness。-ness 与 -less、-ment 等后缀功能不同，不要混用。",
+          "stages": [
+            {
+              "label": "古英语 -nes(s)",
+              "meaning": "加在形容词后构成表示状态或性质的抽象名词"
+            },
+            {
+              "label": "中古英语 -nesse",
+              "meaning": "拼写逐渐简化并固定，继续构成抽象名词"
+            },
+            {
+              "label": "现代英语 -ness",
+              "meaning": "dark、kind、weak、aware 直接加 -ness；happy 变 y 为 i"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-ness",
+            "https://en.wiktionary.org/wiki/happiness",
+            "https://en.wiktionary.org/wiki/darkness",
+            "https://en.wiktionary.org/wiki/kindness",
+            "https://en.wiktionary.org/wiki/weakness",
+            "https://en.wiktionary.org/wiki/awareness"
+          ]
+        }
+      }
+    }
+  ]
+}

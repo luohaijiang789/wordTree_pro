@@ -1,0 +1,423 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "jud-family",
+      "version": 1,
+      "title": "jud：判断与司法词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 jud/judic：核心是拉丁 iūdicāre“判断”，再分清直接成词的 judge、加 -ment 的 judgment、司法形容词 judicial、正式裁定的 adjudicate 和“预先判断”的 prejudice；judge 与 prejudice 是整体借入，不按现代词缀硬拆。",
+      "senses": [
+        {
+          "word": "judge",
+          "pos": "verb / noun",
+          "definition_zh": "对案件、争议或事物作出判断和裁决；也指作出裁决的人（法官、裁判员）",
+          "definition_en": "To form an opinion or make a decision about a case, dispute, or thing; also a person who decides cases in a court.",
+          "example_en": "The panel will judge the entries on originality and clarity.",
+          "example_zh": "评审团将根据原创性和清晰度评判参赛作品。",
+          "prompt": "The panel will ___ the entries on originality and clarity.",
+          "answer": [
+            "judge"
+          ],
+          "sense_key": "judge-jud-network",
+          "domain": "jud-judgment-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/judge"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "judgment",
+          "pos": "noun",
+          "definition_zh": "经过考虑后形成的判断或看法；法庭的裁决、判决",
+          "definition_en": "An opinion or decision formed after considering the facts; a decision made by a court.",
+          "example_en": "The editor trusted her judgment and accepted the manuscript.",
+          "example_zh": "编辑相信她的判断，接受了这份稿件。",
+          "prompt": "The editor trusted her ___ and accepted the manuscript.",
+          "answer": [
+            "judgment"
+          ],
+          "sense_key": "judgment-jud-network",
+          "domain": "jud-judgment-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/judgment"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "judicial",
+          "pos": "adjective",
+          "definition_zh": "与法庭、法官或司法程序有关的",
+          "definition_en": "Relating to courts, judges, or the administration of justice.",
+          "example_en": "The country is reviewing its judicial system.",
+          "example_zh": "该国正在审视其司法制度。",
+          "prompt": "The country is reviewing its ___ system.",
+          "answer": [
+            "judicial"
+          ],
+          "sense_key": "judicial-jud-network",
+          "domain": "jud-judgment-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/judicial"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "adjudicate",
+          "pos": "verb",
+          "definition_zh": "正式裁定争议、案件或竞赛结果",
+          "definition_en": "To make an official decision about a dispute, case, or competition.",
+          "example_en": "A neutral panel will adjudicate the dispute between the two firms.",
+          "example_zh": "一个中立的评审小组将裁定两家公司之间的争议。",
+          "prompt": "A neutral panel will ___ the dispute between the two firms.",
+          "answer": [
+            "adjudicate"
+          ],
+          "sense_key": "adjudicate-jud-network",
+          "domain": "jud-judgment-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/adjudicate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "prejudice",
+          "pos": "noun",
+          "definition_zh": "在了解事实之前形成的、缺乏公正依据的成见",
+          "definition_en": "An unfair opinion or feeling formed before knowing the facts.",
+          "example_en": "The training aims to reduce prejudice in hiring decisions.",
+          "example_zh": "这项培训旨在减少招聘决策中的偏见。",
+          "prompt": "The training aims to reduce ___ in hiring decisions.",
+          "answer": [
+            "prejudice"
+          ],
+          "sense_key": "prejudice-jud-network",
+          "domain": "jud-judgment-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/prejudice"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "jud：判断与司法词族",
+        "focus": "jud",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；judge 与 prejudice 是整体借入，标为历史关系；judgment 的 -ment 省略词尾 e、judicial 与 adjudicate 的词干和词缀都在边上说明，不把同形词当成同一条现代派生链。",
+        "nodes": [
+          {
+            "word": "judge",
+            "label": "法官；判断"
+          },
+          {
+            "word": "judgment",
+            "label": "判断；判决"
+          },
+          {
+            "word": "judicial",
+            "label": "司法的"
+          },
+          {
+            "word": "adjudicate",
+            "label": "裁定"
+          },
+          {
+            "word": "prejudice",
+            "label": "偏见"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "judge": {
+            "memory": "jud（判断）直接成词：作出判断的人或动作 → 法官；判断。",
+            "caution": "judge 可作名词（法官、裁判员）也可作动词（判断、审理）；本课合为一个词条。作“评判”时不一定指法律裁决。",
+            "syllables": [
+              "judge"
+            ],
+            "phonetic": "dʒʌdʒ",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "judge",
+                "kind": "base",
+                "meaning": "判断；法官（整体词，源自拉丁 iūdex）"
+              }
+            ],
+            "origin_note": "judge 经中古英语和古法语 juge 进入英语，源头是拉丁 iūdex（iūs“法、权利”+ dicere“说”），原意是“宣示法律的人”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/judge"
+            ]
+          },
+          "judgment": {
+            "memory": "judge 加 -ment 构成名词：判断、判决。拼写中词尾 e 省略，写作 judg- + -ment。",
+            "caution": "英式英语常写作 judgement，美式英语多用 judgment；本课按 ECDICT 词形取 judgment。judgment 是名词，judge 是动词/名词。",
+            "syllables": [
+              "judg",
+              "ment"
+            ],
+            "phonetic": "'dʒʌdʒmәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "judg",
+                "kind": "base",
+                "meaning": "judge 的词干变化（省略词尾 e）"
+              },
+              {
+                "text": "ment",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "judgment 经古法语 jugement 进入英语，源于拉丁 iūdicāre“判断”；现代英语可把它看作 judge + -ment 并省略词尾 e。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/judgment"
+            ]
+          },
+          "judicial": {
+            "memory": "judic（判断）+ -ial（形容词后缀）：与法庭、审判有关的。",
+            "caution": "judicial 指“司法的、法庭的”；不要与 judicious“明智的”混淆，后者虽有同一拉丁来源，现代义侧重“有判断力”。",
+            "syllables": [
+              "ju",
+              "di",
+              "cial"
+            ],
+            "phonetic": "dʒu:'diʃәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "judic",
+                "kind": "root",
+                "meaning": "判断（拉丁 iūdic- 词干）"
+              },
+              {
+                "text": "ial",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 iūdiciālis，源于 iūdicium“判断、审判”，与 iūdex“法官”同源。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/judicial"
+            ]
+          },
+          "adjudicate": {
+            "memory": "ad-（向）+ judic（判断）+ -ate（动词）：把争议交给判断 → 正式裁定。",
+            "caution": "adjudicate 比 judge 正式，常用于法律、竞赛或官方程序；日常“判断”一般用 judge。",
+            "syllables": [
+              "ad",
+              "ju",
+              "di",
+              "cate"
+            ],
+            "phonetic": "ә'dʒu:dikeit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ad",
+                "kind": "prefix",
+                "meaning": "向；朝向"
+              },
+              {
+                "text": "judic",
+                "kind": "root",
+                "meaning": "判断"
+              },
+              {
+                "text": "ate",
+                "kind": "suffix",
+                "meaning": "动词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 adiūdicāre，ad-“向”+ iūdicāre“判断”，原意是把某物判给某人。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/adjudicate"
+            ]
+          },
+          "prejudice": {
+            "memory": "pre-（预先）+ judice（判断）：事先形成的判断 → 偏见。",
+            "caution": "本课取名词“偏见”；prejudice 也可作动词“使有偏见”，法律语境还可指“损害”。构词上不要按现代英语把 -judice 当作独立后缀。",
+            "syllables": [
+              "pre",
+              "ju",
+              "dice"
+            ],
+            "phonetic": "'predʒudis",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "pre",
+                "kind": "prefix",
+                "meaning": "预先"
+              },
+              {
+                "text": "judice",
+                "kind": "base",
+                "meaning": "判断（拉丁 iūdicium 的词干形式）"
+              }
+            ],
+            "origin_note": "prejudice 经古法语 préjudice 来自拉丁 praeiūdicium，prae-“预先”+ iūdicium“判断”，原指预先作出的判断。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/prejudice"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "jud-root",
+          "nodes": [
+            {
+              "id": "jud-root",
+              "kind": "root",
+              "title": "jud",
+              "meaning": "判断 · iūdicāre"
+            },
+            {
+              "id": "judge-rule",
+              "kind": "rule",
+              "title": "判断 · 判断者",
+              "meaning": "jud 直接成词；judge + -ment"
+            },
+            {
+              "id": "court-rule",
+              "kind": "rule",
+              "title": "司法 · 裁决",
+              "meaning": "judic- + -ial；ad- + -ate"
+            },
+            {
+              "id": "pre-rule",
+              "kind": "rule",
+              "title": "预先判断",
+              "meaning": "prae- / pre- + iūdicium"
+            },
+            {
+              "id": "judge",
+              "kind": "word",
+              "word": "judge"
+            },
+            {
+              "id": "judgment",
+              "kind": "word",
+              "word": "judgment"
+            },
+            {
+              "id": "judicial",
+              "kind": "word",
+              "word": "judicial"
+            },
+            {
+              "id": "adjudicate",
+              "kind": "word",
+              "word": "adjudicate"
+            },
+            {
+              "id": "prejudice",
+              "kind": "word",
+              "word": "prejudice"
+            }
+          ],
+          "edges": [
+            {
+              "source": "jud-root",
+              "target": "judge-rule",
+              "label": "判断 · 判断者",
+              "explanation": "jud 的核心义是“判断”。judge 既是作出判断的动作，也是作出判断的人；加 -ment 得到名词 judgment。",
+              "basis": "grouping"
+            },
+            {
+              "source": "jud-root",
+              "target": "court-rule",
+              "label": "司法 · 正式裁决",
+              "explanation": "同一“判断”义进入法律与正式程序，形成形容词 judicial 和动词 adjudicate。",
+              "basis": "grouping"
+            },
+            {
+              "source": "jud-root",
+              "target": "pre-rule",
+              "label": "预先判断",
+              "explanation": "在了解事实之前就形成判断，就是 prejudice 的“偏见”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "judge-rule",
+              "target": "judge",
+              "label": "拉丁 iūdex → judge",
+              "explanation": "judge 经古法语 juge 来自拉丁 iūdex“法官”；现代英语把它作整体词使用，不拆成 jud + 后缀。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/judge"
+              ]
+            },
+            {
+              "source": "judge",
+              "target": "judgment",
+              "label": "judge + -ment（省略 e）",
+              "explanation": "judge 加 -ment 构成名词；拼写中词尾 e 省略，写作 judg- + -ment，表示判断、判决。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "court-rule",
+              "target": "judicial",
+              "label": "judic- + -ial",
+              "explanation": "judic- 是“判断”的词干形式，加形容词后缀 -ial，表示与法庭、审判有关的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "court-rule",
+              "target": "adjudicate",
+              "label": "ad- + judic- + -ate",
+              "explanation": "ad- 表示“向”，judic- 表示“判断”，-ate 构成动词：把争议交给判断，即正式裁定。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "pre-rule",
+              "target": "prejudice",
+              "label": "拉丁 praeiūdicium → prejudice",
+              "explanation": "prejudice 经古法语整体借入，源自拉丁 praeiūdicium“预先判断”；现代英语不把 -judice 当作独立后缀使用。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/prejudice"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "jud/judic 词族的核心是拉丁 iūdicāre“判断”，其名词 iūdex 原意是“宣示法律的人”。judge、judgment、prejudice 经古法语进入英语，judicial 与 adjudicate 主要从拉丁书面语借入；现代英语中它们共享“判断”的核心，但并非都在英语内部按同一规则派生。",
+          "stages": [
+            {
+              "label": "拉丁 iūdicāre",
+              "meaning": "判断、裁决；与 iūs“法”和 dicere“说”相关"
+            },
+            {
+              "label": "古法语借入",
+              "meaning": "judge、judgment、prejudice 经古法语进入英语"
+            },
+            {
+              "label": "拉丁书面借词",
+              "meaning": "judicial、adjudicate 由拉丁词干进入英语"
+            },
+            {
+              "label": "现代词族",
+              "meaning": "judgment 的 -ment、judicial 的 -ial、adjudicate 的 ad-/-ate 形成学习关联"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/judge",
+            "https://en.wiktionary.org/wiki/judgment",
+            "https://en.wiktionary.org/wiki/judicial",
+            "https://en.wiktionary.org/wiki/adjudicate",
+            "https://en.wiktionary.org/wiki/prejudice"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "form-family",
+      "version": 1,
+      "title": "form：形状与形成词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 form：核心是拉丁 forma“形状、形式”与 formāre“使成形”，再分清形式本身（form）、固定版式（format）、把知识“塑造”进头脑（inform）、彻底改变形态（transform）、同一形式（uniform）和固定的小格式（formula）。formula 是历史借入，不能按现代英语后缀自由拆分；perform 等仅拼写相近的词不并入本族。",
+      "senses": [
+        {
+          "word": "form",
+          "pos": "noun / verb",
+          "definition_zh": "事物呈现出的形状、外形或组织形式；作动词表示形成、组成",
+          "definition_en": "The shape, appearance, or arrangement in which something exists; to give something a particular shape or arrangement.",
+          "example_en": "The same idea can take many different forms in different cultures.",
+          "example_zh": "同一个观念在不同文化中会呈现出许多不同的形式。",
+          "prompt": "The same idea can take many different ___ in different cultures.",
+          "answer": [
+            "form"
+          ],
+          "sense_key": "form-form-network",
+          "domain": "form-shape-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/form"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "format",
+          "pos": "noun / verb",
+          "definition_zh": "内容呈现的版式或格式；作动词表示按一定格式编排、格式化",
+          "definition_en": "The layout or arrangement in which information is presented; to arrange information or material in a particular format.",
+          "example_en": "The report follows a clear format with numbered sections.",
+          "example_zh": "这份报告采用清晰的版式，各节都编号。",
+          "prompt": "The report follows a clear ___ with numbered sections.",
+          "answer": [
+            "format"
+          ],
+          "sense_key": "format-form-network",
+          "domain": "form-shape-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/format"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "inform",
+          "pos": "verb",
+          "definition_zh": "把事实或情况告诉某人；通知",
+          "definition_en": "To give someone facts or information about something.",
+          "example_en": "Please inform the office if your address changes.",
+          "example_zh": "如果你的地址有变，请通知办公室。",
+          "prompt": "Please ___ the office if your address changes.",
+          "answer": [
+            "inform"
+          ],
+          "sense_key": "inform-form-network",
+          "domain": "form-shape-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/inform"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "transform",
+          "pos": "verb",
+          "definition_zh": "使某物在形态、性质或功能上发生根本改变；转变",
+          "definition_en": "To change something completely in form, nature, or function.",
+          "example_en": "Digital tools continue to transform the way scientists share data.",
+          "example_zh": "数字工具持续改变科学家共享数据的方式。",
+          "prompt": "Digital tools continue to ___ the way scientists share data.",
+          "answer": [
+            "transform"
+          ],
+          "sense_key": "transform-form-network",
+          "domain": "form-shape-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/transform"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "uniform",
+          "pos": "noun / adjective",
+          "definition_zh": "组织成员穿着的统一服装；形式一致的、统一的",
+          "definition_en": "A set of clothes worn by members of an organization; having the same form or appearance throughout.",
+          "example_en": "The nurses wear a blue uniform at the hospital.",
+          "example_zh": "这家医院的护士穿蓝色制服。",
+          "prompt": "The nurses wear a blue ___ at the hospital.",
+          "answer": [
+            "uniform"
+          ],
+          "sense_key": "uniform-form-network",
+          "domain": "form-shape-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/uniform"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "formula",
+          "pos": "noun",
+          "definition_zh": "用符号或固定词语表达的公式、准则",
+          "definition_en": "A set of symbols or words that expresses a rule, especially in mathematics or science.",
+          "example_en": "Students must learn the formula before they solve the problem.",
+          "example_zh": "学生必须先学会这个公式，才能解这道题。",
+          "prompt": "Students must learn the ___ before they solve the problem.",
+          "answer": [
+            "formula"
+          ],
+          "sense_key": "formula-form-network",
+          "domain": "form-shape-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/formula"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "form：形状与形成词族",
+        "focus": "form",
+        "note": "从左向右沿规则学习。箭头表示现代可分析的构词或学习分支；format 与 formula 是历史借入，拼写可还原但不能按现代英语后缀自由造词；inform 的“告知”义来自拉丁“塑造心灵”的引申，不是现代“向内形成”的字面拼接。",
+        "nodes": [
+          {
+            "word": "form",
+            "label": "形式；形成"
+          },
+          {
+            "word": "format",
+            "label": "版式；格式"
+          },
+          {
+            "word": "inform",
+            "label": "告知"
+          },
+          {
+            "word": "transform",
+            "label": "转变"
+          },
+          {
+            "word": "uniform",
+            "label": "制服；统一的"
+          },
+          {
+            "word": "formula",
+            "label": "公式"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "form": {
+            "memory": "form 既是词根也是单词：拉丁 forma 就是“形状、形式”，现代英语直接用它表示形式或形成。",
+            "caution": "form 还可指表格、体能、年级等；本课只取“形状/形式”这条核心义。perform 拼写含 form，但来自古法语 parfournir，不是 forma 的后代，不并入本族。",
+            "syllables": [
+              "form"
+            ],
+            "phonetic": "fɒ:m",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "form",
+                "kind": "root",
+                "meaning": "形状；形式"
+              }
+            ],
+            "origin_note": "form 经中古英语 forme、古法语 forme 来自拉丁 forma“形状、外形、形式”；同一词形在英语中兼作名词和动词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/form"
+            ]
+          },
+          "format": {
+            "memory": "form（形状、形式）+ -at（拉丁分词词尾）：被排定的形式 → 版式、格式。",
+            "caution": "format 里的 -at 不是现代英语能产后缀，不能拿它自由造词；计算机里的“格式化”是同一“排定格式”义的扩展。",
+            "syllables": [
+              "for",
+              "mat"
+            ],
+            "phonetic": "'fɒ:mæt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "form",
+                "kind": "root",
+                "meaning": "形状；形式"
+              },
+              {
+                "text": "at",
+                "kind": "base",
+                "meaning": "拉丁分词词尾 -ātus"
+              }
+            ],
+            "origin_note": "format 经法语、德语借自拉丁 formātus，是 formāre“使成形”的分词形式；19 世纪起指出版物的版式，后来扩展到数据格式。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/format"
+            ]
+          },
+          "inform": {
+            "memory": "in-（进入；使成为）+ form（形状、形成）：给头脑“塑造”知识 → 告知。",
+            "caution": "不要把 inform 讲成现代英语的“向内 + 形成”；它的“告知”义来自拉丁“塑造心灵、教导”的引申。inform on/against somebody 则是“告发”，方向不同。",
+            "syllables": [
+              "in",
+              "form"
+            ],
+            "phonetic": "in'fɒ:m",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "in",
+                "kind": "prefix",
+                "meaning": "进入；使成为"
+              },
+              {
+                "text": "form",
+                "kind": "root",
+                "meaning": "形状；形成"
+              }
+            ],
+            "origin_note": "inform 经古法语 informer 来自拉丁 īnfōrmāre“使成形、塑造”，原指给心灵塑造知识、教导，后来发展出“告知”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/inform"
+            ]
+          },
+          "transform": {
+            "memory": "trans-（跨越；转变）+ form（形状）：使形状跨到另一种状态 → 彻底改变。",
+            "caution": "transform 强调形态或性质的根本变化，轻微调整一般不用它；名词是 transformation，不要与 transfer（转移）混淆。",
+            "syllables": [
+              "trans",
+              "form"
+            ],
+            "phonetic": "træns'fɒ:m",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "trans",
+                "kind": "prefix",
+                "meaning": "跨越；转变"
+              },
+              {
+                "text": "form",
+                "kind": "root",
+                "meaning": "形状"
+              }
+            ],
+            "origin_note": "transform 经古法语 transformer 来自拉丁 transformāre，由 trans-“跨越、转变”+ fōrmāre“使成形”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/transform"
+            ]
+          },
+          "uniform": {
+            "memory": "uni-（一）+ form（形式）：只有一种形式 → 统一的；名词指统一服装。",
+            "caution": "uniform 作形容词是“一致的、统一的”，作名词才是“制服”；uni- 不是 unit，也不是否定前缀 un-。",
+            "syllables": [
+              "u",
+              "ni",
+              "form"
+            ],
+            "phonetic": "'ju:nifɒ:m",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "uni",
+                "kind": "prefix",
+                "meaning": "一；单一"
+              },
+              {
+                "text": "form",
+                "kind": "root",
+                "meaning": "形式"
+              }
+            ],
+            "origin_note": "uniform 来自拉丁 ūniformis“同一形状的”，由 ūnus“一”+ fōrma“形状”构成；作名词指统一制服是后来的用法。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/uniform"
+            ]
+          },
+          "formula": {
+            "memory": "form（形状、形式）+ -ula（拉丁指小后缀）：固定的小格式 → 公式。",
+            "caution": "formula 是整体借入的拉丁词，-ula 不是现代英语后缀；复数可用 formulas 或 formulae。本课取“公式/准则”义，不取“配方、客套话”。",
+            "syllables": [
+              "for",
+              "mu",
+              "la"
+            ],
+            "phonetic": "'fɒ:mjulә",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "form",
+                "kind": "root",
+                "meaning": "形状；形式"
+              },
+              {
+                "text": "ula",
+                "kind": "suffix",
+                "meaning": "拉丁指小后缀 -ula"
+              }
+            ],
+            "origin_note": "formula 借自拉丁 fōrmula，是 fōrma“形状”的指小形式，原指固定格式或小形状，后来用于公式、配方等义。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/formula"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "form-root",
+          "nodes": [
+            {
+              "id": "form-root",
+              "kind": "root",
+              "title": "form",
+              "meaning": "形状；形式 · forma"
+            },
+            {
+              "id": "basic-form",
+              "kind": "rule",
+              "title": "形式 · 版式",
+              "meaning": "form 本身；format 的固定格式"
+            },
+            {
+              "id": "make-form",
+              "kind": "rule",
+              "title": "使成形 · 转变",
+              "meaning": "in- / trans- + form"
+            },
+            {
+              "id": "one-form",
+              "kind": "rule",
+              "title": "统一形式",
+              "meaning": "uni- + form"
+            },
+            {
+              "id": "formula-rule",
+              "kind": "rule",
+              "title": "固定格式 · 公式",
+              "meaning": "拉丁 formula，forma 的指小形式"
+            },
+            {
+              "id": "form",
+              "kind": "word",
+              "word": "form"
+            },
+            {
+              "id": "format",
+              "kind": "word",
+              "word": "format"
+            },
+            {
+              "id": "inform",
+              "kind": "word",
+              "word": "inform"
+            },
+            {
+              "id": "transform",
+              "kind": "word",
+              "word": "transform"
+            },
+            {
+              "id": "uniform",
+              "kind": "word",
+              "word": "uniform"
+            },
+            {
+              "id": "formula",
+              "kind": "word",
+              "word": "formula"
+            }
+          ],
+          "edges": [
+            {
+              "source": "form-root",
+              "target": "basic-form",
+              "label": "形式本身",
+              "explanation": "form 既是词根也是单词，核心义是“形状、形式”；format 则把这个形式固定为版式。",
+              "basis": "grouping"
+            },
+            {
+              "source": "form-root",
+              "target": "make-form",
+              "label": "使成形 · 改变形状",
+              "explanation": "in- 表示“进入、使成为”，trans- 表示“跨越、转变”；两者都沿着“使成形”的方向发展。",
+              "basis": "grouping"
+            },
+            {
+              "source": "form-root",
+              "target": "one-form",
+              "label": "统一形式",
+              "explanation": "uni- 表示“一”；“同一形式”就是统一、一致，也可指统一服装。",
+              "basis": "grouping"
+            },
+            {
+              "source": "form-root",
+              "target": "formula-rule",
+              "label": "固定格式 · 公式",
+              "explanation": "formula 是拉丁 forma 的指小形式，原指固定的小格式，后来指公式、配方；英语整体借入。",
+              "basis": "grouping"
+            },
+            {
+              "source": "basic-form",
+              "target": "form",
+              "label": "form：核心词形",
+              "explanation": "form 直接沿用拉丁 forma 的词形，既作名词“形式”，也作动词“形成”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "basic-form",
+              "target": "format",
+              "label": "form + -at（拉丁 -ātus）",
+              "explanation": "format 经法语、德语借自拉丁 formātus，是 formāre 的分词形式；拼写可还原为 form + at，但 -at 不是现代英语能产后缀。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/format"
+              ]
+            },
+            {
+              "source": "make-form",
+              "target": "inform",
+              "label": "in- + form（使成形）",
+              "explanation": "inform 来自拉丁 īnfōrmāre“使成形、塑造”，原指给心灵塑造知识，后引申为告知。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "make-form",
+              "target": "transform",
+              "label": "trans- + form",
+              "explanation": "trans-“转变”+ form“形状”，表示使形态或性质发生根本改变。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "one-form",
+              "target": "uniform",
+              "label": "uni- + form",
+              "explanation": "uni-“一”+ form“形式”，得到“只有一种形式的、统一的”；名词化为制服。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "formula-rule",
+              "target": "formula",
+              "label": "拉丁 formula 借入",
+              "explanation": "formula 借自拉丁 fōrmula（fōrma 的指小形式）；拼写可还原为 form + ula，但 -ula 不是现代英语后缀，不能自由造词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/formula"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "form 词族的核心是拉丁 fōrma“形状、形式”及动词 fōrmāre“使成形”。form 与 format 保留“形式/版式”义；inform、transform 用前缀改变“成形”的方向；uniform 表示“同一形式”；formula 是 fōrma 的指小形式整体借入，不能按现代英语后缀自由拆分。",
+          "stages": [
+            {
+              "label": "拉丁 fōrma / fōrmāre",
+              "meaning": "形状、形式；使成形"
+            },
+            {
+              "label": "法语与拉丁借入",
+              "meaning": "form、format、inform、transform 等进入英语"
+            },
+            {
+              "label": "现代词义分化",
+              "meaning": "form 形式，format 版式，inform 告知，transform 转变，uniform 统一/制服，formula 公式"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/form",
+            "https://en.wiktionary.org/wiki/format",
+            "https://en.wiktionary.org/wiki/inform",
+            "https://en.wiktionary.org/wiki/transform",
+            "https://en.wiktionary.org/wiki/uniform",
+            "https://en.wiktionary.org/wiki/formula"
+          ]
+        }
+      }
+    }
+  ]
+}

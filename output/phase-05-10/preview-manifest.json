@@ -115,5 +115,7 @@
     "output/phase-05-10/water-cycle-relations.png": "ffd2934a095349388bdf858bb45f10dc347d89c3898a539cf5934f7fa0c872e9",
     "output/phase-05-10/audit-check.txt": "10ddde4f194e3df192ff7acaf585d23edaef7f0dec9e0eae0163da1804d9e85e",
     "output/phase-05-10/resource-check.json": "40a4a274cb7ced3c099af27afa2278687e8752e5e103e61ac0f2a5f71d544007"
-  }
+  },
+  "historical": true,
+  "source_commit": "263fa6a"
 }

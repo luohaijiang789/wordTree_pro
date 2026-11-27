@@ -191,10 +191,10 @@ for (const group of groups) {
   });
 }
 
-test("concept directory counts only concepts and supports direction filters and non-preview meaning search", async ({
+test("concept directory counts only concepts and supports direction filters", async ({
   page,
 }) => {
-  await page.goto("/concepts");
+  await page.goto("/concepts?track=academic");
   await expect(page.locator(".concept-course-card")).toHaveCount(7);
   await expect(page.locator(".concept-directory-filter > p")).toContainText(
     "7",
@@ -209,6 +209,11 @@ test("concept directory counts only concepts and supports direction filters and 
     .getByRole("navigation", { name: "按学习方向筛选" })
     .getByRole("link", { name: "全部", exact: true })
     .click();
+  await expect(page.locator(".concept-course-card")).toHaveCount(7);
+});
+
+test("academic search covers non-preview meanings, phone layout and direct practice", async ({ page }) => {
+  await page.goto("/concepts?track=academic");
   await expect(page.locator(".concept-course-card")).toHaveCount(7);
   await page
     .getByRole("searchbox", { name: "搜索主题、术语或中文" })

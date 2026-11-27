@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { ArrowRight, GitCompareArrows, Route, Workflow } from "lucide-react";
-import { getDirectory } from "@/lib/api";
+import { academicDirectory } from "@/lib/academic-content";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import {
@@ -35,8 +35,7 @@ export async function ConceptDirectory({
     Number.isInteger(requested) && requested > 0 && requested <= 10000
       ? requested
       : 1;
-  const result = await getDirectory({
-    category: "concepts",
+  const result = academicDirectory({
     q,
     collection,
     page,
@@ -44,6 +43,7 @@ export async function ConceptDirectory({
   const pages = Math.max(1, Math.ceil(result.total / result.page_size));
   function href(c: typeof collection, n = 1) {
     const params = new URLSearchParams({
+      track: "academic",
       ...(q ? { q } : {}),
       ...(c ? { collection: c } : {}),
       ...(n > 1 ? { page: String(n) } : {}),
@@ -81,6 +81,7 @@ export async function ConceptDirectory({
         aria-label="搜索概念课程"
         className="concept-directory-tools"
       >
+        <input type="hidden" name="track" value="academic" />
         <FieldGroup>
           <Field orientation="horizontal">
             <FieldLabel htmlFor="concept-query" className="sr-only">
@@ -103,8 +104,8 @@ export async function ConceptDirectory({
                 <Link
                   href={
                     collection
-                      ? `/concepts?collection=${collection}`
-                      : "/concepts"
+                      ? `/concepts?track=academic&collection=${collection}`
+                      : "/concepts?track=academic"
                   }
                 >
                   清除搜索

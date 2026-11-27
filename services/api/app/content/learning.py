@@ -137,7 +137,13 @@ def paged_learning(connection, category_filter='roots', collection_id=None, q=''
     """Filter/paginate current visible summaries in SQL, including non-preview words."""
     doc = t.diagrams.c.document
     # Count/filter only lightweight identity fields. Build card previews after LIMIT.
-    latest = published_query().with_only_columns(t.groups.c.id, t.groups.c.collection_id,
+    # Collection identity is stable across versions and alias owners. Restrict it
+    # before the shared/materialized CTE so a CS filter need not decompress every
+    # unrelated root document. Category/search still follow latest-version choice.
+    published = published_query()
+    if collection_id:
+        published = published.where(t.groups.c.collection_id == collection_id)
+    latest = published.with_only_columns(t.groups.c.id, t.groups.c.collection_id,
         t.groups.c.slug, t.groups.c.title, t.groups.c.kind, t.groups.c.version,
         t.groups.c.learning_goal, t.groups.c.diagram_id,
         doc['image'].label('image'), doc['kind'].astext.label('diagram_kind'), doc['layout'].astext.label('layout'),

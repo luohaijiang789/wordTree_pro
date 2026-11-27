@@ -46,10 +46,10 @@ export const sections = {
     icon: GitBranch,
   },
   concepts: {
-    title: "概念与流程",
-    eyebrow: "MAPS & CONNECTIONS",
+    title: "日常场景对话",
+    eyebrow: "EVERYDAY ENGLISH",
     description:
-      "让过程有顺序，让概念有区别。用流程图、对照和情景联想看清词之间的关系。",
+      "围绕点餐、问路、预约等日常任务，听读双语对话，换角色、换条件自己表达。",
     icon: Workflow,
   },
 };

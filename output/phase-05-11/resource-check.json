@@ -1,0 +1,9 @@
+{
+  "temporary_scope": "two verified project root_content_worker process trees only",
+  "restored": true,
+  "other_services_changed": false,
+  "sql_statement_timeout_ms": 3000,
+  "internal_http_timeout_ms": 5000,
+  "browser_timeout_ms": 30000,
+  "notes": "Temporary idle I/O class was used during final web build and initial final browser checks; original policies were restored before later legacy rechecks and the API query fix, then the bounded guard was used again for the final static academic catalog web build/acceptance and restored afterwards. Dead worker processes are not recreated."
+}

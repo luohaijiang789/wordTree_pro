@@ -7,7 +7,7 @@ import {
   Sprout,
   Image,
   GitBranch,
-  Workflow,
+  MessageCircle,
   PencilLine,
 } from "lucide-react";
 import { isUnknownCollectionPath } from "@/lib/collections";
@@ -15,7 +15,7 @@ const navigation = [
   { href: "/today", label: "学习首页", short: "首页", icon: Home },
   { href: "/pictures", label: "看图学英语", short: "看图", icon: Image },
   { href: "/roots", label: "词根词缀", short: "词根", icon: GitBranch },
-  { href: "/concepts", label: "概念与流程", short: "图解", icon: Workflow },
+  { href: "/concepts", label: "日常场景对话", short: "对话", icon: MessageCircle },
   { href: "/practice", label: "语境应用", short: "应用", icon: PencilLine },
 ];
 export function AppShell({ children }: { children: React.ReactNode }) {
@@ -82,7 +82,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <span className="brand-symbol">w</span>WordTree
           </Link>
           <div className="topbar-right">
-            <span>雅思 · 托福 · 计算机英语</span>
+            <span>日常 · 雅思 · 托福 · 专业英语</span>
             <span className="visitor-mark" aria-label="直接学习，无需账号">
               <Sprout size={18} aria-hidden="true" />
             </span>

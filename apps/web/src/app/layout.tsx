@@ -4,7 +4,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: { default: "WordTree · 让词汇生根", template: "%s · WordTree" },
-  description: "雅思、托福与计算机英语，把词汇与语境、图示和知识联系起来。",
+  description: "看图、词根词缀、日常场景对话与语境应用，把词汇放进真实沟通任务。",
   robots: { index: false, follow: false },
 };
 export const viewport: Viewport = {

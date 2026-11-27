@@ -141,7 +141,7 @@ test("concept cases retain keyboard glossary selection and comparison meanings",
   await expect(glossary.locator("details")).toContainText("端口不是消息步骤");
   await capture(page, "http-case-detail");
   await workspace.getByRole("link", { name: "返回目录", exact: true }).click();
-  await expect(page).toHaveURL(/\/concepts$/);
+  await expect(page).toHaveURL(/\/concepts\?track=academic$/);
   await page.goto("/explore/ielts/resource-actions");
   await glossary
     .getByRole("button", { name: "选择 reuse", exact: true })

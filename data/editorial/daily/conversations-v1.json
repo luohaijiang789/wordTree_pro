@@ -1,0 +1,5846 @@
+{
+  "schema_version": 1,
+  "id": "daily-conversations",
+  "version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "categories": [
+    {
+      "id": "social",
+      "title": "见面与社交"
+    },
+    {
+      "id": "food-shopping",
+      "title": "餐饮与购物"
+    },
+    {
+      "id": "travel",
+      "title": "出行与住宿"
+    },
+    {
+      "id": "contact",
+      "title": "预约与电话"
+    },
+    {
+      "id": "work-help",
+      "title": "工作与求助"
+    }
+  ],
+  "courses": [
+    {
+      "id": "meet-neighbour",
+      "version": 1,
+      "category": "social",
+      "title": "认识新邻居，介绍自己",
+      "icon": "users",
+      "goal": "打招呼、交换姓名、确认没听清的信息，并自然结束短聊。",
+      "context": {
+        "en": "You meet a neighbour near the entrance of your new building.",
+        "zh": "你在新住处入口遇到邻居，先做一次简短自然的交流。"
+      },
+      "roles": [
+        {
+          "id": "a",
+          "label": {
+            "en": "New resident",
+            "zh": "新住户"
+          },
+          "goal": "介绍自己，并确认邻居姓名。",
+          "transfer": {
+            "en": "Meet a neighbour: give your name, ask them to repeat theirs, and end the chat politely.",
+            "zh": "遇到新邻居：介绍自己，请对方再说一次姓名，并礼貌结束。"
+          },
+          "model": {
+            "en": "Hi, I'm Sam. Sorry, could you repeat your name? It was nice talking to you; see you around.",
+            "zh": "嗨，我是 Sam。不好意思，能再说一下你的名字吗？很高兴和你聊天，回头见。"
+          },
+          "checks": [
+            "介绍自己的名字",
+            "请求重复或核对姓名",
+            "自然结束并道别"
+          ]
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Neighbour",
+            "zh": "邻居"
+          },
+          "goal": "回应介绍，帮助对方确认信息。",
+          "transfer": {
+            "en": "Welcome a new resident, spell your name if needed, and offer a friendly closing.",
+            "zh": "欢迎新住户，必要时拼写姓名，并友好道别。"
+          },
+          "model": {
+            "en": "I'm Rowan, R-O-W-A-N. Welcome to the building. Let me know if you need a hand.",
+            "zh": "我是 Rowan，拼写 R-O-W-A-N。欢迎搬来。有需要帮忙的地方就告诉我。"
+          },
+          "checks": [
+            "回应介绍并给出姓名",
+            "必要时拼写或重复",
+            "友好结束对话"
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "id": "name",
+          "label": "你的名字",
+          "options": [
+            {
+              "id": "maya",
+              "en": "Maya",
+              "zh": "Maya"
+            },
+            {
+              "id": "sam",
+              "en": "Sam",
+              "zh": "Sam"
+            },
+            {
+              "id": "taylor",
+              "en": "Taylor",
+              "zh": "Taylor"
+            }
+          ]
+        },
+        {
+          "id": "floor",
+          "label": "住在哪一层",
+          "options": [
+            {
+              "id": "second",
+              "en": "second",
+              "zh": "二"
+            },
+            {
+              "id": "third",
+              "en": "third",
+              "zh": "三"
+            }
+          ]
+        }
+      ],
+      "paths": [
+        {
+          "id": "hello",
+          "title": "第一次见面",
+          "situation": {
+            "en": "Say hello and exchange a little information.",
+            "zh": "打招呼，交换姓名和居住信息。"
+          },
+          "outcome": "双方知道彼此姓名，能自然结束短聊。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "Hi, I'm {name}. I think we've just become neighbours.",
+                "zh": "嗨，我是{name}。我们应该是刚成了邻居。"
+              },
+              "intent": "主动问候并给出名字",
+              "hint": "先表达这个意思：主动问候并给出名字",
+              "checks": [
+                "主动问候并给出名字"
+              ],
+              "alternatives": [
+                {
+                  "en": "Hello, my name's {name}. I've just moved in.",
+                  "zh": "你好，我叫{name}，刚搬来。"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "Nice to meet you. I'm Rowan. Have you settled in yet?",
+                "zh": "很高兴认识你。我是 Rowan。你安顿好了吗？"
+              },
+              "intent": "回应问候并介绍自己",
+              "hint": "先表达这个意思：回应问候并介绍自己",
+              "checks": [
+                "回应问候并介绍自己"
+              ],
+              "alternatives": [
+                {
+                  "en": "I'm Rowan. Welcome to the building.",
+                  "zh": "我是 Rowan，欢迎搬来。"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "Mostly, yes. I'm on the {floor} floor. How about you?",
+                "zh": "基本安顿好了。我住{floor}楼，你呢？"
+              },
+              "intent": "说明楼层并把问题交还对方",
+              "hint": "先表达这个意思：说明楼层并把问题交还对方",
+              "checks": [
+                "说明楼层并把问题交还对方"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "I'm one floor above you. Have you found the laundry room?",
+                "zh": "我在你楼上一层。你找到洗衣房了吗？"
+              },
+              "intent": "回应信息并继续一个简单话题",
+              "hint": "先表达这个意思：回应信息并继续一个简单话题",
+              "checks": [
+                "回应信息并继续一个简单话题"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "Not yet. Where is it?",
+                "zh": "还没有，在哪里？"
+              },
+              "intent": "说明不知道并请求位置信息",
+              "hint": "先表达这个意思：说明不知道并请求位置信息",
+              "checks": [
+                "说明不知道并请求位置信息"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "On the ground floor, beside the noticeboard.",
+                "zh": "在底层，公告板旁边。"
+              },
+              "intent": "给出明确的位置线索",
+              "hint": "先表达这个意思：给出明确的位置线索",
+              "checks": [
+                "给出明确的位置线索"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "Thanks. I'd better get back to unpacking. See you around!",
+                "zh": "谢谢。我得回去收拾东西了，回头见！"
+              },
+              "intent": "感谢并自然结束短聊",
+              "hint": "先表达这个意思：感谢并自然结束短聊",
+              "checks": [
+                "感谢并自然结束短聊"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "Of course. Good luck with the boxes!",
+                "zh": "当然，祝你顺利收拾好！"
+              },
+              "intent": "友好回应告别",
+              "hint": "先表达这个意思：友好回应告别",
+              "checks": [
+                "友好回应告别"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "You missed the neighbour's name. What keeps the conversation going?",
+              "zh": "没听清邻居姓名，哪句能继续沟通？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "Sorry, could you say your name again?",
+                  "zh": "不好意思，能再说一次名字吗？"
+                },
+                "feedback": "准确指出没听清的内容，并礼貌请求重复。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "I live on the {floor} floor.",
+                  "zh": "我住{floor}楼。"
+                },
+                "feedback": "这介绍了楼层，却没有解决姓名没听清的问题。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "So your name is the laundry room?",
+                  "zh": "所以你的名字是洗衣房吗？"
+                },
+                "feedback": "把地点当成姓名，未进行有效确认。"
+              }
+            ],
+            "answer": "a"
+          }
+        },
+        {
+          "id": "name-repair",
+          "title": "没听清名字",
+          "situation": {
+            "en": "Ask again, check the spelling and continue.",
+            "zh": "请对方再说一次、确认拼写，再继续交流。"
+          },
+          "outcome": "核对了姓名，能继续提问。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "Sorry, I didn't catch your name.",
+                "zh": "不好意思，我没听清你的名字。"
+              },
+              "intent": "指出没听清的是姓名",
+              "hint": "先表达这个意思：指出没听清的是姓名",
+              "checks": [
+                "指出没听清的是姓名"
+              ],
+              "alternatives": [
+                {
+                  "en": "Could you repeat your name, please?",
+                  "zh": "可以再说一下名字吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "It's Rowan. R-O-W-A-N.",
+                "zh": "是 Rowan，拼写为 R-O-W-A-N。"
+              },
+              "intent": "重复并拼写姓名",
+              "hint": "先表达这个意思：重复并拼写姓名",
+              "checks": [
+                "重复并拼写姓名"
+              ],
+              "alternatives": [
+                {
+                  "en": "Rowan, with an R at the beginning.",
+                  "zh": "Rowan，开头是 R。"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "Rowan, right? I'm {name}.",
+                "zh": "是 Rowan，对吗？我是{name}。"
+              },
+              "intent": "复述确认后介绍自己",
+              "hint": "先表达这个意思：复述确认后介绍自己",
+              "checks": [
+                "复述确认后介绍自己"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "That's right. Do you live here too?",
+                "zh": "对的。你也住这里吗？"
+              },
+              "intent": "确认信息并继续交流",
+              "hint": "先表达这个意思：确认信息并继续交流",
+              "checks": [
+                "确认信息并继续交流"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "Yes, on the {floor} floor. I've only just moved in.",
+                "zh": "是的，住{floor}楼。我刚搬来。"
+              },
+              "intent": "说明住处并补充背景",
+              "hint": "先表达这个意思：说明住处并补充背景",
+              "checks": [
+                "说明住处并补充背景"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "Welcome! Let me know if you need a hand.",
+                "zh": "欢迎！有需要帮忙的地方就告诉我。"
+              },
+              "intent": "欢迎并提出帮助",
+              "hint": "先表达这个意思：欢迎并提出帮助",
+              "checks": [
+                "欢迎并提出帮助"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "Thanks. Could you point me towards the lift?",
+                "zh": "谢谢，能指一下电梯在哪边吗？"
+              },
+              "intent": "礼貌请求一个具体帮助",
+              "hint": "先表达这个意思：礼貌请求一个具体帮助",
+              "checks": [
+                "礼貌请求一个具体帮助"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "Certainly. It's just past the mailboxes, on your right.",
+                "zh": "当然，过了信箱，右手边就是。"
+              },
+              "intent": "给出方向并回应请求",
+              "hint": "先表达这个意思：给出方向并回应请求",
+              "checks": [
+                "给出方向并回应请求"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "Someone spells a name for you. How do you check you understood?",
+              "zh": "对方拼出了姓名，你如何确认理解？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "I don't have any boxes.",
+                  "zh": "我没有箱子。"
+                },
+                "feedback": "这没有回应姓名信息。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "Rowan, right?",
+                  "zh": "是 Rowan，对吗？"
+                },
+                "feedback": "复述姓名并确认，能核对双方理解。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "Where did I move from?",
+                  "zh": "我从哪里搬来的？"
+                },
+                "feedback": "这是新话题，未核对姓名。"
+              }
+            ],
+            "answer": "b"
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "expression": {
+            "en": "Nice to meet you.",
+            "zh": "很高兴认识你。"
+          },
+          "use": "第一次见面时回应介绍。"
+        },
+        {
+          "expression": {
+            "en": "I didn't catch your name.",
+            "zh": "我没听清你的名字。"
+          },
+          "use": "明确说明需要重听什么。"
+        },
+        {
+          "expression": {
+            "en": "Do you live here too?",
+            "zh": "你也住这里吗？"
+          },
+          "use": "用 too 把共同背景接起来。"
+        },
+        {
+          "expression": {
+            "en": "Let me know if you need a hand.",
+            "zh": "有需要帮忙的地方就告诉我。"
+          },
+          "use": "友好提出帮助；a hand 在此指帮助。"
+        },
+        {
+          "expression": {
+            "en": "See you around.",
+            "zh": "回头见。"
+          },
+          "use": "同住处或同校等有机会再见时自然道别。"
+        }
+      ],
+      "notes": [
+        "这里的 floor 采用虚构楼层设置；英美楼层编号习惯可能不同。",
+        "不必一次介绍全部个人资料；按自己愿意分享的程度交流。"
+      ],
+      "evidence": [
+        "https://learnenglish.britishcouncil.org/free-resources/speaking/a1/meeting-new-people",
+        "https://learnenglish.britishcouncil.org/free-resources/speaking/a1/checking-understanding"
+      ]
+    },
+    {
+      "id": "cafe-order",
+      "version": 1,
+      "category": "food-shopping",
+      "title": "点咖啡，说清大小和外带",
+      "icon": "coffee",
+      "goal": "说清饮品与杯型，回应堂食/外带问题，遇到供应变化能协商。",
+      "context": {
+        "en": "You order a hot drink at a café and want it to take away.",
+        "zh": "你在咖啡店点热饮，希望外带。"
+      },
+      "roles": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Customer",
+            "zh": "顾客"
+          },
+          "goal": "完成点单、补充条件并确认订单。",
+          "transfer": {
+            "en": "Small cups are unavailable. Ask for a medium hot chocolate to take away and check the price before confirming.",
+            "zh": "小杯没货。改点中杯热巧克力外带，确认前先问价格。"
+          },
+          "model": {
+            "en": "Could I have a medium hot chocolate to go? How much is that? That's fine, thank you.",
+            "zh": "可以来一杯中杯热巧克力外带吗？多少钱？可以，谢谢。"
+          },
+          "checks": [
+            "接受或提出可行替代",
+            "说明饮品、杯型和外带",
+            "确认价格后完成订单"
+          ]
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Café staff",
+            "zh": "店员"
+          },
+          "goal": "确认需求，在缺货时提供替代选择。",
+          "transfer": {
+            "en": "Small cups are unavailable. Offer a medium, check whether it is to go and give the fictional price of four pounds.",
+            "zh": "小杯没货。询问中杯是否可以，确认是否外带，并报出练习价格四英镑。"
+          },
+          "model": {
+            "en": "We're out of small cups. Would a medium be okay? Is it to go? That'll be four pounds.",
+            "zh": "小杯用完了，中杯可以吗？外带吗？四英镑。"
+          },
+          "checks": [
+            "说明供应变化并提供选择",
+            "核对堂食或外带",
+            "清楚确认价格"
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "id": "size",
+          "label": "杯型",
+          "options": [
+            {
+              "id": "small",
+              "en": "small",
+              "zh": "小杯"
+            },
+            {
+              "id": "medium",
+              "en": "medium",
+              "zh": "中杯"
+            },
+            {
+              "id": "large",
+              "en": "large",
+              "zh": "大杯"
+            }
+          ]
+        },
+        {
+          "id": "drink",
+          "label": "饮品",
+          "options": [
+            {
+              "id": "coffee",
+              "en": "coffee",
+              "zh": "咖啡"
+            },
+            {
+              "id": "tea",
+              "en": "tea",
+              "zh": "茶"
+            },
+            {
+              "id": "chocolate",
+              "en": "hot chocolate",
+              "zh": "热巧克力"
+            }
+          ]
+        }
+      ],
+      "paths": [
+        {
+          "id": "order",
+          "title": "完成点单",
+          "situation": {
+            "en": "Choose a drink and confirm that it is to go.",
+            "zh": "选好饮品并确认外带。"
+          },
+          "outcome": "订单包含饮品、杯型和外带信息。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "Could I have a {size} {drink}, please?",
+                "zh": "请给我一杯{size}{drink}，可以吗？"
+              },
+              "intent": "礼貌提出饮品和杯型",
+              "hint": "先表达这个意思：礼貌提出饮品和杯型",
+              "checks": [
+                "礼貌提出饮品和杯型"
+              ],
+              "alternatives": [
+                {
+                  "en": "I'd like a {size} {drink}, please.",
+                  "zh": "我想要一杯{size}{drink}。"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "Certainly. Is that for here or to go?",
+                "zh": "好的，堂食还是外带？"
+              },
+              "intent": "询问堂食或外带",
+              "hint": "先表达这个意思：询问堂食或外带",
+              "checks": [
+                "询问堂食或外带"
+              ],
+              "alternatives": [
+                {
+                  "en": "Are you taking it away?",
+                  "zh": "你是要外带吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "To go, please.",
+                "zh": "外带，谢谢。"
+              },
+              "intent": "直接回应外带问题",
+              "hint": "先表达这个意思：直接回应外带问题",
+              "checks": [
+                "直接回应外带问题"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "Would you like sugar with it?",
+                "zh": "需要糖吗？"
+              },
+              "intent": "询问附加需求",
+              "hint": "先表达这个意思：询问附加需求",
+              "checks": [
+                "询问附加需求"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "No sugar, thanks.",
+                "zh": "不加糖，谢谢。"
+              },
+              "intent": "说明一个附加条件",
+              "hint": "先表达这个意思：说明一个附加条件",
+              "checks": [
+                "说明一个附加条件"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "All right. That's four pounds for a {size} {drink}.",
+                "zh": "好的，一杯{size}{drink}，四英镑。"
+              },
+              "intent": "核对订单并报出练习价格",
+              "hint": "先表达这个意思：核对订单并报出练习价格",
+              "checks": [
+                "核对订单并报出练习价格"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "Here you are. Could I have the receipt as well?",
+                "zh": "给你，也请给我收据好吗？"
+              },
+              "intent": "完成付款回应并请求收据",
+              "hint": "先表达这个意思：完成付款回应并请求收据",
+              "checks": [
+                "完成付款回应并请求收据"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "Of course. Your drink will be ready at the end of the counter.",
+                "zh": "当然。饮品做好后到柜台另一端领取。"
+              },
+              "intent": "告知领取位置",
+              "hint": "先表达这个意思：告知领取位置",
+              "checks": [
+                "告知领取位置"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "The staff asks \"For here or to go?\" You want to leave with the drink. What do you say?",
+              "zh": "店员问堂食还是外带，你想带走饮品，该怎么答？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "A {size} one, please.",
+                  "zh": "请给我{size}的。"
+                },
+                "feedback": "这是杯型信息，没有回答堂食还是外带。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "For here, please.",
+                  "zh": "堂食，谢谢。"
+                },
+                "feedback": "这表示留在店里，与本次需要相反。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "To go, please.",
+                  "zh": "外带，谢谢。"
+                },
+                "feedback": "直接回应使用场景，符合带走饮品的任务。"
+              }
+            ],
+            "answer": "c"
+          }
+        },
+        {
+          "id": "cup-change",
+          "title": "想要的杯型没了",
+          "situation": {
+            "en": "Ask about an alternative instead of repeating an unavailable request.",
+            "zh": "面对杯型缺货，协商替代方案。"
+          },
+          "outcome": "先确认替代杯型，再继续完成点单。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "I'd like a small {drink} to go, with no sugar.",
+                "zh": "我想要一杯小杯{drink}外带，不加糖。"
+              },
+              "intent": "提出初始需求",
+              "hint": "先表达这个意思：提出初始需求",
+              "checks": [
+                "提出初始需求"
+              ],
+              "alternatives": [
+                {
+                  "en": "A small {drink} to take away, please.",
+                  "zh": "请来一杯小杯{drink}外带。"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "I'm sorry, we've run out of small cups. Would a medium work for you?",
+                "zh": "不好意思，小杯用完了，中杯可以吗？"
+              },
+              "intent": "说明缺货并提出替代",
+              "hint": "先表达这个意思：说明缺货并提出替代",
+              "checks": [
+                "说明缺货并提出替代"
+              ],
+              "alternatives": [
+                {
+                  "en": "We only have medium cups left. Would that be all right?",
+                  "zh": "只剩中杯了，可以吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "How much would a medium be?",
+                "zh": "中杯多少钱？"
+              },
+              "intent": "接受前先询问替代价格",
+              "hint": "先表达这个意思：接受前先询问替代价格",
+              "checks": [
+                "接受前先询问替代价格"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "It would be four pounds.",
+                "zh": "四英镑。"
+              },
+              "intent": "清楚回答价格",
+              "hint": "先表达这个意思：清楚回答价格",
+              "checks": [
+                "清楚回答价格"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "That's fine. A medium {drink}, please.",
+                "zh": "可以，那就中杯{drink}。"
+              },
+              "intent": "确认可接受的替代订单",
+              "hint": "先表达这个意思：确认可接受的替代订单",
+              "checks": [
+                "确认可接受的替代订单"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "Still to go, with no sugar?",
+                "zh": "还是外带，不加糖吗？"
+              },
+              "intent": "复核原有条件是否保留",
+              "hint": "先表达这个意思：复核原有条件是否保留",
+              "checks": [
+                "复核原有条件是否保留"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "To go, yes, but one sugar this time.",
+                "zh": "是的，外带，不过这次加一份糖。"
+              },
+              "intent": "确认一项并清楚修正另一项",
+              "hint": "先表达这个意思：确认一项并清楚修正另一项",
+              "checks": [
+                "确认一项并清楚修正另一项"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "Got it: a medium {drink} to go, with one sugar.",
+                "zh": "明白：一杯中杯{drink}外带，加一份糖。"
+              },
+              "intent": "复述完整更新后的订单",
+              "hint": "先表达这个意思：复述完整更新后的订单",
+              "checks": [
+                "复述完整更新后的订单"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "You want to know the cost before accepting a medium. Which reply helps?",
+              "zh": "接受中杯前，你想先确认价格，哪句合适？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "How much would a medium be?",
+                  "zh": "中杯多少钱？"
+                },
+                "feedback": "先问替代方案的价格，再决定是否确认。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "A small cup, please.",
+                  "zh": "请给我小杯。"
+                },
+                "feedback": "只是重复当前无法满足的杯型。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "Yes, no sugar.",
+                  "zh": "好的，不加糖。"
+                },
+                "feedback": "回答了糖的条件，却没确认你关心的价格。"
+              }
+            ],
+            "answer": "a"
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "expression": {
+            "en": "Could I have a {size} {drink}, please?",
+            "zh": "请给我一杯{size}{drink}，可以吗？"
+          },
+          "use": "礼貌点单，替换杯型和饮品。"
+        },
+        {
+          "expression": {
+            "en": "For here or to go?",
+            "zh": "堂食还是外带？"
+          },
+          "use": "店员在确认在哪里使用饮品。"
+        },
+        {
+          "expression": {
+            "en": "We've run out of small cups.",
+            "zh": "小杯用完了。"
+          },
+          "use": "说明暂时没有库存。"
+        },
+        {
+          "expression": {
+            "en": "Would a medium work for you?",
+            "zh": "中杯可以吗？"
+          },
+          "use": "提出替代方案并征求同意。"
+        },
+        {
+          "expression": {
+            "en": "Could I have the receipt as well?",
+            "zh": "也可以给我收据吗？"
+          },
+          "use": "as well 在这里表示“也”。"
+        }
+      ],
+      "notes": [
+        "练习价格是假设值，不是实际菜单；本课不同杯型价格未作真实比较。",
+        "to go 常见于美式表达，to take away 在英式场景也常用；语气和当地习惯会影响表达。"
+      ],
+      "evidence": [
+        "https://learnenglish.britishcouncil.org/free-resources/listening/a1/ordering-cafe",
+        "https://learnenglish.britishcouncil.org/free-resources/speaking/a1/checking-understanding"
+      ]
+    },
+    {
+      "id": "restaurant-meal",
+      "version": 1,
+      "category": "food-shopping",
+      "title": "餐厅点餐，也能处理上错菜",
+      "icon": "utensils",
+      "goal": "说明用餐人数、点菜和饮品，核对不一致并礼貌结账。",
+      "context": {
+        "en": "You arrive with a friend and order lunch at a small restaurant.",
+        "zh": "你和朋友到餐厅吃午餐，需要安排座位并完成点餐。"
+      },
+      "roles": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Diner",
+            "zh": "顾客"
+          },
+          "goal": "点菜并在出现不一致时说明需要。",
+          "transfer": {
+            "en": "You ordered soup, but a salad arrives. Explain the mix-up politely and ask for the soup without blaming the waiter.",
+            "zh": "你点了汤，却送来沙拉。礼貌说明不一致，请对方换成汤。"
+          },
+          "model": {
+            "en": "Excuse me, I think this may be someone else's order. I asked for the soup. Could you check it for me?",
+            "zh": "不好意思，这可能不是我点的。我点的是汤，可以帮我核对一下吗？"
+          },
+          "checks": [
+            "具体说明收到和所点不同",
+            "礼貌请求核对或更换",
+            "避免只说“错了”却不给信息"
+          ]
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Server",
+            "zh": "服务员"
+          },
+          "goal": "确认订单并帮助解决不一致。",
+          "transfer": {
+            "en": "A guest says they received the wrong dish. Ask what they ordered, acknowledge the mix-up and offer to check with the kitchen.",
+            "zh": "客人说菜不对。询问所点菜品，回应不一致并提出去厨房核对。"
+          },
+          "model": {
+            "en": "I'm sorry about that. What did you order? I'll check with the kitchen and bring the correct dish.",
+            "zh": "很抱歉。您点了什么？我去厨房核对，并送来正确的菜。"
+          },
+          "checks": [
+            "确认客人原订单",
+            "回应问题并说明下一步",
+            "不用未知事实替客人作决定"
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "id": "dish",
+          "label": "主食或菜品",
+          "options": [
+            {
+              "id": "soup",
+              "en": "vegetable soup",
+              "zh": "蔬菜汤"
+            },
+            {
+              "id": "pasta",
+              "en": "tomato pasta",
+              "zh": "番茄意面"
+            },
+            {
+              "id": "rice",
+              "en": "fried rice",
+              "zh": "炒饭"
+            }
+          ]
+        },
+        {
+          "id": "drink",
+          "label": "饮品",
+          "options": [
+            {
+              "id": "water",
+              "en": "water",
+              "zh": "水"
+            },
+            {
+              "id": "juice",
+              "en": "apple juice",
+              "zh": "苹果汁"
+            }
+          ]
+        }
+      ],
+      "paths": [
+        {
+          "id": "meal",
+          "title": "入座到结账",
+          "situation": {
+            "en": "Order a meal, respond to questions and ask for the bill.",
+            "zh": "完成点餐、补充要求并请求结账。"
+          },
+          "outcome": "座位、菜品和饮品得到确认。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "Hi, do you have a table for two?",
+                "zh": "你好，有两个人的座位吗？"
+              },
+              "intent": "说明用餐人数并询问座位",
+              "hint": "先表达这个意思：说明用餐人数并询问座位",
+              "checks": [
+                "说明用餐人数并询问座位"
+              ],
+              "alternatives": [
+                {
+                  "en": "Could we have a table for two, please?",
+                  "zh": "请问能安排两位的座位吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "Yes, please follow me. Are you ready to order?",
+                "zh": "有，请跟我来。现在准备好点餐了吗？"
+              },
+              "intent": "安排座位并确认是否点餐",
+              "hint": "先表达这个意思：安排座位并确认是否点餐",
+              "checks": [
+                "安排座位并确认是否点餐"
+              ],
+              "alternatives": [
+                {
+                  "en": "We have one by the window. Would you like to order now?",
+                  "zh": "窗边有一桌，现在想点餐吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "I'll have the {dish}, please.",
+                "zh": "我要{dish}，谢谢。"
+              },
+              "intent": "明确点出菜品",
+              "hint": "先表达这个意思：明确点出菜品",
+              "checks": [
+                "明确点出菜品"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "And what would you like to drink?",
+                "zh": "想喝点什么？"
+              },
+              "intent": "询问饮品",
+              "hint": "先表达这个意思：询问饮品",
+              "checks": [
+                "询问饮品"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "Some {drink}, please.",
+                "zh": "请来点{drink}。"
+              },
+              "intent": "回应饮品问题",
+              "hint": "先表达这个意思：回应饮品问题",
+              "checks": [
+                "回应饮品问题"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "Certainly. I'll bring your drinks first.",
+                "zh": "好的，我先把饮品送来。"
+              },
+              "intent": "说明服务下一步",
+              "hint": "先表达这个意思：说明服务下一步",
+              "checks": [
+                "说明服务下一步"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "Thanks. Could we have the bill when you have a moment?",
+                "zh": "谢谢，您方便时可以帮我们结账吗？"
+              },
+              "intent": "礼貌请求账单",
+              "hint": "先表达这个意思：礼貌请求账单",
+              "checks": [
+                "礼貌请求账单"
+              ],
+              "alternatives": [],
+              "stage": {
+                "en": "After the meal",
+                "zh": "用餐结束后"
+              }
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "Of course. I'll bring it over.",
+                "zh": "当然，马上拿来。"
+              },
+              "intent": "回应结账请求",
+              "hint": "先表达这个意思：回应结账请求",
+              "checks": [
+                "回应结账请求"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "You have finished and want to pay. Which request fits?",
+              "zh": "吃完后你想付款，哪句最合适？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "Could we see the menu?",
+                  "zh": "能看看菜单吗？"
+                },
+                "feedback": "这是点餐前或加点时的请求，并未要求结账。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "Could we have the bill, please?",
+                  "zh": "请把账单给我们好吗？"
+                },
+                "feedback": "直接说明现在要结账。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "Could we have a table for two?",
+                  "zh": "能安排两人的座位吗？"
+                },
+                "feedback": "这是入座请求，不是付款请求。"
+              }
+            ],
+            "answer": "b"
+          }
+        },
+        {
+          "id": "wrong-dish",
+          "title": "送来的菜不一致",
+          "situation": {
+            "en": "Explain the mismatch and confirm the correction.",
+            "zh": "说明菜品与所点不同，并确认处理方式。"
+          },
+          "outcome": "具体核对订单并约定下一步。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "Excuse me, I think there's been a mix-up with my order.",
+                "zh": "不好意思，我的订单可能弄混了。"
+              },
+              "intent": "礼貌引起注意并提出不一致",
+              "hint": "先表达这个意思：礼貌引起注意并提出不一致",
+              "checks": [
+                "礼貌引起注意并提出不一致"
+              ],
+              "alternatives": [
+                {
+                  "en": "Could you help me check my order, please?",
+                  "zh": "可以帮我核对一下订单吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "I'm sorry. What did you order?",
+                "zh": "很抱歉，您点了什么？"
+              },
+              "intent": "询问原订单",
+              "hint": "先表达这个意思：询问原订单",
+              "checks": [
+                "询问原订单"
+              ],
+              "alternatives": [
+                {
+                  "en": "Let me check. Which dish were you expecting?",
+                  "zh": "我核对一下，您原本点了哪道菜？"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "I ordered the {dish}, but this looks like a salad.",
+                "zh": "我点的是{dish}，但这看起来像沙拉。"
+              },
+              "intent": "明确比较所点与收到的菜",
+              "hint": "先表达这个意思：明确比较所点与收到的菜",
+              "checks": [
+                "明确比较所点与收到的菜"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "You're right. I'll check with the kitchen.",
+                "zh": "是的，我去厨房核对。"
+              },
+              "intent": "回应并说明处理动作",
+              "hint": "先表达这个意思：回应并说明处理动作",
+              "checks": [
+                "回应并说明处理动作"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "Thank you. Will the replacement take long?",
+                "zh": "谢谢，更换的菜需要等很久吗？"
+              },
+              "intent": "询问等待情况",
+              "hint": "先表达这个意思：询问等待情况",
+              "checks": [
+                "询问等待情况"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "About five minutes. Is that okay?",
+                "zh": "大约五分钟，可以吗？"
+              },
+              "intent": "给出本例等待时间并征求同意",
+              "hint": "先表达这个意思：给出本例等待时间并征求同意",
+              "checks": [
+                "给出本例等待时间并征求同意"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "Yes, that's fine. Thank you for checking.",
+                "zh": "可以，谢谢你帮忙核对。"
+              },
+              "intent": "确认可接受的安排",
+              "hint": "先表达这个意思：确认可接受的安排",
+              "checks": [
+                "确认可接受的安排"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "You're welcome. I'll bring it as soon as it's ready.",
+                "zh": "不客气，做好后我就送来。"
+              },
+              "intent": "确认后续行动",
+              "hint": "先表达这个意思：确认后续行动",
+              "checks": [
+                "确认后续行动"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "The wrong dish arrives. Which reply gives useful information?",
+              "zh": "送来的菜不对，哪种回应能帮助核对？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "I ordered the {dish}, but this looks like a salad.",
+                  "zh": "我点的是{dish}，但这看起来像沙拉。"
+                },
+                "feedback": "指出原订单与收到菜品的具体区别。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "Something isn't quite right.",
+                  "zh": "好像哪里不对。"
+                },
+                "feedback": "可以引起注意，但缺少具体信息，仍需补充。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "Could we sit by the window?",
+                  "zh": "我们能坐窗边吗？"
+                },
+                "feedback": "这是座位请求，不解决菜品不一致。"
+              }
+            ],
+            "answer": "a"
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "expression": {
+            "en": "I'll have the {dish}, please.",
+            "zh": "我要{dish}，谢谢。"
+          },
+          "use": "在菜单里选择一道菜。"
+        },
+        {
+          "expression": {
+            "en": "Could we have the bill?",
+            "zh": "能给我们账单吗？"
+          },
+          "use": "英式常用 bill，美式餐厅也常说 check。"
+        },
+        {
+          "expression": {
+            "en": "I think there's been a mix-up.",
+            "zh": "我想可能弄混了。"
+          },
+          "use": "温和提出不一致，随后补充具体情况。"
+        },
+        {
+          "expression": {
+            "en": "Will it take long?",
+            "zh": "需要等很久吗？"
+          },
+          "use": "询问处理所需时间。"
+        },
+        {
+          "expression": {
+            "en": "That's fine, thank you.",
+            "zh": "可以，谢谢。"
+          },
+          "use": "明确接受对方提出的安排。"
+        }
+      ],
+      "notes": [
+        "等待时间与菜单均为虚构教学设置。",
+        "如果需要询问食材，可以直接问 what is in it；本课不提供过敏或饮食安全判断。"
+      ],
+      "evidence": [
+        "https://learnenglish.britishcouncil.org/free-resources/listening/a1/booking-table",
+        "https://learnenglish.britishcouncil.org/free-resources/listening/a1/ordering-cafe"
+      ]
+    },
+    {
+      "id": "clothes-shopping",
+      "version": 1,
+      "category": "food-shopping",
+      "title": "买衣服：尺码、试穿和换货询问",
+      "icon": "shopping",
+      "goal": "询问尺码与试穿，确认购买条件，也能提出换货请求。",
+      "context": {
+        "en": "You are looking for a top in a clothes shop.",
+        "zh": "你在服装店挑选上衣，需要问尺码、试穿并确认条件。"
+      },
+      "roles": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Shopper",
+            "zh": "顾客"
+          },
+          "goal": "说明需要的商品和尺码，提出具体请求。",
+          "transfer": {
+            "en": "A top you bought is too small. Ask whether you can exchange it and what the shop needs from you.",
+            "zh": "买的上衣太小。询问能否换货，以及需要提供什么。"
+          },
+          "model": {
+            "en": "This top is too small for me. Could I exchange it for a larger size? Do you need the receipt?",
+            "zh": "这件上衣对我太小了，可以换大一码吗？需要收据吗？"
+          },
+          "checks": [
+            "说明问题与希望的处理",
+            "询问而不假定换货条件",
+            "核对需要提供的物品或信息"
+          ]
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Shop assistant",
+            "zh": "店员"
+          },
+          "goal": "确认尺码、库存和下一步。",
+          "transfer": {
+            "en": "A shopper wants to exchange a top. Ask about the receipt and offer to check the policy and stock.",
+            "zh": "顾客想换上衣。询问收据，并提出核对规定与库存。"
+          },
+          "model": {
+            "en": "Do you have the receipt with you? I'll check our exchange policy and see whether we have the larger size.",
+            "zh": "您带了收据吗？我核对一下换货规定，并看看是否有大一码。"
+          },
+          "checks": [
+            "先核对必要信息",
+            "说明需要查规定和库存",
+            "不承诺尚未确认的结果"
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "id": "item",
+          "label": "商品",
+          "options": [
+            {
+              "id": "shirt",
+              "en": "shirt",
+              "zh": "衬衫"
+            },
+            {
+              "id": "jacket",
+              "en": "jacket",
+              "zh": "外套"
+            }
+          ]
+        },
+        {
+          "id": "size",
+          "label": "尺码",
+          "options": [
+            {
+              "id": "medium",
+              "en": "medium",
+              "zh": "中码"
+            },
+            {
+              "id": "large",
+              "en": "large",
+              "zh": "大码"
+            }
+          ]
+        }
+      ],
+      "paths": [
+        {
+          "id": "try-on",
+          "title": "问尺码并试穿",
+          "situation": {
+            "en": "Ask for a size, try it on and confirm the purchase.",
+            "zh": "询问尺码、试穿并确认购买。"
+          },
+          "outcome": "顾客知道商品是否合适，并核对价格。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "Do you have this {item} in a {size}?",
+                "zh": "这件{item}有{size}吗？"
+              },
+              "intent": "说明商品和需要的尺码",
+              "hint": "先表达这个意思：说明商品和需要的尺码",
+              "checks": [
+                "说明商品和需要的尺码"
+              ],
+              "alternatives": [
+                {
+                  "en": "I'm looking for this {item} in {size}.",
+                  "zh": "我想找这件{item}的{size}。"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "I'll have a look. Would you like to try it on?",
+                "zh": "我看一下，您想试穿吗？"
+              },
+              "intent": "回应库存查询并提出试穿",
+              "hint": "先表达这个意思：回应库存查询并提出试穿",
+              "checks": [
+                "回应库存查询并提出试穿"
+              ],
+              "alternatives": [
+                {
+                  "en": "Let me check that size. Would you like to use a fitting room?",
+                  "zh": "我查一下尺码，您想用试衣间吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "Yes, please. Where are the fitting rooms?",
+                "zh": "好的，试衣间在哪里？"
+              },
+              "intent": "接受试穿并询问位置",
+              "hint": "先表达这个意思：接受试穿并询问位置",
+              "checks": [
+                "接受试穿并询问位置"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "Just behind the mirror. You can take it in there.",
+                "zh": "就在镜子后面，您可以带进去试。"
+              },
+              "intent": "说明试衣间位置",
+              "hint": "先表达这个意思：说明试衣间位置",
+              "checks": [
+                "说明试衣间位置"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "It fits well. How much is it?",
+                "zh": "很合身，多少钱？"
+              },
+              "intent": "说明试穿结果并问价格",
+              "hint": "先表达这个意思：说明试穿结果并问价格",
+              "checks": [
+                "说明试穿结果并问价格"
+              ],
+              "alternatives": [],
+              "stage": {
+                "en": "After trying it on",
+                "zh": "试穿后"
+              }
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "It's twenty-eight pounds.",
+                "zh": "是二十八英镑。"
+              },
+              "intent": "清楚告知练习价格",
+              "hint": "先表达这个意思：清楚告知练习价格",
+              "checks": [
+                "清楚告知练习价格"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "I'll take it. Could I have a receipt, please?",
+                "zh": "我要这件，请给我收据好吗？"
+              },
+              "intent": "确认购买并请求收据",
+              "hint": "先表达这个意思：确认购买并请求收据",
+              "checks": [
+                "确认购买并请求收据"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "Certainly. Here's your receipt and your bag.",
+                "zh": "当然，这是收据和袋子。"
+              },
+              "intent": "确认交付购买物品",
+              "hint": "先表达这个意思：确认交付购买物品",
+              "checks": [
+                "确认交付购买物品"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "You want to put the item on before buying. What do you ask?",
+              "zh": "想在购买前穿上看看，应问什么？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "Can I try it on?",
+                  "zh": "我能试穿吗？"
+                },
+                "feedback": "try it on 表示把衣物穿上试一下。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "Can I take it back now?",
+                  "zh": "我现在能退回去吗？"
+                },
+                "feedback": "take it back 常用于退回商品，不是在询问试穿。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "Can you wrap it up?",
+                  "zh": "能帮我包起来吗？"
+                },
+                "feedback": "包装请求通常在购买时使用，不等于试穿。"
+              }
+            ],
+            "answer": "a"
+          }
+        },
+        {
+          "id": "exchange",
+          "title": "尺寸不合适，询问换货",
+          "situation": {
+            "en": "Ask about an exchange and check the conditions.",
+            "zh": "提出换货请求并核对条件。"
+          },
+          "outcome": "双方明确还需核对规定与库存。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "I bought this {item} yesterday, but it's too small.",
+                "zh": "我昨天买了这件{item}，但太小了。"
+              },
+              "intent": "交代购买背景与具体问题",
+              "hint": "先表达这个意思：交代购买背景与具体问题",
+              "checks": [
+                "交代购买背景与具体问题"
+              ],
+              "alternatives": [
+                {
+                  "en": "This {item} doesn't fit me. I bought it yesterday.",
+                  "zh": "这件{item}不合身，我昨天买的。"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "Do you have the receipt with you?",
+                "zh": "您带收据了吗？"
+              },
+              "intent": "询问核对购买所需信息",
+              "hint": "先表达这个意思：询问核对购买所需信息",
+              "checks": [
+                "询问核对购买所需信息"
+              ],
+              "alternatives": [
+                {
+                  "en": "Could I see your receipt, please?",
+                  "zh": "可以看一下您的收据吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "Yes, here it is. Could I exchange it for a larger size?",
+                "zh": "带了，在这里。可以换大一码吗？"
+              },
+              "intent": "提供收据并说明希望换货",
+              "hint": "先表达这个意思：提供收据并说明希望换货",
+              "checks": [
+                "提供收据并说明希望换货"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "Let me check our policy and the sizes in stock.",
+                "zh": "我核对一下换货规定和现有尺码。"
+              },
+              "intent": "说明需要核对而非直接保证",
+              "hint": "先表达这个意思：说明需要核对而非直接保证",
+              "checks": [
+                "说明需要核对而非直接保证"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "Thank you. Is there anything else you need from me?",
+                "zh": "谢谢，还需要我提供什么吗？"
+              },
+              "intent": "主动核对后续所需条件",
+              "hint": "先表达这个意思：主动核对后续所需条件",
+              "checks": [
+                "主动核对后续所需条件"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "Please keep the tags attached while I check.",
+                "zh": "我核对时，请先保留衣服上的吊牌。"
+              },
+              "intent": "给出本例核对过程中的要求",
+              "hint": "先表达这个意思：给出本例核对过程中的要求",
+              "checks": [
+                "给出本例核对过程中的要求"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "Of course. I'll wait here.",
+                "zh": "当然，我在这里等。"
+              },
+              "intent": "确认理解并接受等待",
+              "hint": "先表达这个意思：确认理解并接受等待",
+              "checks": [
+                "确认理解并接受等待"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "Thanks. I'll let you know what we can offer.",
+                "zh": "谢谢，我会告诉您可以怎样处理。"
+              },
+              "intent": "明确尚待确认的处理结果",
+              "hint": "先表达这个意思：明确尚待确认的处理结果",
+              "checks": [
+                "明确尚待确认的处理结果"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "The assistant says the policy needs checking. Which reply keeps the request clear?",
+              "zh": "店员说需要核对规定，哪句能把需求说明清楚？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "Then the exchange is already approved.",
+                  "zh": "那就是已经同意换货了。"
+                },
+                "feedback": "核对尚未结束，不能把它当成已批准。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "I'd like a larger size, if an exchange is possible.",
+                  "zh": "如果能换货，我想换大一码。"
+                },
+                "feedback": "保留所需结果，同时承认需要核对条件。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "The fitting room is behind the mirror.",
+                  "zh": "试衣间在镜子后面。"
+                },
+                "feedback": "这是位置信息，不是自己的换货需求。"
+              }
+            ],
+            "answer": "b"
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "expression": {
+            "en": "Can I try it on?",
+            "zh": "我能试穿吗？"
+          },
+          "use": "try on 用于衣物；代词 it 放在中间。"
+        },
+        {
+          "expression": {
+            "en": "It doesn't fit me.",
+            "zh": "它不合身。"
+          },
+          "use": "说明尺码或版型不适合。"
+        },
+        {
+          "expression": {
+            "en": "I'll take it.",
+            "zh": "我要这件。"
+          },
+          "use": "确认购买，不等于试穿。"
+        },
+        {
+          "expression": {
+            "en": "Could I exchange it for a larger size?",
+            "zh": "可以换大一码吗？"
+          },
+          "use": "提出请求，条件需要向商家核对。"
+        },
+        {
+          "expression": {
+            "en": "What do you need from me?",
+            "zh": "需要我提供什么？"
+          },
+          "use": "核对办理事项的下一步。"
+        }
+      ],
+      "notes": [
+        "价格和换货过程为虚构练习，不是商家政策或消费者权利说明。",
+        "medium/large 是常见尺码标签，各品牌的具体尺寸可能不同。"
+      ],
+      "evidence": [
+        "https://learnenglish.britishcouncil.org/free-resources/listening/a1/shopping-clothes",
+        "https://learnenglish.britishcouncil.org/free-resources/speaking/a1/checking-understanding"
+      ]
+    },
+    {
+      "id": "ask-directions",
+      "version": 1,
+      "category": "travel",
+      "title": "问路：听清路线，再复述确认",
+      "icon": "map",
+      "goal": "礼貌问路、听懂地标与转向，并通过复述核对路线。",
+      "context": {
+        "en": "You are walking in a fictional neighbourhood and need to find a place.",
+        "zh": "你在一个虚构街区步行，需要找到目的地。"
+      },
+      "roles": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Visitor",
+            "zh": "问路的人"
+          },
+          "goal": "提出目的地并确认关键转向。",
+          "transfer": {
+            "en": "You missed whether to turn left or right after the café. Ask again and repeat the route.",
+            "zh": "没听清经过咖啡店后左转还是右转。请对方再说一次，并复述路线。"
+          },
+          "model": {
+            "en": "Sorry, was that left or right after the café? So I go past the café and then turn left, right? Thank you.",
+            "zh": "不好意思，过咖啡店后左转还是右转？所以我经过咖啡店后左转，对吗？谢谢。"
+          },
+          "checks": [
+            "明确指出没听清的转向",
+            "复述地标与方向",
+            "确认后再道谢"
+          ]
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Local resident",
+            "zh": "当地住户"
+          },
+          "goal": "分步说明路线并回应确认。",
+          "transfer": {
+            "en": "Give a short route using a landmark and one turn. If the visitor is unsure, repeat only the confusing part.",
+            "zh": "用一个地标和一次转向说明路线。对方不确定时，重复有疑问的部分。"
+          },
+          "model": {
+            "en": "Walk past the café, then take the next left. Yes, left after the café. The entrance is on that street.",
+            "zh": "走过咖啡店，再在下一个路口左转。对，是过咖啡店后左转。入口就在那条街上。"
+          },
+          "checks": [
+            "按顺序给路线",
+            "明确地标和转向",
+            "针对疑问作澄清"
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "id": "place",
+          "label": "目的地",
+          "options": [
+            {
+              "id": "library",
+              "en": "library",
+              "zh": "图书馆"
+            },
+            {
+              "id": "station",
+              "en": "station",
+              "zh": "车站"
+            },
+            {
+              "id": "museum",
+              "en": "museum",
+              "zh": "博物馆"
+            }
+          ]
+        },
+        {
+          "id": "landmark",
+          "label": "地标",
+          "options": [
+            {
+              "id": "cafe",
+              "en": "café",
+              "zh": "咖啡店"
+            },
+            {
+              "id": "bookshop",
+              "en": "bookshop",
+              "zh": "书店"
+            }
+          ]
+        }
+      ],
+      "paths": [
+        {
+          "id": "route",
+          "title": "问路并核对",
+          "situation": {
+            "en": "Ask for directions and repeat the important part.",
+            "zh": "询问路线并复述关键部分。"
+          },
+          "outcome": "目的地、地标和转向得到核对。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "Excuse me, could you tell me how to get to the {place}?",
+                "zh": "不好意思，可以告诉我怎么去{place}吗？"
+              },
+              "intent": "礼貌提出目的地",
+              "hint": "先表达这个意思：礼貌提出目的地",
+              "checks": [
+                "礼貌提出目的地"
+              ],
+              "alternatives": [
+                {
+                  "en": "Do you know the way to the {place}?",
+                  "zh": "你知道去{place}的路吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "Yes. Walk straight ahead until you reach the {landmark}.",
+                "zh": "知道。一直往前走，到{landmark}。"
+              },
+              "intent": "先给出第一段路线和地标",
+              "hint": "先表达这个意思：先给出第一段路线和地标",
+              "checks": [
+                "先给出第一段路线和地标"
+              ],
+              "alternatives": [
+                {
+                  "en": "Go straight on as far as the {landmark}.",
+                  "zh": "一直走到{landmark}那里。"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "And where do I turn after that?",
+                "zh": "到那里以后往哪转？"
+              },
+              "intent": "追问下一步转向",
+              "hint": "先表达这个意思：追问下一步转向",
+              "checks": [
+                "追问下一步转向"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "Take the next left. The {place} is on that street.",
+                "zh": "在下一个路口左转，{place}就在那条街上。"
+              },
+              "intent": "给出方向并连接目的地",
+              "hint": "先表达这个意思：给出方向并连接目的地",
+              "checks": [
+                "给出方向并连接目的地"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "So, past the {landmark}, then the next left?",
+                "zh": "也就是经过{landmark}，再在下个路口左转？"
+              },
+              "intent": "复述路线进行核对",
+              "hint": "先表达这个意思：复述路线进行核对",
+              "checks": [
+                "复述路线进行核对"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "Exactly. You should see a sign near the entrance.",
+                "zh": "对，入口附近有一块指示牌。"
+              },
+              "intent": "确认复述并补充识别线索",
+              "hint": "先表达这个意思：确认复述并补充识别线索",
+              "checks": [
+                "确认复述并补充识别线索"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "Great, thank you for your help.",
+                "zh": "太好了，谢谢你的帮助。"
+              },
+              "intent": "确认收到信息并感谢",
+              "hint": "先表达这个意思：确认收到信息并感谢",
+              "checks": [
+                "确认收到信息并感谢"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "You're welcome. Enjoy your visit.",
+                "zh": "不客气，祝你逛得愉快。"
+              },
+              "intent": "礼貌结束交流",
+              "hint": "先表达这个意思：礼貌结束交流",
+              "checks": [
+                "礼貌结束交流"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "You want to check the turning point. Which reply does that?",
+              "zh": "你想核对转向位置，哪句起这个作用？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "How long have you lived here?",
+                  "zh": "你在这住多久了？"
+                },
+                "feedback": "这是个人背景问题，没有核对路线。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "The {place} sounds interesting.",
+                  "zh": "{place}听起来很有趣。"
+                },
+                "feedback": "这是评论，不是路线确认。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "Past the {landmark}, then the next left?",
+                  "zh": "经过{landmark}，然后下一个路口左转？"
+                },
+                "feedback": "复述地标和转向，让对方确认。"
+              }
+            ],
+            "answer": "c"
+          }
+        },
+        {
+          "id": "repeat-route",
+          "title": "没听清，分步重说",
+          "situation": {
+            "en": "Explain which part you missed instead of pretending to understand.",
+            "zh": "说明没听清哪一段，请对方分步重说。"
+          },
+          "outcome": "有疑问的路线被澄清。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "Sorry, could you explain the last part again?",
+                "zh": "不好意思，能再说一下最后那一段吗？"
+              },
+              "intent": "请求重复具体部分",
+              "hint": "先表达这个意思：请求重复具体部分",
+              "checks": [
+                "请求重复具体部分"
+              ],
+              "alternatives": [
+                {
+                  "en": "I missed the last turn. Could you repeat it?",
+                  "zh": "我没听清最后往哪转，能重复一下吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "Of course. Turn left just after the {landmark}.",
+                "zh": "当然，刚过{landmark}就左转。"
+              },
+              "intent": "只重复有疑问的路线部分",
+              "hint": "先表达这个意思：只重复有疑问的路线部分",
+              "checks": [
+                "只重复有疑问的路线部分"
+              ],
+              "alternatives": [
+                {
+                  "en": "The left turn comes immediately after the {landmark}.",
+                  "zh": "刚过{landmark}就是左转的位置。"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "Left, not right?",
+                "zh": "是左转，不是右转？"
+              },
+              "intent": "对照两个方向进行确认",
+              "hint": "先表达这个意思：对照两个方向进行确认",
+              "checks": [
+                "对照两个方向进行确认"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "Yes, left. Then look for the {place} sign.",
+                "zh": "是的，左转，再找{place}的指示牌。"
+              },
+              "intent": "确认方向并给识别线索",
+              "hint": "先表达这个意思：确认方向并给识别线索",
+              "checks": [
+                "确认方向并给识别线索"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "Is the entrance on that same street?",
+                "zh": "入口也在那条街上吗？"
+              },
+              "intent": "核对目的地入口",
+              "hint": "先表达这个意思：核对目的地入口",
+              "checks": [
+                "核对目的地入口"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "It is. There are two steps by the main entrance.",
+                "zh": "是的，主入口旁有两级台阶。"
+              },
+              "intent": "补充本例入口信息",
+              "hint": "先表达这个意思：补充本例入口信息",
+              "checks": [
+                "补充本例入口信息"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "Thanks. I've got it now.",
+                "zh": "谢谢，这下我明白了。"
+              },
+              "intent": "明确表示已理解",
+              "hint": "先表达这个意思：明确表示已理解",
+              "checks": [
+                "明确表示已理解"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "No problem. You're nearly there.",
+                "zh": "不客气，就快到了。"
+              },
+              "intent": "友好结束说明",
+              "hint": "先表达这个意思：友好结束说明",
+              "checks": [
+                "友好结束说明"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "The last turn was unclear. Which question is most specific?",
+              "zh": "最后一个转向没听清，哪个问题最具体？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "Was that left or right after the {landmark}?",
+                  "zh": "是经过{landmark}后左转还是右转？"
+                },
+                "feedback": "指出具体地标和方向疑问，有利于澄清。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "Where is everything?",
+                  "zh": "所有地方都在哪里？"
+                },
+                "feedback": "范围过大，没指出不清楚的那一段。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "Yes, I understand.",
+                  "zh": "好的，我明白。"
+                },
+                "feedback": "没有理解时这样说会掩盖疑问。"
+              }
+            ],
+            "answer": "a"
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "expression": {
+            "en": "Could you tell me how to get to the {place}?",
+            "zh": "可以告诉我怎么去{place}吗？"
+          },
+          "use": "较完整的礼貌问路表达。"
+        },
+        {
+          "expression": {
+            "en": "Walk past the {landmark}.",
+            "zh": "走过{landmark}。"
+          },
+          "use": "past 描述经过一个位置。"
+        },
+        {
+          "expression": {
+            "en": "Take the next left.",
+            "zh": "在下一个路口左转。"
+          },
+          "use": "可替换 right；需要结合具体地标核对。"
+        },
+        {
+          "expression": {
+            "en": "Was that left or right?",
+            "zh": "刚才说的是左还是右？"
+          },
+          "use": "把不确定的部分具体说出来。"
+        },
+        {
+          "expression": {
+            "en": "I've got it now.",
+            "zh": "这下我明白了。"
+          },
+          "use": "确认已经理解。"
+        }
+      ],
+      "notes": [
+        "地名、路线和入口设置均为虚构，不能用作实际导航。",
+        "听不清时先确认关键方向，不必一次重问整段。"
+      ],
+      "evidence": [
+        "https://learnenglishteens.britishcouncil.org/skills/listening/a2-listening/giving-directions",
+        "https://learnenglish.britishcouncil.org/free-resources/speaking/a1/checking-understanding"
+      ]
+    },
+    {
+      "id": "train-ticket",
+      "version": 1,
+      "category": "travel",
+      "title": "买车票，并在延误时追问信息",
+      "icon": "train",
+      "goal": "确认目的地、单程或往返和出发站台，遇到延误能问下一步。",
+      "context": {
+        "en": "You buy a ticket at a fictional station, then check the departure information.",
+        "zh": "你在虚构车站买票，并核对出发信息。"
+      },
+      "roles": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Passenger",
+            "zh": "乘客"
+          },
+          "goal": "买到所需车票，并确认如何乘车。",
+          "transfer": {
+            "en": "Your train is delayed. Ask whether your ticket can be used on another service and where to get updates.",
+            "zh": "列车延误。询问车票能否用于其他班次，以及去哪里看更新。"
+          },
+          "model": {
+            "en": "Is this the delayed service? Can I use this ticket on the next train? Where should I check for updates?",
+            "zh": "这是延误的那班吗？这张票能坐下一班吗？应该在哪里看更新？"
+          },
+          "checks": [
+            "确认对应班次",
+            "询问车票使用条件而非自行假定",
+            "获取下一步信息来源"
+          ]
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Station staff",
+            "zh": "车站工作人员"
+          },
+          "goal": "帮助乘客核对票种、站台与更新信息。",
+          "transfer": {
+            "en": "A passenger asks about a delay. Explain what is known and direct them to the departure board; do not promise an unknown time.",
+            "zh": "乘客询问延误。说明已知信息，引导查看出发屏幕，不保证未知时间。"
+          },
+          "model": {
+            "en": "The departure time hasn't been confirmed yet. Please check the board for updates. I'll check whether your ticket is valid on the next service.",
+            "zh": "出发时间还没确认，请留意屏幕更新。我核对一下这张票能否用于下一班。"
+          },
+          "checks": [
+            "区分已确认与未知信息",
+            "说明在哪里获得更新",
+            "需要时核对票种条件"
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "id": "destination",
+          "label": "目的地",
+          "options": [
+            {
+              "id": "northfield",
+              "en": "Northfield",
+              "zh": "Northfield"
+            },
+            {
+              "id": "rivergate",
+              "en": "Rivergate",
+              "zh": "Rivergate"
+            }
+          ]
+        },
+        {
+          "id": "ticket",
+          "label": "票种",
+          "options": [
+            {
+              "id": "single",
+              "en": "single",
+              "zh": "单程"
+            },
+            {
+              "id": "return",
+              "en": "return",
+              "zh": "往返"
+            }
+          ]
+        }
+      ],
+      "paths": [
+        {
+          "id": "buy-ticket",
+          "title": "买票并确认站台",
+          "situation": {
+            "en": "Ask for the correct ticket type and departure details.",
+            "zh": "询问票种并核对出发信息。"
+          },
+          "outcome": "目的地、票种和站台得到确认。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "Could I get a ticket to {destination}, please?",
+                "zh": "请问可以买一张去{destination}的票吗？"
+              },
+              "intent": "说明目的地并礼貌买票",
+              "hint": "先表达这个意思：说明目的地并礼貌买票",
+              "checks": [
+                "说明目的地并礼貌买票"
+              ],
+              "alternatives": [
+                {
+                  "en": "I'd like a ticket to {destination}, please.",
+                  "zh": "我想买一张去{destination}的票。"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "Is that a single or a return?",
+                "zh": "您要单程还是往返？"
+              },
+              "intent": "询问票种",
+              "hint": "先表达这个意思：询问票种",
+              "checks": [
+                "询问票种"
+              ],
+              "alternatives": [
+                {
+                  "en": "One way or a return journey?",
+                  "zh": "单程还是往返行程？"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "A {ticket}, please.",
+                "zh": "一张{ticket}票，谢谢。"
+              },
+              "intent": "确认所需票种",
+              "hint": "先表达这个意思：确认所需票种",
+              "checks": [
+                "确认所需票种"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "That'll be six pounds.",
+                "zh": "票价为六英镑。"
+              },
+              "intent": "报出本例票价",
+              "hint": "先表达这个意思：报出本例票价",
+              "checks": [
+                "报出本例票价"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "Which platform does it leave from?",
+                "zh": "从哪个站台出发？"
+              },
+              "intent": "询问站台信息",
+              "hint": "先表达这个意思：询问站台信息",
+              "checks": [
+                "询问站台信息"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "Platform three. Please also check the departure board.",
+                "zh": "三号站台，也请查看出发屏幕。"
+              },
+              "intent": "告知本例站台并提示复核",
+              "hint": "先表达这个意思：告知本例站台并提示复核",
+              "checks": [
+                "告知本例站台并提示复核"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "Platform three, right? Thanks.",
+                "zh": "三号站台，对吗？谢谢。"
+              },
+              "intent": "复述站台并确认",
+              "hint": "先表达这个意思：复述站台并确认",
+              "checks": [
+                "复述站台并确认"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "That's right. Keep your ticket with you.",
+                "zh": "对的，请带好车票。"
+              },
+              "intent": "确认信息并完成服务",
+              "hint": "先表达这个意思：确认信息并完成服务",
+              "checks": [
+                "确认信息并完成服务"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "The staff asks \"Single or return?\" What information are they asking for?",
+              "zh": "工作人员问 Single or return，询问的是什么？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "Whether the train is late.",
+                  "zh": "列车是否晚点。"
+                },
+                "feedback": "这不是票种问题。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "Whether you need one way or a return journey.",
+                  "zh": "你需要单程还是往返。"
+                },
+                "feedback": "single 与 return 在本情境区分票种。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "Which platform you prefer.",
+                  "zh": "你偏好哪个站台。"
+                },
+                "feedback": "站台由班次信息决定，问句不是在问站台偏好。"
+              }
+            ],
+            "answer": "b"
+          }
+        },
+        {
+          "id": "delay",
+          "title": "列车延误，核对下一步",
+          "situation": {
+            "en": "Check what is known and ask about ticket conditions.",
+            "zh": "确认已知信息，并询问车票适用条件。"
+          },
+          "outcome": "知道在哪里查询更新，不把未知时间当承诺。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "Excuse me, is the train to {destination} delayed?",
+                "zh": "不好意思，去{destination}的列车延误了吗？"
+              },
+              "intent": "指出目的地并确认是否延误",
+              "hint": "先表达这个意思：指出目的地并确认是否延误",
+              "checks": [
+                "指出目的地并确认是否延误"
+              ],
+              "alternatives": [
+                {
+                  "en": "Has the {destination} service been delayed?",
+                  "zh": "去{destination}的班次延误了吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "Yes, but we don't have a new departure time yet.",
+                "zh": "是的，不过新出发时间还没确定。"
+              },
+              "intent": "说明延误并保留未知信息",
+              "hint": "先表达这个意思：说明延误并保留未知信息",
+              "checks": [
+                "说明延误并保留未知信息"
+              ],
+              "alternatives": [
+                {
+                  "en": "It is delayed. A revised time has not been confirmed.",
+                  "zh": "确实延误了，新时间尚未确认。"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "Can I use my {ticket} ticket on the next service?",
+                "zh": "我的{ticket}票能用于下一班吗？"
+              },
+              "intent": "询问票种适用条件",
+              "hint": "先表达这个意思：询问票种适用条件",
+              "checks": [
+                "询问票种适用条件"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "Let me check the conditions on that ticket.",
+                "zh": "我核对一下这张票的使用条件。"
+              },
+              "intent": "先核对而不直接保证",
+              "hint": "先表达这个意思：先核对而不直接保证",
+              "checks": [
+                "先核对而不直接保证"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "Where should I look for updates?",
+                "zh": "我应该在哪里看更新？"
+              },
+              "intent": "询问可靠的后续信息位置",
+              "hint": "先表达这个意思：询问可靠的后续信息位置",
+              "checks": [
+                "询问可靠的后续信息位置"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "On the departure board, or at this information desk.",
+                "zh": "看出发屏幕，或者到这个问讯处咨询。"
+              },
+              "intent": "说明更新信息来源",
+              "hint": "先表达这个意思：说明更新信息来源",
+              "checks": [
+                "说明更新信息来源"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "All right. I'll stay nearby and check the board.",
+                "zh": "好的，我在附近等并查看屏幕。"
+              },
+              "intent": "确认下一步安排",
+              "hint": "先表达这个意思：确认下一步安排",
+              "checks": [
+                "确认下一步安排"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "Thank you. We'll update the information when it's confirmed.",
+                "zh": "谢谢，信息确认后我们会更新。"
+              },
+              "intent": "说明有确认后才更新",
+              "hint": "先表达这个意思：说明有确认后才更新",
+              "checks": [
+                "说明有确认后才更新"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "No revised departure time is confirmed. What is a useful next question?",
+              "zh": "新时间尚未确认，接下来问什么有用？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "So it definitely leaves in five minutes?",
+                  "zh": "所以肯定五分钟后开？"
+                },
+                "feedback": "没有依据把未知时间说成确定承诺。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "Then any ticket is valid on every train?",
+                  "zh": "那任何票都能坐所有列车吗？"
+                },
+                "feedback": "延误并不自动证明所有票都通用。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "Where can I check for updates?",
+                  "zh": "在哪里可以看更新？"
+                },
+                "feedback": "获取后续信息渠道，符合当前信息边界。"
+              }
+            ],
+            "answer": "c"
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "expression": {
+            "en": "A single or a return?",
+            "zh": "单程还是往返？"
+          },
+          "use": "常见英式售票问法；也可能听到 one-way。"
+        },
+        {
+          "expression": {
+            "en": "Which platform does it leave from?",
+            "zh": "从哪个站台出发？"
+          },
+          "use": "核对具体乘车位置。"
+        },
+        {
+          "expression": {
+            "en": "Has the service been delayed?",
+            "zh": "这个班次延误了吗？"
+          },
+          "use": "确认状态，避免自行猜测。"
+        },
+        {
+          "expression": {
+            "en": "Is my ticket valid on the next service?",
+            "zh": "我的票能用于下一班吗？"
+          },
+          "use": "valid 在此指票是否适用于该服务。"
+        },
+        {
+          "expression": {
+            "en": "Where can I check for updates?",
+            "zh": "在哪里可以看更新？"
+          },
+          "use": "获得后续确认信息。"
+        }
+      ],
+      "notes": [
+        "地名、票价和站台均为虚构练习；实际出行需核对运营方当前信息。",
+        "改签、退票或票种适用条件不能从本段对话推定。"
+      ],
+      "evidence": [
+        "https://learnenglishteens.britishcouncil.org/skills/listening/a2-listening/giving-directions",
+        "https://learnenglish.britishcouncil.org/free-resources/speaking/a1/checking-understanding"
+      ]
+    },
+    {
+      "id": "hotel-checkin",
+      "version": 1,
+      "category": "travel",
+      "title": "酒店入住：确认预订与房间需求",
+      "icon": "hotel",
+      "goal": "用预订姓名办理入住，询问时间与设施；预订未找到时能继续核对。",
+      "context": {
+        "en": "You arrive at a fictional hotel reception to check in.",
+        "zh": "你到虚构酒店前台办理入住。"
+      },
+      "roles": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Guest",
+            "zh": "住客"
+          },
+          "goal": "核对预订并表达具体住宿需求。",
+          "transfer": {
+            "en": "The receptionist cannot find your booking. Give the booking name and dates, offer the confirmation, and ask what to do next.",
+            "zh": "前台没找到预订。说明预订姓名与日期，提出提供确认信息，并询问下一步。"
+          },
+          "model": {
+            "en": "The booking is under Sam Lee for two nights. I have the confirmation here. Could you check the dates with me?",
+            "zh": "预订姓名是 Sam Lee，住两晚。我这里有确认信息，能和我核对日期吗？"
+          },
+          "checks": [
+            "提供可核对的预订信息",
+            "提出查看确认信息",
+            "询问具体下一步"
+          ]
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Receptionist",
+            "zh": "前台"
+          },
+          "goal": "帮助核对预订并说明安排。",
+          "transfer": {
+            "en": "A guest's booking is not showing. Ask them to confirm the name and dates before discussing available options.",
+            "zh": "客人的预订没显示。先核对姓名和日期，再讨论可用安排。"
+          },
+          "model": {
+            "en": "Could you confirm the name and arrival date? May I see the booking confirmation? I'll check the available options with you.",
+            "zh": "请确认姓名和入住日期，可以看一下预订确认信息吗？我和您一起核对可选安排。"
+          },
+          "checks": [
+            "询问姓名与日期",
+            "核对确认信息",
+            "未核实前不保证有房"
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "id": "name",
+          "label": "预订姓名",
+          "options": [
+            {
+              "id": "sam",
+              "en": "Sam Lee",
+              "zh": "Sam Lee"
+            },
+            {
+              "id": "taylor",
+              "en": "Taylor Lee",
+              "zh": "Taylor Lee"
+            }
+          ]
+        },
+        {
+          "id": "nights",
+          "label": "住宿时长",
+          "options": [
+            {
+              "id": "two",
+              "en": "two nights",
+              "zh": "两晚"
+            },
+            {
+              "id": "three",
+              "en": "three nights",
+              "zh": "三晚"
+            }
+          ]
+        }
+      ],
+      "paths": [
+        {
+          "id": "check-in",
+          "title": "找到预订并确认安排",
+          "situation": {
+            "en": "Confirm your reservation and ask a practical question.",
+            "zh": "确认预订并询问实用信息。"
+          },
+          "outcome": "预订与入住信息得到核对。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "Hello, I'd like to check in. The booking is under {name}.",
+                "zh": "你好，我想办理入住，预订姓名是{name}。"
+              },
+              "intent": "说明办理入住及预订姓名",
+              "hint": "先表达这个意思：说明办理入住及预订姓名",
+              "checks": [
+                "说明办理入住及预订姓名"
+              ],
+              "alternatives": [
+                {
+                  "en": "I have a reservation under {name}.",
+                  "zh": "我有预订，姓名是{name}。"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "Welcome. You're staying for {nights}, is that right?",
+                "zh": "欢迎，您住{nights}，对吗？"
+              },
+              "intent": "核对住宿时长",
+              "hint": "先表达这个意思：核对住宿时长",
+              "checks": [
+                "核对住宿时长"
+              ],
+              "alternatives": [
+                {
+                  "en": "Could you confirm the length of your stay?",
+                  "zh": "可以确认一下住多久吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "Yes, that's right. What time is check-out?",
+                "zh": "对的，请问几点退房？"
+              },
+              "intent": "确认预订并询问退房时间",
+              "hint": "先表达这个意思：确认预订并询问退房时间",
+              "checks": [
+                "确认预订并询问退房时间"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "It's eleven. Do you have any room preferences?",
+                "zh": "十一点。您对房间有什么偏好吗？"
+              },
+              "intent": "说明练习时间并询问偏好",
+              "hint": "先表达这个意思：说明练习时间并询问偏好",
+              "checks": [
+                "说明练习时间并询问偏好"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "A quiet room, if one is available, please.",
+                "zh": "如果有的话，我想要安静一点的房间。"
+              },
+              "intent": "表达偏好并保留可用条件",
+              "hint": "先表达这个意思：表达偏好并保留可用条件",
+              "checks": [
+                "表达偏好并保留可用条件"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "I'll check. We have a room away from the lift.",
+                "zh": "我看一下，有一间离电梯比较远。"
+              },
+              "intent": "提供本例可用选择",
+              "hint": "先表达这个意思：提供本例可用选择",
+              "checks": [
+                "提供本例可用选择"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "That sounds good. Where can I find the Wi-Fi details?",
+                "zh": "听起来不错，在哪里可以找到无线网络信息？"
+              },
+              "intent": "接受选择并询问设施信息",
+              "hint": "先表达这个意思：接受选择并询问设施信息",
+              "checks": [
+                "接受选择并询问设施信息"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "They're on the card in your room. Here's your key.",
+                "zh": "房间卡片上有，这是您的钥匙。"
+              },
+              "intent": "说明信息位置并完成交付",
+              "hint": "先表达这个意思：说明信息位置并完成交付",
+              "checks": [
+                "说明信息位置并完成交付"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "You want a quiet room without assuming it is guaranteed. What do you say?",
+              "zh": "想要安静的房间，又不预设一定能安排，可以怎么说？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "A quiet room, if one is available, please.",
+                  "zh": "如果有的话，请给我安静的房间。"
+                },
+                "feedback": "表达偏好并让对方核对可用情况。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "My booking guarantees every room preference.",
+                  "zh": "我的预订保证所有房间偏好。"
+                },
+                "feedback": "本例没有这项保证，表达超出了已有信息。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "What time is the Wi-Fi?",
+                  "zh": "无线网络是几点？"
+                },
+                "feedback": "询问方式与房间偏好的任务不相符。"
+              }
+            ],
+            "answer": "a"
+          }
+        },
+        {
+          "id": "missing-booking",
+          "title": "前台暂时找不到预订",
+          "situation": {
+            "en": "Check the name and dates before deciding what to do.",
+            "zh": "先核对姓名和日期，再决定处理方式。"
+          },
+          "outcome": "双方核对可用信息并商量下一步。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "I have a booking under {name} for {nights}.",
+                "zh": "我有预订，姓名是{name}，住{nights}。"
+              },
+              "intent": "提供姓名与住宿时长",
+              "hint": "先表达这个意思：提供姓名与住宿时长",
+              "checks": [
+                "提供姓名与住宿时长"
+              ],
+              "alternatives": [
+                {
+                  "en": "Could you look for a reservation under {name}?",
+                  "zh": "能查一下{name}名下的预订吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "I can't see it yet. Could you confirm your arrival date?",
+                "zh": "我暂时没查到，可以确认入住日期吗？"
+              },
+              "intent": "说明暂未找到并询问核对项",
+              "hint": "先表达这个意思：说明暂未找到并询问核对项",
+              "checks": [
+                "说明暂未找到并询问核对项"
+              ],
+              "alternatives": [
+                {
+                  "en": "Let me check the dates as well. When were you due to arrive?",
+                  "zh": "我也核对一下日期，您原本是哪天入住？"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "It's for tonight. I have the confirmation here.",
+                "zh": "是今晚，我这里有预订确认信息。"
+              },
+              "intent": "确认日期并提供核对依据",
+              "hint": "先表达这个意思：确认日期并提供核对依据",
+              "checks": [
+                "确认日期并提供核对依据"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "Thank you. The surname matches, but let me check the date on that confirmation.",
+                "zh": "谢谢，姓氏对应了，我再核对确认信息上的日期。"
+              },
+              "intent": "说明已核对与待核对的部分",
+              "hint": "先表达这个意思：说明已核对与待核对的部分",
+              "checks": [
+                "说明已核对与待核对的部分"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "Could we go through the details together?",
+                "zh": "我们可以一起核对一下信息吗？"
+              },
+              "intent": "提出共同核对具体信息",
+              "hint": "先表达这个意思：提出共同核对具体信息",
+              "checks": [
+                "提出共同核对具体信息"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "Certainly. We'll check the dates and the booking reference.",
+                "zh": "当然，我们核对日期和预订编号。"
+              },
+              "intent": "说明核对步骤",
+              "hint": "先表达这个意思：说明核对步骤",
+              "checks": [
+                "说明核对步骤"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "And if it isn't for tonight, what options do I have?",
+                "zh": "如果不是今晚的预订，我有什么选择？"
+              },
+              "intent": "询问条件不满足时的下一步",
+              "hint": "先表达这个意思：询问条件不满足时的下一步",
+              "checks": [
+                "询问条件不满足时的下一步"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "I'll check availability and explain the options before you decide.",
+                "zh": "我核对可用房间，再向您说明选项，由您决定。"
+              },
+              "intent": "核对可用性，不预先保证结果",
+              "hint": "先表达这个意思：核对可用性，不预先保证结果",
+              "checks": [
+                "核对可用性，不预先保证结果"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "The booking has not been found. Which response helps the receptionist check?",
+              "zh": "预订暂未找到，哪句有助于继续核对？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "Then every room must be free.",
+                  "zh": "那所有房间都必须免费。"
+                },
+                "feedback": "这不是核对信息，也不是已确认的安排。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "Could I leave my bag in the room now?",
+                  "zh": "我现在能把包放进房间吗？"
+                },
+                "feedback": "预订与房间尚未确认，这跳过了核对步骤。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "I have the confirmation. Could we check the name and dates?",
+                  "zh": "我有确认信息，可以核对姓名和日期吗？"
+                },
+                "feedback": "提供可核对材料并明确请求。"
+              }
+            ],
+            "answer": "c"
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "expression": {
+            "en": "The booking is under {name}.",
+            "zh": "预订姓名是{name}。"
+          },
+          "use": "under a name 用于说明登记姓名。"
+        },
+        {
+          "expression": {
+            "en": "I'd like to check in.",
+            "zh": "我想办理入住。"
+          },
+          "use": "check in 与 check out 分别用于入住与退房。"
+        },
+        {
+          "expression": {
+            "en": "If one is available.",
+            "zh": "如果有的话。"
+          },
+          "use": "表达偏好时保留可用条件。"
+        },
+        {
+          "expression": {
+            "en": "Could we check the details together?",
+            "zh": "我们能一起核对信息吗？"
+          },
+          "use": "适合信息不一致时合作澄清。"
+        },
+        {
+          "expression": {
+            "en": "What options do I have?",
+            "zh": "我有什么选择？"
+          },
+          "use": "在条件变化时询问可行安排。"
+        }
+      ],
+      "notes": [
+        "酒店、退房时间、设施和可用房间都是虚构设置。",
+        "仅练语言，不代表任何实际预订、酒店条款或保证。"
+      ],
+      "evidence": [
+        "https://learnenglish.britishcouncil.org/free-resources/speaking/a1",
+        "https://learnenglish.britishcouncil.org/free-resources/speaking/a1/checking-understanding"
+      ]
+    },
+    {
+      "id": "make-appointment",
+      "version": 1,
+      "category": "contact",
+      "title": "预约时间，并礼貌改约",
+      "icon": "calendar",
+      "goal": "说明预约事项，核对星期与时间，无法赴约时提出替代安排。",
+      "context": {
+        "en": "You call a fictional salon to arrange a haircut.",
+        "zh": "你联系虚构理发店预约剪发。"
+      },
+      "roles": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Customer",
+            "zh": "顾客"
+          },
+          "goal": "提出可用时间并确认或改约。",
+          "transfer": {
+            "en": "You cannot make your appointment on Monday. Ask to move it to Thursday morning and confirm the exact time.",
+            "zh": "周一的预约去不了。想改到周四上午，并确认具体时间。"
+          },
+          "model": {
+            "en": "I can't make my Monday appointment. Could I move it to Thursday morning? Could you confirm the exact time available?",
+            "zh": "我周一的预约去不了，可以改到周四上午吗？几点有空位？"
+          },
+          "checks": [
+            "说清原预约无法赴约",
+            "提出新的时间范围",
+            "确认具体可用时间"
+          ]
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Receptionist",
+            "zh": "接待员"
+          },
+          "goal": "询问预约事项，提供可用时段并核对。",
+          "transfer": {
+            "en": "The requested time is full. Offer Friday at three and confirm whether that works before changing the booking.",
+            "zh": "对方要求的时段已满。提供周五三点，并确认可行后再改约。"
+          },
+          "model": {
+            "en": "That time is full. We have Friday at three available. Would that work for you?",
+            "zh": "那个时间满了，周五三点有空位，您方便吗？"
+          },
+          "checks": [
+            "说明原时间不可用",
+            "提供明确替代时段",
+            "征得确认再安排"
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "id": "day",
+          "label": "星期",
+          "options": [
+            {
+              "id": "tuesday",
+              "en": "Tuesday",
+              "zh": "星期二"
+            },
+            {
+              "id": "wednesday",
+              "en": "Wednesday",
+              "zh": "星期三"
+            }
+          ]
+        },
+        {
+          "id": "time",
+          "label": "时间",
+          "options": [
+            {
+              "id": "ten",
+              "en": "ten in the morning",
+              "zh": "上午十点"
+            },
+            {
+              "id": "eleven",
+              "en": "eleven thirty in the morning",
+              "zh": "上午十一点半"
+            }
+          ]
+        }
+      ],
+      "paths": [
+        {
+          "id": "book",
+          "title": "确定一个预约",
+          "situation": {
+            "en": "Ask for a time and confirm the final arrangement.",
+            "zh": "询问时间并确认最终安排。"
+          },
+          "outcome": "事项、星期与具体时间均被确认。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "I'd like to book a haircut on {day}, if possible.",
+                "zh": "如果可以，我想预约{day}剪发。"
+              },
+              "intent": "说明事项与希望的星期",
+              "hint": "先表达这个意思：说明事项与希望的星期",
+              "checks": [
+                "说明事项与希望的星期"
+              ],
+              "alternatives": [
+                {
+                  "en": "Could I make an appointment for a haircut on {day}?",
+                  "zh": "可以预约{day}剪发吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "Certainly. What time would suit you?",
+                "zh": "可以，您方便什么时间？"
+              },
+              "intent": "询问可用时间",
+              "hint": "先表达这个意思：询问可用时间",
+              "checks": [
+                "询问可用时间"
+              ],
+              "alternatives": [
+                {
+                  "en": "Do you have a preferred time?",
+                  "zh": "您有希望的时间吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "Do you have anything at {time}?",
+                "zh": "{time}有空位吗？"
+              },
+              "intent": "询问具体时段",
+              "hint": "先表达这个意思：询问具体时段",
+              "checks": [
+                "询问具体时段"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "Yes, we have that time available. Can I have your name?",
+                "zh": "有，那个时间可以，请问您的姓名？"
+              },
+              "intent": "说明本例时段可用并询问登记信息",
+              "hint": "先表达这个意思：说明本例时段可用并询问登记信息",
+              "checks": [
+                "说明本例时段可用并询问登记信息"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "Sam Lee. So that's {day} at {time}, right?",
+                "zh": "Sam Lee。所以是{day}{time}，对吗？"
+              },
+              "intent": "给出姓名并复述预约时间",
+              "hint": "先表达这个意思：给出姓名并复述预约时间",
+              "checks": [
+                "给出姓名并复述预约时间"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "That's right. Please arrive a few minutes early.",
+                "zh": "对，请提前几分钟到。"
+              },
+              "intent": "确认安排并补充本例要求",
+              "hint": "先表达这个意思：确认安排并补充本例要求",
+              "checks": [
+                "确认安排并补充本例要求"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "Will do. Thank you for your help.",
+                "zh": "好的，谢谢你的帮助。"
+              },
+              "intent": "确认已理解安排",
+              "hint": "先表达这个意思：确认已理解安排",
+              "checks": [
+                "确认已理解安排"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "You're welcome. We'll see you then.",
+                "zh": "不客气，到时见。"
+              },
+              "intent": "结束预约交流",
+              "hint": "先表达这个意思：结束预约交流",
+              "checks": [
+                "结束预约交流"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "You want to confirm both the day and time. Which reply does that?",
+              "zh": "想同时核对星期和时间，哪句能做到？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "Yes, I like haircuts.",
+                  "zh": "是的，我喜欢剪发。"
+                },
+                "feedback": "这是偏好，不是预约时间确认。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "So that's {day} at {time}, right?",
+                  "zh": "所以是{day}{time}，对吗？"
+                },
+                "feedback": "复述了两项关键信息。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "What is your surname?",
+                  "zh": "您姓什么？"
+                },
+                "feedback": "这询问姓名，没有核对时间。"
+              }
+            ],
+            "answer": "b"
+          }
+        },
+        {
+          "id": "reschedule",
+          "title": "无法赴约，需要改时间",
+          "situation": {
+            "en": "Explain the change and agree on a new slot.",
+            "zh": "说明需要改约，并协商新时段。"
+          },
+          "outcome": "对新预约形成明确确认。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "I need to change my appointment on {day}.",
+                "zh": "我需要更改{day}的预约。"
+              },
+              "intent": "指出需要更改的原预约",
+              "hint": "先表达这个意思：指出需要更改的原预约",
+              "checks": [
+                "指出需要更改的原预约"
+              ],
+              "alternatives": [
+                {
+                  "en": "Could I reschedule my {day} appointment?",
+                  "zh": "可以更改我{day}的预约吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "Of course. What time were you looking for?",
+                "zh": "可以，您想改到什么时间？"
+              },
+              "intent": "询问希望的新安排",
+              "hint": "先表达这个意思：询问希望的新安排",
+              "checks": [
+                "询问希望的新安排"
+              ],
+              "alternatives": [
+                {
+                  "en": "When would be better for you?",
+                  "zh": "什么时间更适合您？"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "Is there anything tomorrow morning?",
+                "zh": "明天上午有空位吗？"
+              },
+              "intent": "提出新的可用时间范围",
+              "hint": "先表达这个意思：提出新的可用时间范围",
+              "checks": [
+                "提出新的可用时间范围"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "Tomorrow is full, but Friday at three is available.",
+                "zh": "明天满了，不过周五三点有空位。"
+              },
+              "intent": "说明限制并给明确替代",
+              "hint": "先表达这个意思：说明限制并给明确替代",
+              "checks": [
+                "说明限制并给明确替代"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "Friday at three works for me. Could you move it to then?",
+                "zh": "周五三点我可以，能帮我改到那个时间吗？"
+              },
+              "intent": "明确接受替代时段并请求更改",
+              "hint": "先表达这个意思：明确接受替代时段并请求更改",
+              "checks": [
+                "明确接受替代时段并请求更改"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "Yes. Shall I keep it under Sam Lee?",
+                "zh": "可以，还是登记在 Sam Lee 名下吗？"
+              },
+              "intent": "核对登记信息是否保留",
+              "hint": "先表达这个意思：核对登记信息是否保留",
+              "checks": [
+                "核对登记信息是否保留"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "Yes, please. Thank you for rearranging it.",
+                "zh": "是的，谢谢您帮忙调整。"
+              },
+              "intent": "确认登记信息并感谢",
+              "hint": "先表达这个意思：确认登记信息并感谢",
+              "checks": [
+                "确认登记信息并感谢"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "You're welcome. Your new appointment is Friday at three.",
+                "zh": "不客气，新预约是周五三点。"
+              },
+              "intent": "复述新的最终安排",
+              "hint": "先表达这个意思：复述新的最终安排",
+              "checks": [
+                "复述新的最终安排"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "Tomorrow is full. Friday at three is offered and works for you. What do you say?",
+              "zh": "明天约满了，周五三点可以且你方便，应如何回应？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "Friday at three works for me. Please move it to then.",
+                  "zh": "周五三点我方便，请改到那个时间。"
+                },
+                "feedback": "明确接受并请求实际改约。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "Tomorrow morning, please.",
+                  "zh": "请约明天上午。"
+                },
+                "feedback": "重复不可用时段，没有回应替代安排。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "Then my original appointment changed by itself.",
+                  "zh": "那原预约已经自己改好了。"
+                },
+                "feedback": "需要双方确认，不能假定已经更改。"
+              }
+            ],
+            "answer": "a"
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "expression": {
+            "en": "What time would suit you?",
+            "zh": "什么时间适合您？"
+          },
+          "use": "询问方便的时段。"
+        },
+        {
+          "expression": {
+            "en": "I can't make it.",
+            "zh": "我去不了。"
+          },
+          "use": "表示无法赴约；最好补上具体是哪次安排。"
+        },
+        {
+          "expression": {
+            "en": "Could I reschedule my appointment?",
+            "zh": "可以更改预约吗？"
+          },
+          "use": "reschedule 指调整已安排的时间。"
+        },
+        {
+          "expression": {
+            "en": "That works for me.",
+            "zh": "那个时间我方便。"
+          },
+          "use": "明确接受一个提议。"
+        },
+        {
+          "expression": {
+            "en": "So that is {day} at {time}, right?",
+            "zh": "所以是{day}{time}，对吗？"
+          },
+          "use": "复述确认，尤其适合电话预约。"
+        }
+      ],
+      "notes": [
+        "时段和接待要求是虚构练习，不表示任何真实机构有空位。",
+        "本课是理发预约语言，不涉及医疗预约规则或建议。"
+      ],
+      "evidence": [
+        "https://learnenglish.britishcouncil.org/free-resources/listening/a2/changing-plans",
+        "https://learnenglish.britishcouncil.org/free-resources/listening/a1/booking-table"
+      ]
+    },
+    {
+      "id": "phone-message",
+      "version": 1,
+      "category": "contact",
+      "title": "打电话找人，留言并核对",
+      "icon": "phone",
+      "goal": "说明找谁、自己是谁，留下明确留言，并在听不清时请求重说。",
+      "context": {
+        "en": "You call a fictional office. The person you need may be unavailable.",
+        "zh": "你给虚构办公室打电话，需要找的人可能暂时不在。"
+      },
+      "roles": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Caller",
+            "zh": "来电者"
+          },
+          "goal": "说明身份与留言目的。",
+          "transfer": {
+            "en": "Rowan is unavailable. Say that you are Sam Lee, ask for a call back about tomorrow's meeting, and check that the message was understood.",
+            "zh": "Rowan 暂时不在。说明你是 Sam Lee，请对方就明天的会议回电，并核对留言。"
+          },
+          "model": {
+            "en": "This is Sam Lee. Could you ask Rowan to call me back about tomorrow's meeting? Could you read that back to me?",
+            "zh": "我是 Sam Lee，能请 Rowan 就明天的会议给我回电吗？可以复述一下留言吗？"
+          },
+          "checks": [
+            "说明来电身份",
+            "交代回电主题",
+            "核对留言内容"
+          ]
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Office assistant",
+            "zh": "接听者"
+          },
+          "goal": "核对来电者与留言，不误报对方在场。",
+          "transfer": {
+            "en": "The person requested is in a meeting. Ask who is calling, take a short message and read it back.",
+            "zh": "对方要找的人正在开会。询问来电者，接收简短留言并复述。"
+          },
+          "model": {
+            "en": "They're in a meeting at the moment. Who's calling, please? Let me read the message back to you.",
+            "zh": "对方目前在开会，请问哪位来电？我复述一下留言。"
+          },
+          "checks": [
+            "说明暂时无法接听",
+            "核对身份与主题",
+            "复述确认留言"
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "id": "name",
+          "label": "来电者姓名",
+          "options": [
+            {
+              "id": "sam",
+              "en": "Sam Lee",
+              "zh": "Sam Lee"
+            },
+            {
+              "id": "taylor",
+              "en": "Taylor Lee",
+              "zh": "Taylor Lee"
+            }
+          ]
+        },
+        {
+          "id": "person",
+          "label": "想找的人",
+          "options": [
+            {
+              "id": "rowan",
+              "en": "Rowan",
+              "zh": "Rowan"
+            },
+            {
+              "id": "alex",
+              "en": "Alex",
+              "zh": "Alex"
+            }
+          ]
+        }
+      ],
+      "paths": [
+        {
+          "id": "leave-message",
+          "title": "对方不在，留下留言",
+          "situation": {
+            "en": "State who you are and leave a clear callback request.",
+            "zh": "说明自己是谁，留下明确回电请求。"
+          },
+          "outcome": "留言包含来电者与回电主题。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "Hello, could I speak to {person}, please?",
+                "zh": "你好，可以请{person}接电话吗？"
+              },
+              "intent": "礼貌说明想找的人",
+              "hint": "先表达这个意思：礼貌说明想找的人",
+              "checks": [
+                "礼貌说明想找的人"
+              ],
+              "alternatives": [
+                {
+                  "en": "Is {person} available, please?",
+                  "zh": "请问{person}方便接电话吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "Who's calling, please?",
+                "zh": "请问哪位来电？"
+              },
+              "intent": "核对来电者身份",
+              "hint": "先表达这个意思：核对来电者身份",
+              "checks": [
+                "核对来电者身份"
+              ],
+              "alternatives": [
+                {
+                  "en": "May I ask who is calling?",
+                  "zh": "请问您是哪位？"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "This is {name}. I'm calling about our appointment.",
+                "zh": "我是{name}，我想问一下我们的预约。"
+              },
+              "intent": "说明姓名和来电主题",
+              "hint": "先表达这个意思：说明姓名和来电主题",
+              "checks": [
+                "说明姓名和来电主题"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "They're in a meeting. Can I take a message?",
+                "zh": "对方在开会，需要留言吗？"
+              },
+              "intent": "说明暂不可接并提供留言选项",
+              "hint": "先表达这个意思：说明暂不可接并提供留言选项",
+              "checks": [
+                "说明暂不可接并提供留言选项"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "Yes, please ask them to call me back about the appointment.",
+                "zh": "需要，请转告对方就预约的事给我回电。"
+              },
+              "intent": "提出明确的回电请求",
+              "hint": "先表达这个意思：提出明确的回电请求",
+              "checks": [
+                "提出明确的回电请求"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "Do they already have your contact details?",
+                "zh": "对方已经有您的联系方式了吗？"
+              },
+              "intent": "核对回电所需信息是否已有",
+              "hint": "先表达这个意思：核对回电所需信息是否已有",
+              "checks": [
+                "核对回电所需信息是否已有"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "Yes, in my email. Could you read the message back to me?",
+                "zh": "有，在我的邮件里，可以复述一下留言吗？"
+              },
+              "intent": "确认联络信息并请求核对留言",
+              "hint": "先表达这个意思：确认联络信息并请求核对留言",
+              "checks": [
+                "确认联络信息并请求核对留言"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "Certainly: {name} called about the appointment and would like a callback.",
+                "zh": "当然：{name}来电询问预约，希望回电。"
+              },
+              "intent": "复述姓名、主题和请求",
+              "hint": "先表达这个意思：复述姓名、主题和请求",
+              "checks": [
+                "复述姓名、主题和请求"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "You hear \"Who's calling, please?\" What should you give first?",
+              "zh": "听到 Who's calling, please，首先应说明什么？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "The name of the person you want to reach, without your own name.",
+                  "zh": "只说想找的人，不说自己是谁。"
+                },
+                "feedback": "问句在核对来电者，而不是再问要找谁。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "Your name, followed by a brief reason for calling.",
+                  "zh": "自己的姓名，然后简短说明来电原因。"
+                },
+                "feedback": "回应来电身份核对，有助于继续转接或留言。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "A full meeting transcript.",
+                  "zh": "完整会议记录。"
+                },
+                "feedback": "信息过多，未直接回应身份问题。"
+              }
+            ],
+            "answer": "b"
+          }
+        },
+        {
+          "id": "bad-line",
+          "title": "线路不清，核对姓名和留言",
+          "situation": {
+            "en": "Ask for repetition and spell a name when necessary.",
+            "zh": "请对方重复，必要时拼写姓名。"
+          },
+          "outcome": "双方不靠猜测完成留言。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "Sorry, the line isn't very clear. Could you say that again?",
+                "zh": "不好意思，线路不太清楚，可以再说一次吗？"
+              },
+              "intent": "说明听不清并请求重复",
+              "hint": "先表达这个意思：说明听不清并请求重复",
+              "checks": [
+                "说明听不清并请求重复"
+              ],
+              "alternatives": [
+                {
+                  "en": "I can't hear you clearly. Could you repeat that?",
+                  "zh": "我听不清，可以重复一下吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "Of course. I said {person} isn't available right now.",
+                "zh": "当然，我是说{person}目前不方便接听。"
+              },
+              "intent": "放慢并重复关键信息",
+              "hint": "先表达这个意思：放慢并重复关键信息",
+              "checks": [
+                "放慢并重复关键信息"
+              ],
+              "alternatives": [
+                {
+                  "en": "{person} cannot take the call at the moment.",
+                  "zh": "{person}目前不能接电话。"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "Could you take a message from {name}?",
+                "zh": "可以帮{name}留个言吗？"
+              },
+              "intent": "转为清楚的留言请求",
+              "hint": "先表达这个意思：转为清楚的留言请求",
+              "checks": [
+                "转为清楚的留言请求"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "Certainly. Could you spell your surname?",
+                "zh": "当然，可以拼一下您的姓吗？"
+              },
+              "intent": "询问姓氏拼写",
+              "hint": "先表达这个意思：询问姓氏拼写",
+              "checks": [
+                "询问姓氏拼写"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "Lee, L-E-E. Please ask {person} to call me about tomorrow's meeting.",
+                "zh": "Lee，L-E-E。请{person}就明天会议的事给我回电。"
+              },
+              "intent": "拼写姓氏并给出留言主题",
+              "hint": "先表达这个意思：拼写姓氏并给出留言主题",
+              "checks": [
+                "拼写姓氏并给出留言主题"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "Tomorrow's meeting, right?",
+                "zh": "是明天会议的事，对吗？"
+              },
+              "intent": "复述核对关键主题",
+              "hint": "先表达这个意思：复述核对关键主题",
+              "checks": [
+                "复述核对关键主题"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "Yes, that's right. Thanks for checking.",
+                "zh": "是的，谢谢你帮忙核对。"
+              },
+              "intent": "确认复述正确",
+              "hint": "先表达这个意思：确认复述正确",
+              "checks": [
+                "确认复述正确"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "No problem. I'll pass the message on.",
+                "zh": "不客气，我会转告留言。"
+              },
+              "intent": "确认后续行动",
+              "hint": "先表达这个意思：确认后续行动",
+              "checks": [
+                "确认后续行动"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "You cannot hear the last sentence. Which response avoids guessing?",
+              "zh": "最后一句没听清，怎样回应能避免猜测？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "Could you repeat the last sentence, please?",
+                  "zh": "可以重复最后一句吗？"
+                },
+                "feedback": "明确请求重说不清楚的部分。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "Yes, I agree with the date, although I didn't hear it.",
+                  "zh": "虽然没听见日期，但我同意。"
+                },
+                "feedback": "没有听清就确认，会掩盖信息缺口。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "I'll assume you said next week.",
+                  "zh": "我就假定你说的是下周。"
+                },
+                "feedback": "自行猜测并不能核对真实内容。"
+              }
+            ],
+            "answer": "a"
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "expression": {
+            "en": "Could I speak to {person}?",
+            "zh": "可以请{person}接电话吗？"
+          },
+          "use": "先说明想联系的人。"
+        },
+        {
+          "expression": {
+            "en": "This is {name}.",
+            "zh": "我是{name}。"
+          },
+          "use": "电话里常用 this is 介绍自己。"
+        },
+        {
+          "expression": {
+            "en": "Can I take a message?",
+            "zh": "需要留言吗？"
+          },
+          "use": "接听者提供帮助。"
+        },
+        {
+          "expression": {
+            "en": "Could you read that back?",
+            "zh": "能复述核对一下吗？"
+          },
+          "use": "read back 强调把信息再读一遍。"
+        },
+        {
+          "expression": {
+            "en": "The line is not very clear.",
+            "zh": "线路不太清楚。"
+          },
+          "use": "说明听不清的原因，方便请求重说。"
+        }
+      ],
+      "notes": [
+        "姓名和办公室背景均为虚构；练习不需要真实电话号码。",
+        "they 在这里指刚提到的人，避免从姓名猜测对方性别。"
+      ],
+      "evidence": [
+        "https://learnenglish.britishcouncil.org/free-resources/listening/b1/phone-call-customer",
+        "https://learnenglish.britishcouncil.org/free-resources/speaking/a1/checking-understanding"
+      ]
+    },
+    {
+      "id": "make-plans",
+      "version": 1,
+      "category": "social",
+      "title": "邀请朋友，也能拒绝和换时间",
+      "icon": "message",
+      "goal": "提出活动邀请、协商时间地点，并在不方便时给出替代。",
+      "context": {
+        "en": "You would like to arrange a simple activity with a friend.",
+        "zh": "你想和朋友约一个简单的活动。"
+      },
+      "roles": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Inviter",
+            "zh": "邀请者"
+          },
+          "goal": "提出邀请，并一起确认可行安排。",
+          "transfer": {
+            "en": "Invite a friend to lunch on Saturday. If they are busy, suggest next week and agree on a meeting point.",
+            "zh": "邀请朋友周六吃午饭；如果对方忙，提出下周，并商量碰面地点。"
+          },
+          "model": {
+            "en": "Would you like to have lunch on Saturday? If you're busy, how about next week? We could meet outside the station.",
+            "zh": "周六想一起吃午饭吗？如果你忙，下周怎么样？我们可以在车站外见。"
+          },
+          "checks": [
+            "提出具体活动和时间",
+            "接受对方的限制并提供替代",
+            "核对碰面地点"
+          ]
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Friend",
+            "zh": "朋友"
+          },
+          "goal": "回应邀请，说明限制并确认安排。",
+          "transfer": {
+            "en": "You cannot meet this weekend. Decline warmly, suggest Friday next week and confirm the time.",
+            "zh": "这个周末没空，友好拒绝，提议下周五并确认时间。"
+          },
+          "model": {
+            "en": "I'd like to, but I'm busy this weekend. Would next Friday work? What time shall we meet?",
+            "zh": "我很想去，但这个周末忙。下周五可以吗？我们几点见？"
+          },
+          "checks": [
+            "友好回应邀请",
+            "明确可用的替代时间",
+            "继续确认具体安排"
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "id": "activity",
+          "label": "一起做什么",
+          "options": [
+            {
+              "id": "walk",
+              "en": "go for a walk",
+              "zh": "散步"
+            },
+            {
+              "id": "lunch",
+              "en": "have lunch",
+              "zh": "吃午饭"
+            }
+          ]
+        },
+        {
+          "id": "day",
+          "label": "哪一天",
+          "options": [
+            {
+              "id": "saturday",
+              "en": "Saturday",
+              "zh": "星期六"
+            },
+            {
+              "id": "sunday",
+              "en": "Sunday",
+              "zh": "星期日"
+            }
+          ]
+        }
+      ],
+      "paths": [
+        {
+          "id": "invite",
+          "title": "发出邀请并确认",
+          "situation": {
+            "en": "Agree on an activity, time and place.",
+            "zh": "商定活动、时间与碰面地点。"
+          },
+          "outcome": "双方知道做什么、何时何地见面。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "Would you like to {activity} on {day}?",
+                "zh": "你想{day}一起{activity}吗？"
+              },
+              "intent": "提出具体活动邀请",
+              "hint": "先表达这个意思：提出具体活动邀请",
+              "checks": [
+                "提出具体活动邀请"
+              ],
+              "alternatives": [
+                {
+                  "en": "Are you free to {activity} on {day}?",
+                  "zh": "你{day}有空一起{activity}吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "That sounds nice. What time were you thinking?",
+                "zh": "听起来不错，你想几点？"
+              },
+              "intent": "回应邀请并询问时间",
+              "hint": "先表达这个意思：回应邀请并询问时间",
+              "checks": [
+                "回应邀请并询问时间"
+              ],
+              "alternatives": [
+                {
+                  "en": "I'd like that. What time would suit you?",
+                  "zh": "我愿意，什么时间适合你？"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "Would one o'clock work for you?",
+                "zh": "一点可以吗？"
+              },
+              "intent": "提出具体时间",
+              "hint": "先表达这个意思：提出具体时间",
+              "checks": [
+                "提出具体时间"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "Yes. Where shall we meet?",
+                "zh": "可以，我们在哪见？"
+              },
+              "intent": "接受时间并询问地点",
+              "hint": "先表达这个意思：接受时间并询问地点",
+              "checks": [
+                "接受时间并询问地点"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "Outside the station, by the main entrance.",
+                "zh": "车站外，主入口旁边。"
+              },
+              "intent": "给出可识别的碰面位置",
+              "hint": "先表达这个意思：给出可识别的碰面位置",
+              "checks": [
+                "给出可识别的碰面位置"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "Great. {day}, one o'clock, outside the station.",
+                "zh": "好，{day}一点，车站外见。"
+              },
+              "intent": "复述共同安排",
+              "hint": "先表达这个意思：复述共同安排",
+              "checks": [
+                "复述共同安排"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "Exactly. I'll send you a message in the morning.",
+                "zh": "对，我当天早上给你发消息。"
+              },
+              "intent": "确认安排并说明后续联系",
+              "hint": "先表达这个意思：确认安排并说明后续联系",
+              "checks": [
+                "确认安排并说明后续联系"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "Perfect. See you then!",
+                "zh": "好，到时见！"
+              },
+              "intent": "自然结束约定",
+              "hint": "先表达这个意思：自然结束约定",
+              "checks": [
+                "自然结束约定"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "You want to invite a friend to an activity. Which is an invitation?",
+              "zh": "想邀请朋友参加活动，哪句是邀请？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "Would you like to {activity} on {day}?",
+                  "zh": "你想{day}一起{activity}吗？"
+                },
+                "feedback": "would you like to 可用于提出活动邀请。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "You have already agreed to {activity}.",
+                  "zh": "你已经同意{activity}了。"
+                },
+                "feedback": "这把还未得到的同意当成事实。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "Where did you go last week?",
+                  "zh": "你上周去哪了？"
+                },
+                "feedback": "这询问过去经历，不是发出邀请。"
+              }
+            ],
+            "answer": "a"
+          }
+        },
+        {
+          "id": "another-time",
+          "title": "这次不方便，提出替代",
+          "situation": {
+            "en": "Decline without ending the possibility of meeting.",
+            "zh": "说明这次不方便，同时保留另约的可能。"
+          },
+          "outcome": "找到双方可行的新安排。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "Would you like to {activity} this weekend?",
+                "zh": "这个周末想一起{activity}吗？"
+              },
+              "intent": "提出活动邀请",
+              "hint": "先表达这个意思：提出活动邀请",
+              "checks": [
+                "提出活动邀请"
+              ],
+              "alternatives": [
+                {
+                  "en": "Shall we {activity} this weekend?",
+                  "zh": "这个周末我们一起{activity}好吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "I'd love to, but I'm working this weekend. Could we do next week?",
+                "zh": "我很想去，但这个周末要工作，下周可以吗？"
+              },
+              "intent": "友好说明限制并提出替代",
+              "hint": "先表达这个意思：友好说明限制并提出替代",
+              "checks": [
+                "友好说明限制并提出替代"
+              ],
+              "alternatives": [
+                {
+                  "en": "I can't this weekend, but I'd be happy to meet next week.",
+                  "zh": "这个周末不行，但我很愿意下周见。"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "Sure. What day would be good for you?",
+                "zh": "当然，你哪天方便？"
+              },
+              "intent": "接纳限制并追问可用日期",
+              "hint": "先表达这个意思：接纳限制并追问可用日期",
+              "checks": [
+                "接纳限制并追问可用日期"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "How about next Friday, around one?",
+                "zh": "下周五一点左右怎么样？"
+              },
+              "intent": "提出具体替代时间",
+              "hint": "先表达这个意思：提出具体替代时间",
+              "checks": [
+                "提出具体替代时间"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "That works. Shall we meet outside the station again?",
+                "zh": "可以，我们还在车站外见好吗？"
+              },
+              "intent": "接受时间并确认地点",
+              "hint": "先表达这个意思：接受时间并确认地点",
+              "checks": [
+                "接受时间并确认地点"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "Yes, by the main entrance.",
+                "zh": "好，就在主入口旁。"
+              },
+              "intent": "补充具体碰面点",
+              "hint": "先表达这个意思：补充具体碰面点",
+              "checks": [
+                "补充具体碰面点"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "All right. Let me know if anything changes.",
+                "zh": "好的，有变化告诉我。"
+              },
+              "intent": "确认安排并留下变更沟通方式",
+              "hint": "先表达这个意思：确认安排并留下变更沟通方式",
+              "checks": [
+                "确认安排并留下变更沟通方式"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "Will do. Thanks for being flexible.",
+                "zh": "好的，谢谢你愿意调整。"
+              },
+              "intent": "回应并感谢对方配合",
+              "hint": "先表达这个意思：回应并感谢对方配合",
+              "checks": [
+                "回应并感谢对方配合"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "You want to decline this weekend but still meet later. Which reply does that?",
+              "zh": "想拒绝这个周末，但还愿意另约，哪句最清楚？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "Yes, this weekend is perfect, although I am working.",
+                  "zh": "好，这周末太合适了，虽然我要工作。"
+                },
+                "feedback": "把不方便的时间说成已同意，容易造成误解。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "I can never see anyone again.",
+                  "zh": "我以后再也不能见人了。"
+                },
+                "feedback": "把本次限制扩大成永久拒绝。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "I can't this weekend. Could we meet next week instead?",
+                  "zh": "这个周末不行，能改到下周吗？"
+                },
+                "feedback": "说明限制并主动给替代可能。"
+              }
+            ],
+            "answer": "c"
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "expression": {
+            "en": "Would you like to {activity}?",
+            "zh": "你想一起{activity}吗？"
+          },
+          "use": "可用于自然邀请。"
+        },
+        {
+          "expression": {
+            "en": "I'd love to, but ...",
+            "zh": "我很想去，不过……"
+          },
+          "use": "先回应邀请，再说明实际限制。"
+        },
+        {
+          "expression": {
+            "en": "What day would be good for you?",
+            "zh": "你哪天方便？"
+          },
+          "use": "让对方提供可用范围。"
+        },
+        {
+          "expression": {
+            "en": "How about next week?",
+            "zh": "下周怎么样？"
+          },
+          "use": "提出替代时段。"
+        },
+        {
+          "expression": {
+            "en": "Let me know if anything changes.",
+            "zh": "有变化告诉我。"
+          },
+          "use": "确认后保留调整渠道。"
+        }
+      ],
+      "notes": [
+        "这里的时间地点是虚构约定。",
+        "可以友好拒绝，不必编造复杂理由；重要的是让对方清楚你是否接受。"
+      ],
+      "evidence": [
+        "https://learnenglish.britishcouncil.org/free-resources/listening/a2/changing-plans",
+        "https://learnenglish.britishcouncil.org/free-resources/speaking/a1/meeting-new-people"
+      ]
+    },
+    {
+      "id": "work-clarification",
+      "version": 1,
+      "category": "work-help",
+      "title": "工作学习中问清任务和期限",
+      "icon": "briefcase",
+      "goal": "核对要做什么、何时交付，遇到困难时提出可行的下一步。",
+      "context": {
+        "en": "A colleague has asked you to prepare a short piece of work.",
+        "zh": "同事请你准备一份简短材料，你需要把要求问清楚。"
+      },
+      "roles": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Task owner",
+            "zh": "任务承担者"
+          },
+          "goal": "核对要求，说明进展与实际困难。",
+          "transfer": {
+            "en": "You are waiting for information and may miss the deadline. Explain the issue and offer a clearly labelled draft first.",
+            "zh": "你在等资料，可能赶不上期限。说明问题，并提出先交标明缺失信息的草稿。"
+          },
+          "model": {
+            "en": "I'm still waiting for the figures. Could I send a draft first, with the missing parts marked? Then we can agree on the final deadline.",
+            "zh": "我还在等数据，可以先发一份标明缺失部分的草稿吗？然后我们再商量最终期限。"
+          },
+          "checks": [
+            "具体说明困难",
+            "提出可行的部分交付",
+            "核对后续期限而非假定已延期"
+          ]
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Colleague",
+            "zh": "同事"
+          },
+          "goal": "把要求和交付方式说明清楚。",
+          "transfer": {
+            "en": "Ask for a draft by Friday and tell your colleague to mark any figures that are not confirmed.",
+            "zh": "请同事周五前发草稿，并标明尚未确认的数据。"
+          },
+          "model": {
+            "en": "Please send a draft by Friday. Mark any figures that still need checking. We'll review those parts together.",
+            "zh": "请周五前发草稿，标明仍需核对的数据，我们一起看那些部分。"
+          },
+          "checks": [
+            "说明交付内容与期限",
+            "区分已确认与未确认信息",
+            "说明下一步如何核对"
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "id": "task",
+          "label": "需要准备的材料",
+          "options": [
+            {
+              "id": "summary",
+              "en": "summary",
+              "zh": "摘要"
+            },
+            {
+              "id": "slides",
+              "en": "slides",
+              "zh": "演示文稿"
+            }
+          ]
+        },
+        {
+          "id": "deadline",
+          "label": "交付时间",
+          "options": [
+            {
+              "id": "tuesday",
+              "en": "Tuesday morning",
+              "zh": "周二上午"
+            },
+            {
+              "id": "friday",
+              "en": "Friday afternoon",
+              "zh": "周五下午"
+            }
+          ]
+        }
+      ],
+      "paths": [
+        {
+          "id": "understand-task",
+          "title": "问清要求再开始",
+          "situation": {
+            "en": "Check the content, deadline and first delivery.",
+            "zh": "核对内容、期限与第一次交付形式。"
+          },
+          "outcome": "任务承担者能够复述具体要求。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "Could I check what you'd like in the {task}?",
+                "zh": "我能核对一下您希望{task}包含什么吗？"
+              },
+              "intent": "主动核对任务内容",
+              "hint": "先表达这个意思：主动核对任务内容",
+              "checks": [
+                "主动核对任务内容"
+              ],
+              "alternatives": [
+                {
+                  "en": "What should I focus on in the {task}?",
+                  "zh": "{task}应该重点写什么？"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "Please focus on the three points from our meeting.",
+                "zh": "请重点写会议中的三个要点。"
+              },
+              "intent": "说明内容重点",
+              "hint": "先表达这个意思：说明内容重点",
+              "checks": [
+                "说明内容重点"
+              ],
+              "alternatives": [
+                {
+                  "en": "The three points we discussed are the priority.",
+                  "zh": "我们讨论的三个要点最重要。"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "Do you need it by {deadline}?",
+                "zh": "需要在{deadline}前交吗？"
+              },
+              "intent": "核对交付期限",
+              "hint": "先表达这个意思：核对交付期限",
+              "checks": [
+                "核对交付期限"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "Yes, but send me a draft first so we can check it.",
+                "zh": "是的，不过先发草稿，我们好一起核对。"
+              },
+              "intent": "确认期限并说明交付步骤",
+              "hint": "先表达这个意思：确认期限并说明交付步骤",
+              "checks": [
+                "确认期限并说明交付步骤"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "So, a draft of the {task}, covering those three points?",
+                "zh": "所以先交{task}草稿，涵盖那三个要点？"
+              },
+              "intent": "复述内容和交付形式",
+              "hint": "先表达这个意思：复述内容和交付形式",
+              "checks": [
+                "复述内容和交付形式"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "Exactly. Please mark anything you still need to confirm.",
+                "zh": "对，请标明仍需确认的地方。"
+              },
+              "intent": "说明未确认信息如何处理",
+              "hint": "先表达这个意思：说明未确认信息如何处理",
+              "checks": [
+                "说明未确认信息如何处理"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "Got it. I'll send the draft and list my questions.",
+                "zh": "明白，我会发草稿并列出问题。"
+              },
+              "intent": "确认下一步具体行动",
+              "hint": "先表达这个意思：确认下一步具体行动",
+              "checks": [
+                "确认下一步具体行动"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "Thank you. Ask me if you get stuck.",
+                "zh": "谢谢，遇到困难可以问我。"
+              },
+              "intent": "留下后续求助渠道",
+              "hint": "先表达这个意思：留下后续求助渠道",
+              "checks": [
+                "留下后续求助渠道"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "You want to check a deadline. Which question is about the time limit?",
+              "zh": "想核对交付期限，哪句询问的是期限？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "What colour are the slides?",
+                  "zh": "幻灯片是什么颜色？"
+                },
+                "feedback": "这是版式问题，不是交付时间。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "Do you need it by {deadline}?",
+                  "zh": "需要在{deadline}前完成吗？"
+                },
+                "feedback": "by 在这里表示不晚于该时间。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "What did we discuss last month?",
+                  "zh": "上个月讨论了什么？"
+                },
+                "feedback": "这询问过去内容，不直接核对本次期限。"
+              }
+            ],
+            "answer": "b"
+          }
+        },
+        {
+          "id": "need-more-time",
+          "title": "遇到困难，协商交付",
+          "situation": {
+            "en": "Explain the issue and propose a workable next step.",
+            "zh": "说明困难并提出可执行的下一步。"
+          },
+          "outcome": "草稿、未确认项和后续核对有明确安排。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "I'm working on the {task}, but I may need more time.",
+                "zh": "我正在准备{task}，但可能还需要一些时间。"
+              },
+              "intent": "及时说明进度与潜在困难",
+              "hint": "先表达这个意思：及时说明进度与潜在困难",
+              "checks": [
+                "及时说明进度与潜在困难"
+              ],
+              "alternatives": [
+                {
+                  "en": "I may not be able to finish the {task} on time.",
+                  "zh": "我可能无法按时完成{task}。"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "What's holding it up?",
+                "zh": "是什么原因耽搁了？"
+              },
+              "intent": "询问具体困难",
+              "hint": "先表达这个意思：询问具体困难",
+              "checks": [
+                "询问具体困难"
+              ],
+              "alternatives": [
+                {
+                  "en": "What information are you still waiting for?",
+                  "zh": "你还在等什么资料？"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "I'm waiting for the figures. Could I send a draft first?",
+                "zh": "我在等数据，可以先发草稿吗？"
+              },
+              "intent": "说明原因并提出部分交付",
+              "hint": "先表达这个意思：说明原因并提出部分交付",
+              "checks": [
+                "说明原因并提出部分交付"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "Can you send what you have by {deadline}?",
+                "zh": "能在{deadline}前把已有内容发来吗？"
+              },
+              "intent": "提出可核对的阶段期限",
+              "hint": "先表达这个意思：提出可核对的阶段期限",
+              "checks": [
+                "提出可核对的阶段期限"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "Yes. I'll clearly mark the parts that still need checking.",
+                "zh": "可以，我会清楚标明仍需核对的部分。"
+              },
+              "intent": "确认承诺并区分未确认内容",
+              "hint": "先表达这个意思：确认承诺并区分未确认内容",
+              "checks": [
+                "确认承诺并区分未确认内容"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "Good. Then we'll agree on the final version after reviewing it.",
+                "zh": "好，我们看过之后再商量最终版本。"
+              },
+              "intent": "说明后续共同确认安排",
+              "hint": "先表达这个意思：说明后续共同确认安排",
+              "checks": [
+                "说明后续共同确认安排"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "Thanks. I'll send the draft with a short list of open questions.",
+                "zh": "谢谢，我会连同待确认问题简表一起发草稿。"
+              },
+              "intent": "给出明确下一步",
+              "hint": "先表达这个意思：给出明确下一步",
+              "checks": [
+                "给出明确下一步"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "That works. Let's keep each other updated.",
+                "zh": "可以，我们保持信息同步。"
+              },
+              "intent": "确认可行安排",
+              "hint": "先表达这个意思：确认可行安排",
+              "checks": [
+                "确认可行安排"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "You are waiting for information. Which response supports a workable plan?",
+              "zh": "还在等资料，哪种回应有利于形成可行计划？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "I can send a draft with the missing parts marked.",
+                  "zh": "我可以先发标明缺失部分的草稿。"
+                },
+                "feedback": "提出可执行交付，并如实区分未确认信息。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "I'll invent the missing figures so the file looks complete.",
+                  "zh": "我会编出缺失数据，让文件看上去完整。"
+                },
+                "feedback": "捏造信息不能解决资料未确认的问题。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "The deadline has changed, even though we haven't discussed it.",
+                  "zh": "虽然还没讨论，但期限已经改了。"
+                },
+                "feedback": "没有协商就假定延期，会造成误解。"
+              }
+            ],
+            "answer": "a"
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "expression": {
+            "en": "Could I check ...?",
+            "zh": "我能核对一下……吗？"
+          },
+          "use": "在开始任务前澄清要求。"
+        },
+        {
+          "expression": {
+            "en": "Do you need it by {deadline}?",
+            "zh": "需要在{deadline}前交吗？"
+          },
+          "use": "by 常用于交付期限。"
+        },
+        {
+          "expression": {
+            "en": "What's holding it up?",
+            "zh": "是什么耽搁了？"
+          },
+          "use": "询问进度受阻的原因。"
+        },
+        {
+          "expression": {
+            "en": "Could I send a draft first?",
+            "zh": "我可以先发草稿吗？"
+          },
+          "use": "提出可执行的阶段性交付。"
+        },
+        {
+          "expression": {
+            "en": "Please mark anything that needs checking.",
+            "zh": "请标明需要核对的地方。"
+          },
+          "use": "把不确定内容显式留出，方便一起确认。"
+        }
+      ],
+      "notes": [
+        "本例的会议、任务和期限均为虚构。",
+        "工作场合的语气需考虑关系与环境；这些表达也可改用于课堂任务。"
+      ],
+      "evidence": [
+        "https://learnenglish.britishcouncil.org/free-resources/speaking/a1/checking-understanding",
+        "https://www.britishcouncil.vn/en/adults/tips/asking-for-help-politely"
+      ]
+    },
+    {
+      "id": "ask-for-help",
+      "version": 1,
+      "category": "work-help",
+      "title": "求助找物：描述、澄清和核对",
+      "icon": "help",
+      "goal": "提出具体求助、描述物品特征；没听懂时询问意思并确认下一步。",
+      "context": {
+        "en": "You visit a fictional help desk after leaving an item nearby.",
+        "zh": "你遗落了一件物品，到虚构服务台求助。"
+      },
+      "roles": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Visitor",
+            "zh": "求助者"
+          },
+          "goal": "说明问题并提供可核对的细节。",
+          "transfer": {
+            "en": "Your bag has not been found. Describe it, ask where to check later and confirm the next step.",
+            "zh": "包还没找到。描述特征，询问之后去哪里查询，并确认下一步。"
+          },
+          "model": {
+            "en": "I'm looking for a blue bag with a green ribbon on the handle. Where should I check again later? Should I come back to this desk?",
+            "zh": "我在找一个蓝包，提手有绿色丝带。之后应该去哪里查？再来这个服务台吗？"
+          },
+          "checks": [
+            "描述具体物品与特征",
+            "询问后续查询方式",
+            "复述下一步安排"
+          ]
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Help-desk staff",
+            "zh": "服务台人员"
+          },
+          "goal": "询问具体细节，解释不明白的表达。",
+          "transfer": {
+            "en": "A visitor does not understand \"handed in\". Explain it simply, then ask for another detail before checking the item.",
+            "zh": "来访者不明白 handed in。简单解释，再询问另一个特征以便核对。"
+          },
+          "model": {
+            "en": "It means someone found it and brought it to us. Could you describe the handle or another detail? I'll check the description before handing it over.",
+            "zh": "意思是有人找到后交给了我们。可以描述一下提手或别的特征吗？交付前我会核对描述。"
+          },
+          "checks": [
+            "用简单语言解释意思",
+            "询问可核对细节",
+            "说明确认后才处理"
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "id": "item",
+          "label": "物品",
+          "options": [
+            {
+              "id": "bag",
+              "en": "bag",
+              "zh": "包"
+            },
+            {
+              "id": "umbrella",
+              "en": "umbrella",
+              "zh": "雨伞"
+            }
+          ]
+        },
+        {
+          "id": "colour",
+          "label": "颜色",
+          "options": [
+            {
+              "id": "blue",
+              "en": "blue",
+              "zh": "蓝色"
+            },
+            {
+              "id": "black",
+              "en": "black",
+              "zh": "黑色"
+            }
+          ]
+        }
+      ],
+      "paths": [
+        {
+          "id": "lost-item",
+          "title": "描述遗失的物品",
+          "situation": {
+            "en": "Give details rather than only saying that something is lost.",
+            "zh": "说出具体物品和特征，帮助对方核对。"
+          },
+          "outcome": "求助者提供物品、地点和特征。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "Excuse me, could you help me? I think I left my {item} here.",
+                "zh": "不好意思，可以帮我吗？我可能把{item}落在这里了。"
+              },
+              "intent": "礼貌求助并说明遗失物品",
+              "hint": "先表达这个意思：礼貌求助并说明遗失物品",
+              "checks": [
+                "礼貌求助并说明遗失物品"
+              ],
+              "alternatives": [
+                {
+                  "en": "I'm looking for my {item}. I may have left it here.",
+                  "zh": "我在找我的{item}，可能落在这里了。"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "I'll try. What does it look like?",
+                "zh": "我帮您看看，它是什么样的？"
+              },
+              "intent": "询问物品外观",
+              "hint": "先表达这个意思：询问物品外观",
+              "checks": [
+                "询问物品外观"
+              ],
+              "alternatives": [
+                {
+                  "en": "Could you describe it for me?",
+                  "zh": "可以描述一下吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "It's {colour}, with a small white label.",
+                "zh": "是{colour}的，有一个小白标签。"
+              },
+              "intent": "提供颜色和可识别特征",
+              "hint": "先表达这个意思：提供颜色和可识别特征",
+              "checks": [
+                "提供颜色和可识别特征"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "Where did you last see it?",
+                "zh": "最后在哪里见到它？"
+              },
+              "intent": "询问地点线索",
+              "hint": "先表达这个意思：询问地点线索",
+              "checks": [
+                "询问地点线索"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "Beside the chairs near the entrance, about an hour ago.",
+                "zh": "大约一小时前，在入口附近的椅子旁。"
+              },
+              "intent": "说明最后见到的地点与大致时间",
+              "hint": "先表达这个意思：说明最后见到的地点与大致时间",
+              "checks": [
+                "说明最后见到的地点与大致时间"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "We've had one handed in. Could you describe another detail?",
+                "zh": "有人交来了一件，您能再描述一个特征吗？"
+              },
+              "intent": "说明可能线索并继续核对",
+              "hint": "先表达这个意思：说明可能线索并继续核对",
+              "checks": [
+                "说明可能线索并继续核对"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "There's a green ribbon on the handle.",
+                "zh": "提手上有一条绿色丝带。"
+              },
+              "intent": "提供额外可核对特征",
+              "hint": "先表达这个意思：提供额外可核对特征",
+              "checks": [
+                "提供额外可核对特征"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "That helps. I'll check those details before handing it over.",
+                "zh": "这有帮助，我交付前先核对这些细节。"
+              },
+              "intent": "说明核对后才处理",
+              "hint": "先表达这个意思：说明核对后才处理",
+              "checks": [
+                "说明核对后才处理"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "The staff asks what the item looks like. Which reply helps identify it?",
+              "zh": "工作人员询问物品外观，哪句有助于辨认？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "I don't like losing things.",
+                  "zh": "我不喜欢丢东西。"
+                },
+                "feedback": "这是感受，没有提供识别特征。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "I came here earlier.",
+                  "zh": "我之前来过。"
+                },
+                "feedback": "这是时间背景，不是物品外观。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "It's {colour}, with a small white label.",
+                  "zh": "是{colour}的，有一个小白标签。"
+                },
+                "feedback": "具体描述颜色与标记，有助于核对。"
+              }
+            ],
+            "answer": "c"
+          }
+        },
+        {
+          "id": "meaning-repair",
+          "title": "没懂一个表达，继续问",
+          "situation": {
+            "en": "You heard \"handed in\" and want to check its meaning.",
+            "zh": "你听到 handed in，想先问清它的意思。"
+          },
+          "outcome": "解释清楚表达后，继续核对物品。",
+          "turns": [
+            {
+              "id": "turn-1",
+              "role": "a",
+              "line": {
+                "en": "Sorry, what does 'handed in' mean here?",
+                "zh": "不好意思，这里的 handed in 是什么意思？"
+              },
+              "intent": "指出不懂的具体表达",
+              "hint": "先表达这个意思：指出不懂的具体表达",
+              "checks": [
+                "指出不懂的具体表达"
+              ],
+              "alternatives": [
+                {
+                  "en": "Could you explain what you mean by 'handed in'?",
+                  "zh": "可以解释一下您说的 handed in 吗？"
+                }
+              ]
+            },
+            {
+              "id": "turn-2",
+              "role": "b",
+              "line": {
+                "en": "It means someone found the item and brought it to this desk.",
+                "zh": "意思是有人找到物品，并交给了这个服务台。"
+              },
+              "intent": "用简单描述解释表达",
+              "hint": "先表达这个意思：用简单描述解释表达",
+              "checks": [
+                "用简单描述解释表达"
+              ],
+              "alternatives": [
+                {
+                  "en": "Someone found it and gave it to us to look after.",
+                  "zh": "有人找到后交给我们保管。"
+                }
+              ]
+            },
+            {
+              "id": "turn-3",
+              "role": "a",
+              "line": {
+                "en": "I see. So you have something that might be my {item}?",
+                "zh": "明白了，所以这里有一件可能是我的{item}？"
+              },
+              "intent": "复述对方意思并确认",
+              "hint": "先表达这个意思：复述对方意思并确认",
+              "checks": [
+                "复述对方意思并确认"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-4",
+              "role": "b",
+              "line": {
+                "en": "Possibly. What colour is yours?",
+                "zh": "有可能，您的是什么颜色？"
+              },
+              "intent": "不保证归属，继续核对",
+              "hint": "先表达这个意思：不保证归属，继续核对",
+              "checks": [
+                "不保证归属，继续核对"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-5",
+              "role": "a",
+              "line": {
+                "en": "It's {colour}. I can describe the handle as well.",
+                "zh": "是{colour}的，我也可以描述提手。"
+              },
+              "intent": "提供颜色并提出更多线索",
+              "hint": "先表达这个意思：提供颜色并提出更多线索",
+              "checks": [
+                "提供颜色并提出更多线索"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-6",
+              "role": "b",
+              "line": {
+                "en": "Please do. That will help us check it.",
+                "zh": "请说，这有助于核对。"
+              },
+              "intent": "邀请补充信息",
+              "hint": "先表达这个意思：邀请补充信息",
+              "checks": [
+                "邀请补充信息"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-7",
+              "role": "a",
+              "line": {
+                "en": "It has a green ribbon tied around it.",
+                "zh": "提手上系了一条绿色丝带。"
+              },
+              "intent": "描述独特特征",
+              "hint": "先表达这个意思：描述独特特征",
+              "checks": [
+                "描述独特特征"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "turn-8",
+              "role": "b",
+              "line": {
+                "en": "Thank you. Let's compare those details with the item.",
+                "zh": "谢谢，我们和物品对照这些细节。"
+              },
+              "intent": "说明共同核对的下一步",
+              "hint": "先表达这个意思：说明共同核对的下一步",
+              "checks": [
+                "说明共同核对的下一步"
+              ],
+              "alternatives": []
+            }
+          ],
+          "check": {
+            "prompt": {
+              "en": "You do not understand a phrase. What is a useful repair strategy?",
+              "zh": "不明白一个表达，怎样补救有用？"
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": {
+                  "en": "Pretend to understand and change the subject.",
+                  "zh": "假装理解并换话题。"
+                },
+                "feedback": "这会留下原本的信息缺口。"
+              },
+              {
+                "id": "b",
+                "text": {
+                  "en": "Ask what the phrase means, then repeat your understanding.",
+                  "zh": "询问表达的意思，再复述自己的理解。"
+                },
+                "feedback": "先澄清，再核对双方理解。"
+              },
+              {
+                "id": "c",
+                "text": {
+                  "en": "Repeat every word louder without asking a question.",
+                  "zh": "不提问，只把所有词大声重复。"
+                },
+                "feedback": "音量变化本身不能解决词义不理解。"
+              }
+            ],
+            "answer": "b"
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "expression": {
+            "en": "Could you help me with something?",
+            "zh": "可以帮我一件事吗？"
+          },
+          "use": "引出求助，接着说具体需要。"
+        },
+        {
+          "expression": {
+            "en": "What does it look like?",
+            "zh": "它是什么样的？"
+          },
+          "use": "询问外观，不等于问是否喜欢。"
+        },
+        {
+          "expression": {
+            "en": "What do you mean by ...?",
+            "zh": "你说的……是什么意思？"
+          },
+          "use": "指出具体不理解的表达。"
+        },
+        {
+          "expression": {
+            "en": "So you mean ...?",
+            "zh": "所以你的意思是……？"
+          },
+          "use": "用自己的话核对理解。"
+        },
+        {
+          "expression": {
+            "en": "Where should I check again later?",
+            "zh": "之后应该去哪里再查？"
+          },
+          "use": "当前没有结果时，问清后续渠道。"
+        }
+      ],
+      "notes": [
+        "物品、服务台和处理流程是虚构练习，不表示一定可以找回。",
+        "本课练日常求助与澄清，不替代紧急事件处置或真实机构程序。"
+      ],
+      "evidence": [
+        "https://www.britishcouncil.vn/en/adults/tips/asking-for-help-politely",
+        "https://learnenglish.britishcouncil.org/free-resources/speaking/a1/checking-understanding"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "title": "认识新邻居，介绍自己",
+      "status": "ready",
+      "course_ids": [
+        "meet-neighbour"
+      ],
+      "detail": "打招呼、交换姓名、确认没听清的信息，并自然结束短聊。"
+    },
+    {
+      "title": "点咖啡，说清大小和外带",
+      "status": "ready",
+      "course_ids": [
+        "cafe-order"
+      ],
+      "detail": "说清饮品与杯型，回应堂食/外带问题，遇到供应变化能协商。"
+    },
+    {
+      "title": "餐厅点餐，也能处理上错菜",
+      "status": "ready",
+      "course_ids": [
+        "restaurant-meal"
+      ],
+      "detail": "说明用餐人数、点菜和饮品，核对不一致并礼貌结账。"
+    },
+    {
+      "title": "买衣服：尺码、试穿和换货询问",
+      "status": "ready",
+      "course_ids": [
+        "clothes-shopping"
+      ],
+      "detail": "询问尺码与试穿，确认购买条件，也能提出换货请求。"
+    },
+    {
+      "title": "问路：听清路线，再复述确认",
+      "status": "ready",
+      "course_ids": [
+        "ask-directions"
+      ],
+      "detail": "礼貌问路、听懂地标与转向，并通过复述核对路线。"
+    },
+    {
+      "title": "买车票，并在延误时追问信息",
+      "status": "ready",
+      "course_ids": [
+        "train-ticket"
+      ],
+      "detail": "确认目的地、单程或往返和出发站台，遇到延误能问下一步。"
+    },
+    {
+      "title": "酒店入住：确认预订与房间需求",
+      "status": "ready",
+      "course_ids": [
+        "hotel-checkin"
+      ],
+      "detail": "用预订姓名办理入住，询问时间与设施；预订未找到时能继续核对。"
+    },
+    {
+      "title": "预约时间，并礼貌改约",
+      "status": "ready",
+      "course_ids": [
+        "make-appointment"
+      ],
+      "detail": "说明预约事项，核对星期与时间，无法赴约时提出替代安排。"
+    },
+    {
+      "title": "打电话找人，留言并核对",
+      "status": "ready",
+      "course_ids": [
+        "phone-message"
+      ],
+      "detail": "说明找谁、自己是谁，留下明确留言，并在听不清时请求重说。"
+    },
+    {
+      "title": "邀请朋友，也能拒绝和换时间",
+      "status": "ready",
+      "course_ids": [
+        "make-plans"
+      ],
+      "detail": "提出活动邀请、协商时间地点，并在不方便时给出替代。"
+    },
+    {
+      "title": "工作学习中问清任务和期限",
+      "status": "ready",
+      "course_ids": [
+        "work-clarification"
+      ],
+      "detail": "核对要做什么、何时交付，遇到困难时提出可行的下一步。"
+    },
+    {
+      "title": "求助找物：描述、澄清和核对",
+      "status": "ready",
+      "course_ids": [
+        "ask-for-help"
+      ],
+      "detail": "提出具体求助、描述物品特征；没听懂时询问意思并确认下一步。"
+    },
+    {
+      "title": "日常采购与超市结账",
+      "status": "planned",
+      "course_ids": [],
+      "detail": "数量、单位、找零、商品位置与缺货替换。"
+    },
+    {
+      "title": "快递与上门服务",
+      "status": "planned",
+      "course_ids": [],
+      "detail": "确认地址、约送达时间、说明物品问题。"
+    },
+    {
+      "title": "租房与报修",
+      "status": "planned",
+      "course_ids": [],
+      "detail": "约看房、询问费用、描述故障并核对维修安排。"
+    },
+    {
+      "title": "就医沟通",
+      "status": "planned",
+      "course_ids": [],
+      "detail": "仅练描述症状、预约与听不清时求解释；不提供诊断或治疗建议。"
+    },
+    {
+      "title": "银行与支付沟通",
+      "status": "planned",
+      "course_ids": [],
+      "detail": "仅练询问手续、费用与支付问题；不提供理财建议。"
+    },
+    {
+      "title": "紧急求助语言",
+      "status": "planned",
+      "course_ids": [],
+      "detail": "说明地点与需要帮助的事项；不代替当地应急程序。"
+    },
+    {
+      "title": "更完整的社交与家庭交流",
+      "status": "planned",
+      "course_ids": [],
+      "detail": "介绍亲友、谈兴趣、表达感受、道歉与边界。"
+    },
+    {
+      "title": "求职与正式工作交流",
+      "status": "planned",
+      "course_ids": [],
+      "detail": "介绍经历、面试、会议协作与更复杂的协商。"
+    }
+  ],
+  "learning_route": [
+    "先读任务，听一遍完整对话，抓住要办成的事。",
+    "遮住自己角色的台词，先开口或写下回应，再看参考。",
+    "替换人物、时间、物品等信息，用新条件再练一轮。",
+    "换角色练回应与澄清；最后离开原台词，完成新任务。",
+    "隔一段时间再回到场景，自查能否更少依赖提示。"
+  ],
+  "disclosure": "对话、人物、地点、价格、时间和机构流程均为项目原创的虚构练习；不是实时服务信息。支持设备合成朗读，不录音、不自动评判口语或自由表达。已练习与自查记录不代表长期掌握。"
+}

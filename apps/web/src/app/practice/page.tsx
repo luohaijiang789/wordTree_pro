@@ -22,6 +22,7 @@ export default async function PracticeDirectory() {
         <h1>让理解，变成自己的表达。</h1>
         <p>选一个学过的主题：填出词、分清用法，再写一句自己的英语。</p>
       </header>
+      <div className="daily-academic-back"><Link href="/concepts">日常场景角色练习 → 点餐、问路、预约、电话等 12 个场景</Link></div>
       <div className="practice-methods">
         {Object.entries(practiceModes).map(([id, mode]) => (
           <div key={id}>

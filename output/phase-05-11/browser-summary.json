@@ -1,0 +1,612 @@
+{
+  "base_url": "http://lhj.bbroot.com",
+  "timeout_ms": 30000,
+  "workers": 1,
+  "retries": 0,
+  "runs": [
+    {
+      "report": "browser-initial.json",
+      "stats": {
+        "startTime": "2026-11-27T06:40:25.601Z",
+        "duration": 372281.956,
+        "expected": 25,
+        "skipped": 0,
+        "unexpected": 4,
+        "flaky": 0
+      },
+      "cases": [
+        {
+          "title": "daily reading: meet-neighbour",
+          "status": "timedOut",
+          "duration_ms": 36459,
+          "error": "Test timeout of 30000ms exceeded."
+        },
+        {
+          "title": "daily role output and feedback: meet-neighbour",
+          "status": "passed",
+          "duration_ms": 8174,
+          "error": null
+        },
+        {
+          "title": "daily reading: cafe-order",
+          "status": "passed",
+          "duration_ms": 2528,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: cafe-order",
+          "status": "passed",
+          "duration_ms": 5444,
+          "error": null
+        },
+        {
+          "title": "daily reading: restaurant-meal",
+          "status": "passed",
+          "duration_ms": 2107,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: restaurant-meal",
+          "status": "passed",
+          "duration_ms": 5000,
+          "error": null
+        },
+        {
+          "title": "daily reading: clothes-shopping",
+          "status": "passed",
+          "duration_ms": 3064,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: clothes-shopping",
+          "status": "passed",
+          "duration_ms": 5738,
+          "error": null
+        },
+        {
+          "title": "daily reading: ask-directions",
+          "status": "passed",
+          "duration_ms": 2211,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: ask-directions",
+          "status": "passed",
+          "duration_ms": 5981,
+          "error": null
+        },
+        {
+          "title": "daily reading: train-ticket",
+          "status": "passed",
+          "duration_ms": 2890,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: train-ticket",
+          "status": "passed",
+          "duration_ms": 7169,
+          "error": null
+        },
+        {
+          "title": "daily reading: hotel-checkin",
+          "status": "passed",
+          "duration_ms": 7201,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: hotel-checkin",
+          "status": "passed",
+          "duration_ms": 7100,
+          "error": null
+        },
+        {
+          "title": "daily reading: make-appointment",
+          "status": "passed",
+          "duration_ms": 3061,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: make-appointment",
+          "status": "passed",
+          "duration_ms": 12713,
+          "error": null
+        },
+        {
+          "title": "daily reading: phone-message",
+          "status": "passed",
+          "duration_ms": 6335,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: phone-message",
+          "status": "passed",
+          "duration_ms": 6785,
+          "error": null
+        },
+        {
+          "title": "daily reading: make-plans",
+          "status": "passed",
+          "duration_ms": 2946,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: make-plans",
+          "status": "timedOut",
+          "duration_ms": 41620,
+          "error": "Test timeout of 30000ms exceeded."
+        },
+        {
+          "title": "daily reading: work-clarification",
+          "status": "passed",
+          "duration_ms": 28222,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: work-clarification",
+          "status": "passed",
+          "duration_ms": 11458,
+          "error": null
+        },
+        {
+          "title": "daily reading: ask-for-help",
+          "status": "passed",
+          "duration_ms": 2576,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: ask-for-help",
+          "status": "passed",
+          "duration_ms": 4523,
+          "error": null
+        },
+        {
+          "title": "directory search, honest coverage, mobile layout and keyboard",
+          "status": "timedOut",
+          "duration_ms": 44983,
+          "error": "Test timeout of 30000ms exceeded."
+        },
+        {
+          "title": "alternate role, oral attempt, slots and resetting only current conditions",
+          "status": "passed",
+          "duration_ms": 11293,
+          "error": null
+        },
+        {
+          "title": "corrupt storage stays intact and cross-tab changes freeze writing",
+          "status": "passed",
+          "duration_ms": 7052,
+          "error": null
+        },
+        {
+          "title": "blocked storage falls back to memory and device speech handles start and stop",
+          "status": "passed",
+          "duration_ms": 2020,
+          "error": null
+        },
+        {
+          "title": "daily courses are independent of academic API and unknown routes are 404",
+          "status": "failed",
+          "duration_ms": 3727,
+          "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: 404\nReceived: 200\n\n  307 |     pack.courses.find((c: any) => c.id === \"ask-for-help\").title,\n  308 |   );\n> 309 |   expect((await request.get(\"/concepts/no-such-course\")).status()).toBe(404);\n      |                                                                    ^\n  310 | });\n  311 |\n    at /home/admin/code/wordTree_pro/tests/e2e/daily-dialogues.spec.ts:309:68"
+        }
+      ]
+    },
+    {
+      "report": "browser-final.json",
+      "stats": {
+        "startTime": "2026-11-27T06:56:54.117Z",
+        "duration": 194104.84800000003,
+        "expected": 28,
+        "skipped": 0,
+        "unexpected": 1,
+        "flaky": 0
+      },
+      "cases": [
+        {
+          "title": "daily reading: meet-neighbour",
+          "status": "passed",
+          "duration_ms": 3350,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: meet-neighbour",
+          "status": "passed",
+          "duration_ms": 8375,
+          "error": null
+        },
+        {
+          "title": "daily reading: cafe-order",
+          "status": "passed",
+          "duration_ms": 2563,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: cafe-order",
+          "status": "passed",
+          "duration_ms": 5412,
+          "error": null
+        },
+        {
+          "title": "daily reading: restaurant-meal",
+          "status": "passed",
+          "duration_ms": 2372,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: restaurant-meal",
+          "status": "passed",
+          "duration_ms": 5883,
+          "error": null
+        },
+        {
+          "title": "daily reading: clothes-shopping",
+          "status": "passed",
+          "duration_ms": 2194,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: clothes-shopping",
+          "status": "passed",
+          "duration_ms": 5276,
+          "error": null
+        },
+        {
+          "title": "daily reading: ask-directions",
+          "status": "passed",
+          "duration_ms": 2760,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: ask-directions",
+          "status": "passed",
+          "duration_ms": 5140,
+          "error": null
+        },
+        {
+          "title": "daily reading: train-ticket",
+          "status": "passed",
+          "duration_ms": 2308,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: train-ticket",
+          "status": "passed",
+          "duration_ms": 4820,
+          "error": null
+        },
+        {
+          "title": "daily reading: hotel-checkin",
+          "status": "passed",
+          "duration_ms": 2220,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: hotel-checkin",
+          "status": "passed",
+          "duration_ms": 4883,
+          "error": null
+        },
+        {
+          "title": "daily reading: make-appointment",
+          "status": "passed",
+          "duration_ms": 3463,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: make-appointment",
+          "status": "passed",
+          "duration_ms": 5471,
+          "error": null
+        },
+        {
+          "title": "daily reading: phone-message",
+          "status": "passed",
+          "duration_ms": 2746,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: phone-message",
+          "status": "passed",
+          "duration_ms": 10565,
+          "error": null
+        },
+        {
+          "title": "daily reading: make-plans",
+          "status": "passed",
+          "duration_ms": 5364,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: make-plans",
+          "status": "passed",
+          "duration_ms": 8381,
+          "error": null
+        },
+        {
+          "title": "daily reading: work-clarification",
+          "status": "passed",
+          "duration_ms": 2748,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: work-clarification",
+          "status": "passed",
+          "duration_ms": 15475,
+          "error": null
+        },
+        {
+          "title": "daily reading: ask-for-help",
+          "status": "passed",
+          "duration_ms": 3426,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: ask-for-help",
+          "status": "passed",
+          "duration_ms": 6704,
+          "error": null
+        },
+        {
+          "title": "directory search, honest coverage, mobile layout and keyboard",
+          "status": "failed",
+          "duration_ms": 12315,
+          "error": "Error: expect(locator).toHaveAttribute(expected) failed\n\nLocator:  getByRole('tab', { name: '2 角色练习' })\nExpected: \"active\"\nReceived: \"inactive\"\nTimeout:  5000ms"
+        },
+        {
+          "title": "alternate role, oral attempt, slots and resetting only current conditions",
+          "status": "passed",
+          "duration_ms": 10505,
+          "error": null
+        },
+        {
+          "title": "corrupt storage stays intact and cross-tab changes freeze writing",
+          "status": "passed",
+          "duration_ms": 6783,
+          "error": null
+        },
+        {
+          "title": "blocked storage falls back to memory and device speech handles start and stop",
+          "status": "passed",
+          "duration_ms": 2361,
+          "error": null
+        },
+        {
+          "title": "daily courses are independent of academic API and unknown routes are 404",
+          "status": "passed",
+          "duration_ms": 2946,
+          "error": null
+        }
+      ]
+    },
+    {
+      "report": "browser-legacy.json",
+      "stats": {
+        "startTime": "2026-11-27T07:00:11.986Z",
+        "duration": 111668.658,
+        "expected": 2,
+        "skipped": 0,
+        "unexpected": 2,
+        "flaky": 0
+      },
+      "cases": [
+        {
+          "title": "concept directory counts only concepts and supports direction filters and non-preview meaning search",
+          "status": "failed",
+          "duration_ms": 26428,
+          "error": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.concept-course-card')\nExpected: 7\nReceived: 0\nTimeout:  5000ms"
+        },
+        {
+          "title": "shared horizontal tree: bio-family",
+          "status": "timedOut",
+          "duration_ms": 39162,
+          "error": "Test timeout of 30000ms exceeded."
+        },
+        {
+          "title": "real desktop drag gives relevant wrong/correct feedback and preserves first attempt on reload",
+          "status": "passed",
+          "duration_ms": 8328,
+          "error": null
+        },
+        {
+          "title": "concept cases retain keyboard glossary selection and comparison meanings",
+          "status": "passed",
+          "duration_ms": 6229,
+          "error": null
+        }
+      ]
+    },
+    {
+      "report": "browser-recheck.json",
+      "stats": {
+        "startTime": "2026-11-27T07:02:11.169Z",
+        "duration": 25510.287999999997,
+        "expected": 1,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "cases": [
+        {
+          "title": "directory search, honest coverage, mobile layout and keyboard",
+          "status": "passed",
+          "duration_ms": 9630,
+          "error": null
+        }
+      ]
+    },
+    {
+      "report": "browser-legacy-recheck.json",
+      "stats": {
+        "startTime": "2026-11-27T07:04:03.584Z",
+        "duration": 90017.467,
+        "expected": 0,
+        "skipped": 0,
+        "unexpected": 2,
+        "flaky": 0
+      },
+      "cases": [
+        {
+          "title": "concept directory counts only concepts and supports direction filters and non-preview meaning search",
+          "status": "failed",
+          "duration_ms": 23105,
+          "error": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.concept-course-card')\nExpected: 7\nReceived: 0\nTimeout:  5000ms"
+        },
+        {
+          "title": "shared horizontal tree: bio-family",
+          "status": "failed",
+          "duration_ms": 31272,
+          "error": "Error: expect(locator).toHaveAttribute(expected) failed\n\nLocator: getByRole('dialog')\nExpected: \"true\"\nTimeout: 5000ms\nError: element(s) not found"
+        }
+      ]
+    },
+    {
+      "report": "browser-legacy-warm.json",
+      "stats": {
+        "startTime": "2026-11-27T07:06:52.395Z",
+        "duration": 53993.337,
+        "expected": 1,
+        "skipped": 0,
+        "unexpected": 1,
+        "flaky": 0
+      },
+      "cases": [
+        {
+          "title": "concept directory counts only concepts and supports direction filters and non-preview meaning search",
+          "status": "failed",
+          "duration_ms": 15238,
+          "error": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.concept-course-card')\nExpected: 7\nReceived: 0\nTimeout:  5000ms"
+        },
+        {
+          "title": "shared horizontal tree: bio-family",
+          "status": "passed",
+          "duration_ms": 14714,
+          "error": null
+        }
+      ]
+    },
+    {
+      "report": "browser-legacy-after-api.json",
+      "stats": {
+        "startTime": "2026-11-27T07:11:44.937Z",
+        "duration": 142233.949,
+        "expected": 3,
+        "skipped": 0,
+        "unexpected": 1,
+        "flaky": 0
+      },
+      "cases": [
+        {
+          "title": "concept directory counts only concepts and supports direction filters and non-preview meaning search",
+          "status": "timedOut",
+          "duration_ms": 35660,
+          "error": "Test timeout of 30000ms exceeded."
+        },
+        {
+          "title": "shared horizontal tree: bio-family",
+          "status": "passed",
+          "duration_ms": 15113,
+          "error": null
+        },
+        {
+          "title": "real desktop drag gives relevant wrong/correct feedback and preserves first attempt on reload",
+          "status": "passed",
+          "duration_ms": 19188,
+          "error": null
+        },
+        {
+          "title": "concept cases retain keyboard glossary selection and comparison meanings",
+          "status": "passed",
+          "duration_ms": 17513,
+          "error": null
+        }
+      ]
+    },
+    {
+      "report": "browser-legacy-final.json",
+      "stats": {
+        "startTime": "2026-11-27T07:15:10.217Z",
+        "duration": 44867.871,
+        "expected": 0,
+        "skipped": 0,
+        "unexpected": 2,
+        "flaky": 0
+      },
+      "cases": [
+        {
+          "title": "concept directory counts only concepts and supports direction filters",
+          "status": "failed",
+          "duration_ms": 15973,
+          "error": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.concept-course-card')\nExpected: 7\nReceived: 0\nTimeout:  5000ms"
+        },
+        {
+          "title": "academic search covers non-preview meanings, phone layout and direct practice",
+          "status": "failed",
+          "duration_ms": 10434,
+          "error": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.concept-course-card')\nExpected: 7\nReceived: 0\nTimeout:  5000ms"
+        }
+      ]
+    },
+    {
+      "report": "browser-catalog-final.json",
+      "stats": {
+        "startTime": "2026-11-27T07:21:41.859Z",
+        "duration": 56227.814999999995,
+        "expected": 8,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "cases": [
+        {
+          "title": "concept directory counts only concepts and supports direction filters",
+          "status": "passed",
+          "duration_ms": 6634,
+          "error": null
+        },
+        {
+          "title": "academic search covers non-preview meanings, phone layout and direct practice",
+          "status": "passed",
+          "duration_ms": 5788,
+          "error": null
+        },
+        {
+          "title": "daily reading: cafe-order",
+          "status": "passed",
+          "duration_ms": 3751,
+          "error": null
+        },
+        {
+          "title": "daily role output and feedback: cafe-order",
+          "status": "passed",
+          "duration_ms": 5418,
+          "error": null
+        },
+        {
+          "title": "directory search, honest coverage, mobile layout and keyboard",
+          "status": "passed",
+          "duration_ms": 4237,
+          "error": null
+        },
+        {
+          "title": "shared horizontal tree: bio-family",
+          "status": "passed",
+          "duration_ms": 13657,
+          "error": null
+        },
+        {
+          "title": "real desktop drag gives relevant wrong/correct feedback and preserves first attempt on reload",
+          "status": "passed",
+          "duration_ms": 5422,
+          "error": null
+        },
+        {
+          "title": "concept cases retain keyboard glossary selection and comparison meanings",
+          "status": "passed",
+          "duration_ms": 4485,
+          "error": null
+        }
+      ]
+    }
+  ],
+  "notes": "Recorded real runs, including original failures. Separate runs are not presented as one all-green run. Device speech is stubbed for control-flow checks; actual audio quality and learning outcomes are not measured."
+}

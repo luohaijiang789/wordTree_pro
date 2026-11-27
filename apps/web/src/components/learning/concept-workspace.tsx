@@ -222,7 +222,7 @@ export function ConceptWorkspace({
     <Dialog
       open
       onOpenChange={(open) => {
-        if (!open) router.push("/concepts");
+        if (!open) router.push("/concepts?track=academic");
       }}
     >
       <DialogContent
@@ -233,7 +233,7 @@ export function ConceptWorkspace({
         <header className="concept-header">
           <div className="concept-heading">
             <Button variant="ghost" size="sm" asChild>
-              <Link href="/concepts">
+              <Link href="/concepts?track=academic">
                 <ArrowLeft data-icon="inline-start" />
                 返回目录
               </Link>

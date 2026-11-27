@@ -1,5 +1,7 @@
 # WordTree Pro
 
+2026-11-27 日常英语优先：[/concepts](http://lhj.bbroot.com/concepts) 已改为日常场景对话，首批 12 场景、24 条路径、192 轮双语对话。共享模板支持听读、换角色回应、替换细节、变化分支与迁移表达；首次作答和手工自查单独记录，不自动评分口语。原七课保留在[学术与技术](http://lhj.bbroot.com/concepts?track=academic)。范围与生产约定见[日常对话说明](docs/daily-dialogue-handoff.md)。
+
 面向雅思、托福与计算机英语的四个学习模块：
 
 - [看图学英语](http://lhj.bbroot.com/pictures)：按场景定位物体和词义，支持全页查看、缩放、查词与完整说明。

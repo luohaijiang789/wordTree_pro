@@ -1,0 +1,31 @@
+[
+  {
+    "query": {
+      "category": "concepts"
+    },
+    "status": 200,
+    "total": 7,
+    "expected": 7,
+    "seconds": 0.13
+  },
+  {
+    "query": {
+      "category": "concepts",
+      "collection_id": "cs"
+    },
+    "status": 200,
+    "total": 3,
+    "expected": 3,
+    "seconds": 0.038
+  },
+  {
+    "query": {
+      "category": "concepts",
+      "q": "入渗"
+    },
+    "status": 200,
+    "total": 1,
+    "expected": 1,
+    "seconds": 0.105
+  }
+]

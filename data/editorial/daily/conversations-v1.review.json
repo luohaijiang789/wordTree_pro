@@ -1,0 +1,42 @@
+{
+  "status": "approved-for-project-publication",
+  "method": "project-source-check",
+  "reviewer_ref": "codex-project-source-check-daily-2026-11-27",
+  "bundle_sha256": "a6c815c9305d9e10190a014e12aa83599cd9b0c851c64e3dc0ca63d08f4e1065",
+  "canonical_sha256": "c2ef6a033f3542d2cdba87fd92036c9e975dd8d8568c788658991fc715a237fe",
+  "course_keys": [
+    "meet-neighbour/v1",
+    "cafe-order/v1",
+    "restaurant-meal/v1",
+    "clothes-shopping/v1",
+    "ask-directions/v1",
+    "train-ticket/v1",
+    "hotel-checkin/v1",
+    "make-appointment/v1",
+    "phone-message/v1",
+    "make-plans/v1",
+    "work-clarification/v1",
+    "ask-for-help/v1"
+  ],
+  "checks": {
+    "natural_dialogue": true,
+    "bilingual_meaning": true,
+    "role_tasks": true,
+    "slot_combinations": true,
+    "pragmatic_feedback": true,
+    "provenance": true
+  },
+  "source_urls": [
+    "https://learnenglish.britishcouncil.org/free-resources/listening/a1/booking-table",
+    "https://learnenglish.britishcouncil.org/free-resources/listening/a1/ordering-cafe",
+    "https://learnenglish.britishcouncil.org/free-resources/listening/a1/shopping-clothes",
+    "https://learnenglish.britishcouncil.org/free-resources/listening/a2/changing-plans",
+    "https://learnenglish.britishcouncil.org/free-resources/listening/b1/phone-call-customer",
+    "https://learnenglish.britishcouncil.org/free-resources/speaking/a1",
+    "https://learnenglish.britishcouncil.org/free-resources/speaking/a1/checking-understanding",
+    "https://learnenglish.britishcouncil.org/free-resources/speaking/a1/meeting-new-people",
+    "https://learnenglishteens.britishcouncil.org/skills/listening/a2-listening/giving-directions",
+    "https://www.britishcouncil.vn/en/adults/tips/asking-for-help-politely"
+  ],
+  "notes": "AI-assisted project language/task review, not expert certification, CEFR assessment or measured learning-effect validation. Dialogues, translations, characters, prices, locations and practice tasks are original fictional examples. British Council and Cambridge resources inform communicative functions and practice structure; their transcripts, audio, images and exercises are not copied or republished. Common short functional expressions are used in original exchanges. Every course has two paths and two roles; changing constraints, asking again, confirming and recovering communication are explicitly practised. Audio uses device synthesis and can be unavailable; typed drafts and spoken attempts are not automatically graded. Timed study suggestions, if shown, are adjustable product guidance rather than a proven optimal schedule."
+}

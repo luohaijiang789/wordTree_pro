@@ -1,0 +1,118 @@
+TAP version 13
+# Subtest: bilingual substitution is exact and preserves ordinary punctuation
+ok 1 - bilingual substitution is exact and preserves ordinary punctuation
+  ---
+  duration_ms: 1.236511
+  type: 'test'
+  ...
+# Subtest: every possible slot combination resolves all dialogue and role text
+ok 2 - every possible slot combination resolves all dialogue and role text
+  ---
+  duration_ms: 8.389483
+  type: 'test'
+  ...
+# Subtest: rounds separate changed role/path/relevant details and ignore unused details
+ok 3 - rounds separate changed role/path/relevant details and ignore unused details
+  ---
+  duration_ms: 0.904962
+  type: 'test'
+  ...
+# Subtest: manual and oral practice round-trips without objective matched outcome
+ok 4 - manual and oral practice round-trips without objective matched outcome
+  ---
+  duration_ms: 141.821516
+  type: 'test'
+  ...
+# Subtest: corrupt, unsupported and malformed rounds are rejected
+ok 5 - corrupt, unsupported and malformed rounds are rejected
+  ---
+  duration_ms: 0.401914
+  type: 'test'
+  ...
+# Subtest: answer comparison normalizes case, spacing and terminal punctuation without changing inner spelling
+ok 6 - answer comparison normalizes case, spacing and terminal punctuation without changing inner spelling
+  ---
+  duration_ms: 1.476451
+  type: 'test'
+  ...
+# Subtest: a successful retry preserves the first unmatched answer and its independent status
+ok 7 - a successful retry preserves the first unmatched answer and its independent status
+  ---
+  duration_ms: 0.942774
+  type: 'test'
+  ...
+# Subtest: hint and reference use are retained independently of eventual matching
+ok 8 - hint and reference use are retained independently of eventual matching
+  ---
+  duration_ms: 0.158308
+  type: 'test'
+  ...
+# Subtest: direct reveal records no fabricated answer attempt or independent success
+ok 9 - direct reveal records no fabricated answer attempt or independent success
+  ---
+  duration_ms: 0.140496
+  type: 'test'
+  ...
+# Subtest: expression self comparison is distinct from objective matching
+ok 10 - expression self comparison is distinct from objective matching
+  ---
+  duration_ms: 0.200237
+  type: 'test'
+  ...
+# Subtest: duplicate form submissions do not append attempts
+ok 11 - duplicate form submissions do not append attempts
+  ---
+  duration_ms: 0.11375
+  type: 'test'
+  ...
+# Subtest: sessions round-trip with drafts, hints and immutable first attempts
+ok 12 - sessions round-trip with drafts, hints and immutable first attempts
+  ---
+  duration_ms: 1.222139
+  type: 'test'
+  ...
+# Subtest: corrupt or oversized records are rejected instead of becoming trusted progress
+ok 13 - corrupt or oversized records are rejected instead of becoming trusted progress
+  ---
+  duration_ms: 0.842289
+  type: 'test'
+  ...
+# Subtest: invalid positions and unrecognized outcomes cannot create success records
+ok 14 - invalid positions and unrecognized outcomes cannot create success records
+  ---
+  duration_ms: 0.442102
+  type: 'test'
+  ...
+# Subtest: picture pool is a permutation and cannot reveal target order
+ok 15 - picture pool is a permutation and cannot reveal target order
+  ---
+  duration_ms: 0.689294
+  type: 'test'
+  ...
+# Subtest: picture wrong placement retains word, marks hint after first attempt and allows correct retry
+ok 16 - picture wrong placement retains word, marks hint after first attempt and allows correct retry
+  ---
+  duration_ms: 0.298231
+  type: 'test'
+  ...
+# Subtest: picture solved sources, locked targets and external words cannot create attempts
+ok 17 - picture solved sources, locked targets and external words cannot create attempts
+  ---
+  duration_ms: 0.130208
+  type: 'test'
+  ...
+# Subtest: picture Chinese hint is counted and picture metadata survives shared store round trip
+ok 18 - picture Chinese hint is counted and picture metadata survives shared store round trip
+  ---
+  duration_ms: 0.217008
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 740.196745

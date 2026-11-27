@@ -1,0 +1,16 @@
+{
+  "wordtree-web": {
+    "statement timeout": 0,
+    "timeout": 3,
+    "500 internal server error": 0,
+    "learning service": 0,
+    "fetch failed": 0
+  },
+  "wordtree-api": {
+    "statement timeout": 2,
+    "timeout": 2,
+    "500 internal server error": 0,
+    "learning service": 0,
+    "fetch failed": 0
+  }
+}

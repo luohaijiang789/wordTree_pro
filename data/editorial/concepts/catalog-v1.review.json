@@ -1,0 +1,18 @@
+{
+  "status": "approved-for-project-publication",
+  "method": "existing-published-academic-catalog",
+  "bundle_sha256": "721b22d3d2c9cc63835fcd0671752f8aa35e40ac82a378f12e11e6f2cf5a756f",
+  "canonical_sha256": "d5245923e5846a1137b74bc68b9157cfde23cf818cd678640d3376c025ec62ae",
+  "source_review": "data/editorial/concepts/courses-v1.review.json",
+  "source_release_id": "2e7c38f5c59a8e6272d9097ad40c51ebec76dafdf2e2029a19958d6c4392774a",
+  "course_keys": [
+    "cs/http-messages/v3",
+    "cs/digital-neighborhood/v2",
+    "cs/debugging-loop/v1",
+    "ielts/resource-actions/v3",
+    "toefl/water-cycle/v3",
+    "toefl/research-evidence/v1",
+    "ielts/urban-transport/v1"
+  ],
+  "notes": "Catalog only. Existing seven reviewed/published versions, content, practice and URLs retained. No new course publication or source replacement. Static directory avoids scanning unrelated root diagrams."
+}

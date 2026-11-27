@@ -1,0 +1,33 @@
+{
+  "started_at": "2026-11-27T01:28:28.111486+00:00",
+  "pid": 825219,
+  "steps": [
+    {
+      "name": "typecheck",
+      "exit_code": 0
+    },
+    {
+      "name": "unit",
+      "exit_code": 0
+    },
+    {
+      "name": "build",
+      "exit_code": 0
+    },
+    {
+      "name": "standalone",
+      "exit_code": 0
+    },
+    {
+      "name": "deploy",
+      "exit_code": 0
+    },
+    {
+      "name": "browser",
+      "exit_code": 0
+    }
+  ],
+  "current": "browser",
+  "result": "checks-passed-awaiting-audit-and-commit",
+  "finished_at": "2026-11-27T01:32:06.939908+00:00"
+}

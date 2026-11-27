@@ -1,0 +1,15 @@
+PASS: 982 candidate files; size/ignore rules and selected secret patterns
+PASS: local links in 48 Markdown documents
+PASS: 15 screen artboards, 3 diagrams, 44 feature IDs and recorded browser results
+PASS: board assets/anchors, JavaScript syntax and Python syntax
+PASS: 48 source receipt checksums
+PASS: licenses, cached source provenance and available local collection/database checks
+PASS: historical phase-03 editorial source/renderer/HTML receipts, CS source checksum and draft/report boundaries
+PASS: versioned learning sources/review scopes and historical architecture preview
+PASS: picture/concept full-page source and browser evidence
+PASS: historical picture covers and versioned context practice evidence
+PASS: generated image assets, versioned publication and browser evidence
+PASS: picture placement sources, 104 positions and production browser evidence
+PASS: unpublished kitchen manuscript, original SVG, local preview and current browser receipt
+PASS: 3 isolated content manuscripts, 24 single-POS entries, unpublished boundary and reviewed preview receipts
+Audit complete. Secret-pattern checks are limited; browser results above are recorded evidence, not a new browser run.

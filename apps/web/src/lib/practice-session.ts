@@ -133,3 +133,58 @@ export function decodeSessions(
   }
   return value as Record<string, PracticeSession>;
 }
+
+// Picture answers use stable word IDs, never label order or translated text.
+export function shuffledPictureIds(
+  ids: string[],
+  random = Math.random,
+): string[] {
+  const order = [...ids];
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  if (order.length > 1 && order.every((id, i) => id === ids[i]))
+    order.push(order.shift()!);
+  return order;
+}
+export function validPictureOrder(
+  value: unknown,
+  ids: string[],
+): value is string[] {
+  return (
+    Array.isArray(value) &&
+    value.length === ids.length &&
+    new Set(value).size === ids.length &&
+    value.every((id) => ids.includes(id))
+  );
+}
+export function placePictureWord(
+  session: PracticeSession,
+  target: string,
+  source: string,
+): PracticeSession {
+  if (
+    !session.ids.includes(target) ||
+    !session.ids.includes(source) ||
+    session.entries[target]?.latest === "matched" ||
+    session.entries[source]?.latest === "matched"
+  )
+    return session;
+  const matched = target === source;
+  const entry = submitEntry(
+    {
+      ...(session.entries[target] || freshEntry()),
+      draft: source,
+      feedback: false,
+    },
+    matched ? "matched" : "unmatched",
+  );
+  // Wrong-answer feedback reveals a Chinese hint, after recording the first attempt.
+  if (!matched) entry.hint = true;
+  return {
+    ...session,
+    updatedAt: new Date().toISOString(),
+    entries: { ...session.entries, [target]: entry },
+  };
+}

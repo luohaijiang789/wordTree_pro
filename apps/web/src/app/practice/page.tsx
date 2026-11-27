@@ -53,12 +53,26 @@ export default async function PracticeDirectory() {
               <p>{lesson.preview_words.join(" · ")}</p>
             </CardContent>
             <CardFooter className="flex-wrap gap-2">
+              {lesson.category === "pictures" && (
+                <Button size="sm" asChild>
+                  <Link
+                    prefetch={false}
+                    href={`/practice/${lesson.collection_id}/${lesson.slug}?mode=picture`}
+                  >
+                    看图配对
+                  </Link>
+                </Button>
+              )}
               {Object.entries(practiceModes)
                 .filter(([id]) => id !== "contrast" || hasContrast(lesson))
                 .map(([id, mode]) => (
                   <Button
                     key={id}
-                    variant={id === "cloze" ? "default" : "outline"}
+                    variant={
+                      id === "cloze" && lesson.category !== "pictures"
+                        ? "default"
+                        : "outline"
+                    }
                     size="sm"
                     asChild
                   >

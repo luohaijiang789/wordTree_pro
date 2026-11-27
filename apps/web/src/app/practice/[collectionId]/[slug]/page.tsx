@@ -2,6 +2,7 @@ import { notFound, redirect } from "next/navigation";
 import { getLesson } from "@/lib/api";
 import { questionsFor, type PracticeMode } from "@/lib/practice";
 import { PracticeWorkspace } from "@/components/practice/practice-workspace";
+import { PicturePractice } from "@/components/practice/picture-practice";
 export const dynamic = "force-dynamic";
 export const metadata = { title: "语境练习" };
 export default async function Practice({
@@ -20,12 +21,17 @@ export default async function Practice({
   const lesson = await getLesson(collectionId, slug);
   if (!lesson) notFound();
   const requested = (await searchParams).mode;
+  const picture =
+    lesson.category === "pictures" && (!requested || requested === "picture");
   const mode: PracticeMode =
     requested === "contrast" || requested === "expression"
       ? requested
       : "cloze";
   if (lesson.slug !== slug)
-    redirect(`/practice/${collectionId}/${lesson.slug}?mode=${mode}`);
+    redirect(
+      `/practice/${collectionId}/${lesson.slug}?mode=${picture ? "picture" : mode}`,
+    );
+  if (picture) return <PicturePractice key={lesson.id} lesson={lesson} />;
   return (
     <PracticeWorkspace
       key={`${lesson.id}:${mode}`}

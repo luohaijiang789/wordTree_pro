@@ -148,5 +148,7 @@
     "tests/e2e/generated-scenes.spec.ts": "a6c305922c22247dc1f79258cee743909b3efe5bdebbe453a5d694362b5d9faf",
     "tests/e2e/visual-workspace.spec.ts": "10dc83bf812a2600c5130d9d679eb68587e4b9c82145316dafee2fe75b6ea7c2"
   },
-  "log_format": "Whitespace-only normalization of line endings/trailing spaces/EOF blanks; raw runs retained privately."
+  "log_format": "Whitespace-only normalization of line endings/trailing spaces/EOF blanks; raw runs retained privately.",
+  "historical": true,
+  "source_commit": "39e6d62"
 }

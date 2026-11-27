@@ -2550,3 +2550,38 @@
   align-items: center;
   margin-top: 24px;
 }
+
+/* The same scene geometry is shared by learning and placement practice. */
+.picture-practice { display: flex; flex-direction: column; gap: 12px; padding: 20px; overflow: hidden; }
+.picture-practice-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.picture-practice-header [data-slot="dialog-description"] { margin-top: 10px; }
+.picture-practice-body { display: flex; flex: 1; min-height: 0; gap: 16px; }
+.picture-practice-canvas { display: flex; flex: 1; min-width: 0; min-height: 0; flex-direction: column; border: 1px solid var(--border); border-radius: 16px; overflow: hidden; background: var(--card); }
+.picture-practice-canvas .visual-scene { flex: 1; min-height: 0; }
+.picture-practice-canvas svg text { visibility: hidden; }
+.picture-practice .picture-slot { min-width: 72px; min-height: 56px; border: 2px dashed var(--muted-foreground); background: var(--card); color: var(--foreground); }
+.picture-practice .picture-slot { padding: 6px 8px; }
+.picture-practice .picture-slot strong { font-size: 16px; line-height: 1.1; }
+.picture-practice .picture-slot span { line-height: 1.1; }
+.picture-practice .picture-slot[data-state="correct"] { border-style: solid; border-color: var(--primary); background: var(--secondary); }
+.picture-practice .picture-slot[data-state="wrong"] { border-color: var(--destructive); }
+.picture-practice .picture-slot[aria-pressed="true"] { outline: 3px solid var(--ring); outline-offset: 2px; }
+.picture-practice .picture-slot:disabled { opacity: 1; }
+.picture-practice-panel { width: 330px; flex-shrink: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 16px; padding: 4px 4px 16px; }
+.picture-practice-panel h2, .picture-feedback h3 { font-weight: 650; }
+.picture-practice-panel p { font-size: 14px; line-height: 1.6; }
+.picture-word-bank { display: flex; flex-wrap: wrap; align-content: flex-start; gap: 8px; }
+.picture-word { touch-action: none; min-height: 44px; cursor: grab; }
+.picture-word[aria-pressed="true"] { outline: 2px solid var(--ring); outline-offset: 2px; }
+.picture-feedback { padding: 16px; border: 1px solid var(--border); border-radius: 12px; display: flex; flex-direction: column; gap: 8px; background: var(--muted); }
+.picture-feedback[data-result="wrong"] { border-color: var(--destructive); }
+.picture-feedback[data-result="correct"] { border-color: var(--primary); }
+.picture-image-error, .picture-restart { padding: 12px; display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.picture-drag-ghost { position: fixed; transform: translate(-50%, -120%); pointer-events: none; padding: 10px 16px; border-radius: 10px; border: 2px solid var(--primary); background: var(--card); color: var(--foreground); box-shadow: 0 4px 18px #0003; }
+@media (max-width: 760px) {
+  .picture-practice { padding: 12px; gap: 8px; }
+  .picture-practice-header { align-items: flex-start; flex-wrap: wrap; gap: 8px; }
+  .picture-practice-body { flex-direction: column; gap: 8px; overflow-y: auto; }
+  .picture-practice-canvas { flex: none; height: 50dvh; min-height: 300px; }
+  .picture-practice-panel { width: 100%; overflow: visible; padding: 4px; gap: 12px; }
+}

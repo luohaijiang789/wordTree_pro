@@ -1,0 +1,88 @@
+TAP version 13
+# Subtest: answer comparison normalizes case, spacing and terminal punctuation without changing inner spelling
+ok 1 - answer comparison normalizes case, spacing and terminal punctuation without changing inner spelling
+  ---
+  duration_ms: 1.388362
+  type: 'test'
+  ...
+# Subtest: a successful retry preserves the first unmatched answer and its independent status
+ok 2 - a successful retry preserves the first unmatched answer and its independent status
+  ---
+  duration_ms: 0.806546
+  type: 'test'
+  ...
+# Subtest: hint and reference use are retained independently of eventual matching
+ok 3 - hint and reference use are retained independently of eventual matching
+  ---
+  duration_ms: 0.133727
+  type: 'test'
+  ...
+# Subtest: direct reveal records no fabricated answer attempt or independent success
+ok 4 - direct reveal records no fabricated answer attempt or independent success
+  ---
+  duration_ms: 0.123602
+  type: 'test'
+  ...
+# Subtest: expression self comparison is distinct from objective matching
+ok 5 - expression self comparison is distinct from objective matching
+  ---
+  duration_ms: 0.176494
+  type: 'test'
+  ...
+# Subtest: duplicate form submissions do not append attempts
+ok 6 - duplicate form submissions do not append attempts
+  ---
+  duration_ms: 0.097667
+  type: 'test'
+  ...
+# Subtest: sessions round-trip with drafts, hints and immutable first attempts
+ok 7 - sessions round-trip with drafts, hints and immutable first attempts
+  ---
+  duration_ms: 1.512094
+  type: 'test'
+  ...
+# Subtest: corrupt or oversized records are rejected instead of becoming trusted progress
+ok 8 - corrupt or oversized records are rejected instead of becoming trusted progress
+  ---
+  duration_ms: 0.397908
+  type: 'test'
+  ...
+# Subtest: invalid positions and unrecognized outcomes cannot create success records
+ok 9 - invalid positions and unrecognized outcomes cannot create success records
+  ---
+  duration_ms: 0.350016
+  type: 'test'
+  ...
+# Subtest: picture pool is a permutation and cannot reveal target order
+ok 10 - picture pool is a permutation and cannot reveal target order
+  ---
+  duration_ms: 0.527643
+  type: 'test'
+  ...
+# Subtest: picture wrong placement retains word, marks hint after first attempt and allows correct retry
+ok 11 - picture wrong placement retains word, marks hint after first attempt and allows correct retry
+  ---
+  duration_ms: 0.252577
+  type: 'test'
+  ...
+# Subtest: picture solved sources, locked targets and external words cannot create attempts
+ok 12 - picture solved sources, locked targets and external words cannot create attempts
+  ---
+  duration_ms: 0.147243
+  type: 'test'
+  ...
+# Subtest: picture Chinese hint is counted and picture metadata survives shared store round trip
+ok 13 - picture Chinese hint is counted and picture metadata survives shared store round trip
+  ---
+  duration_ms: 0.177117
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 179.145937

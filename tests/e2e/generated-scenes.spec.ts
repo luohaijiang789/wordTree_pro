@@ -122,11 +122,9 @@ test("picture directory searches meanings and sends a selected scene into contex
     .click();
   await page.getByRole("link", { name: "练一练", exact: true }).click();
   await expect(page).toHaveURL(/\/practice\/ielts\/supermarket-scene/);
-  await page.getByRole("textbox", { name: "你的答案" }).fill("trolley");
-  await page.getByRole("button", { name: "核对答案", exact: true }).click();
-  await expect(
-    page.getByRole("heading", { name: "与本课参考词匹配" }),
-  ).toBeVisible();
+  await page.locator(".picture-word-bank").getByRole("button", { name: "trolley", exact: true }).click();
+  await page.getByRole("button", { name: "位置 1，未填写", exact: true }).click();
+  await expect(page.locator(".picture-feedback")).toContainText("配对正确");
   await page.goto("/practice/toefl/laboratory-scene?mode=contrast");
   await page.getByRole("radio", { name: "beaker", exact: true }).check();
   await page.getByRole("button", { name: "核对答案", exact: true }).click();

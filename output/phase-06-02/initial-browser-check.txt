@@ -1,0 +1,103 @@
+
+Running 35 tests using 1 worker
+
+(node:824230) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: supermarket-scene (29.1s)
+  ✓   2 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: cafe-scene (3.4s)
+  ✓   3 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: station-scene (4.1s)
+  ✓   4 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: park-scene (2.5s)
+  ✓   5 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: library-scene (2.3s)
+  ✓   6 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: laboratory-scene (3.1s)
+  ✓   7 tests/e2e/generated-scenes.spec.ts:104:1 › picture directory searches meanings and sends a selected scene into context practice (20.4s)
+  ✓   8 tests/e2e/generated-scenes.spec.ts:134:1 › failed scene image keeps a visible fallback and working word navigation (3.7s)
+  ✓   9 tests/e2e/generated-scenes.spec.ts:151:1 › a new distinction pack preserves the previous local round instead of overwriting it (2.4s)
+  ✓  10 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: body-map (4.9s)
+  ✓  11 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: room-map (5.7s)
+  ✓  12 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: mall-map (6.7s)
+  ✓  13 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: kitchen-map (9.0s)
+  ✘  14 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: airport-map (2.4s)
+(node:824557) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  15 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: supermarket-scene (5.4s)
+(node:824640) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  16 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: cafe-scene (17.3s)
+  ✓  17 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: station-scene (4.8s)
+  ✓  18 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: park-scene (5.0s)
+  ✓  19 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: library-scene (4.0s)
+  ✓  20 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: laboratory-scene (3.8s)
+  ✓  21 tests/e2e/picture-practice.spec.ts:107:1 › real desktop drag gives relevant wrong/correct feedback and preserves first attempt on reload (4.7s)
+  ✓  22 tests/e2e/picture-practice.spec.ts:152:1 › Chinese hint, old records and other-tab conflict remain explicit (2.5s)
+  ✓  23 tests/e2e/picture-practice.spec.ts:196:1 › failed image pauses practice and retry restores blank targets (2.2s)
+  ✓  24 tests/e2e/picture-practice.spec.ts:213:1 › real phone touch drag matches a word without requiring HTML drag support (2.9s)
+  ✓  25 tests/e2e/practice.spec.ts:28:1 › fourth module is reachable from desktop, home and phone navigation (3.5s)
+  ✓  26 tests/e2e/practice.spec.ts:62:1 › wrong first answer, retry and refresh retain separate first-attempt evidence (3.6s)
+  ✓  27 tests/e2e/practice.spec.ts:91:1 › hints and direct reference are not independent successes (3.6s)
+  ✓  28 tests/e2e/practice.spec.ts:106:1 › context distinctions explain options and complete without inventing mastery (6.1s)
+  ✓  29 tests/e2e/practice.spec.ts:122:1 › open expression is self comparison rather than automated grading (1.7s)
+  ✓  30 tests/e2e/practice.spec.ts:140:1 › corrupt records can be cleared explicitly without touching courses (2.1s)
+  ✓  31 tests/e2e/practice.spec.ts:153:1 › unavailable storage stays usable and reports memory-only recording (1.5s)
+  ✓  32 tests/e2e/practice.spec.ts:169:1 › cross-tab updates stop stale edits from overwriting local evidence (2.0s)
+  ✓  33 tests/e2e/visual-workspace.spec.ts:12:1 › legacy picture and concept lessons open as a single full-page workspace (19.7s)
+  ✓  34 tests/e2e/visual-workspace.spec.ts:69:1 › picture search, complete details, zoom, recall and return keep learning usable (8.0s)
+  ✓  35 tests/e2e/visual-workspace.spec.ts:130:1 › flow keyboard selection and comparison details retain their own meanings (4.8s)
+
+
+  1) tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: airport-map
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: false
+    Received: true
+
+      58 |       const x = a.getBoundingClientRect(), y = b.getBoundingClientRect();
+      59 |       return x.left < y.right && x.right > y.left && x.top < y.bottom && x.bottom > y.top;
+    > 60 |     })))).toBe(false);
+         |           ^
+      61 |     const word = lesson.words.find(
+      62 |       (w: any) => w.word === lesson.diagram.nodes[0].word,
+      63 |     );
+        at /home/admin/code/wordTree_pro/tests/e2e/picture-practice.spec.ts:60:11
+
+    Error Context: test-results/picture-practice-picture-b-f9be2-yboard-matching-airport-map/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/picture-practice-picture-b-f9be2-yboard-matching-airport-map/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/picture-practice-picture-b-f9be2-yboard-matching-airport-map/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: supermarket-scene
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 500
+
+      37 |     `/api/v1/learning/lessons/${collection}/${slug}`,
+      38 |   );
+    > 39 |   expect(result.status()).toBe(200);
+         |                           ^
+      40 |   return result.json();
+      41 | }
+      42 | for (const g of groups)
+        at getLesson (/home/admin/code/wordTree_pro/tests/e2e/picture-practice.spec.ts:39:27)
+        at /home/admin/code/wordTree_pro/tests/e2e/picture-practice.spec.ts:49:20
+
+    Error Context: test-results/picture-practice-picture-b-dec54--matching-supermarket-scene/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/picture-practice-picture-b-dec54--matching-supermarket-scene/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/picture-practice-picture-b-dec54--matching-supermarket-scene/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: airport-map
+    tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: supermarket-scene
+  33 passed (4.1m)

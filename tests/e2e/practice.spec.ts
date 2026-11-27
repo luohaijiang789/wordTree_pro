@@ -64,7 +64,7 @@ test("wrong first answer, retry and refresh retain separate first-attempt eviden
 }) => {
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
-  await page.goto("/practice/ielts/body-map");
+  await page.goto("/practice/ielts/body-map?mode=cloze");
   const answer = page.getByRole("textbox", { name: "你的答案" });
   await answer.fill("elbow");
   await page.getByRole("button", { name: "核对答案", exact: true }).click();
@@ -91,7 +91,7 @@ test("wrong first answer, retry and refresh retain separate first-attempt eviden
 test("hints and direct reference are not independent successes", async ({
   page,
 }) => {
-  await page.goto("/practice/ielts/body-map");
+  await page.goto("/practice/ielts/body-map?mode=cloze");
   await page.getByRole("button", { name: "需要提示", exact: true }).click();
   await page.getByRole("textbox", { name: "你的答案" }).fill("head");
   await page.getByRole("button", { name: "核对答案", exact: true }).click();
@@ -158,7 +158,7 @@ test("unavailable storage stays usable and reports memory-only recording", async
       throw new DOMException("blocked", "SecurityError");
     };
   });
-  await page.goto("/practice/ielts/body-map");
+  await page.goto("/practice/ielts/body-map?mode=cloze");
   await expect(page.getByText("仅本页保留", { exact: true })).toBeVisible();
   await page.getByRole("textbox", { name: "你的答案" }).fill("head");
   await page.getByRole("button", { name: "核对答案", exact: true }).click();
@@ -170,10 +170,10 @@ test("cross-tab updates stop stale edits from overwriting local evidence", async
   page,
   context,
 }) => {
-  await page.goto("/practice/ielts/body-map");
+  await page.goto("/practice/ielts/body-map?mode=cloze");
   await page.getByRole("textbox", { name: "你的答案" }).fill("head");
   const second = await context.newPage();
-  await second.goto("/practice/ielts/body-map");
+  await second.goto("/practice/ielts/body-map?mode=cloze");
   await expect(second.getByRole("textbox", { name: "你的答案" })).toHaveValue(
     "head",
   );

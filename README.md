@@ -5,7 +5,7 @@
 - [看图学英语](http://lhj.bbroot.com/pictures)：按场景定位物体和词义，支持全页查看、缩放、查词与完整说明。
 - [词根词缀](http://lhj.bbroot.com/roots)：数据驱动的横向词族树，规则、例句和词源按需展开。
 - [概念与流程](http://lhj.bbroot.com/concepts)：流程、概念对照与场景联想。
-- [语境应用](http://lhj.bbroot.com/practice)：语境填空、40道原创辨析题及短句自主对照，首次作答/提示/重试分开记录。
+- [语境应用](http://lhj.bbroot.com/practice)：看图配对、语境填空、40道原创辨析题及短句自主对照，首次作答/提示/重试分开记录。
 
 2026-11-27看图扩充加入超市、咖啡馆、火车站、公园、图书馆与实验室，新增6张AI生成插图和50条跨场景教学词条；看图目录共11个主题。插图逐张核对物体与标签，原始SVG课程保留。来源与提示词见data/assets/generated-scenes-v1.json，验收见docs/stage-05-09-audit.md；课程数量随独立审核发布变化，以现场为准。
 

@@ -5,7 +5,7 @@
   "files": {
     ".gitignore": "4db5867fe137d66effbc4556e6528229d127ffe949708cfd7bbb72202ab8366f",
     "AGENTS.md": "03c92a531d784becdc06d211dacac2a5e21300ff2d82b367f780676abead5279",
-    "README.md": "b4829696764a97bd9409f005f75f1b04eabe33d0a47cd8b69b262629792a2bf3",
+    "README.md": "31f37aaacc6bc2a99debeaeddf44c23e040a60e9f5b939a63a39a561aec78847",
     "design/step-01/D01-today.png": "1b630fab6def569453427b0ba4e590801ce3b9043a92a779ef53595ab0f7cfb6",
     "design/step-01/D03-study.png": "9ad35665a2197f445057d22bc9ebdc7adccc6ace9ce49a63278c3bdb1d7d4fbb",
     "design/step-01/D04-practice.png": "1906308b88e82552bff1d928745a1cec4a3d218b811425182237937ad04de84e",
@@ -41,16 +41,16 @@
     "design/step-01/screens/T02-group-layouts.svg": "f1dc5229a5b4ff886d945996756ec9bc6c502b5806162867bfd8647a99cc5bb6",
     "design/step-01/validation.md": "02c1d54f55cd2b80637be15f0df1314cf6615288d0504c81ce37c699b7d5520e",
     "docs/architecture.md": "20b9caa41b9517498e303b5ca85dd93e0e3daabfe3937c80fc5e41e4653e1abf",
-    "docs/checkpoint.md": "c8afbcfd94a5f4ced5ffeec2d39a640ff205abf8f7a7123c4b1c403c379a5817",
+    "docs/checkpoint.md": "0ce9c3a5c631c3e216ee870fbc307e2bd344fda199df2a7f539430961224ca96",
     "docs/design-decisions.md": "2d40ebbe5ebd41908bdaa867a7267b489e25baae4aa01dcd90fa2f72f4a87341",
     "docs/design.md": "40db8e6e7873043ab55a4718b0bbdd5e0c99363ba7921daf45dded42be731791",
-    "docs/execution-plan.md": "40708ea176ca95704d58b8fd69dffd693e59bfbe575beaae49aedf1cea74d183",
+    "docs/execution-plan.md": "79d150ad7487c869ef966debacc3c970d581d056b123afc569b55af9964271e5",
     "docs/feature-matrix.md": "f094b634f9c2dc9182cbea7c074c1125308ffc44acd7e493bccf2f2f5e058c6f",
     "docs/product-spec.md": "53d0dcb32cc079d025169562fc5a7b363f208d2eac45edffa345da1ba6e3d08a",
     "docs/research.md": "a127d4a9034300a82558e6a572b9509cbf9c886ed7a0d937e57a99d4eb451309",
     "docs/site-audit.md": "c168d82397bf8e4b8f1ccbf0bf89dd26e88b38479ca4d374ebc4ea847ada597d",
     "docs/stage-01-audit.md": "924b44a7d7ded1f6a0291b0e11d8b22fb5a76f66baa774c8ef02a3c6bafc088c",
-    "scripts/audit_project.py": "85c020fce07628d1be9cd0c946c142a715b31c27482e70e1df62d48debdec4a3"
+    "scripts/audit_project.py": "1e2eaa49af829849965fca7cf76ad249353382062fe230ecf264825837e16277"
   },
-  "maintenance_note": "Original design SVG/PNG bytes unchanged. Current four-module and generated-scene implementation evidence: output/phase-05-09/preview-manifest.json. Maintained document/audit hashes only."
+  "maintenance_note": "Original design SVG/PNG bytes unchanged. Current picture placement sources and new browser screenshots: output/phase-06-02/preview-manifest.json. Maintained document/audit hashes only."
 }

@@ -299,6 +299,13 @@ def main():
         require(asset['kind'] == 'ai-generated-illustration' and asset['prompt'], 'Missing generation provenance')
         require(digest(ROOT / 'apps/web/public' / asset['path'].lstrip('/')) == asset['sha256'], 'Generated image hash mismatch')
     print('PASS: generated image assets, versioned publication and browser evidence')
+    placement = verify_preview_receipt(ROOT / 'output/phase-06-02/preview-manifest.json')
+    require(placement['status'] == 'verified-picture-placement', 'Picture placement acceptance missing')
+    require(placement['picture_topics'] == 11 and placement['positions_verified'] == 104,
+            'Incomplete picture placement coverage')
+    require(placement['browser_passed'] == 35 and placement['browser_failed'] == 0,
+            'Picture placement production regression did not pass')
+    print('PASS: picture placement sources, 104 positions and production browser evidence')
     kitchen = json.loads((ROOT / 'output/phase-05-02a/source-manifest.json').read_text())
     require(kitchen['status'] == 'draft' and kitchen['published'] is False and kitchen.get('browser_checked') is True,
             'Kitchen review manuscript must remain a checked, unpublished draft')

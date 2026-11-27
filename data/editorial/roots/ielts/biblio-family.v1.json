@@ -1,0 +1,435 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "biblio-family",
+      "version": 1,
+      "title": "biblio：书与阅读词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 biblio：核心是希腊语 biblion“书”。书目类词用 -graphy / -graphic 表示记录与描述；bibliophile 用 -phile 表示爱书的人；bibliotherapy 用 therapy 表示阅读治疗。注意 biblio- 与 bio-（生命）拼写相近但来源不同。",
+      "senses": [
+        {
+          "word": "bibliography",
+          "pos": "noun",
+          "definition_zh": "书目；文献目录；参考书目",
+          "definition_en": "A list of books and other sources used in a work or relating to a particular subject.",
+          "example_en": "The final chapter includes a bibliography of the sources cited in the study.",
+          "example_zh": "最后一章附有该研究引用文献的参考书目。",
+          "prompt": "The final chapter includes a ___ of the sources cited in the study.",
+          "answer": [
+            "bibliography"
+          ],
+          "sense_key": "bibliography-biblio-network",
+          "domain": "biblio-book-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/bibliography"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "bibliographic",
+          "pos": "adjective",
+          "definition_zh": "书目的；与书目或文献著录有关的",
+          "definition_en": "Relating to a bibliography or to the description of books and other sources.",
+          "example_en": "Each record in the library database includes bibliographic details such as author, title, and year.",
+          "example_zh": "图书馆数据库中的每条记录都包含作者、题名和年份等书目信息。",
+          "prompt": "Each record includes ___ details such as author, title, and year.",
+          "answer": [
+            "bibliographic"
+          ],
+          "sense_key": "bibliographic-biblio-network",
+          "domain": "biblio-book-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/bibliographic"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "bibliographical",
+          "pos": "adjective",
+          "definition_zh": "书目的；与书目或文献著录有关的",
+          "definition_en": "Relating to bibliography, especially to the listing and description of books and other sources.",
+          "example_en": "The library published a bibliographical guide to rare editions of the novel.",
+          "example_zh": "图书馆出版了一份关于这部小说珍稀版本的书目指南。",
+          "prompt": "The library published a ___ guide to rare editions of the novel.",
+          "answer": [
+            "bibliographical"
+          ],
+          "sense_key": "bibliographical-biblio-network",
+          "domain": "biblio-book-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/bibliographical"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "bibliophile",
+          "pos": "noun",
+          "definition_zh": "爱书者；藏书家",
+          "definition_en": "A person who loves books and often collects them.",
+          "example_en": "As a young bibliophile, she spent every weekend browsing second-hand bookshops.",
+          "example_zh": "作为一名年轻的藏书爱好者，她每个周末都逛二手书店。",
+          "prompt": "As a young ___, she spent every weekend browsing second-hand bookshops.",
+          "answer": [
+            "bibliophile"
+          ],
+          "sense_key": "bibliophile-biblio-network",
+          "domain": "biblio-book-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/bibliophile"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "bibliotherapy",
+          "pos": "noun",
+          "definition_zh": "读书疗法；阅读疗法",
+          "definition_en": "The use of reading materials as an aid in therapy or personal development.",
+          "example_en": "The clinic uses bibliotherapy to help patients reflect on anxiety and grief.",
+          "example_zh": "这家诊所借助读书疗法帮助患者反思焦虑与悲伤。",
+          "prompt": "The clinic uses ___ to help patients reflect on anxiety and grief.",
+          "answer": [
+            "bibliotherapy"
+          ],
+          "sense_key": "bibliotherapy-biblio-network",
+          "domain": "biblio-book-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/bibliotherapy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "biblio：书与阅读词族",
+        "focus": "biblio",
+        "note": "从左向右沿规则学习。箭头表示现代构词分析：bibliography 整体源自希腊语，但 biblio- 与 -graphy 在现代英语中仍可辨认；bibliographic、bibliographical 是继续加后缀的形式。biblio- 与 bio-（生命）无关。",
+        "nodes": [
+          {
+            "word": "bibliography",
+            "label": "参考书目"
+          },
+          {
+            "word": "bibliographic",
+            "label": "书目的"
+          },
+          {
+            "word": "bibliographical",
+            "label": "书目的（-al 形式）"
+          },
+          {
+            "word": "bibliophile",
+            "label": "爱书者；藏书家"
+          },
+          {
+            "word": "bibliotherapy",
+            "label": "读书疗法"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "bibliography": {
+            "memory": "biblio（书）+ -graphy（书写、记录）：把参考的书一一写下来 → 书目。",
+            "caution": "bibliography 是“书目、文献目录”，不是“传记”biography；biblio-（书）与 bio-（生命）来源不同。",
+            "syllables": [
+              "bib",
+              "li",
+              "og",
+              "ra",
+              "phy"
+            ],
+            "phonetic": ".bibli'ɒgrәfi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "biblio",
+                "kind": "root",
+                "meaning": "书"
+              },
+              {
+                "text": "graphy",
+                "kind": "suffix",
+                "meaning": "书写；记录"
+              }
+            ],
+            "origin_note": "源自希腊语 βιβλιογραφία，由 βιβλίον（biblíon，书）与 γράφω（gráphō，写）构成；英语借入后表示书目、文献目录。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/bibliography"
+            ]
+          },
+          "bibliographic": {
+            "memory": "biblio（书）+ graph（书写）+ -ic（……的）：与书目记录有关的。",
+            "caution": "bibliographic 是形容词，bibliography 是名词；不要用 bibliographic 充当名词。",
+            "syllables": [
+              "bib",
+              "li",
+              "o",
+              "graph",
+              "ic"
+            ],
+            "phonetic": ".bibliә'græfik",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "biblio",
+                "kind": "root",
+                "meaning": "书"
+              },
+              {
+                "text": "graph",
+                "kind": "base",
+                "meaning": "书写；记录"
+              },
+              {
+                "text": "ic",
+                "kind": "suffix",
+                "meaning": "形容词后缀"
+              }
+            ],
+            "origin_note": "由 bibliography 加 -ic 构成，拼写中 -y 变为 -ic；bibliography 源自希腊语 βιβλιογραφία（βιβλίον“书”+ γράφω“写”）。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/bibliographic"
+            ]
+          },
+          "bibliographical": {
+            "memory": "bibliographic + -al：仍是“书目的”，只是形容词后缀再加一层。",
+            "caution": "bibliographical 与 bibliographic 含义相近、常可互换；拼写上是在 bibliographic 后加 -al，注意不要漏掉 -al。",
+            "syllables": [
+              "bib",
+              "li",
+              "o",
+              "graph",
+              "i",
+              "cal"
+            ],
+            "phonetic": ".bibliә'græfikәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "biblio",
+                "kind": "root",
+                "meaning": "书"
+              },
+              {
+                "text": "graph",
+                "kind": "base",
+                "meaning": "书写；记录"
+              },
+              {
+                "text": "ical",
+                "kind": "suffix",
+                "meaning": "形容词后缀（-ic + -al）"
+              }
+            ],
+            "origin_note": "按现代构词可分析为 bibliographic + -al；bibliographic 又由 bibliography + -ic 构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/bibliographic",
+              "https://en.wiktionary.org/wiki/-al"
+            ]
+          },
+          "bibliophile": {
+            "memory": "biblio（书）+ -phile（爱……的人）：爱书、藏书的人。",
+            "caution": "-phile 表示“喜爱……的人”，与 -phobia“恐惧”相反；bibliophile 指爱书、藏书的人，不一定以读书研究为业。",
+            "syllables": [
+              "bib",
+              "li",
+              "o",
+              "phile"
+            ],
+            "phonetic": "'bibliәufail",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "biblio",
+                "kind": "root",
+                "meaning": "书"
+              },
+              {
+                "text": "phile",
+                "kind": "suffix",
+                "meaning": "爱……的人"
+              }
+            ],
+            "origin_note": "由 biblio-（书）加 -phile（爱……的人）构成，可能以法语 bibliophile 为模型，约 19 世纪进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/bibliophile"
+            ]
+          },
+          "bibliotherapy": {
+            "memory": "biblio（书）+ therapy（治疗）：用阅读材料辅助治疗。",
+            "caution": "读书疗法通常作为辅助手段，本课取“以阅读材料辅助治疗”之义，不把它等同于普通阅读或替代医学治疗。",
+            "syllables": [
+              "bib",
+              "li",
+              "o",
+              "ther",
+              "a",
+              "py"
+            ],
+            "phonetic": ".bibliә'θerәpi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "biblio",
+                "kind": "root",
+                "meaning": "书"
+              },
+              {
+                "text": "therapy",
+                "kind": "base",
+                "meaning": "治疗"
+              }
+            ],
+            "origin_note": "由 biblio-（书）加 therapy（治疗）构成的现代复合词，指以阅读材料辅助治疗。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/bibliotherapy"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "biblio-root",
+          "nodes": [
+            {
+              "id": "biblio-root",
+              "kind": "root",
+              "title": "biblio",
+              "meaning": "书 · biblion"
+            },
+            {
+              "id": "record-rule",
+              "kind": "rule",
+              "title": "书目 · 记录书籍",
+              "meaning": "biblio + -graphy / -graphic"
+            },
+            {
+              "id": "love-rule",
+              "kind": "rule",
+              "title": "爱书 · 藏书",
+              "meaning": "biblio + -phile"
+            },
+            {
+              "id": "therapy-rule",
+              "kind": "rule",
+              "title": "阅读 · 治疗",
+              "meaning": "biblio + therapy"
+            },
+            {
+              "id": "bibliography",
+              "kind": "word",
+              "word": "bibliography"
+            },
+            {
+              "id": "bibliographic",
+              "kind": "word",
+              "word": "bibliographic"
+            },
+            {
+              "id": "bibliographical",
+              "kind": "word",
+              "word": "bibliographical"
+            },
+            {
+              "id": "bibliophile",
+              "kind": "word",
+              "word": "bibliophile"
+            },
+            {
+              "id": "bibliotherapy",
+              "kind": "word",
+              "word": "bibliotherapy"
+            }
+          ],
+          "edges": [
+            {
+              "source": "biblio-root",
+              "target": "record-rule",
+              "label": "书目记录",
+              "explanation": "biblio 的核心是“书”。先用 -graphy / -graphic 表示对书的记录与描述，形成书目类词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "biblio-root",
+              "target": "love-rule",
+              "label": "爱书的人",
+              "explanation": "biblio 加 -phile“爱……的人”，表示爱书、藏书的人。",
+              "basis": "grouping"
+            },
+            {
+              "source": "biblio-root",
+              "target": "therapy-rule",
+              "label": "读书疗法",
+              "explanation": "biblio 与 therapy“治疗”组合，表示以阅读材料辅助治疗。",
+              "basis": "grouping"
+            },
+            {
+              "source": "record-rule",
+              "target": "bibliography",
+              "label": "biblio + -graphy",
+              "explanation": "biblio“书”+ -graphy“书写、记录”；该词整体源自希腊语 βιβλιογραφία，现代仍可按这两个成分理解。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "bibliography",
+              "target": "bibliographic",
+              "label": "bibliography + -ic",
+              "explanation": "bibliography 加 -ic 构成形容词，表示“书目的”；拼写中 -y 变为 -ic。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "bibliographic",
+              "target": "bibliographical",
+              "label": "bibliographic + -al",
+              "explanation": "bibliographic 再加形容词后缀 -al，形成 bibliographical，含义基本相同。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "love-rule",
+              "target": "bibliophile",
+              "label": "biblio + -phile",
+              "explanation": "biblio“书”+ -phile“爱……的人”，表示爱书者、藏书家。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "therapy-rule",
+              "target": "bibliotherapy",
+              "label": "biblio + therapy",
+              "explanation": "biblio“书”+ therapy“治疗”，构成现代复合词，指读书疗法。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "biblio 来自希腊语 βιβλίον（biblíon，书）。bibliography 经希腊语 βιβλιογραφία 进入英语，bibliographic、bibliographical 在现代英语中继续加后缀；bibliophile 与 bibliotherapy 分别用 -phile 和 therapy 组合。biblio- 与表示“生命”的 bio- 拼写相近，但来源不同。",
+          "stages": [
+            {
+              "label": "希腊语 biblíon",
+              "meaning": "书；小书"
+            },
+            {
+              "label": "biblio- 构词成分",
+              "meaning": "在英语中表示“书”，见于书目与藏书类词"
+            },
+            {
+              "label": "现代组合",
+              "meaning": "-graphy、-phile、therapy 等成分扩展出不同词义"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/bibliography",
+            "https://en.wiktionary.org/wiki/bibliophile",
+            "https://en.wiktionary.org/wiki/bibliotherapy"
+          ]
+        }
+      }
+    }
+  ]
+}

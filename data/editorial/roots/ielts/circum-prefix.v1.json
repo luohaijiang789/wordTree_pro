@@ -1,0 +1,374 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "circum-prefix",
+      "version": 1,
+      "title": "circum-：环绕与绕行前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 circum-：核心是拉丁前缀“环绕、绕一圈”，分别与“站立、携带、来、航行”结合，形成境况、圆周、规避和环球航行；四个词共享“环绕”意象，但构词方式与借入时间不同，不能当成同一条现代派生链。",
+      "senses": [
+        {
+          "word": "circumstance",
+          "pos": "noun",
+          "definition_zh": "与某一事件或决定相关的具体情况、条件",
+          "definition_en": "A fact or condition that affects a situation, event, or decision.",
+          "example_en": "The judge considered every circumstance before making a decision.",
+          "example_zh": "法官在作出裁决前考虑了每一种情况。",
+          "prompt": "The judge considered every ___ before making a decision.",
+          "answer": [
+            "circumstance"
+          ],
+          "sense_key": "circumstance-circum-prefix-network",
+          "domain": "circum-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/circumstance"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "circumference",
+          "pos": "noun",
+          "definition_zh": "圆周；圆或圆形物体的外围长度",
+          "definition_en": "The length of the line around a circle or round object; the boundary itself.",
+          "example_en": "The circumference of the pool is about thirty metres.",
+          "example_zh": "这个游泳池的周长约为三十米。",
+          "prompt": "The ___ of the pool is about thirty metres.",
+          "answer": [
+            "circumference"
+          ],
+          "sense_key": "circumference-circum-prefix-network",
+          "domain": "circum-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/circumference"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "circumvent",
+          "pos": "verb",
+          "definition_zh": "设法绕过规则、限制或障碍，常指用间接或取巧的方式规避",
+          "definition_en": "To find a way around a rule, problem, or restriction, often in a clever or indirect way.",
+          "example_en": "Some companies circumvent the tax rules by moving profits abroad.",
+          "example_zh": "一些公司通过把利润转移到国外来规避税务规定。",
+          "prompt": "Some companies ___ the tax rules by moving profits abroad.",
+          "answer": [
+            "circumvent"
+          ],
+          "sense_key": "circumvent-circum-prefix-network",
+          "domain": "circum-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/circumvent"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "circumnavigate",
+          "pos": "verb",
+          "definition_zh": "环绕地球、岛屿等航行；绕行一整圈",
+          "definition_en": "To sail all the way around the world or around an island or other place.",
+          "example_en": "In 1519, Magellan's fleet set out to circumnavigate the globe.",
+          "example_zh": "1519年，麦哲伦的船队启程环球航行。",
+          "prompt": "In 1519, Magellan's fleet set out to ___ the globe.",
+          "answer": [
+            "circumnavigate"
+          ],
+          "sense_key": "circumnavigate-circum-prefix-network",
+          "domain": "circum-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/circumnavigate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "circum-：环绕与绕行前缀",
+        "focus": "circum-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支：circum- 的核心是“环绕、绕一圈”，分别与 stance（站立）、fer（携带）、vent（来）和 navigate（航行）结合，形成境况、圆周、规避和环球航行；词源细节在 teaching 中按词标注。",
+        "nodes": [
+          {
+            "word": "circumstance",
+            "label": "境况；情况"
+          },
+          {
+            "word": "circumference",
+            "label": "圆周；周长"
+          },
+          {
+            "word": "circumvent",
+            "label": "规避；绕行"
+          },
+          {
+            "word": "circumnavigate",
+            "label": "环绕航行"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "circumstance": {
+            "memory": "circum-（环绕）+ stance（站立）：站在你周围的事物 → 所处的境况。",
+            "caution": "circumstance 常用复数 circumstances 表示“情况、境况”，如 under the circumstances；不要把现代抽象义理解成“站在圆上的动作”。",
+            "syllables": [
+              "cir",
+              "cum",
+              "stance"
+            ],
+            "phonetic": "'sә:kәmstәns",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "circum",
+                "kind": "prefix",
+                "meaning": "环绕"
+              },
+              {
+                "text": "stance",
+                "kind": "base",
+                "meaning": "站立（源自拉丁 stare）"
+              }
+            ],
+            "origin_note": "circumstance 经古法语 circonstance 进入英语，来自拉丁 circumstantia，由 circum“环绕”+ stare“站立”构成；原意是“站在周围的事物”，后来指影响事件的具体情况。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/circumstance"
+            ]
+          },
+          "circumference": {
+            "memory": "circum-（环绕）+ fer（携带）+ -ence（名词）：绕圆一圈的长度 → 圆周。",
+            "caution": "circumference 指圆周或周长；不要与 diameter（直径）、area（面积）混淆。",
+            "syllables": [
+              "cir",
+              "cum",
+              "fer",
+              "ence"
+            ],
+            "phonetic": "sә'kʌmfәrәns",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "circum",
+                "kind": "prefix",
+                "meaning": "环绕"
+              },
+              {
+                "text": "fer",
+                "kind": "root",
+                "meaning": "携带"
+              },
+              {
+                "text": "ence",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "来自拉丁 circumferentia，由 circum“环绕”+ ferre“携带”构成，字面是“带着绕一圈”，后来指圆的边界及其长度。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/circumference"
+            ]
+          },
+          "circumvent": {
+            "memory": "circum-（环绕）+ vent（来）：从旁边绕过来 → 绕过、规避。",
+            "caution": "circumvent 现代常含“规避规则”的意味，不总等于中性的“绕过”；古义“包围、陷害”现在少见。",
+            "syllables": [
+              "cir",
+              "cum",
+              "vent"
+            ],
+            "phonetic": ".sә:kәm'vent",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "circum",
+                "kind": "prefix",
+                "meaning": "环绕"
+              },
+              {
+                "text": "vent",
+                "kind": "root",
+                "meaning": "来"
+              }
+            ],
+            "origin_note": "来自拉丁 circumventus，是 circumvenire 的过去分词；circum“环绕”+ venire“来”，原意是“绕过来、围住”，现代常见“规避”义。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/circumvent"
+            ]
+          },
+          "circumnavigate": {
+            "memory": "circum-（环绕）+ navigate（航行）：绕着航行一整圈 → 环球航行。",
+            "caution": "circumnavigate 强调绕行一整圈，通常用于环球或绕岛航行；也可引申为“绕开（问题）”，本课取航行义。",
+            "syllables": [
+              "cir",
+              "cum",
+              "nav",
+              "i",
+              "gate"
+            ],
+            "phonetic": ".sә:kәm'nævigeit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "circum",
+                "kind": "prefix",
+                "meaning": "环绕"
+              },
+              {
+                "text": "navigate",
+                "kind": "base",
+                "meaning": "航行（现有英语动词）"
+              }
+            ],
+            "origin_note": "由 circum- 加英语动词 navigate 构成，17世纪起用于“环绕航行”；navigate 本身来自拉丁 navigare“航行”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/circumnavigate"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "circum-root",
+          "nodes": [
+            {
+              "id": "circum-root",
+              "kind": "root",
+              "title": "circum-",
+              "meaning": "环绕；绕一圈 · 拉丁 circum"
+            },
+            {
+              "id": "stance-rule",
+              "kind": "rule",
+              "title": "环绕站立 · 境况",
+              "meaning": "circum- + stance（站立）：周围的事物"
+            },
+            {
+              "id": "carry-rule",
+              "kind": "rule",
+              "title": "环绕一圈 · 圆周",
+              "meaning": "circum- + fer（携带）：绕圆一周"
+            },
+            {
+              "id": "come-rule",
+              "kind": "rule",
+              "title": "绕到旁边 · 规避",
+              "meaning": "circum- + vent（来）：从旁边绕过去"
+            },
+            {
+              "id": "sail-rule",
+              "kind": "rule",
+              "title": "环绕航行 · 周游",
+              "meaning": "circum- + navigate（航行）"
+            },
+            {
+              "id": "circumstance",
+              "kind": "word",
+              "word": "circumstance"
+            },
+            {
+              "id": "circumference",
+              "kind": "word",
+              "word": "circumference"
+            },
+            {
+              "id": "circumvent",
+              "kind": "word",
+              "word": "circumvent"
+            },
+            {
+              "id": "circumnavigate",
+              "kind": "word",
+              "word": "circumnavigate"
+            }
+          ],
+          "edges": [
+            {
+              "source": "circum-root",
+              "target": "stance-rule",
+              "label": "环绕 · 站立",
+              "explanation": "circum- 表示“环绕”。站在一个人周围的事物，构成他所处的境况。",
+              "basis": "grouping"
+            },
+            {
+              "source": "circum-root",
+              "target": "carry-rule",
+              "label": "环绕 · 携带",
+              "explanation": "把“环绕”与“携带”结合，得到绕圆一周的长度，即圆周。",
+              "basis": "grouping"
+            },
+            {
+              "source": "circum-root",
+              "target": "come-rule",
+              "label": "环绕 · 绕过来",
+              "explanation": "从旁边绕过来，引申为绕过障碍或规则。",
+              "basis": "grouping"
+            },
+            {
+              "source": "circum-root",
+              "target": "sail-rule",
+              "label": "环绕 · 航行",
+              "explanation": "绕着一整圈航行，就是环球或绕岛航行。",
+              "basis": "grouping"
+            },
+            {
+              "source": "stance-rule",
+              "target": "circumstance",
+              "label": "circum- + stance",
+              "explanation": "circum-“环绕”+ stance“站立”，字面是站在周围的东西，现代指影响事件的具体情况。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "carry-rule",
+              "target": "circumference",
+              "label": "circum- + fer + -ence",
+              "explanation": "circum-“环绕”+ fer“携带”+ -ence 名词后缀，字面是带着绕一圈，指圆周或周长。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "come-rule",
+              "target": "circumvent",
+              "label": "circum- + vent",
+              "explanation": "circum-“环绕”+ vent“来”（拉丁 venire），原意是绕过来、围住，现代常指规避规则或障碍。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "sail-rule",
+              "target": "circumnavigate",
+              "label": "circum- + navigate",
+              "explanation": "circum-“环绕”+ 英语动词 navigate“航行”，17世纪起表示环绕航行。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "circum- 是拉丁前缀 circum“环绕、绕一圈”的借入形式。circumstance 和 circumference 经拉丁或法语进入英语，分别由“站立”和“携带”构成；circumvent 来自拉丁 circumvenire“绕过来”；circumnavigate 则是英语用 circum- 加现有动词 navigate 构成。四个词共享“环绕”意象，但构词方式并不相同。",
+          "stages": [
+            {
+              "label": "拉丁 circum",
+              "meaning": "环绕；绕一圈"
+            },
+            {
+              "label": "拉丁复合词",
+              "meaning": "circumstantia、circumferentia、circumvenire 等"
+            },
+            {
+              "label": "英语借入与新造",
+              "meaning": "circumstance、circumference、circumvent 借入；circumnavigate 由 circum- + navigate 构成"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/circum-",
+            "https://en.wiktionary.org/wiki/circumstance",
+            "https://en.wiktionary.org/wiki/circumference",
+            "https://en.wiktionary.org/wiki/circumvent",
+            "https://en.wiktionary.org/wiki/circumnavigate"
+          ]
+        }
+      }
+    }
+  ]
+}

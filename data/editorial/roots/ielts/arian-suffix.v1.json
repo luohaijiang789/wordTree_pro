@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "arian-suffix",
+      "version": 1,
+      "title": "-arian：信奉与主张的人（人称后缀）",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 -arian：它相当于 -ary + -an 的叠加，核心是“信奉、支持某种主张的人”，也可泛指与某类事务相关的人。先按词基分为信奉与主张、纪律执行、图书管理三条分支；vegetarian 因 1847 年英国素食协会而流行，humanitarian 可能仿 Unitarian 构成，librarian 的历史来源则是 library + -an，不能硬拆成 libr + arian。",
+      "senses": [
+        {
+          "word": "librarian",
+          "pos": "noun",
+          "definition_zh": "在图书馆工作、负责整理馆藏并帮助读者查找资料的人；图书管理员",
+          "definition_en": "A person who works in a library, organizes its collection, and helps readers find materials.",
+          "example_en": "The librarian showed us how to search the archive for old newspaper articles.",
+          "example_zh": "图书管理员教我们如何在档案库中查找旧报纸文章。",
+          "prompt": "The ___ showed us how to search the archive for old newspaper articles.",
+          "answer": [
+            "librarian"
+          ],
+          "sense_key": "librarian-arian-suffix-network",
+          "domain": "arian-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/librarian"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "vegetarian",
+          "pos": "noun / adjective",
+          "definition_zh": "不吃肉和鱼的人；也可形容不含肉、鱼的饮食或食物",
+          "definition_en": "A person who does not eat meat or fish; also describing food or a diet without meat or fish.",
+          "example_en": "My sister has been a vegetarian since she was sixteen.",
+          "example_zh": "我姐姐从十六岁起就一直吃素。",
+          "prompt": "My sister has been a ___ since she was sixteen.",
+          "answer": [
+            "vegetarian"
+          ],
+          "sense_key": "vegetarian-arian-suffix-network",
+          "domain": "arian-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/vegetarian"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "humanitarian",
+          "pos": "noun / adjective",
+          "definition_zh": "关心并致力于改善他人福祉的人；也可形容与人道援助有关的",
+          "definition_en": "A person who works to improve the welfare of others; also relating to such work or aid.",
+          "example_en": "The surgeon was praised as a humanitarian for treating refugees without charge.",
+          "example_zh": "这位外科医生因免费为难民治疗而被称赞为人道主义者。",
+          "prompt": "The surgeon was praised as a ___ for treating refugees without charge.",
+          "answer": [
+            "humanitarian"
+          ],
+          "sense_key": "humanitarian-arian-suffix-network",
+          "domain": "arian-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/humanitarian"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "disciplinarian",
+          "pos": "noun",
+          "definition_zh": "严格执行纪律、要求他人遵守规则的人",
+          "definition_en": "A person who enforces strict discipline and expects others to follow the rules.",
+          "example_en": "The new coach was a strict disciplinarian who made the team train every morning.",
+          "example_zh": "新教练是一位严格执行纪律的人，要求全队每天早上训练。",
+          "prompt": "The new coach was a strict ___ who made the team train every morning.",
+          "answer": [
+            "disciplinarian"
+          ],
+          "sense_key": "disciplinarian-arian-suffix-network",
+          "domain": "arian-suffix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/disciplinarian"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "-arian：信奉与主张的人（人称后缀）",
+        "focus": "-arian",
+        "note": "从左向右沿规则学习。根节点是后缀 -arian，表示信奉、支持某种主张的人；三条分支分别通向信奉与主张、纪律执行、图书管理。librarian 的词尾虽与 -arian 同形，历史来源是 library + -an，因此单列一支，不按 -arian 硬拆。",
+        "nodes": [
+          {
+            "word": "librarian",
+            "label": "图书管理员"
+          },
+          {
+            "word": "vegetarian",
+            "label": "素食者"
+          },
+          {
+            "word": "humanitarian",
+            "label": "人道主义者"
+          },
+          {
+            "word": "disciplinarian",
+            "label": "执行纪律者"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "librarian": {
+            "memory": "library（图书馆）的词干 librari- + -an（……的人）：在图书馆工作、管理馆藏的人。",
+            "caution": "librarian 的词尾虽然拼作 -arian，历史来源却是 library + -an（最早约 1710 年）；不要把它硬拆成 libr + arian，本课单列一支说明这个同形现象。",
+            "syllables": [
+              "li",
+              "brar",
+              "i",
+              "an"
+            ],
+            "phonetic": "lai'brєәriәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "librari",
+                "kind": "base",
+                "meaning": "library 的词干（词尾 y 变 i）"
+              },
+              {
+                "text": "an",
+                "kind": "suffix",
+                "meaning": "……的人"
+              }
+            ],
+            "origin_note": "librarian 由 library 加 -an 构成，最早约在 1710 年前后见于英语；拼写时 library 的词尾 y 变为 i。词尾与 -arian 同形，但不是按 -arian 后缀直接派生。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/librarian"
+            ]
+          },
+          "vegetarian": {
+            "memory": "vegetable（蔬菜）的词干 veget- + -arian（信奉、奉行……的人）：奉行素食的人。",
+            "caution": "vegetarian 通常指不吃肉和鱼，但可能吃蛋奶；完全不吃动物制品是 vegan。它也可作形容词，如 vegetarian dishes。",
+            "syllables": [
+              "veg",
+              "e",
+              "tar",
+              "i",
+              "an"
+            ],
+            "phonetic": ".vedʒi'tєәriәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "veget",
+                "kind": "base",
+                "meaning": "vegetable 的词干"
+              },
+              {
+                "text": "arian",
+                "kind": "suffix",
+                "meaning": "信奉、奉行……的人"
+              }
+            ],
+            "origin_note": "vegetarian 由 vegetable 加 -arian 构成，在 1847 年英国素食协会（British Vegetarian Society）成立后流行开来。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/vegetarian",
+              "https://en.wiktionary.org/wiki/-arian"
+            ]
+          },
+          "humanitarian": {
+            "memory": "humanity（人类；人道）的词干 humanit- + -arian（信奉、支持……的人）：关心并帮助人类福祉的人。",
+            "caution": "humanitarian 也常作形容词，如 humanitarian aid（人道援助）；它由 humanity + -arian 构成，可能仿 Unitarian，不是 human + arian 的简单相加。",
+            "syllables": [
+              "hu",
+              "man",
+              "i",
+              "tar",
+              "i",
+              "an"
+            ],
+            "phonetic": "hju:.mæni'tєәriәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "humanit",
+                "kind": "base",
+                "meaning": "humanity 的词干（人类；人道）"
+              },
+              {
+                "text": "arian",
+                "kind": "suffix",
+                "meaning": "信奉、支持……的人"
+              }
+            ],
+            "origin_note": "humanitarian 由 humanity 加 -arian 构成，可能仿照 Unitarian；-arian 在这里表示信奉或支持某种主张的人。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/humanitarian",
+              "https://en.wiktionary.org/wiki/-arian"
+            ]
+          },
+          "disciplinarian": {
+            "memory": "discipline（纪律）去尾 e 后加 -arian（执行、奉行……的人）：严格执行纪律的人。",
+            "caution": "disciplinarian 常带“严厉”色彩，指要求别人守纪律的人；也可作形容词“惩戒性的”，但远不如名词常见。",
+            "syllables": [
+              "dis",
+              "ci",
+              "pli",
+              "nar",
+              "i",
+              "an"
+            ],
+            "phonetic": ".disipli'nєәriәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "disciplin",
+                "kind": "base",
+                "meaning": "discipline 去尾 e 的词干"
+              },
+              {
+                "text": "arian",
+                "kind": "suffix",
+                "meaning": "执行、奉行……的人"
+              }
+            ],
+            "origin_note": "disciplinarian 由 discipline 加 -arian 构成，也可分析为 disciplinary + -an；指执行纪律、严格管教的人。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/disciplinarian",
+              "https://en.wiktionary.org/wiki/-arian"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "arian-root",
+          "nodes": [
+            {
+              "id": "arian-root",
+              "kind": "root",
+              "title": "-arian",
+              "meaning": "信奉、支持……的人 · -ary + -an"
+            },
+            {
+              "id": "belief-rule",
+              "kind": "rule",
+              "title": "信奉与主张",
+              "meaning": "veget- / humanit- + -arian"
+            },
+            {
+              "id": "discipline-rule",
+              "kind": "rule",
+              "title": "纪律执行",
+              "meaning": "disciplin- + -arian"
+            },
+            {
+              "id": "library-rule",
+              "kind": "rule",
+              "title": "图书管理 · 同形后缀",
+              "meaning": "library + -an，拼作 -arian"
+            },
+            {
+              "id": "librarian",
+              "kind": "word",
+              "word": "librarian"
+            },
+            {
+              "id": "vegetarian",
+              "kind": "word",
+              "word": "vegetarian"
+            },
+            {
+              "id": "humanitarian",
+              "kind": "word",
+              "word": "humanitarian"
+            },
+            {
+              "id": "disciplinarian",
+              "kind": "word",
+              "word": "disciplinarian"
+            }
+          ],
+          "edges": [
+            {
+              "source": "arian-root",
+              "target": "belief-rule",
+              "label": "信奉 · 主张",
+              "explanation": "-arian 加在表示某种主张、生活方式或信念的词基后，表示信奉或奉行它的人。",
+              "basis": "grouping"
+            },
+            {
+              "source": "arian-root",
+              "target": "discipline-rule",
+              "label": "执行纪律",
+              "explanation": "discipline 的词干加 -arian，表示严格执行纪律、要求他人守规矩的人。",
+              "basis": "grouping"
+            },
+            {
+              "source": "arian-root",
+              "target": "library-rule",
+              "label": "图书管理 · 同形",
+              "explanation": "librarian 的词尾与 -arian 同形，但历史来源是 library + -an；单列一支，避免误拆成 libr + arian。",
+              "basis": "grouping"
+            },
+            {
+              "source": "belief-rule",
+              "target": "vegetarian",
+              "label": "veget- + -arian",
+              "explanation": "vegetable 的词干 veget- 加 -arian，表示奉行素食的人；该词在 1847 年英国素食协会成立后流行。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "belief-rule",
+              "target": "humanitarian",
+              "label": "humanit- + -arian",
+              "explanation": "humanity 的词干 humanit- 加 -arian，表示信奉人道、关心人类福祉的人；可能仿 Unitarian 构成。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "discipline-rule",
+              "target": "disciplinarian",
+              "label": "disciplin- + -arian",
+              "explanation": "discipline 去尾 e 加 -arian，表示执行纪律、严格管教的人。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "library-rule",
+              "target": "librarian",
+              "label": "librari- + -an",
+              "explanation": "librarian 由 library 加 -an 构成，拼写中词尾 y 变 i；虽然词尾拼作 -arian，但不是按 -arian 后缀直接派生。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "-arian 可追溯到拉丁语 -arius 词干加 -an，也受到古法语 -arien/-erien 与英语 -ary + -an 叠加的影响；核心义是信奉、支持某种主张的人。本课四词中，vegetarian、humanitarian、disciplinarian 可按词基 + -arian 理解；librarian 的历史来源是 library + -an，词尾同形，不能硬拆成 libr + arian。",
+          "stages": [
+            {
+              "label": "拉丁 -arius 词干 + -an",
+              "meaning": "与某类事物相关的人；直接从拉丁词干加 -an 的词"
+            },
+            {
+              "label": "古法语 -arien / -erien",
+              "meaning": "经古法语进入英语的 -arian 词尾"
+            },
+            {
+              "label": "英语 -ary + -an",
+              "meaning": "由 -ary 结尾的英语词加 -an，或按此模式新造"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/-arian",
+            "https://en.wiktionary.org/wiki/librarian",
+            "https://en.wiktionary.org/wiki/vegetarian",
+            "https://en.wiktionary.org/wiki/humanitarian",
+            "https://en.wiktionary.org/wiki/disciplinarian"
+          ]
+        }
+      }
+    }
+  ]
+}

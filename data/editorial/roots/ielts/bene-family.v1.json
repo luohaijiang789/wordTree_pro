@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "bene-family",
+      "version": 1,
+      "title": "bene：好与善词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 bene：核心是拉丁 bene“好、良好地”；再由“善行带来好处”和“善意与祝福”两条分支，分清 benefit、beneficial、benevolent、benediction 的构词和词义边界，不把 benefit 的 -fit 当成现代后缀。",
+      "senses": [
+        {
+          "word": "benefit",
+          "pos": "noun / verb",
+          "definition_zh": "带来好处的事物或帮助；使某人或某事物受益",
+          "definition_en": "An advantage or helpful effect that something provides; to be useful or helpful to someone or something.",
+          "example_en": "One benefit of cycling is that it keeps you fit.",
+          "example_zh": "骑自行车的一个好处是能让你保持健康。",
+          "prompt": "One ___ of cycling is that it keeps you fit.",
+          "answer": [
+            "benefit"
+          ],
+          "sense_key": "benefit-bene-network",
+          "domain": "bene-good-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/benefit"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "benevolent",
+          "pos": "adjective",
+          "definition_zh": "仁慈的；善意的；乐于助人的",
+          "definition_en": "Kind, generous, and wishing to do good to others.",
+          "example_en": "The benevolent old woman donated her savings to the village school.",
+          "example_zh": "那位仁慈的老妇人把积蓄捐给了村里的学校。",
+          "prompt": "The ___ old woman donated her savings to the village school.",
+          "answer": [
+            "benevolent"
+          ],
+          "sense_key": "benevolent-bene-network",
+          "domain": "bene-good-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/benevolent"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "beneficial",
+          "pos": "adjective",
+          "definition_zh": "有益的；有好处、有帮助的",
+          "definition_en": "Having a good or helpful effect on someone or something.",
+          "example_en": "Keeping a daily journal can be beneficial for your mental health.",
+          "example_zh": "坚持写日记对心理健康有益。",
+          "prompt": "Keeping a daily journal can be ___ for your mental health.",
+          "answer": [
+            "beneficial"
+          ],
+          "sense_key": "beneficial-bene-network",
+          "domain": "bene-good-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/beneficial"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "benediction",
+          "pos": "noun",
+          "definition_zh": "祝福；祝祷（尤指宗教仪式结束时的祈福）",
+          "definition_en": "A blessing, especially a prayer asking for God's help and care at the end of a religious service.",
+          "example_en": "The priest raised his hands to give the final benediction.",
+          "example_zh": "牧师举起双手，赐下最后的祝福。",
+          "prompt": "The priest raised his hands to give the final ___.",
+          "answer": [
+            "benediction"
+          ],
+          "sense_key": "benediction-bene-network",
+          "domain": "bene-good-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/benediction"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "bene：好与善词族",
+        "focus": "bene",
+        "note": "从左向右沿规则学习。箭头表示现代可分析的构词或学习分支；benefit 是经古法语借入的历史词形，-fit 不按现代后缀拆解，单独用 historical 边标注。",
+        "nodes": [
+          {
+            "word": "benefit",
+            "label": "益处；使受益"
+          },
+          {
+            "word": "benevolent",
+            "label": "仁慈的；善意的"
+          },
+          {
+            "word": "beneficial",
+            "label": "有益的"
+          },
+          {
+            "word": "benediction",
+            "label": "祝福；祝祷"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "benefit": {
+            "memory": "bene（好）+ fit（古法语 fait“做”的弱化拼写）：做好事带来的好处。",
+            "caution": "benefit 的 -fit 不是现代英语后缀，它来自古法语 bienfait 的拼写演变；不要按 bene + fit 自由造词。作动词时常用 benefit from“从……受益”。",
+            "syllables": [
+              "ben",
+              "e",
+              "fit"
+            ],
+            "phonetic": "'benifit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "bene",
+                "kind": "root",
+                "meaning": "好；善（拉丁 bene）"
+              },
+              {
+                "text": "fit",
+                "kind": "base",
+                "meaning": "古法语 fait / 拉丁 facere“做”的弱化拼写"
+              }
+            ],
+            "origin_note": "benefit 经中古英语和古法语 bienfait“善行”进入英语，并受拉丁 bene- 影响改拼；其来源对应拉丁 benefactum“善行”，由 bene“好”与 facere“做”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/benefit"
+            ]
+          },
+          "benevolent": {
+            "memory": "bene（好）+ vol（愿意）+ -ent（形容词）：怀着好意、愿意行善的。",
+            "caution": "benevolent 形容人或态度，名词是 benevolence“仁慈”；反义词是 malevolent“恶意的”，不要混淆。",
+            "syllables": [
+              "be",
+              "nev",
+              "o",
+              "lent"
+            ],
+            "phonetic": "bi'nevәlәnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "bene",
+                "kind": "root",
+                "meaning": "好；善（拉丁 bene）"
+              },
+              {
+                "text": "vol",
+                "kind": "root",
+                "meaning": "愿意；希望（拉丁 velle）"
+              },
+              {
+                "text": "ent",
+                "kind": "suffix",
+                "meaning": "形容词/分词形式"
+              }
+            ],
+            "origin_note": "benevolent 经古法语 benevolent 借入，来自拉丁 benevolēns，由 bene“好”与 volēns“愿意的”（velle“愿意”）构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/benevolent"
+            ]
+          },
+          "beneficial": {
+            "memory": "bene（好）+ fic（做）+ -ial（形容词）：能带来好处的。",
+            "caution": "beneficial 是形容词，常用 be beneficial to/for；表示“好处”的名词是 benefit。拼写是 bene + fic + ial，不要写成 benefical。",
+            "syllables": [
+              "ben",
+              "e",
+              "fi",
+              "cial"
+            ],
+            "phonetic": ".beni'fiʃәl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "bene",
+                "kind": "root",
+                "meaning": "好；善（拉丁 bene）"
+              },
+              {
+                "text": "fic",
+                "kind": "root",
+                "meaning": "做（拉丁 facere 的弱化形式）"
+              },
+              {
+                "text": "ial",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ],
+            "origin_note": "beneficial 来自拉丁 beneficiālis，源于 beneficium“恩惠、善行”，核心成分是 bene“好”与 facere“做”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/beneficial"
+            ]
+          },
+          "benediction": {
+            "memory": "bene（好）+ dict（说）+ -ion（名词）：说好话、为人祈福。",
+            "caution": "benediction 多指宗教仪式中的祝福或祝祷；日常语境中的“祝福”更常用 blessing。注意拼写是 bene + dict + ion。",
+            "syllables": [
+              "ben",
+              "e",
+              "dic",
+              "tion"
+            ],
+            "phonetic": ".beni'dikʃәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "bene",
+                "kind": "root",
+                "meaning": "好；善（拉丁 bene）"
+              },
+              {
+                "text": "dict",
+                "kind": "root",
+                "meaning": "说（拉丁 dicere）"
+              },
+              {
+                "text": "ion",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "benediction 经中古英语 benediccion 来自拉丁 benedictio，核心是 bene“好”与 dicere“说”，原义与“说好话、祝福”相关。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/benediction"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "bene-root",
+          "nodes": [
+            {
+              "id": "bene-root",
+              "kind": "root",
+              "title": "bene",
+              "meaning": "好；善 · bene"
+            },
+            {
+              "id": "benefit-rule",
+              "kind": "rule",
+              "title": "善行 · 好处",
+              "meaning": "bene + fit / fic（做）"
+            },
+            {
+              "id": "goodwill-rule",
+              "kind": "rule",
+              "title": "善意 · 祝福",
+              "meaning": "bene + vol（愿意）/ dict（说）"
+            },
+            {
+              "id": "benefit",
+              "kind": "word",
+              "word": "benefit"
+            },
+            {
+              "id": "beneficial",
+              "kind": "word",
+              "word": "beneficial"
+            },
+            {
+              "id": "benevolent",
+              "kind": "word",
+              "word": "benevolent"
+            },
+            {
+              "id": "benediction",
+              "kind": "word",
+              "word": "benediction"
+            }
+          ],
+          "edges": [
+            {
+              "source": "bene-root",
+              "target": "benefit-rule",
+              "label": "善行带来的好处",
+              "explanation": "拉丁 bene“好”与表示“做”的成分结合，形成“做好事、带来好处”的词义核心；benefit 经法语借入，beneficial 来自拉丁形容词。",
+              "basis": "grouping"
+            },
+            {
+              "source": "bene-root",
+              "target": "goodwill-rule",
+              "label": "善意与祝福",
+              "explanation": "bene 也可表示“良好地”；与“愿意”“说”结合，表达善意和祝祷。",
+              "basis": "grouping"
+            },
+            {
+              "source": "benefit-rule",
+              "target": "benefit",
+              "label": "古法语 bienfait → benefit",
+              "explanation": "benefit 经中古英语和古法语 bienfait“善行”进入英语，并受拉丁 bene- 影响改拼；现代 -fit 不按后缀拆解。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/benefit"
+              ]
+            },
+            {
+              "source": "benefit-rule",
+              "target": "beneficial",
+              "label": "bene- + fic + -ial",
+              "explanation": "bene-“好”加 fic（拉丁 facere“做”的弱化形式）再加 -ial，表示“带来好处的、有益的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "goodwill-rule",
+              "target": "benevolent",
+              "label": "bene- + vol + -ent",
+              "explanation": "bene-“好”加 vol（拉丁 velle“愿意”）再加 -ent，表示“怀着善意的”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "goodwill-rule",
+              "target": "benediction",
+              "label": "bene- + dict + -ion",
+              "explanation": "bene-“好”加 dict（拉丁 dicere“说”）再加 -ion，表示“说好话、祝福”。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "bene 词族的核心是拉丁 bene“好、良好地”（与 bonus“好的”同源）。benefit 经古法语 bienfait 进入英语；beneficial、benevolent、benediction 分别经拉丁或法语借入。它们都与表示“做、愿意、说”的第二成分结合，但现代拼写中的结合方式不完全等同于英语内部构词。",
+          "stages": [
+            {
+              "label": "拉丁 bene",
+              "meaning": "好；良好地"
+            },
+            {
+              "label": "拉丁复合形式",
+              "meaning": "benefactum“善行”、beneficium“恩惠”、benevolēns“善意的”、benedictio“祝福”"
+            },
+            {
+              "label": "经法语或拉丁进入英语",
+              "meaning": "benefit、beneficial、benevolent、benediction 形成现代词形"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/benefit",
+            "https://en.wiktionary.org/wiki/beneficial",
+            "https://en.wiktionary.org/wiki/benevolent",
+            "https://en.wiktionary.org/wiki/benediction"
+          ]
+        }
+      }
+    }
+  ]
+}

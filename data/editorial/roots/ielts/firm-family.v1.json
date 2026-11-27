@@ -57,7 +57,7 @@
           "definition_en": "To state firmly and publicly that something is true.",
           "example_en": "The director affirmed her commitment to the project in front of the whole team.",
           "example_zh": "主管在全体团队面前申明她对这个项目的承诺。",
-          "prompt": "The director ___ her commitment to the project in front of the whole team.",
+          "prompt": "The director will ___ her commitment to the project in front of the whole team.",
           "answer": [
             "affirm"
           ],

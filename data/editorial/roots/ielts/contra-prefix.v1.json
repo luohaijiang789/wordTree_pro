@@ -1,0 +1,346 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "contra-prefix",
+      "version": 1,
+      "title": "contra-：反对与相反前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 contra-：核心是拉丁 contra“反对、相反”。contradict 是反着说、与……矛盾；contrast 是相对而立、放在一起显出差异；contracept 是从 contraception 逆构的“避孕”动词；contraband 原指违反禁令流通的货物。四个词的第二成分来源不同，不硬套成同一条现代构词规则。",
+      "senses": [
+        {
+          "word": "contradict",
+          "pos": "verb",
+          "definition_zh": "反驳；与……相矛盾、相抵触",
+          "definition_en": "To say that something is wrong or untrue; to be inconsistent with something.",
+          "example_en": "The new evidence contradicts the story he told the police.",
+          "example_zh": "新证据与他告诉警方的说法相矛盾。",
+          "prompt": "The new evidence ___ the story he told the police.",
+          "answer": [
+            "contradict"
+          ],
+          "sense_key": "contradict-contra-prefix-network",
+          "domain": "contra-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/contradict"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "contrast",
+          "pos": "noun / verb",
+          "definition_zh": "差异；对比；（作动词）把两者放在一起比较，或形成对照",
+          "definition_en": "A clear difference between things; to compare things so that their differences become clear.",
+          "example_en": "The contrast between the two designs is easy to see.",
+          "example_zh": "这两种设计之间的差异很容易看出来。",
+          "prompt": "The ___ between the two designs is easy to see.",
+          "answer": [
+            "contrast"
+          ],
+          "sense_key": "contrast-contra-prefix-network",
+          "domain": "contra-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/contrast"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "contracept",
+          "pos": "verb",
+          "definition_zh": "避孕；（使）避免受孕",
+          "definition_en": "To use contraception; to prevent conception.",
+          "example_en": "The clinic offers advice to couples who want to contracept.",
+          "example_zh": "诊所向希望避孕的夫妇提供建议。",
+          "prompt": "The clinic offers advice to couples who want to ___.",
+          "answer": [
+            "contracept"
+          ],
+          "sense_key": "contracept-contra-prefix-network",
+          "domain": "contra-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/contracept"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "contraband",
+          "pos": "noun / adjective",
+          "definition_zh": "违禁品；走私货物（作形容词时指禁运的、非法买卖的）",
+          "definition_en": "Goods that are imported or exported illegally; (as an adjective) forbidden or smuggled.",
+          "example_en": "Customs officers seized the contraband at the border.",
+          "example_zh": "海关官员在边境查获了这些违禁品。",
+          "prompt": "Customs officers seized the ___ at the border.",
+          "answer": [
+            "contraband"
+          ],
+          "sense_key": "contraband-contra-prefix-network",
+          "domain": "contra-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/contraband"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "contra-：反对与相反前缀",
+        "focus": "contra-",
+        "note": "从左向右沿规则学习。箭头表示现代分析或历史借入：contradict 的 contra + dict 较为透明；contrast 经法语借入，来自拉丁 contrāstāre；contraband 经西班牙语、意大利语进入英语，第二成分不是现代英语的 band；contracept 是从 contraception 逆构的动词。",
+        "nodes": [
+          {
+            "word": "contradict",
+            "label": "反驳；与……矛盾"
+          },
+          {
+            "word": "contrast",
+            "label": "对比；差异"
+          },
+          {
+            "word": "contracept",
+            "label": "避孕"
+          },
+          {
+            "word": "contraband",
+            "label": "违禁品；走私"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "contradict": {
+            "memory": "contra-（相反）+ dict（说）：反着说 → 反驳、与……矛盾。",
+            "caution": "contradict 是动词；contradiction 是名词，contradictory 是形容词。注意与 contrast 区分：contradict 指互相矛盾，contrast 指并置比较差异。",
+            "syllables": [
+              "con",
+              "tra",
+              "dict"
+            ],
+            "phonetic": ".kɒntrә'dikt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "contra",
+                "kind": "prefix",
+                "meaning": "相反；反对"
+              },
+              {
+                "text": "dict",
+                "kind": "root",
+                "meaning": "说（拉丁 dicere）"
+              }
+            ],
+            "origin_note": "来自拉丁 contrādictus，是 contrādīcō“反着说”的过去分词；该动词由 contra“反对”与 dicere“说”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/contradict"
+            ]
+          },
+          "contrast": {
+            "memory": "contra-（相对；相反）+ 拉丁 stare（站立）：相对而立 → 放在一起显出差异。",
+            "caution": "作名词时重音通常在前（CON-trast），作动词时在后（con-TRAST）；本课 ECDICT 记音对应动词读法。不要与 contradict（互相矛盾）混用。",
+            "syllables": [
+              "con",
+              "trast"
+            ],
+            "phonetic": "kәn'træst",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "contra",
+                "kind": "prefix",
+                "meaning": "相对；相反"
+              },
+              {
+                "text": "st",
+                "kind": "base",
+                "meaning": "拉丁 stare“站立”的词干残留"
+              }
+            ],
+            "origin_note": "经法语 contraster 借入，来自拉丁 contrāstāre“抵抗、站立对抗”，由 contra“反对”与 stare“站立”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/contrast"
+            ]
+          },
+          "contracept": {
+            "memory": "contra-（反对）+ cept（取；受孕，来自拉丁 capere）：对抗受孕 → 避孕。",
+            "caution": "contracept 是从 contraception 逆构出的动词，比名词 contraception 和形容词/名词 contraceptive 少见；日常更常说 use contraception 或 use contraceptives。",
+            "syllables": [
+              "con",
+              "tra",
+              "cept"
+            ],
+            "phonetic": "'kɔntrәsept",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "contra",
+                "kind": "prefix",
+                "meaning": "反对；对抗"
+              },
+              {
+                "text": "cept",
+                "kind": "base",
+                "meaning": "取；受孕（拉丁 capere）"
+              }
+            ],
+            "origin_note": "contracept 是 20 世纪从 contraception 逆构（back-formation）出的动词；contraception 由 contra-“反对”与 conception“受孕”构成，后者源于拉丁 concipere（capere“取”）。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/contracept",
+              "https://en.wiktionary.org/wiki/contraception"
+            ]
+          },
+          "contraband": {
+            "memory": "contra-（违反；反对）+ band（意大利语 bando“禁令”）：违反禁令流通的货物 → 违禁品。",
+            "caution": "contraband 里的 band 来自意大利语 bando“禁令”，不是英语 band“带子、乐队”；不要把 contraband 当作现代 contra- + band 的自由组合。",
+            "syllables": [
+              "con",
+              "tra",
+              "band"
+            ],
+            "phonetic": "'kɒntrәbænd",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "contra",
+                "kind": "prefix",
+                "meaning": "违反；反对"
+              },
+              {
+                "text": "band",
+                "kind": "base",
+                "meaning": "禁令（意大利语 bando）"
+              }
+            ],
+            "origin_note": "经西班牙语 contrabanda（现代 contrabando）借入，可追溯到意大利语 contrabando，由 contra“反对”与 bando“禁令”构成；法语 contrebande 也影响了词形。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/contraband"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "contra-root",
+          "nodes": [
+            {
+              "id": "contra-root",
+              "kind": "root",
+              "title": "contra-",
+              "meaning": "反对；相反 · 拉丁 contra"
+            },
+            {
+              "id": "oppose-rule",
+              "kind": "rule",
+              "title": "相抗 · 相对",
+              "meaning": "contra- + dict（说）/ stare（站立）"
+            },
+            {
+              "id": "prevent-rule",
+              "kind": "rule",
+              "title": "阻止 · 违禁",
+              "meaning": "contra- + cept（取）/ bando（禁令）"
+            },
+            {
+              "id": "contradict",
+              "kind": "word",
+              "word": "contradict"
+            },
+            {
+              "id": "contrast",
+              "kind": "word",
+              "word": "contrast"
+            },
+            {
+              "id": "contracept",
+              "kind": "word",
+              "word": "contracept"
+            },
+            {
+              "id": "contraband",
+              "kind": "word",
+              "word": "contraband"
+            }
+          ],
+          "edges": [
+            {
+              "source": "contra-root",
+              "target": "oppose-rule",
+              "label": "言语与位置的对立",
+              "explanation": "contra- 的核心是“相反、相对”：contradict 是反着说，contrast 是相对而立、显出差异。",
+              "basis": "grouping"
+            },
+            {
+              "source": "contra-root",
+              "target": "prevent-rule",
+              "label": "阻止与违反禁令",
+              "explanation": "contra- 也可表示对抗某种过程或规定：contracept 阻止受孕，contraband 是违反禁令流通的货物。",
+              "basis": "grouping"
+            },
+            {
+              "source": "oppose-rule",
+              "target": "contradict",
+              "label": "contra- + dict（说）",
+              "explanation": "contra-“相反”+ 拉丁 dicere“说”的词干 dict-，得到“反着说、与……矛盾”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "oppose-rule",
+              "target": "contrast",
+              "label": "contra- + stare（站立）",
+              "explanation": "contrast 经法语 contraster 借入，来自拉丁 contrāstāre“抵抗、站立对抗”，由 contra“相对”与 stare“站立”构成；现代英语中 st- 不是可自由组合的成分。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/contrast"
+              ]
+            },
+            {
+              "source": "prevent-rule",
+              "target": "contracept",
+              "label": "contra- + cept（取）",
+              "explanation": "contra-“反对”+ cept（拉丁 capere“取”，与 conception 同源）；contracept 是从 contraception/contraceptive 逆构出的动词，表示避孕。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "prevent-rule",
+              "target": "contraband",
+              "label": "contra- + bando（禁令）",
+              "explanation": "contraband 经西班牙语 contrabanda 借入，可追溯到意大利语 contrabando，由 contra-“反对”与 bando“禁令”构成；band 不是英语“带子”。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/contraband"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "contra- 源自拉丁 contra“反对、相反”。contradict 保留较清晰的 contra + dicere“说”结构；contrast 经法语借入，来自拉丁 contrāstāre；contraband 经西班牙语、意大利语进入英语，第二成分 bando 表示“禁令”；contracept 是 20 世纪从 contraception 逆构的动词。四个词的现代形式都可从 contra- 入手，但不能把第二成分都当成现代英语自由词素。",
+          "stages": [
+            {
+              "label": "拉丁 contra",
+              "meaning": "反对；相对；相反"
+            },
+            {
+              "label": "法语、西班牙语与意大利语借入",
+              "meaning": "contrast、contraband 等整体进入英语"
+            },
+            {
+              "label": "现代分析与逆构",
+              "meaning": "contradict 的 contra + dict 较透明；contracept 从 contraception 逆构"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/contra-",
+            "https://en.wiktionary.org/wiki/contradict",
+            "https://en.wiktionary.org/wiki/contrast",
+            "https://en.wiktionary.org/wiki/contracept",
+            "https://en.wiktionary.org/wiki/contraband"
+          ]
+        }
+      }
+    }
+  ]
+}

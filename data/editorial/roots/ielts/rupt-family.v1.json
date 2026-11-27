@@ -38,7 +38,7 @@
           "definition_en": "To interrupt and prevent something from continuing in its normal way.",
           "example_en": "Heavy snow disrupted train services across the region.",
           "example_zh": "大雪扰乱了整个地区的铁路服务。",
-          "prompt": "Heavy snow ___ train services across the region.",
+          "prompt": "Heavy snow may ___ train services across the region.",
           "answer": [
             "disrupt"
           ],

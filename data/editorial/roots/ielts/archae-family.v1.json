@@ -1,0 +1,436 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "archae-family",
+      "version": 1,
+      "title": "archae：古代与考古词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 archae：核心是希腊语 arkhaios“古代的”。archaeology 是通过古代遗存研究人类过去的学科，archaeologist、archaeological、archaeologically 是它的派生词；archaic 指古老、古体的形式，词干拼作 archa-。",
+      "senses": [
+        {
+          "word": "archaeology",
+          "pos": "noun",
+          "definition_zh": "通过古代遗迹、器物和建筑研究过去人类社会的学科",
+          "definition_en": "The study of past human societies through the remains they left, such as tools, buildings, and burial sites.",
+          "example_en": "She chose archaeology because she wanted to understand how people lived thousands of years ago.",
+          "example_zh": "她选择考古学，是因为想了解几千年前人们的生活。",
+          "prompt": "She chose ___ because she wanted to understand how people lived thousands of years ago.",
+          "answer": [
+            "archaeology"
+          ],
+          "sense_key": "archaeology-archae-network",
+          "domain": "archae-ancient-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/archaeology"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "archaic",
+          "pos": "adjective",
+          "definition_zh": "属于更早时代、如今不再日常使用的；古体的",
+          "definition_en": "Belonging to an earlier period and no longer used in ordinary modern language; old-fashioned.",
+          "example_en": "The legal document contains archaic wording that confuses most modern readers.",
+          "example_zh": "这份法律文件含有古旧措辞，使大多数现代读者感到困惑。",
+          "prompt": "The legal document contains ___ wording that confuses most modern readers.",
+          "answer": [
+            "archaic"
+          ],
+          "sense_key": "archaic-archae-network",
+          "domain": "archae-ancient-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/archaic"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "archaeologist",
+          "pos": "noun",
+          "definition_zh": "通过发掘和分析古代遗存研究过去人类社会的专业人员",
+          "definition_en": "A person who studies past human societies by excavating and analyzing the remains they left.",
+          "example_en": "The archaeologist cleaned each piece of pottery before cataloguing it.",
+          "example_zh": "考古学家在编目前清理了每一件陶器。",
+          "prompt": "The ___ cleaned each piece of pottery before cataloguing it.",
+          "answer": [
+            "archaeologist"
+          ],
+          "sense_key": "archaeologist-archae-network",
+          "domain": "archae-ancient-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/archaeologist"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "archaeological",
+          "pos": "adjective",
+          "definition_zh": "与考古学研究或古代遗存有关的",
+          "definition_en": "Relating to archaeology or to the study of ancient remains.",
+          "example_en": "The team reported several archaeological discoveries in the coastal cave.",
+          "example_zh": "该团队报告了在海岸洞穴中的多项考古发现。",
+          "prompt": "The team reported several ___ discoveries in the coastal cave.",
+          "answer": [
+            "archaeological"
+          ],
+          "sense_key": "archaeological-archae-network",
+          "domain": "archae-ancient-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/archaeological"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "archaeologically",
+          "pos": "adverb",
+          "definition_zh": "从考古学的角度；在考古学意义上",
+          "definition_en": "In a way that relates to archaeology or is judged from an archaeological point of view.",
+          "example_en": "The region is archaeologically significant because it contains settlements from three different periods.",
+          "example_zh": "该地区在考古学上意义重大，因为这里有来自三个不同时期的聚落。",
+          "prompt": "The region is ___ significant because it contains settlements from three different periods.",
+          "answer": [
+            "archaeologically"
+          ],
+          "sense_key": "archaeologically-archae-network",
+          "domain": "archae-ancient-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/archaeologically"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "archae：古代与考古词族",
+        "focus": "archae",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；archaeology 是希腊语复合词的整体借入，现代按 archaeo- + -logy 理解；archaic 中 archae- 拼作 archa-，属同一来源的拼写变化。",
+        "nodes": [
+          {
+            "word": "archaeology",
+            "label": "考古学"
+          },
+          {
+            "word": "archaic",
+            "label": "古老的；古体的"
+          },
+          {
+            "word": "archaeologist",
+            "label": "考古学家"
+          },
+          {
+            "word": "archaeological",
+            "label": "考古学的"
+          },
+          {
+            "word": "archaeologically",
+            "label": "从考古学角度"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "archaeology": {
+            "memory": "archae（古代）+ -ology（学科）：研究古代遗存的学科。",
+            "caution": "archaeology 是学科名；具体研究地点或实物时应搭配 fieldwork、site、remains 等词，不要把它当作“文物”本身。",
+            "syllables": [
+              "ar",
+              "chae",
+              "o",
+              "lo",
+              "gy"
+            ],
+            "phonetic": ".ɑ:ki'ɒlәdʒi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "archae",
+                "kind": "root",
+                "meaning": "古代"
+              },
+              {
+                "text": "ology",
+                "kind": "suffix",
+                "meaning": "学科；研究"
+              }
+            ],
+            "origin_note": "archaeology 直接来自希腊语 ἀρχαιολογία，由 ἀρχαῖος“古代的”和 λόγος“论述、研究”构成；英语按 archaeo- + -logy 理解其现代形式。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/archaeology"
+            ]
+          },
+          "archaic": {
+            "memory": "archa-（古代，archae- 的拼写变体）+ -ic（形容词）：属于古代形式的。",
+            "caution": "archaic 多指语言、制度或观念过时，也可指“古老的”；不要与 archaeology（考古学）混用。",
+            "syllables": [
+              "ar",
+              "cha",
+              "ic"
+            ],
+            "phonetic": "ɑ:'keiik",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "archa",
+                "kind": "root",
+                "meaning": "古代（archae- 的拼写变体）"
+              },
+              {
+                "text": "ic",
+                "kind": "suffix",
+                "meaning": "形容词后缀"
+              }
+            ],
+            "origin_note": "archaic 经法语 archaïque 进入英语，词源可回溯到希腊语 ἀρχαϊκός“老式的”，与 ἀρχαῖος“古代的”同源。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/archaic"
+            ]
+          },
+          "archaeologist": {
+            "memory": "archaeology + -ist：从事考古研究的人。",
+            "caution": "archaeologist 指人；archaeology 指学科；archaeological 是形容词。",
+            "syllables": [
+              "ar",
+              "chae",
+              "ol",
+              "o",
+              "gist"
+            ],
+            "phonetic": ".ɑ:ki'ɒlәdʒist",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "archae",
+                "kind": "root",
+                "meaning": "古代"
+              },
+              {
+                "text": "olog",
+                "kind": "base",
+                "meaning": "学科词干，来自 -ology"
+              },
+              {
+                "text": "ist",
+                "kind": "suffix",
+                "meaning": "从事……的人"
+              }
+            ],
+            "origin_note": "由 archaeology 加 -ist 构成，-y 变为 -i；archaeology 来自希腊语 ἀρχαιολογία。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/archaeologist"
+            ]
+          },
+          "archaeological": {
+            "memory": "archaeology + -ical：与考古学有关的。",
+            "caution": "archaeological 是形容词；archaeologist 是人；不要漏掉 -chae- 中的 e。",
+            "syllables": [
+              "ar",
+              "chae",
+              "o",
+              "log",
+              "i",
+              "cal"
+            ],
+            "phonetic": ".ɑ:kiә'lɒdʒikl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "archae",
+                "kind": "root",
+                "meaning": "古代"
+              },
+              {
+                "text": "olog",
+                "kind": "base",
+                "meaning": "学科词干，来自 -ology"
+              },
+              {
+                "text": "ical",
+                "kind": "suffix",
+                "meaning": "形容词后缀"
+              }
+            ],
+            "origin_note": "由 archaeology 加 -ical 构成，-y 变为 -ical；词源回到希腊语 ἀρχαιολογία。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/archaeological"
+            ]
+          },
+          "archaeologically": {
+            "memory": "archaeological + -ly：以考古学的方式或角度。",
+            "caution": "archaeologically 是副词，常修饰 important、significant 等形容词；不要用它代替名词 archaeology。",
+            "syllables": [
+              "ar",
+              "chae",
+              "o",
+              "log",
+              "i",
+              "cal",
+              "ly"
+            ],
+            "phonetic_note": "本机固定 ECDICT 快照未提供该词记音，故省略音标；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "archae",
+                "kind": "root",
+                "meaning": "古代"
+              },
+              {
+                "text": "olog",
+                "kind": "base",
+                "meaning": "学科词干，来自 -ology"
+              },
+              {
+                "text": "ical",
+                "kind": "suffix",
+                "meaning": "形容词后缀"
+              },
+              {
+                "text": "ly",
+                "kind": "suffix",
+                "meaning": "副词后缀"
+              }
+            ],
+            "origin_note": "由 archaeological 加 -ly 构成；词源回到希腊语 ἀρχαιολογία。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/archaeologically"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "archae-root",
+          "nodes": [
+            {
+              "id": "archae-root",
+              "kind": "root",
+              "title": "archae",
+              "meaning": "古代 · 希腊 arkhaios"
+            },
+            {
+              "id": "ancient-study",
+              "kind": "rule",
+              "title": "研究古代",
+              "meaning": "archae- + -ology：考古学及其派生"
+            },
+            {
+              "id": "ancient-form",
+              "kind": "rule",
+              "title": "古代形态",
+              "meaning": "archa- + -ic：古老、古体"
+            },
+            {
+              "id": "archaeology",
+              "kind": "word",
+              "word": "archaeology"
+            },
+            {
+              "id": "archaeologist",
+              "kind": "word",
+              "word": "archaeologist"
+            },
+            {
+              "id": "archaeological",
+              "kind": "word",
+              "word": "archaeological"
+            },
+            {
+              "id": "archaeologically",
+              "kind": "word",
+              "word": "archaeologically"
+            },
+            {
+              "id": "archaic",
+              "kind": "word",
+              "word": "archaic"
+            }
+          ],
+          "edges": [
+            {
+              "source": "archae-root",
+              "target": "ancient-study",
+              "label": "archae · 研究古代",
+              "explanation": "archae 表示“古代”；把它与表示学科的后缀组合，得到研究古代遗存的词族。",
+              "basis": "grouping"
+            },
+            {
+              "source": "archae-root",
+              "target": "ancient-form",
+              "label": "archa · 古代形态",
+              "explanation": "archa- 是 archae- 在形容词 archaic 中的拼写形式，核心仍指“古代”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ancient-study",
+              "target": "archaeology",
+              "label": "archae + -ology",
+              "explanation": "archae“古代”加 -ology“学科”，构成 archaeology“考古学”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "archaeology",
+              "target": "archaeologist",
+              "label": "archaeology → -ist",
+              "explanation": "archaeology 加 -ist 表示从事考古研究的人；拼写中 -y 变为 -i。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "archaeology",
+              "target": "archaeological",
+              "label": "archaeology → -ical",
+              "explanation": "archaeology 加 -ical 构成形容词；拼写中 -y 变为 -ical，表示与考古学有关的。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "archaeological",
+              "target": "archaeologically",
+              "label": "archaeological + -ly",
+              "explanation": "archaeological 加 -ly 构成副词，表示从考古学角度。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "ancient-form",
+              "target": "archaic",
+              "label": "archa- + -ic",
+              "explanation": "archa-（archae- 的拼写变体）加 -ic 构成形容词，表示古老、古体的。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "archae/archa 的核心是希腊语 ἀρχαῖος (arkhaios)“古代的”。archaeology 直接借自希腊语 ἀρχαιολογία（ἀρχαῖος + λόγος“论述、研究”）；archaic 经法语 archaïque 来自希腊语 ἀρχαϊκός。archaeologist、archaeological、archaeologically 是英语内部依次加后缀形成的派生词，不是另一批独立借词。",
+          "stages": [
+            {
+              "label": "希腊语 ἀρχαῖος",
+              "meaning": "古代的；arkhaios"
+            },
+            {
+              "label": "希腊语复合与派生",
+              "meaning": "ἀρχαιολογία“古代研究”；ἀρχαϊκός“老式的”"
+            },
+            {
+              "label": "进入英语",
+              "meaning": "archaeology 直接借入；archaic 经法语 archaïque"
+            },
+            {
+              "label": "现代派生",
+              "meaning": "-ist、-ical、-ly 构成考古学词族"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/archaeology",
+            "https://en.wiktionary.org/wiki/archaic",
+            "https://en.wiktionary.org/wiki/archaeologist",
+            "https://en.wiktionary.org/wiki/archaeological",
+            "https://en.wiktionary.org/wiki/archaeologically"
+          ]
+        }
+      }
+    }
+  ]
+}

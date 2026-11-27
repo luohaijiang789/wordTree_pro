@@ -904,7 +904,7 @@
             ]
           },
           "antibiotic": {
-            "memory": "anti-（对抗）+ bio（生命）+ -tic：对抗微生物生命的药物。",
+            "memory": "anti-（对抗）+ biot（生命）+ -ic：对抗微生物生命的药物。",
             "caution": "antibiotic 主要针对细菌，不针对病毒；日常说“消炎药”不等同于抗生素。",
             "syllables": [
               "an",
@@ -914,7 +914,7 @@
               "ic"
             ],
             "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
-            "origin_note": "由 anti- + bio- + -tic 构成；bio- 来自希腊 bios“生命”。",
+            "origin_note": "借自法语 antibiotique，来自 anti- + biotic（希腊 biōtikos，源于 bios“生命”）；现代拼写可分析为 anti- + biot- + -ic。",
             "origin_evidence": [
               "https://en.wiktionary.org/wiki/antibiotic"
             ],
@@ -923,22 +923,22 @@
               {
                 "text": "anti",
                 "kind": "prefix",
-                "meaning": "反对；对抗"
+                "meaning": "对抗"
               },
               {
-                "text": "bio",
+                "text": "biot",
                 "kind": "root",
-                "meaning": "生命"
+                "meaning": "生命（bio- 在 -ic 前的词干形式）"
               },
               {
-                "text": "tic",
+                "text": "ic",
                 "kind": "suffix",
                 "meaning": "形容词/名词形式"
               }
             ]
           },
           "probiotic": {
-            "memory": "pro-（支持/为了）+ bio（生命）+ -tic：支持生命/有益菌群的。",
+            "memory": "pro-（支持）+ biot（生命）+ -ic：支持有益微生物的产品或成分。",
             "caution": "probiotic 指补充有益微生物的产品或成分；它不是“所有细菌都有益”的意思。",
             "syllables": [
               "pro",
@@ -947,7 +947,7 @@
               "ic"
             ],
             "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
-            "origin_note": "由 pro- + bio- + -tic 构成；bio- 来自希腊 bios“生命”。",
+            "origin_note": "pro- + biotic（希腊 biōtikos，源于 bios“生命”）；不是 pro- + bio- + -tic。",
             "origin_evidence": [
               "https://en.wiktionary.org/wiki/probiotic"
             ],
@@ -959,12 +959,12 @@
                 "meaning": "支持；为了"
               },
               {
-                "text": "bio",
+                "text": "biot",
                 "kind": "root",
-                "meaning": "生命"
+                "meaning": "生命（bio- 在 -ic 前的词干形式）"
               },
               {
-                "text": "tic",
+                "text": "ic",
                 "kind": "suffix",
                 "meaning": "形容词/名词形式"
               }
@@ -1378,15 +1378,15 @@
             {
               "source": "products-rule",
               "target": "antibiotic",
-              "label": "anti + bio + -tic",
-              "explanation": "对抗微生物生命的药物。",
+              "label": "anti- + biot- + -ic",
+              "explanation": "anti-“对抗”+ biot-“生命”+ -ic；biot- 是 bio- 在 -ic 前的词干形式，不把 -tic 当独立后缀。",
               "basis": "modern_form"
             },
             {
               "source": "products-rule",
               "target": "probiotic",
-              "label": "pro + bio + -tic",
-              "explanation": "支持有益微生物的产品或成分。",
+              "label": "pro- + biot- + -ic",
+              "explanation": "pro-“支持”+ biot-“生命”+ -ic；biot- 是 bio- 在 -ic 前的词干形式。",
               "basis": "modern_form"
             },
             {

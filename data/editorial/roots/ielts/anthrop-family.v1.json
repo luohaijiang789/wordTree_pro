@@ -1,0 +1,378 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "anthrop-family",
+      "version": 1,
+      "title": "anthrop：人类词族与爱恨分支",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 anthrop：核心是希腊语 anthrōpos“人类”；再由“研究人类”“关爱人类”“厌弃人类”三条分支，分清 anthropology、anthropologist、philanthropy、misanthropy 的构词和词义边界。",
+      "senses": [
+        {
+          "word": "anthropology",
+          "pos": "noun",
+          "definition_zh": "研究人类社会、文化及其发展的学科",
+          "definition_en": "The study of human societies, cultures, and their development.",
+          "example_en": "Anthropology helps us understand how different societies organize family life.",
+          "example_zh": "人类学帮助我们理解不同社会如何组织家庭生活。",
+          "prompt": "___ helps us understand how different societies organize family life.",
+          "answer": [
+            "anthropology"
+          ],
+          "sense_key": "anthropology-anthrop-network",
+          "domain": "anthrop-human-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/anthropology"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "anthropologist",
+          "pos": "noun",
+          "definition_zh": "研究人类学的人；人类学家",
+          "definition_en": "A person who studies anthropology.",
+          "example_en": "The anthropologist spent two years living with a remote community.",
+          "example_zh": "这位人类学家在一个偏远社区生活了两年。",
+          "prompt": "The ___ spent two years living with a remote community.",
+          "answer": [
+            "anthropologist"
+          ],
+          "sense_key": "anthropologist-anthrop-network",
+          "domain": "anthrop-human-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/anthropologist"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "philanthropy",
+          "pos": "noun",
+          "definition_zh": "为改善他人生活而捐赠钱财或提供帮助的行为；慈善事业",
+          "definition_en": "The practice of giving money or help to people in need.",
+          "example_en": "Her philanthropy funded a new library for the village.",
+          "example_zh": "她的慈善捐赠为这个村庄建起了一座新图书馆。",
+          "prompt": "Her ___ funded a new library for the village.",
+          "answer": [
+            "philanthropy"
+          ],
+          "sense_key": "philanthropy-anthrop-network",
+          "domain": "anthrop-human-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/philanthropy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "misanthropy",
+          "pos": "noun",
+          "definition_zh": "厌恶人类、不愿与人交往的态度",
+          "definition_en": "A dislike of humankind and a tendency to avoid other people.",
+          "example_en": "The novel's narrator hides his misanthropy behind dry humour.",
+          "example_zh": "小说的叙述者用冷幽默掩饰自己对人类的厌恶。",
+          "prompt": "The novel's narrator hides his ___ behind dry humour.",
+          "answer": [
+            "misanthropy"
+          ],
+          "sense_key": "misanthropy-anthrop-network",
+          "domain": "anthrop-human-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/misanthropy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "anthrop：人类词族与爱恨分支",
+        "focus": "anthrop",
+        "note": "从左向右沿规则学习。箭头区分现代可分析的构词与古典整体借词：anthropology 可按 anthropo- + -logy 理解，anthropologist 由它加 -ist 构成；philanthropy 和 misanthropy 是带希腊语成分的历史借词，不当作现代英语的自由拼接。",
+        "nodes": [
+          {
+            "word": "anthropology",
+            "label": "人类学"
+          },
+          {
+            "word": "anthropologist",
+            "label": "人类学家"
+          },
+          {
+            "word": "philanthropy",
+            "label": "慈善事业"
+          },
+          {
+            "word": "misanthropy",
+            "label": "厌恶人类"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "anthropology": {
+            "memory": "anthropo-（人类）+ -logy（学科）：研究人类的学问。",
+            "caution": "anthropology 是学科名称，研究者是 anthropologist；-logy 表示“学科、研究”，不要与 logic“逻辑”混为一谈。",
+            "syllables": [
+              "an",
+              "thro",
+              "pol",
+              "o",
+              "gy"
+            ],
+            "phonetic": ".ænθrә'pɒlәdʒi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "anthropo",
+                "kind": "root",
+                "meaning": "人类（希腊语 anthrōpos 的构词形式）"
+              },
+              {
+                "text": "logy",
+                "kind": "suffix",
+                "meaning": "学科；研究"
+              }
+            ],
+            "origin_note": "anthropology 经新拉丁语 anthropologia 进入英语，成分来自希腊语 anthrōpos“人类”与 -logia“研究、学科”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/anthropology"
+            ]
+          },
+          "anthropologist": {
+            "memory": "anthropology 去掉词尾 -y，加 -ist（从事……的人）：研究人类学的人。",
+            "caution": "anthropologist 指人，anthropology 指学科；拼写变化是 -logy → -logist。",
+            "syllables": [
+              "an",
+              "thro",
+              "pol",
+              "o",
+              "gist"
+            ],
+            "phonetic": ".ænθrә'pɒlәdʒist",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "anthropo",
+                "kind": "root",
+                "meaning": "人类（希腊语 anthrōpos 的构词形式）"
+              },
+              {
+                "text": "logist",
+                "kind": "suffix",
+                "meaning": "从事某学科研究的人"
+              }
+            ],
+            "origin_note": "由 anthropology 加 -ist 构成，-logy 在派生中写作 -logist。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/anthropologist"
+            ]
+          },
+          "philanthropy": {
+            "memory": "phil-（爱）+ anthrop（人类）+ -y（名词）：爱人类 → 慈善事业。",
+            "caution": "phil- 来自希腊语 philos“爱”，不是英语 fill；philanthropy 是整体借词，不要按现代英语自由拼造。",
+            "syllables": [
+              "phi",
+              "lan",
+              "thro",
+              "py"
+            ],
+            "phonetic": "fi'lænθrәpi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "phil",
+                "kind": "root",
+                "meaning": "爱（希腊语 philos）"
+              },
+              {
+                "text": "anthrop",
+                "kind": "root",
+                "meaning": "人类（希腊语 anthrōpos）"
+              },
+              {
+                "text": "y",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "源自希腊语 philanthrōpia，philos“爱”+ anthrōpos“人类”，经晚期拉丁语 philanthropia 进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/philanthropy"
+            ]
+          },
+          "misanthropy": {
+            "memory": "mis-（希腊语 misein“恨”）+ anthrop（人类）+ -y（名词）：恨人类 → 厌恶人类。",
+            "caution": "这里的 mis- 表示“恨”，不是英语 mis-“错误”；misanthropy 不是“错误的人类”，也不要与 philanthropy“爱人类”混淆。",
+            "syllables": [
+              "mis",
+              "an",
+              "thro",
+              "py"
+            ],
+            "phonetic": "mi'zænθrәpi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "mis",
+                "kind": "prefix",
+                "meaning": "恨（希腊语 misein）"
+              },
+              {
+                "text": "anthrop",
+                "kind": "root",
+                "meaning": "人类（希腊语 anthrōpos）"
+              },
+              {
+                "text": "y",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "源自希腊语 misanthrōpia，misein“恨”+ anthrōpos“人类”，不是英语内部用 mis- 加 anthrop 构成的新词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/misanthropy"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "anthrop-root",
+          "nodes": [
+            {
+              "id": "anthrop-root",
+              "kind": "root",
+              "title": "anthrop",
+              "meaning": "人类 · anthrōpos"
+            },
+            {
+              "id": "study-rule",
+              "kind": "rule",
+              "title": "研究人类",
+              "meaning": "anthropo- + -logy / -logist"
+            },
+            {
+              "id": "love-rule",
+              "kind": "rule",
+              "title": "关爱人类",
+              "meaning": "phil- + anthrop + -y"
+            },
+            {
+              "id": "hate-rule",
+              "kind": "rule",
+              "title": "厌弃人类",
+              "meaning": "mis-（希腊语 misein）+ anthrop + -y"
+            },
+            {
+              "id": "anthropology",
+              "kind": "word",
+              "word": "anthropology"
+            },
+            {
+              "id": "anthropologist",
+              "kind": "word",
+              "word": "anthropologist"
+            },
+            {
+              "id": "philanthropy",
+              "kind": "word",
+              "word": "philanthropy"
+            },
+            {
+              "id": "misanthropy",
+              "kind": "word",
+              "word": "misanthropy"
+            }
+          ],
+          "edges": [
+            {
+              "source": "anthrop-root",
+              "target": "study-rule",
+              "label": "研究人类",
+              "explanation": "anthropo- 表示“人类”，接表示学科的后缀，形成系统研究人类的学问。",
+              "basis": "grouping"
+            },
+            {
+              "source": "anthrop-root",
+              "target": "love-rule",
+              "label": "关爱人类",
+              "explanation": "希腊语 philos 表示“爱”，phil- 与 anthrop- 组合表达对人类的关爱。",
+              "basis": "grouping"
+            },
+            {
+              "source": "anthrop-root",
+              "target": "hate-rule",
+              "label": "厌弃人类",
+              "explanation": "希腊语 misein 表示“恨”，mis- 与 anthrop- 组合表达对人类的厌恶。",
+              "basis": "grouping"
+            },
+            {
+              "source": "study-rule",
+              "target": "anthropology",
+              "label": "anthropo- + -logy",
+              "explanation": "anthropo-“人类”加 -logy“学科”，表示研究人类的学科。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "anthropology",
+              "target": "anthropologist",
+              "label": "anthropology + -ist",
+              "explanation": "anthropology 加 -ist“从事……的人”，-logy 写作 -logist，表示人类学家。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "love-rule",
+              "target": "philanthropy",
+              "label": "phil- + anthrop + -y",
+              "explanation": "源自希腊语 philanthrōpia，philos“爱”加 anthrōpos“人类”；英语整体借入，表示慈善事业。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/philanthropy"
+              ]
+            },
+            {
+              "source": "hate-rule",
+              "target": "misanthropy",
+              "label": "mis- + anthrop + -y",
+              "explanation": "源自希腊语 misanthrōpia，misein“恨”加 anthrōpos“人类”；英语整体借入，表示厌恶人类。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/misanthropy"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "anthrop 词族的核心是希腊语 anthrōpos“人类”。anthropology、anthropologist 是现代学术词，可按 anthropo- + -logy/-logist 分析；philanthropy 与 misanthropy 分别以 philos“爱”和 misein“恨”加 anthrōpos“人类”构成，是经拉丁语进入英语的古典借词。",
+          "stages": [
+            {
+              "label": "希腊语 anthrōpos",
+              "meaning": "人类；人"
+            },
+            {
+              "label": "古典复合词",
+              "meaning": "philanthrōpia“爱人类”、misanthrōpia“恨人类”"
+            },
+            {
+              "label": "学术新拉丁语",
+              "meaning": "anthropologia“研究人类的学问”"
+            },
+            {
+              "label": "进入英语",
+              "meaning": "anthropology、anthropologist 与现代学术用法"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/anthropology",
+            "https://en.wiktionary.org/wiki/anthropologist",
+            "https://en.wiktionary.org/wiki/philanthropy",
+            "https://en.wiktionary.org/wiki/misanthropy"
+          ]
+        }
+      }
+    }
+  ]
+}

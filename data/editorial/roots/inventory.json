@@ -939,8 +939,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/ante-prefix.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "circum-",
@@ -961,8 +961,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/circum-prefix.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "contra-",
@@ -983,8 +983,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/contra-prefix.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "counter-",
@@ -1299,8 +1299,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/be-prefix.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "-able/-ible",
@@ -2103,8 +2103,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/arian-suffix.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "-cide",
@@ -2399,8 +2399,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/bene-family.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "cap/cept/cip",
@@ -5231,8 +5231,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/anthrop-family.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "arch",
@@ -6269,8 +6269,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/archae-family.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "biblio",
@@ -6292,8 +6292,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/biblio-family.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "crypt",

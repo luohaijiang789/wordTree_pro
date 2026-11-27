@@ -1,0 +1,366 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "ante-prefix",
+      "version": 1,
+      "title": "ante-：在……之前前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 ante-：核心是拉丁语 ante“在……之前”，可指时间、顺序或空间在前。anteroom、antedate 是现代英语中可分析的 ante- 构词；antecedent 经古法语借自拉丁 antecēdēns，antebellum 直接借自拉丁短语 ante bellum，两者保留拉丁构词线索但属于整体借入。注意 ante- 与 anti-“反对”拼写相近、意义不同。",
+      "senses": [
+        {
+          "word": "antecedent",
+          "pos": "noun",
+          "definition_zh": "先于另一事物出现、并可能影响或解释后者的前身或先例",
+          "definition_en": "Something that comes before another thing and may influence or explain it.",
+          "example_en": "The early steam engine was an antecedent of the modern turbine.",
+          "example_zh": "早期的蒸汽机是现代涡轮机的前身。",
+          "prompt": "The early steam engine was an ___ of the modern turbine.",
+          "answer": [
+            "antecedent"
+          ],
+          "sense_key": "antecedent-ante-prefix-network",
+          "domain": "ante-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/antecedent"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "anteroom",
+          "pos": "noun",
+          "definition_zh": "进入主房间前的小房间；前厅、候见室",
+          "definition_en": "A small room that leads into a larger or more important room, often used for waiting.",
+          "example_en": "Guests gathered in the anteroom before the ceremony began.",
+          "example_zh": "仪式开始前，客人们聚集在前厅。",
+          "prompt": "Guests gathered in the ___ before the ceremony began.",
+          "answer": [
+            "anteroom"
+          ],
+          "sense_key": "anteroom-ante-prefix-network",
+          "domain": "ante-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/anteroom"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "antebellum",
+          "pos": "adjective",
+          "definition_zh": "战前的；尤指美国南北战争前的",
+          "definition_en": "Before a war; especially before the American Civil War.",
+          "example_en": "The tour includes several antebellum houses built before the Civil War.",
+          "example_zh": "这次参观包括几座建于美国南北战争前的战前宅邸。",
+          "prompt": "The tour includes several ___ houses built before the Civil War.",
+          "answer": [
+            "antebellum"
+          ],
+          "sense_key": "antebellum-ante-prefix-network",
+          "domain": "ante-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/antebellum"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "antedate",
+          "pos": "verb",
+          "definition_zh": "在时间上早于；先于……发生",
+          "definition_en": "To come or happen before something else in time.",
+          "example_en": "Some cave paintings antedate the invention of writing by thousands of years.",
+          "example_zh": "一些洞穴壁画比文字的发明早数千年。",
+          "prompt": "Some cave paintings ___ the invention of writing by thousands of years.",
+          "answer": [
+            "antedate"
+          ],
+          "sense_key": "antedate-ante-prefix-network",
+          "domain": "ante-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/antedate"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "ante-：在……之前前缀",
+        "focus": "ante-",
+        "note": "从左向右沿规则学习。箭头表示现代构词或历史借入：anteroom、antedate 是现代英语中透明的 ante- 构词；antecedent、antebellum 是从拉丁语（或经法语）整体借入的词，拉丁构词仍可说明，但不当作现代自由拼接。ante- 与 anti- 不要混淆。",
+        "nodes": [
+          {
+            "word": "antecedent",
+            "label": "前身；先例"
+          },
+          {
+            "word": "anteroom",
+            "label": "前厅"
+          },
+          {
+            "word": "antebellum",
+            "label": "战前的"
+          },
+          {
+            "word": "antedate",
+            "label": "早于"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "antecedent": {
+            "memory": "ante-（在前）+ ced（走）+ -ent（……的/……者）：走在前面的东西 → 前身、先例。",
+            "caution": "语法中 antecedent 还指代词回指的“先行词”；本课取“前身/先例”义，两者都源于“走在前面”。拼写是 ante-，不要与 anti-“反对”混淆。",
+            "syllables": [
+              "an",
+              "te",
+              "ced",
+              "ent"
+            ],
+            "phonetic": ".ænti'si:dnt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ante",
+                "kind": "prefix",
+                "meaning": "在……之前"
+              },
+              {
+                "text": "ced",
+                "kind": "root",
+                "meaning": "走（拉丁语 cedere）"
+              },
+              {
+                "text": "ent",
+                "kind": "suffix",
+                "meaning": "形容词/名词后缀"
+              }
+            ],
+            "origin_note": "antecedent 经中古英语和古法语进入英语，源头是拉丁 antecēdēns，即 antecēdere“走在前、先于”的现在分词，由 ante“在前”与 cēdere“走”构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/antecedent"
+            ]
+          },
+          "anteroom": {
+            "memory": "ante-（在前）+ room（房间）：主房间之前的房间 → 前厅。",
+            "caution": "anteroom 指进入主厅前的小房间或等候室，不是主厅本身；也可写作 ante-room。",
+            "syllables": [
+              "an",
+              "te",
+              "room"
+            ],
+            "phonetic": "'æntirum",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ante",
+                "kind": "prefix",
+                "meaning": "在……之前"
+              },
+              {
+                "text": "room",
+                "kind": "base",
+                "meaning": "房间"
+              }
+            ],
+            "origin_note": "由 ante-“在前”加 room“房间”构成，是英语构词，模仿法语 antichambre（或意大利语 anticamera）而来。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/anteroom"
+            ]
+          },
+          "antebellum": {
+            "memory": "ante-（在前）+ bellum（拉丁语“战争”）：战争之前 → 战前的。",
+            "caution": "antebellum 常特指美国南北战争前，尤其用于描述南方建筑与社会；阅读时按语境判断，不要泛化为所有战争之前。",
+            "syllables": [
+              "an",
+              "te",
+              "bel",
+              "lum"
+            ],
+            "phonetic": ".ænti'belәm",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ante",
+                "kind": "prefix",
+                "meaning": "在……之前"
+              },
+              {
+                "text": "bellum",
+                "kind": "base",
+                "meaning": "拉丁语“战争”"
+              }
+            ],
+            "origin_note": "直接借自拉丁语短语 ante bellum，字面“战争之前”，由 ante“在前”与 bellum“战争”组成；英语中常特指美国南北战争前。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/antebellum"
+            ]
+          },
+          "antedate": {
+            "memory": "ante-（在前）+ date（日期）：日期在前 → 时间上早于。",
+            "caution": "antedate 还可指在文件上标注比实际更早的日期（与 postdate 相对）；本课取“时间上早于”义。",
+            "syllables": [
+              "an",
+              "te",
+              "date"
+            ],
+            "phonetic": "'ænti,deit",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "ante",
+                "kind": "prefix",
+                "meaning": "在……之前"
+              },
+              {
+                "text": "date",
+                "kind": "base",
+                "meaning": "日期"
+              }
+            ],
+            "origin_note": "由 ante-“在前”加 date“日期”构成；ante- 可追溯到拉丁 ante，date 经古法语与拉丁 data 进入英语。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/antedate"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "ante-root",
+          "nodes": [
+            {
+              "id": "ante-root",
+              "kind": "root",
+              "title": "ante-",
+              "meaning": "在……之前 · 拉丁语 ante"
+            },
+            {
+              "id": "time-rule",
+              "kind": "rule",
+              "title": "时间与顺序在前",
+              "meaning": "ante- + date / ced"
+            },
+            {
+              "id": "space-rule",
+              "kind": "rule",
+              "title": "空间在前",
+              "meaning": "ante- + room"
+            },
+            {
+              "id": "war-rule",
+              "kind": "rule",
+              "title": "战前语境",
+              "meaning": "ante- + bellum（拉丁语“战争”）"
+            },
+            {
+              "id": "antecedent",
+              "kind": "word",
+              "word": "antecedent"
+            },
+            {
+              "id": "anteroom",
+              "kind": "word",
+              "word": "anteroom"
+            },
+            {
+              "id": "antebellum",
+              "kind": "word",
+              "word": "antebellum"
+            },
+            {
+              "id": "antedate",
+              "kind": "word",
+              "word": "antedate"
+            }
+          ],
+          "edges": [
+            {
+              "source": "ante-root",
+              "target": "time-rule",
+              "label": "时间 · 顺序在前",
+              "explanation": "ante- 表示时间或顺序上在先：antedate 是时间上早于；antecedent 是走在前面的事物，引申为前身、先例。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ante-root",
+              "target": "space-rule",
+              "label": "空间在前",
+              "explanation": "ante- 也可表示空间上在前：主房间之前的房间就是 anteroom。",
+              "basis": "grouping"
+            },
+            {
+              "source": "ante-root",
+              "target": "war-rule",
+              "label": "战前语境",
+              "explanation": "ante- 加拉丁语 bellum“战争”，表示战争之前；antebellum 常特指美国南北战争前。",
+              "basis": "grouping"
+            },
+            {
+              "source": "time-rule",
+              "target": "antedate",
+              "label": "ante- + date",
+              "explanation": "ante-“在前”+ date“日期”，表示时间上早于或在文件上标注较早日期；本课取时间上早于。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "time-rule",
+              "target": "antecedent",
+              "label": "拉丁 antecēdēns 借入",
+              "explanation": "antecedent 经古法语从拉丁 antecēdēns 整体借入；拉丁构词是 ante-“在前”+ cēdere“走”+ -ent，字面“走在前面的”。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/antecedent"
+              ]
+            },
+            {
+              "source": "space-rule",
+              "target": "anteroom",
+              "label": "ante- + room",
+              "explanation": "ante-“在前”+ room“房间”，指进入主房间前的小房间或等候室；构词模仿法语 antichambre。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "war-rule",
+              "target": "antebellum",
+              "label": "拉丁 ante bellum 借入",
+              "explanation": "antebellum 直接借自拉丁短语 ante bellum“战争之前”，由 ante“在前”+ bellum“战争”构成。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/antebellum"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "ante- 源自拉丁语 ante“在前、之前”，进入英语后表示时间、顺序或空间在前。anteroom 与 antedate 是现代英语中可分析的 ante- 构词；antecedent 经古法语借自拉丁 antecēdēns，antebellum 直接借自拉丁短语 ante bellum。它们都保留“在前”的构词线索，但借入路径不同；ante- 与 anti-“反对”是拼写相近、来源和意义不同的两个前缀。",
+          "stages": [
+            {
+              "label": "拉丁语 ante",
+              "meaning": "在前；之前；在……面前"
+            },
+            {
+              "label": "进入英语构词",
+              "meaning": "ante- 表示时间、顺序或空间在前"
+            },
+            {
+              "label": "现代构词与拉丁借入",
+              "meaning": "anteroom、antedate 为现代构词；antecedent、antebellum 为整体借入"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/ante-",
+            "https://en.wiktionary.org/wiki/antecedent",
+            "https://en.wiktionary.org/wiki/anteroom",
+            "https://en.wiktionary.org/wiki/antebellum",
+            "https://en.wiktionary.org/wiki/antedate"
+          ]
+        }
+      }
+    }
+  ]
+}

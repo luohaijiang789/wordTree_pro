@@ -95,7 +95,7 @@
           "definition_en": "To keep someone or something safe from harm, damage, or danger.",
           "example_en": "The new law protects workers from unsafe conditions.",
           "example_zh": "这项新法律保护工人免受不安全工作条件的伤害。",
-          "prompt": "The new law ___ workers from unsafe conditions.",
+          "prompt": "The new law will ___ workers from unsafe conditions.",
           "answer": [
             "protect"
           ],
@@ -114,7 +114,7 @@
           "definition_en": "To make, grow, or create something.",
           "example_en": "The factory produces parts for electric buses.",
           "example_zh": "这家工厂生产电动公交车的零件。",
-          "prompt": "The factory ___ parts for electric buses.",
+          "prompt": "The factory will ___ parts for electric buses.",
           "answer": [
             "produce"
           ],

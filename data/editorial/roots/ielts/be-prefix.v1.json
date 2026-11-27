@@ -1,0 +1,356 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "be-prefix",
+      "version": 1,
+      "title": "be-：使成为与围绕前缀",
+      "kind": "affix",
+      "learning_goal": "一棵树理解 be-：它源自古英语 be-，是 bī“在旁、附近”的弱读形式，核心空间义是“在周围、在近旁”，并发展出加在形容词前表示“使成为”的构词。becalm、belittle 属“使成为”；besiege 保留“围绕”义，来自中古英语；bewitch 是中古英语已凝固的 be- + witch 构词。现代英语中 be- 已不是能自由派生的前缀，应按词族识别，不要任意拼装。",
+      "senses": [
+        {
+          "word": "belittle",
+          "pos": "verb",
+          "definition_zh": "贬低；轻视，使某人或某事物显得不重要",
+          "definition_en": "To describe someone or something as small or unimportant; to disparage.",
+          "example_en": "The review belittled the young writer's first novel instead of engaging with its ideas.",
+          "example_zh": "那篇评论贬低了这位年轻作家的第一部小说，而没有认真对待其中的想法。",
+          "prompt": "Some reviewers ___ new writers instead of engaging with their ideas.",
+          "answer": [
+            "belittle"
+          ],
+          "sense_key": "belittle-be-prefix-network",
+          "domain": "be-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/belittle"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "becalm",
+          "pos": "verb",
+          "definition_zh": "使安静、平静；（航海）使船因无风而停滞",
+          "definition_en": "To make something calm or still; (of a ship) to leave it unable to move because there is no wind.",
+          "example_en": "The sailing ship was becalmed for three days in the middle of the ocean.",
+          "example_zh": "那艘帆船在洋面中央因无风停航了三天。",
+          "prompt": "A sudden drop in wind can ___ an entire fleet for days.",
+          "answer": [
+            "becalm"
+          ],
+          "sense_key": "becalm-be-prefix-network",
+          "domain": "be-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/becalm"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "besiege",
+          "pos": "verb",
+          "definition_zh": "围攻；包围（一座城或据点），以迫使对方投降",
+          "definition_en": "To surround a place with armed forces in order to force it to surrender.",
+          "example_en": "The ancient city was besieged for months before it finally surrendered.",
+          "example_zh": "这座古城被围困了数月才最终投降。",
+          "prompt": "The army planned to ___ the city until it surrendered.",
+          "answer": [
+            "besiege"
+          ],
+          "sense_key": "besiege-be-prefix-network",
+          "domain": "be-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/besiege"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "bewitch",
+          "pos": "verb",
+          "definition_zh": "对……施魔法；使着迷、被深深吸引",
+          "definition_en": "To cast a spell on someone; to enchant or captivate them.",
+          "example_en": "In the old tale, a forest spirit bewitches anyone who enters the woods.",
+          "example_zh": "在那个古老故事里，森林精灵会让任何走进树林的人着迷。",
+          "prompt": "In the old tale, forest spirits ___ anyone who enters the woods.",
+          "answer": [
+            "bewitch"
+          ],
+          "sense_key": "bewitch-be-prefix-network",
+          "domain": "be-prefix-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/bewitch"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "be-：使成为与围绕前缀",
+        "focus": "be-",
+        "note": "从左向右沿规则学习。becalm、belittle 是 be- 加形容词的透明构词；besiege 保留 be-“围绕”义，来自中古英语；bewitch 是中古英语已凝固的 be- + witch，按历史构词标注，不当作现代英语的自由拼接。",
+        "nodes": [
+          {
+            "word": "belittle",
+            "label": "贬低；轻视"
+          },
+          {
+            "word": "becalm",
+            "label": "使平静；使停航"
+          },
+          {
+            "word": "besiege",
+            "label": "围攻；包围"
+          },
+          {
+            "word": "bewitch",
+            "label": "施魔法；使着迷"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "belittle": {
+            "memory": "be-（使成为）+ little（小的）：把人说小 → 贬低。",
+            "caution": "belittle 常表示言语上的贬低，不只是“把东西变小”；不要与 minimize（使降到最低）完全等同。",
+            "syllables": [
+              "be",
+              "lit",
+              "tle"
+            ],
+            "phonetic": "bi'litl",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "be",
+                "kind": "prefix",
+                "meaning": "使……；使成为"
+              },
+              {
+                "text": "little",
+                "kind": "base",
+                "meaning": "小的"
+              }
+            ],
+            "origin_note": "据 Wiktionary，belittle 由 be- + little 构成，由 Thomas Jefferson 于 1782 年创用；本义与“使变小”相关，现代常用义为贬低、轻视。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/belittle"
+            ]
+          },
+          "becalm": {
+            "memory": "be-（使成为）+ calm（平静的）：使平静 → 使船因无风停住。",
+            "caution": "becalm 现代日常使用较少，航海义通常用被动 be becalmed；不要与 calm 的形容词用法混淆。",
+            "syllables": [
+              "be",
+              "calm"
+            ],
+            "phonetic": "bi'kɑ:m",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "be",
+                "kind": "prefix",
+                "meaning": "使……；使成为"
+              },
+              {
+                "text": "calm",
+                "kind": "base",
+                "meaning": "平静的"
+              }
+            ],
+            "origin_note": "由 be- + calm 构成；16 世纪文献已见航海用法，指船因无风而无法前进，通常用被动。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/becalm"
+            ]
+          },
+          "besiege": {
+            "memory": "be-（围绕）+ siege（围攻）：从四周围住 → 围攻。",
+            "caution": "besiege 也可引申为“使应接不暇”，如 besieged by requests；本课取军事“围攻”义。",
+            "syllables": [
+              "be",
+              "siege"
+            ],
+            "phonetic": "bi'si:dʒ",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "be",
+                "kind": "prefix",
+                "meaning": "围绕；在周围"
+              },
+              {
+                "text": "siege",
+                "kind": "base",
+                "meaning": "围攻；围困"
+              }
+            ],
+            "origin_note": "来自中古英语 besegen / bisegen，由 be-“围绕、在周围” + siege 构成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/besiege"
+            ]
+          },
+          "bewitch": {
+            "memory": "be- + witch（女巫）：像被女巫施了魔法 → 施魔法、使着迷。",
+            "caution": "bewitch 的魔法义多见于童话、奇幻语境，日常更常用引申义“使着迷”；不要与 bewilder“使困惑”混淆。",
+            "syllables": [
+              "be",
+              "witch"
+            ],
+            "phonetic": "bi'witʃ",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "be",
+                "kind": "prefix",
+                "meaning": "历史构词前缀，与 witch 结合"
+              },
+              {
+                "text": "witch",
+                "kind": "base",
+                "meaning": "女巫；施魔法者"
+              }
+            ],
+            "origin_note": "来自中古英语 bewicchen（另有 bewycchen、biwicchen 等拼写），可分析为 be- + witch；现代英语中整词沿用，不再按某个单一前缀义自由拆分。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/bewitch"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "be-root",
+          "nodes": [
+            {
+              "id": "be-root",
+              "kind": "root",
+              "title": "be-",
+              "meaning": "使……；围绕 · 古英语 be-"
+            },
+            {
+              "id": "make-rule",
+              "kind": "rule",
+              "title": "使……变得",
+              "meaning": "be- + 形容词：使成为"
+            },
+            {
+              "id": "around-rule",
+              "kind": "rule",
+              "title": "围绕 · 包围",
+              "meaning": "be- + siege：围住"
+            },
+            {
+              "id": "witch-rule",
+              "kind": "rule",
+              "title": "历史构词 · 施魔法",
+              "meaning": "中古英语 be- + witch 已凝固"
+            },
+            {
+              "id": "belittle",
+              "kind": "word",
+              "word": "belittle"
+            },
+            {
+              "id": "becalm",
+              "kind": "word",
+              "word": "becalm"
+            },
+            {
+              "id": "besiege",
+              "kind": "word",
+              "word": "besiege"
+            },
+            {
+              "id": "bewitch",
+              "kind": "word",
+              "word": "bewitch"
+            }
+          ],
+          "edges": [
+            {
+              "source": "be-root",
+              "target": "make-rule",
+              "label": "使成为",
+              "explanation": "be- 加在形容词前构成及物动词，表示“使变得……”。becalm 是“使平静”，belittle 是“使变小、贬低”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "be-root",
+              "target": "around-rule",
+              "label": "围绕 · 包围",
+              "explanation": "be- 的空间核心义是“在周围、在近旁”，besiege 就是围住一座城。",
+              "basis": "grouping"
+            },
+            {
+              "source": "be-root",
+              "target": "witch-rule",
+              "label": "历史凝固",
+              "explanation": "bewitch 来自中古英语，be- 与 witch 已凝固成词，现代英语不宜按某个单一前缀义自由拆分。",
+              "basis": "grouping"
+            },
+            {
+              "source": "make-rule",
+              "target": "belittle",
+              "label": "be- + little",
+              "explanation": "be-“使成为”+ little“小的”，表示使变小，引申为贬低、轻视；据 Wiktionary 由 Thomas Jefferson 于 1782 年创用。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "make-rule",
+              "target": "becalm",
+              "label": "be- + calm",
+              "explanation": "be-“使成为”+ calm“平静的”，表示使平静；航海语境常指船因无风而停滞。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "around-rule",
+              "target": "besiege",
+              "label": "中古英语 be- + siege",
+              "explanation": "来自中古英语 besegen / bisegen，由 be-“围绕”+ siege 构成，表示围困一座城；现代英语仍能看出这层构词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/besiege"
+              ]
+            },
+            {
+              "source": "witch-rule",
+              "target": "bewitch",
+              "label": "中古英语 be- + witch",
+              "explanation": "来自中古英语 bewicchen，可分析为 be- + witch；现代英语整词沿用，不再按前缀义自由拆分。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/bewitch"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "be- 源自古英语 be-，是 bī“在旁、附近”的弱读形式，核心空间义为“在周围、在近旁”，并发展出加在形容词或名词前构成及物动词的“使成为”用法。becalm、belittle 属后者；besiege 保留“围绕”义；bewitch 是中古英语已凝固的 be- + witch 构词。现代英语中 be- 已不是能自由派生的前缀，学习时应按词族识别。",
+          "stages": [
+            {
+              "label": "古英语 be-",
+              "meaning": "在旁；在周围（与 bī“在旁”相关）"
+            },
+            {
+              "label": "中古英语",
+              "meaning": "be- 参与构成及物动词：besiege、bewitch"
+            },
+            {
+              "label": "近代英语",
+              "meaning": "be- + 形容词/名词：becalm、belittle"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/be-",
+            "https://en.wiktionary.org/wiki/belittle",
+            "https://en.wiktionary.org/wiki/becalm",
+            "https://en.wiktionary.org/wiki/besiege",
+            "https://en.wiktionary.org/wiki/bewitch"
+          ]
+        }
+      }
+    }
+  ]
+}

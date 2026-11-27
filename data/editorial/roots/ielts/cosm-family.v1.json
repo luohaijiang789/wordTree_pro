@@ -1,0 +1,435 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "cosm-family",
+      "version": 1,
+      "title": "cosm：世界与秩序词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 cosm：核心是希腊 kosmos“秩序、有秩序的世界”。先分清整体宇宙 cosmos 与形容词 cosmic，再看“小世界”microcosm、“世界公民”cosmopolitan 和“研究宇宙”cosmology；这些词多为历史借入，现代成分拆分只作记忆辅助。",
+      "senses": [
+        {
+          "word": "cosmos",
+          "pos": "noun",
+          "definition_zh": "被视为有秩序整体的宇宙",
+          "definition_en": "The universe considered as a complete, ordered system.",
+          "example_en": "Ancient thinkers tried to explain the order of the cosmos.",
+          "example_zh": "古代思想家试图解释宇宙的秩序。",
+          "prompt": "Ancient thinkers tried to explain the order of the ___.",
+          "answer": [
+            "cosmos"
+          ],
+          "sense_key": "cosmos-cosm-network",
+          "domain": "cosm-world-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/cosmos"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "cosmic",
+          "pos": "adjective",
+          "definition_zh": "宇宙的；与宇宙有关的",
+          "definition_en": "Relating to the universe, especially on a very large scale.",
+          "example_en": "The telescope captured images of cosmic dust between the stars.",
+          "example_zh": "这台望远镜拍到了恒星之间的宇宙尘埃。",
+          "prompt": "The telescope captured images of ___ dust between the stars.",
+          "answer": [
+            "cosmic"
+          ],
+          "sense_key": "cosmic-cosm-network",
+          "domain": "cosm-world-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/cosmic"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "cosmopolitan",
+          "pos": "adjective / noun",
+          "definition_zh": "由来自许多国家的人和文化组成的；世界性的",
+          "definition_en": "Made up of people or influences from many different countries; worldwide in character.",
+          "example_en": "London is a cosmopolitan city where hundreds of languages are spoken.",
+          "example_zh": "伦敦是一座世界性城市，人们说着数百种语言。",
+          "prompt": "London is a ___ city where hundreds of languages are spoken.",
+          "answer": [
+            "cosmopolitan"
+          ],
+          "sense_key": "cosmopolitan-cosm-network",
+          "domain": "cosm-world-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/cosmopolitan"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "microcosm",
+          "pos": "noun",
+          "definition_zh": "被视为更大世界之缩影的小世界、小群体或小系统",
+          "definition_en": "A small place, group, or system that represents something much larger.",
+          "example_en": "The village is a microcosm of the country's changing social life.",
+          "example_zh": "这个村庄是该国社会变迁的一个缩影。",
+          "prompt": "The village is a ___ of the country's changing social life.",
+          "answer": [
+            "microcosm"
+          ],
+          "sense_key": "microcosm-cosm-network",
+          "domain": "cosm-world-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/microcosm"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "cosmology",
+          "pos": "noun",
+          "definition_zh": "研究宇宙的起源、结构与演化的学科；宇宙论",
+          "definition_en": "The scientific study of the origin, structure, and development of the universe.",
+          "example_en": "Modern cosmology relies on observations from powerful telescopes.",
+          "example_zh": "现代宇宙论依赖强大望远镜的观测。",
+          "prompt": "Modern ___ relies on observations from powerful telescopes.",
+          "answer": [
+            "cosmology"
+          ],
+          "sense_key": "cosmology-cosm-network",
+          "domain": "cosm-world-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/cosmology"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "cosm：世界与秩序词族",
+        "focus": "cosm",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；cosmos 与 cosmopolitan 是整体历史借入，单独标注，不把每个含 cosm 的词都当成英语内部的直接派生。",
+        "nodes": [
+          {
+            "word": "cosmos",
+            "label": "宇宙整体"
+          },
+          {
+            "word": "cosmic",
+            "label": "宇宙的"
+          },
+          {
+            "word": "cosmopolitan",
+            "label": "世界性的"
+          },
+          {
+            "word": "microcosm",
+            "label": "缩影"
+          },
+          {
+            "word": "cosmology",
+            "label": "宇宙论"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "cosmos": {
+            "memory": "cosmos 就是希腊语 kosmos 的借入：先有“秩序”，再指有秩序的整体世界；cosm- 是它在英语构词中的词干。",
+            "caution": "cosmos 还可指大波斯菊（植物属名 Cosmos）；那是植物学用法，与本课“宇宙”义不同。",
+            "syllables": [
+              "cos",
+              "mos"
+            ],
+            "phonetic": "'kɔzmɔs",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "cosmos",
+                "kind": "base",
+                "meaning": "希腊语 kosmos 的整体借入：秩序；世界"
+              }
+            ],
+            "origin_note": "cosmos 直接借自希腊语 kosmos，原义“秩序、安排”，后来也指有秩序的整体世界；英语没有用词根另造这个词。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/cosmos"
+            ]
+          },
+          "cosmic": {
+            "memory": "cosm（世界）+ -ic（……的）：与世界、宇宙有关的。",
+            "caution": "cosmic 也常引申为“极大的、根本性的”，如 cosmic scale；本课取宇宙相关义。",
+            "syllables": [
+              "cos",
+              "mic"
+            ],
+            "phonetic": "'kɒzmik",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "cosm",
+                "kind": "root",
+                "meaning": "世界；秩序"
+              },
+              {
+                "text": "ic",
+                "kind": "suffix",
+                "meaning": "形容词形式"
+              }
+            ],
+            "origin_note": "cosmic 经希腊 kosmikos、拉丁 cosmicus 进入英语，与 cosmos 同源；现代词形可分析为 cosm- + -ic。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/cosmic"
+            ]
+          },
+          "cosmopolitan": {
+            "memory": "cosmo-（世界）+ 希腊 politēs（公民）+ -an：世界公民的 → 世界性的。",
+            "caution": "cosmopolitan 可作形容词或名词；作名词指见多识广、游历各地的人。polit- 不是现代英语的独立后缀，拆分只用于理解历史构词。",
+            "syllables": [
+              "cos",
+              "mo",
+              "pol",
+              "i",
+              "tan"
+            ],
+            "phonetic": ",kɔzmә'pɔlitәn",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "cosmo",
+                "kind": "root",
+                "meaning": "世界；秩序"
+              },
+              {
+                "text": "polit",
+                "kind": "base",
+                "meaning": "城邦公民（希腊 politēs）"
+              },
+              {
+                "text": "an",
+                "kind": "suffix",
+                "meaning": "形容词/名词形式"
+              }
+            ],
+            "origin_note": "cosmopolitan 经法语 cosmopolite 等回溯到希腊 kosmopolitēs“世界公民”，由 kosmos“世界”和 politēs“公民”组成；英语是整体借入。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/cosmopolitan"
+            ]
+          },
+          "microcosm": {
+            "memory": "micro-（小）+ cosm（世界）：小世界 → 某个大整体的缩影。",
+            "caution": "microcosm 常作比喻“缩影”，不是物理上的微型宇宙；它与 macrocosm（大宇宙/整体）相对。",
+            "syllables": [
+              "mi",
+              "cro",
+              "cosm"
+            ],
+            "phonetic": "'maikrәukɒzm",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "micro",
+                "kind": "prefix",
+                "meaning": "小"
+              },
+              {
+                "text": "cosm",
+                "kind": "root",
+                "meaning": "世界；秩序"
+              }
+            ],
+            "origin_note": "microcosm 经中世纪拉丁语和法语进入英语，源自希腊 mikros kosmos“小世界”；现代可借 micro-“小”+ cosm“世界”辅助记忆。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/microcosm"
+            ]
+          },
+          "cosmology": {
+            "memory": "cosmo-（世界）+ -logy（学科）：研究宇宙的学问。",
+            "caution": "cosmology 是研究宇宙的自然科学/哲学领域，不要与 astrology（占星术）混淆。",
+            "syllables": [
+              "cos",
+              "mol",
+              "o",
+              "gy"
+            ],
+            "phonetic": "kɒz'mɒlәdʒi",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "cosmo",
+                "kind": "root",
+                "meaning": "世界；秩序"
+              },
+              {
+                "text": "logy",
+                "kind": "suffix",
+                "meaning": "学科；研究"
+              }
+            ],
+            "origin_note": "cosmology 经法语 cosmologie、中世纪拉丁语 cosmologia 回溯到希腊 kosmologia，由 kosmos“世界、秩序”和 -logia“研究”组成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/cosmology"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "cosm-root",
+          "nodes": [
+            {
+              "id": "cosm-root",
+              "kind": "root",
+              "title": "cosm",
+              "meaning": "世界；秩序 · 希腊 kosmos"
+            },
+            {
+              "id": "whole-rule",
+              "kind": "rule",
+              "title": "宇宙整体",
+              "meaning": "kosmos：有秩序的整体世界"
+            },
+            {
+              "id": "small-rule",
+              "kind": "rule",
+              "title": "小世界",
+              "meaning": "micro- + cosm"
+            },
+            {
+              "id": "citizen-rule",
+              "kind": "rule",
+              "title": "世界公民",
+              "meaning": "cosmo- + 希腊 politēs"
+            },
+            {
+              "id": "study-rule",
+              "kind": "rule",
+              "title": "研究宇宙",
+              "meaning": "cosmo- + -logy"
+            },
+            {
+              "id": "cosmos",
+              "kind": "word",
+              "word": "cosmos"
+            },
+            {
+              "id": "cosmic",
+              "kind": "word",
+              "word": "cosmic"
+            },
+            {
+              "id": "cosmopolitan",
+              "kind": "word",
+              "word": "cosmopolitan"
+            },
+            {
+              "id": "microcosm",
+              "kind": "word",
+              "word": "microcosm"
+            },
+            {
+              "id": "cosmology",
+              "kind": "word",
+              "word": "cosmology"
+            }
+          ],
+          "edges": [
+            {
+              "source": "cosm-root",
+              "target": "whole-rule",
+              "label": "整体世界",
+              "explanation": "cosmos 直接借自希腊语 kosmos，指有秩序的整体世界；cosmic 从同一词干发展出形容词用法。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cosm-root",
+              "target": "small-rule",
+              "label": "微小世界",
+              "explanation": "micro- 表示“小”，把“世界”缩小，形成“缩影、小世界”的分支。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cosm-root",
+              "target": "citizen-rule",
+              "label": "世界公民",
+              "explanation": "把“世界”与“公民”组合，指属于整个世界而不局限于一个国家的人或特征。",
+              "basis": "grouping"
+            },
+            {
+              "source": "cosm-root",
+              "target": "study-rule",
+              "label": "研究宇宙",
+              "explanation": "-logy 表示学科；把“世界/宇宙”作为研究对象，形成宇宙论。",
+              "basis": "grouping"
+            },
+            {
+              "source": "whole-rule",
+              "target": "cosmos",
+              "label": "希腊语整体借入",
+              "explanation": "cosmos 是希腊 kosmos 的整体借入，不是英语内部用 cosm 加词尾造出的词；本课把它作为词族核心名词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/cosmos"
+              ]
+            },
+            {
+              "source": "cosmos",
+              "target": "cosmic",
+              "label": "cosm- + -ic",
+              "explanation": "cosmos 的词干 cosm- 加形容词后缀 -ic 构成 cosmic；二者同源，现代词形关系透明。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "small-rule",
+              "target": "microcosm",
+              "label": "micro- + cosm",
+              "explanation": "micro-“小”+ cosm“世界”构成 microcosm，现代英语可透明拆分；历史上经希腊 mikros kosmos 进入。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "citizen-rule",
+              "target": "cosmopolitan",
+              "label": "希腊 kosmopolitēs 借入",
+              "explanation": "cosmopolitan 经法语等回溯到希腊 kosmopolitēs“世界公民”，是整体借入；cosmo- 与 polit- 的拆分只用于理解历史构词。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/cosmopolitan"
+              ]
+            },
+            {
+              "source": "study-rule",
+              "target": "cosmology",
+              "label": "cosmo- + -logy",
+              "explanation": "cosmo-“宇宙”+ -logy“学科”构成 cosmology；该词经希腊 kosmologia、法语 cosmologie 进入现代英语。",
+              "basis": "modern_form"
+            }
+          ]
+        },
+        "origin": {
+          "summary": "cosm 词族的核心是希腊 kosmos“秩序、有秩序的世界”。cosmos 是整体借入的核心名词，cosmic 由同一词干构成形容词；microcosm、cosmopolitan、cosmology 分别经希腊语复合词进入英语，现代可借 micro-、cosmo-、-logy 等成分辅助理解。",
+          "stages": [
+            {
+              "label": "希腊 kosmos",
+              "meaning": "秩序；有秩序的整体世界"
+            },
+            {
+              "label": "希腊复合词",
+              "meaning": "kosmopolitēs“世界公民”、mikros kosmos“小世界”、kosmologia“宇宙论”"
+            },
+            {
+              "label": "经拉丁语/法语进入英语",
+              "meaning": "cosmos、cosmic、cosmopolitan、microcosm、cosmology 形成现代词族"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/cosmos",
+            "https://en.wiktionary.org/wiki/cosmic",
+            "https://en.wiktionary.org/wiki/cosmopolitan",
+            "https://en.wiktionary.org/wiki/microcosm",
+            "https://en.wiktionary.org/wiki/cosmology"
+          ]
+        }
+      }
+    }
+  ]
+}

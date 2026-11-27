@@ -1,8 +1,8 @@
 # 词根词缀总清单
 
-生成：2026-11-26；共 281 项。这是教学规划清单，不是已审核课程。
+生成：2026-11-26；共 344 项。这是教学规划清单，不是已审核课程。
 
-## 前缀（56）
+## 前缀（71）
 
 | 形式 | 核心义 | 来源 | 示例词 | 状态 |
 | --- | --- | --- | --- | --- |
@@ -45,9 +45,9 @@
 | out- | 超过；向外 | 古英语 | outperform、outnumber、outlive、outdoor、output | draft |
 | non- | 不；非 | 拉丁 | nonsense、nonstop、nonprofit、nonverbal、nonfiction | draft |
 | a-/an- | 不；无 | 希腊 | atypical、anonymous、anarchy、atheist、apathy、amoral | draft |
-| ante- | 在……之前 | 拉丁 | antecedent、anteroom、antebellum、antedate | inventory |
-| circum- | 环绕 | 拉丁 | circumstance、circumference、circumvent、circumnavigate | inventory |
-| contra- | 反对；相反 | 拉丁 | contradict、contrast、contracept、contraband | inventory |
+| ante- | 在……之前 | 拉丁 | antecedent、anteroom、antebellum、antedate | draft |
+| circum- | 环绕 | 拉丁 | circumstance、circumference、circumvent、circumnavigate | draft |
+| contra- | 反对；相反 | 拉丁 | contradict、contrast、contracept、contraband | draft |
 | counter- | 反对；对应 | 法语/拉丁 | counterattack、counterpart、counterexample、counterproductive | inventory |
 | dia- | 穿过；横跨 | 希腊 | dialogue、diameter、diagnose、diagonal、diaphragm | draft |
 | dys- | 坏；困难 | 希腊 | dysfunction、dyslexia、dysentery、dystopia | inventory |
@@ -61,9 +61,24 @@
 | tele- | 远 | 希腊 | telephone、television、telescope、telecommunication、telepathy | draft |
 | ultra- | 超过；极端 | 拉丁 | ultraviolet、ultrasonic、ultramodern、ultraconservative | inventory |
 | vice- | 副；代理 | 拉丁 | vice-president、viceroy、vice-chancellor、vice-admiral、vice-consul | inventory |
-| be- | 使；围绕 | 古英语 | belittle、becalm、besiege、bewitch | inventory |
+| be- | 使；围绕 | 古英语 | belittle、becalm、besiege、bewitch | draft |
+| ab- | 离开；相反 | 拉丁 | abnormal、absent、abstract、abduct、abstain | inventory |
+| ad- | 朝向；加强 | 拉丁 | adapt、adopt、advance、admire、advise | inventory |
+| ambi- | 两个；双方 | 拉丁 | ambiguous、ambivalent、ambidextrous、ambition、ambient | inventory |
+| ana- | 向上；回；再 | 希腊 | analysis、anatomy、anachronism、analogy、anagram | inventory |
+| apo- | 离开；远离 | 希腊 | apology、apostle、apocalypse、apogee、apocryphal | inventory |
+| cata- | 向下；反对 | 希腊 | catastrophe、catalog、catalyst、cataract、catapult | inventory |
+| endo- | 内部 | 希腊 | endocrine、endogenous、endoscope、endoplasm | inventory |
+| exo- | 外部 | 希腊 | exotic、exoskeleton、exothermic、exocrine | inventory |
+| hemi- | 半 | 希腊 | hemisphere、hemicycle、hemiplegia、hemisection | inventory |
+| homo- | 相同 | 希腊 | homogeneous、homonym、homophone、homologous | inventory |
+| infra- | 在下方 | 拉丁 | infrastructure、infrared、infrasonic、infrahuman | inventory |
+| iso- | 相等 | 希腊 | isotope、isometric、isosceles、isobar | inventory |
+| meta- | 超出；变化 | 希腊 | metaphor、metabolism、metamorphosis、metaphysics、metadata | inventory |
+| omni- | 全部 | 拉丁 | omnipotent、omniscient、omnivore、omnibus、omnipresent | inventory |
+| retro- | 向后 | 拉丁 | retrospect、retroactive、retrograde、retroflex、retrovirus | inventory |
 
-## 后缀（45）
+## 后缀（68）
 
 | 形式 | 核心义 | 来源 | 示例词 | 状态 |
 | --- | --- | --- | --- | --- |
@@ -101,7 +116,7 @@
 | -y | 具有……特征的 | 古英语 | rainy、healthy、noisy、sleepy、wealthy | draft |
 | -age | 行为；状态；场所 | 法语/拉丁 | marriage、package、shortage、storage、voyage | draft |
 | -ancy/-ency | 状态；性质 | 拉丁 | frequency、efficiency、vacancy、agency、emergency | draft |
-| -arian | 人；信奉……的人 | 拉丁 | librarian、vegetarian、humanitarian、disciplinarian | inventory |
+| -arian | 人；信奉……的人 | 拉丁 | librarian、vegetarian、humanitarian、disciplinarian | draft |
 | -cide | 杀…… | 拉丁 | suicide、homicide、pesticide、genocide、fratricide | draft |
 | -ectomy | 切除手术 | 希腊 | appendectomy、tonsillectomy、hysterectomy、mastectomy、gastrectomy、lumpectomy | inventory |
 | -graphy | 书写；记录 | 希腊 | biography、geography、photography、bibliography | inventory |
@@ -112,14 +127,37 @@
 | -thesis | 放置；论点 | 希腊 | hypothesis、synthesis、thesis、parenthesis | inventory |
 | -tomy | 切割 | 希腊 | anatomy、dichotomy、lobotomy、craniotomy、tracheotomy、gastrotomy | inventory |
 | -vore | 吃……的动物 | 拉丁 | carnivore、herbivore、omnivore、insectivore | inventory |
+| -acy | 状态；性质 | 拉丁 | accuracy、privacy、democracy、literacy、legacy | inventory |
+| -archy | 统治 | 希腊 | monarchy、hierarchy、anarchy、oligarchy、patriarchy | inventory |
+| -ation | 行为；状态 | 拉丁 | creation、information、education、organization、transformation | inventory |
+| -ative | 有……倾向的 | 拉丁 | creative、active、informative、communicative、imaginative | inventory |
+| -atory | 与……有关的 | 拉丁 | laboratory、observatory、inflammatory、explanatory、mandatory | inventory |
+| -eer | 从事……的人 | 法语 | engineer、volunteer、pioneer、auctioneer、mountaineer | inventory |
+| -escence | 过程；状态 | 拉丁 | adolescence、convalescence、luminescence、effervescence、fluorescence | inventory |
+| -esque | ……风格的 | 法语 | picturesque、statuesque、grotesque、burlesque | inventory |
+| -ette | 小；女性 | 法语 | cigarette、kitchenette、statuette、diskette、usherette | inventory |
+| -fic | 使……的 | 拉丁 | scientific、terrific、horrific、prolific、pacific | inventory |
+| -gen | 产生……的 | 希腊 | hydrogen、oxygen、nitrogen、pathogen、carcinogen | inventory |
+| -gram | 写；记录 | 希腊 | telegram、diagram、program、grammar、hologram | inventory |
+| -ician | 专家；从业者 | 拉丁 | physician、musician、electrician、mathematician、politician | inventory |
+| -ics | 学科；领域 | 希腊 | physics、economics、politics、linguistics、mathematics | inventory |
+| -itis | 炎症 | 希腊 | arthritis、bronchitis、dermatitis、hepatitis、gastritis | inventory |
+| -itude | 状态；性质 | 拉丁 | attitude、gratitude、solitude、latitude、fortitude | inventory |
+| -ization | ……化过程 | 拉丁/希腊 | organization、civilization、globalization、modernization、industrialization | inventory |
+| -oid | 像……的 | 希腊 | humanoid、android、steroid、typhoid、planetoid | inventory |
+| -osis | 状态；病症 | 希腊 | diagnosis、prognosis、osmosis、neurosis、thrombosis | inventory |
+| -some | 有……倾向的 | 古英语 | handsome、awesome、troublesome、quarrelsome、cumbersome | inventory |
+| -tude | 状态；性质 | 拉丁 | gratitude、attitude、solitude、magnitude、aptitude | inventory |
+| -ular | 与……有关的 | 拉丁 | cellular、molecular、muscular、regular、popular | inventory |
+| -ure | 行为；结果 | 拉丁 | measure、failure、pressure、exposure、departure | inventory |
 
-## 词根（拉丁/希腊）（180）
+## 词根（拉丁/希腊）（205）
 
 | 形式 | 核心义 | 来源 | 示例词 | 状态 |
 | --- | --- | --- | --- | --- |
 | act | 做；行动 | 拉丁 | act、action、agent、agenda、agile、enact | published |
 | aud | 听 | 拉丁 | audio、audience、audit、auditory、inaudible | draft |
-| bene | 好；善 | 拉丁 | benefit、benevolent、beneficial、benediction | inventory |
+| bene | 好；善 | 拉丁 | benefit、benevolent、beneficial、benediction | draft |
 | cap/cept/cip | 拿；抓；取 | 拉丁 | capture、accept、concept、intercept、participate、capable | draft |
 | ced/cess | 走；让出 | 拉丁 | proceed、exceed、access、process、recede、concede | draft |
 | cent | 百 | 拉丁 | century、percent、centipede、centennial、centimeter | draft |
@@ -241,7 +279,7 @@
 | vol | 意愿 | 拉丁 | volunteer、voluntary、volition、malevolent | inventory |
 | volv/volut | 滚动 | 拉丁 | revolve、evolve、involve、revolution、volume | inventory |
 | poss | 能够 | 拉丁 | possible、possibility、impossible、potent、potential | published |
-| anthrop | 人类 | 希腊 | anthropology、anthropologist、philanthropy、misanthropy | inventory |
+| anthrop | 人类 | 希腊 | anthropology、anthropologist、philanthropy、misanthropy | draft |
 | arch | 首领；统治 | 希腊 | architect、monarchy、anarchy、hierarchy、archive | draft |
 | astro/aster | 星 | 希腊 | astronomy、astronaut、asteroid、disaster、asterisk | inventory |
 | bio | 生命 | 希腊 | biology、biography、biodiversity、antibiotic、symbiosis | published |
@@ -287,8 +325,8 @@
 | top | 地方 | 希腊 | topic、topography、utopia、toponym | inventory |
 | troph | 营养 | 希腊 | atrophy、hypertrophy、trophic、dystrophy、trophoblast | inventory |
 | zo | 动物 | 希腊 | zoology、zoo、protozoa、zoological、protozoan、zookeeper | inventory |
-| archae | 古代 | 希腊 | archaeology、archaic、archaeologist、archaeological、archaeologically | inventory |
-| biblio | 书 | 希腊 | bibliography、bibliophile、bibliotherapy、bibliographic、bibliographical | inventory |
+| archae | 古代 | 希腊 | archaeology、archaic、archaeologist、archaeological、archaeologically | draft |
+| biblio | 书 | 希腊 | bibliography、bibliophile、bibliotherapy、bibliographic、bibliographical | draft |
 | crypt | 隐藏 | 希腊 | cryptography、cryptic、crypt、encrypt | inventory |
 | esthe | 感觉 | 希腊 | aesthetics、anesthesia、aesthetic、anesthetic、esthesiology | inventory |
 | lith | 石头 | 希腊 | lithography、monolith、megalith、lithosphere | inventory |
@@ -297,3 +335,28 @@
 | proto | 第一 | 希腊 | prototype、protocol、protozoa、prototypical、protoplasm | inventory |
 | pseudo | 假 | 希腊 | pseudonym、pseudoscience、pseudo-intellectual、pseudonymous、pseudopod | inventory |
 | theo | 神 | 希腊 | theology、atheist、monotheism、pantheon | inventory |
+| acid/acer | 酸；尖锐 | 拉丁 | acid、acidic、acrid、acerbic | inventory |
+| ali | 其他 | 拉丁 | alien、alienate、alias、alibi | inventory |
+| alt | 高 | 拉丁 | altitude、altimeter、exalt、altitudinal | inventory |
+| anim | 生命；心灵 | 拉丁 | animal、animate、inanimate、animosity | inventory |
+| ann | 年 | 拉丁 | annual、anniversary、annuity、biennial | inventory |
+| aqu | 水 | 拉丁 | aquatic、aquarium、aqueduct、aqueous | inventory |
+| arm | 武器；装备 | 拉丁 | army、armament、disarm、armistice | inventory |
+| art | 技艺 | 拉丁 | artist、artifact、artificial、artisan | inventory |
+| avi | 鸟 | 拉丁 | aviation、aviator、avian、aviary | inventory |
+| brev | 短 | 拉丁 | brief、brevity、abbreviate、abbreviation | inventory |
+| cad/cas | 落下；发生 | 拉丁 | accident、casual、cascade、cadence | inventory |
+| cand | 发光；白 | 拉丁 | candid、candidate、candor、incandescent | inventory |
+| carn | 肉 | 拉丁 | carnivore、carnal、incarnation、carnage | inventory |
+| caut | 小心 | 拉丁 | caution、cautious、precaution、incautious | inventory |
+| cav | 空；洞 | 拉丁 | cave、cavity、excavate、concave | inventory |
+| cid/cis | 切；杀 | 拉丁 | decide、incision、precise、concise | inventory |
+| circ | 圆；环 | 拉丁 | circle、circular、circulate、circumference | inventory |
+| cit | 召唤；激起 | 拉丁 | cite、excite、incite、recite | inventory |
+| clud/clus | 关闭 | 拉丁 | include、exclude、conclude、seclude | inventory |
+| cor | 心 | 拉丁 | cordial、concord、discord、accord | inventory |
+| cre | 生长；创造 | 拉丁 | create、creature、procreate、creation | inventory |
+| culp | 罪；过失 | 拉丁 | culprit、culpable、exculpate、inculpate | inventory |
+| cur (care) | 关心；照料 | 拉丁 | cure、curious、secure、procure | inventory |
+| damn | 损害；定罪 | 拉丁 | damn、damage、condemn、indemnity | inventory |
+| dens/dent | 齿；密 | 拉丁 | dense、density、dentist、dental | inventory |

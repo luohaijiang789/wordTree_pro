@@ -4,12 +4,12 @@
   "status": "planning-inventory",
   "disclaimer": "这是项目自建的教学规划清单，不是官方考纲，也不是已审核课程。词根归属、历史来源和词单必须逐族核对；只有 status=published 的课程才已上线。",
   "counts": {
-    "total": 280,
+    "total": 281,
     "prefix": 56,
     "suffix": 45,
-    "root": 179,
+    "root": 180,
     "by_status": {
-      "draft": 137,
+      "draft": 138,
       "published": 5,
       "inventory": 138
     }
@@ -3663,7 +3663,7 @@
       ],
       "source_urls": [],
       "status": "draft",
-      "notes": "候选包 data/editorial/roots/ielts/par-family.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
+      "notes": "包含 par“相等”和 parare“使就绪”两支；已生成课程用两个规则分支区分，不能合并成一条现代构词规则。"
     },
     {
       "form": "pass",
@@ -3755,7 +3755,7 @@
       ],
       "source_urls": [],
       "status": "draft",
-      "notes": "候选包 data/editorial/roots/ielts/ped-family.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
+      "notes": "拉丁 ped“脚”一支；希腊 ped“儿童”另立 ped-child-family，避免混族。"
     },
     {
       "form": "pel/puls",
@@ -4318,19 +4318,20 @@
       "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
     },
     {
-      "form": "sol",
+      "form": "sol (alone)",
       "type": "root",
-      "meaning_zh": "独自；太阳",
+      "meaning_zh": "独自；单独",
       "origin": "拉丁",
       "candidate_words": [
         "solo",
         "solitary",
         "solitude",
         "desolate",
-        "solar"
+        "soliloquy",
+        "solipsism"
       ],
-      "id": "sol-root",
-      "planned_slug": "sol-family",
+      "id": "sol-alone-root",
+      "planned_slug": "sol-alone-family",
       "priority": 3,
       "collections": [
         "ielts",
@@ -4338,7 +4339,30 @@
       ],
       "source_urls": [],
       "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "notes": "只收 solus“独自”一支；太阳义的 sol 另立条目，避免混族。"
+    },
+    {
+      "form": "sol (sun)",
+      "type": "root",
+      "meaning_zh": "太阳",
+      "origin": "拉丁",
+      "candidate_words": [
+        "solar",
+        "solstice",
+        "solarium",
+        "insolation",
+        "parasol"
+      ],
+      "id": "sol-sun-root",
+      "planned_slug": "sol-sun-family",
+      "priority": 3,
+      "collections": [
+        "ielts",
+        "toefl"
+      ],
+      "source_urls": [],
+      "status": "inventory",
+      "notes": "只收 sol“太阳”一支；独自义的 solus 另立条目。"
     },
     {
       "form": "solv/solut",
@@ -4536,8 +4560,10 @@
         "contain",
         "maintain",
         "retain",
-        "tension",
-        "tent"
+        "detain",
+        "sustain",
+        "tenure",
+        "abstain"
       ],
       "id": "ten-tain-tent-root",
       "planned_slug": "ten-tain-tent-family",
@@ -4548,7 +4574,7 @@
       ],
       "source_urls": [],
       "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "notes": "只收 tenere“握持”一支：tain/ten/tent 为词形变体；tension/tent 属于 tendere“伸展”，放到 tend/tens。"
     },
     {
       "form": "tend/tens",
@@ -4561,7 +4587,9 @@
         "extend",
         "intense",
         "attend",
-        "pretend"
+        "pretend",
+        "tendency",
+        "tent"
       ],
       "id": "tend-tens-root",
       "planned_slug": "tend-tens-family",
@@ -4572,7 +4600,7 @@
       ],
       "source_urls": [],
       "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "notes": "收 tendere“伸展”一支：tens/tent 为词形变体；与 tenere“握持”分开。"
     },
     {
       "form": "termin",
@@ -5215,8 +5243,8 @@
         "toefl"
       ],
       "source_urls": [],
-      "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "status": "draft",
+      "notes": "候选包 data/editorial/roots/ielts/arch-family.v1.json 已结构校验；维护者审核发布前不算已审核课程。"
     },
     {
       "form": "astro/aster",
@@ -5781,17 +5809,19 @@
       "notes": "希腊 pod 脚；与拉丁 ped 脚分开。"
     },
     {
-      "form": "ped",
+      "form": "ped (child)",
       "type": "root",
       "meaning_zh": "儿童",
       "origin": "希腊",
       "candidate_words": [
         "pediatrician",
+        "pediatrics",
+        "pediatric",
         "pedagogy",
         "pedophile"
       ],
       "id": "ped-root-2",
-      "planned_slug": "ped-family-2",
+      "planned_slug": "ped-child-family",
       "priority": 3,
       "collections": [
         "ielts",
@@ -5799,7 +5829,7 @@
       ],
       "source_urls": [],
       "status": "inventory",
-      "notes": "候选教学清单；词义边界、词源和词单需逐族核对后才能成为课程。"
+      "notes": "只收希腊 ped“儿童”一支；拉丁 ped“脚”在 ped-family。"
     },
     {
       "form": "phil",

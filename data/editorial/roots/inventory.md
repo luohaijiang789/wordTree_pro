@@ -1,6 +1,6 @@
 # 词根词缀总清单
 
-生成：2026-11-26；共 280 项。这是教学规划清单，不是已审核课程。
+生成：2026-11-26；共 281 项。这是教学规划清单，不是已审核课程。
 
 ## 前缀（56）
 
@@ -113,7 +113,7 @@
 | -tomy | 切割 | 希腊 | anatomy、dichotomy、lobotomy | inventory |
 | -vore | 吃……的动物 | 拉丁 | carnivore、herbivore、omnivore、insectivore | inventory |
 
-## 词根（拉丁/希腊）（179）
+## 词根（拉丁/希腊）（180）
 
 | 形式 | 核心义 | 来源 | 示例词 | 状态 |
 | --- | --- | --- | --- | --- |
@@ -203,7 +203,8 @@
 | serv | 服务；保存 | 拉丁 | service、servant、preserve、reserve、observe、conserve | inventory |
 | sim/sem | 相同 | 拉丁 | similar、simulate、simultaneous、resemble、semblance | inventory |
 | sist/stat | 站立 | 拉丁 | assist、insist、resist、exist、statue、stable | inventory |
-| sol | 独自；太阳 | 拉丁 | solo、solitary、solitude、desolate、solar | inventory |
+| sol (alone) | 独自；单独 | 拉丁 | solo、solitary、solitude、desolate、soliloquy、solipsism | inventory |
+| sol (sun) | 太阳 | 拉丁 | solar、solstice、solarium、insolation、parasol | inventory |
 | solv/solut | 松开；解决 | 拉丁 | solve、solution、dissolve、resolve、absolute、solvent | inventory |
 | son | 声音 | 拉丁 | sonic、sonata、resonance、dissonance | inventory |
 | spec/spect | 看 | 拉丁 | inspect、spectator、perspective、respect、suspect、spectrum | draft |
@@ -212,7 +213,7 @@
 | stru/struct | 建造 | 拉丁 | structure、construct、instruct、instrument、obstruct | draft |
 | sum/sumpt | 拿；取 | 拉丁 | assume、consume、resume、presume、summary、sumptuous | inventory |
 | tang/tact | 触摸 | 拉丁 | tangent、contact、tactile、tangible、intact | inventory |
-| ten/tain/tent | 握持 | 拉丁 | tenant、contain、maintain、retain、tension、tent | inventory |
+| ten/tain/tent | 握持 | 拉丁 | tenant、contain、maintain、retain、detain、sustain | inventory |
 | tend/tens | 伸展 | 拉丁 | tend、tension、extend、intense、attend、pretend | inventory |
 | termin | 结束；界限 | 拉丁 | terminal、terminate、determine、interminable、terminology | inventory |
 | terr | 土地 | 拉丁 | territory、terrain、terrestrial、subterranean、Mediterranean | inventory |
@@ -241,7 +242,7 @@
 | volv/volut | 滚动 | 拉丁 | revolve、evolve、involve、revolution、volume | inventory |
 | poss | 能够 | 拉丁 | possible、possibility、impossible、potent、potential | published |
 | anthrop | 人类 | 希腊 | anthropology、anthropologist、philanthropy、misanthropy | inventory |
-| arch | 首领；统治 | 希腊 | architect、monarchy、anarchy、hierarchy、archive | inventory |
+| arch | 首领；统治 | 希腊 | architect、monarchy、anarchy、hierarchy、archive | draft |
 | astro/aster | 星 | 希腊 | astronomy、astronaut、asteroid、disaster、asterisk | inventory |
 | bio | 生命 | 希腊 | biology、biography、biodiversity、antibiotic、symbiosis | published |
 | chron | 时间 | 希腊 | chronic、chronology、synchronize、chronicle、chronometer | inventory |
@@ -267,7 +268,7 @@
 | orth | 直；正确 | 希腊 | orthodox、orthodontist、orthopedic、orthography | inventory |
 | path | 感觉；痛苦 | 希腊 | sympathy、empathy、pathology、pathetic、apathy | inventory |
 | pod | 脚 | 希腊 | podiatry、tripod、podium、arthropod | inventory |
-| ped | 儿童 | 希腊 | pediatrician、pedagogy、pedophile | inventory |
+| ped (child) | 儿童 | 希腊 | pediatrician、pediatrics、pediatric、pedagogy、pedophile | inventory |
 | phil | 爱 | 希腊 | philosophy、philanthropy、bibliophile、Philadelphia | inventory |
 | phob | 恐惧 | 希腊 | phobia、claustrophobia、xenophobia、hydrophobic | inventory |
 | phon | 声音 | 希腊 | telephone、microphone、phonetics、symphony、saxophone | inventory |

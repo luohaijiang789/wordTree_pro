@@ -1,0 +1,454 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "ielts",
+      "slug": "arch-family",
+      "version": 1,
+      "title": "arch：首领与统治词族",
+      "kind": "word_family",
+      "learning_goal": "一棵树理解 arch：核心是希腊语 arkhe/arkhos 的“统治、首领”；archi- 表示“首要”，-archy 表示“统治”，archive 则是同源但整体借入的“官署、档案”词，不按现代前缀硬拆。",
+      "senses": [
+        {
+          "word": "architect",
+          "pos": "noun",
+          "definition_zh": "设计建筑并指导施工的人；也可指某事物的缔造者",
+          "definition_en": "A person who designs buildings and directs their construction; also a person who creates or shapes something.",
+          "example_en": "The architect designed the library so that daylight reaches every reading room.",
+          "example_zh": "这位建筑师的设计让自然光能照进每一间阅览室。",
+          "prompt": "The ___ designed the library so that daylight reaches every reading room.",
+          "answer": [
+            "architect"
+          ],
+          "sense_key": "architect-arch-network",
+          "domain": "arch-rule-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/architect"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "monarchy",
+          "pos": "noun",
+          "definition_zh": "由君主统治的政体或国家",
+          "definition_en": "A system of government in which a king or queen rules, or a country governed in this way.",
+          "example_en": "The kingdom slowly changed from an absolute monarchy into a constitutional one.",
+          "example_zh": "这个王国逐渐从专制君主制转变为君主立宪制。",
+          "prompt": "The kingdom slowly changed from an absolute ___ into a constitutional one.",
+          "answer": [
+            "monarchy"
+          ],
+          "sense_key": "monarchy-arch-network",
+          "domain": "arch-rule-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/monarchy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "anarchy",
+          "pos": "noun",
+          "definition_zh": "没有政府、权威或秩序的状态",
+          "definition_en": "A state in which there is no government, authority, or social order.",
+          "example_en": "After the ceasefire collapsed, the border region fell into anarchy.",
+          "example_zh": "停火协议破裂后，边境地区陷入无政府状态。",
+          "prompt": "After the ceasefire collapsed, the border region fell into ___.",
+          "answer": [
+            "anarchy"
+          ],
+          "sense_key": "anarchy-arch-network",
+          "domain": "arch-rule-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/anarchy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "hierarchy",
+          "pos": "noun",
+          "definition_zh": "按等级或重要性分层组织的体系",
+          "definition_en": "A system in which people or things are arranged in levels of rank or importance.",
+          "example_en": "New employees learn where they stand in the company hierarchy.",
+          "example_zh": "新员工要了解自己在公司等级体系中的位置。",
+          "prompt": "New employees learn where they stand in the company ___.",
+          "answer": [
+            "hierarchy"
+          ],
+          "sense_key": "hierarchy-arch-network",
+          "domain": "arch-rule-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/hierarchy"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        },
+        {
+          "word": "archive",
+          "pos": "noun",
+          "definition_zh": "保存历史记录或文件的档案馆；档案资料",
+          "definition_en": "A place where historical records are kept, or the records themselves.",
+          "example_en": "The researcher found the original map in a city archive.",
+          "example_zh": "研究人员在一座城市档案馆里找到了那张原始地图。",
+          "prompt": "The researcher found the original map in a city ___.",
+          "answer": [
+            "archive"
+          ],
+          "sense_key": "archive-arch-network",
+          "domain": "arch-rule-network",
+          "evidence": [
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://en.wiktionary.org/wiki/archive"
+          ],
+          "rubric": "自行回想，再对照参考词与上下文；本题可能有其他合理表达，不自动评分或记录掌握度。"
+        }
+      ],
+      "diagram": {
+        "kind": "branches",
+        "title": "arch：首领与统治词族",
+        "focus": "arch",
+        "note": "从左向右沿规则学习。箭头表示现代构词或学习分支；archive 与 arch 同源，但来自希腊 arkheion“官署”，用历史边单独标注，不按现代 arch + -ive 拆分。",
+        "nodes": [
+          {
+            "word": "architect",
+            "label": "建筑师"
+          },
+          {
+            "word": "monarchy",
+            "label": "君主制"
+          },
+          {
+            "word": "anarchy",
+            "label": "无政府状态"
+          },
+          {
+            "word": "hierarchy",
+            "label": "等级体系"
+          },
+          {
+            "word": "archive",
+            "label": "档案馆；档案"
+          }
+        ],
+        "edges": [],
+        "teaching": {
+          "architect": {
+            "memory": "archi-（首要）+ tect（建造者）：首席建造者 → 建筑师。archi- 是 arch“首领”的构词形式，在这里作前缀。",
+            "caution": "architect 里的 archi- 表示“首要”，不是英语单词 arch“拱门”；tect 来自希腊语 tekton“建造者”，现代英语里不能独立使用。",
+            "syllables": [
+              "ar",
+              "chi",
+              "tect"
+            ],
+            "phonetic": "'ɑ:kitekt",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "archi",
+                "kind": "prefix",
+                "meaning": "首要；首领"
+              },
+              {
+                "text": "tect",
+                "kind": "root",
+                "meaning": "建造者（希腊语 tekton）"
+              }
+            ],
+            "origin_note": "经中古法语 architecte、拉丁语 architectus 来自希腊语 arkhitektōn，由 arkhi-“首席”和 tekton“建造者”组成，原意是“首席建造者”。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/architect"
+            ]
+          },
+          "monarchy": {
+            "memory": "mon-（单一）+ arch（统治）+ -y：由一人统治的政体。",
+            "caution": "这里的 arch 表示“统治”，不是“拱门”；-archy 是表示政体、统治的构词成分，mon- 不是 monk“修士”。",
+            "syllables": [
+              "mon",
+              "ar",
+              "chy"
+            ],
+            "phonetic": "'mɒnәki",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "mon",
+                "kind": "prefix",
+                "meaning": "单一"
+              },
+              {
+                "text": "arch",
+                "kind": "root",
+                "meaning": "统治"
+              },
+              {
+                "text": "y",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "经古法语 monarchie、晚期拉丁语 monarchia 来自希腊语 monarkhia，由 monos“单一”和 arkhe“权力、统治”组成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/monarchy"
+            ]
+          },
+          "anarchy": {
+            "memory": "an-（无）+ arch（统治）+ -y：没有统治 → 无政府状态。",
+            "caution": "an- 是希腊语“无”的前缀，不是英语冠词 an；anarchy 不是“一个 archy”，也不要与 monarchy 的 mon- 混淆。",
+            "syllables": [
+              "an",
+              "ar",
+              "chy"
+            ],
+            "phonetic": "'ænәki",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "an",
+                "kind": "prefix",
+                "meaning": "无；没有"
+              },
+              {
+                "text": "arch",
+                "kind": "root",
+                "meaning": "统治"
+              },
+              {
+                "text": "y",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "经新拉丁语 anarchia 来自希腊语 anarkhia，由 an-“无”和 arkhe“统治”组成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/anarchy"
+            ]
+          },
+          "hierarchy": {
+            "memory": "hier-（神圣）+ arch（统治）+ -y：原指祭司等级，后来指分层等级体系。",
+            "caution": "hierarchy 与英语比较级 higher 无关；hier- 来自希腊语 hieros“神圣”，不要按 higher + archy 记。",
+            "syllables": [
+              "hi",
+              "er",
+              "ar",
+              "chy"
+            ],
+            "phonetic": "'haiәrɑ:ki",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "hier",
+                "kind": "prefix",
+                "meaning": "神圣的（希腊语 hieros）"
+              },
+              {
+                "text": "arch",
+                "kind": "root",
+                "meaning": "统治"
+              },
+              {
+                "text": "y",
+                "kind": "suffix",
+                "meaning": "名词形式"
+              }
+            ],
+            "origin_note": "经古法语、拉丁语来自希腊语 hierarkhia，由 hieros“神圣”和 arkho“统治”组成，原义是高级祭司的统治；中古英语拼作 ierarchie，约 1500 年受古典拉丁语影响恢复 h。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/hierarchy"
+            ]
+          },
+          "archive": {
+            "memory": "archive 是整体借入词：来自希腊 arkheion“官署、档案库”，与 arch“统治”同源，但不能拆成 arch + -ive。",
+            "caution": "不要把 archive 拆成 arch（首领/拱门）+ -ive；它的 arch- 来自希腊 arkhe“官署、统治”，英语是整词借入。本课取名词“档案馆/档案”义，动词 archive“存档”是同一核心的延伸。",
+            "syllables": [
+              "ar",
+              "chive"
+            ],
+            "phonetic": "'ɑ:kaiv",
+            "phonetic_note": "沿用本机固定 ECDICT 快照的记音参考，尚未统一全课口音与 IPA 格式；教学音节按拼写辅助记忆，不等同于构词。",
+            "parts": [
+              {
+                "text": "archive",
+                "kind": "base",
+                "meaning": "整体借入：希腊 arkheion 官署、档案库"
+              }
+            ],
+            "origin_note": "名词经法语 archive、晚期拉丁语 archivum 来自希腊语 arkheion“官署、公共档案库”，其词根 arkhe 表示“开始、权威、统治”；英语动词 archive 由名词转成。",
+            "origin_evidence": [
+              "https://en.wiktionary.org/wiki/archive"
+            ]
+          }
+        },
+        "tree": {
+          "root_id": "arch-root",
+          "nodes": [
+            {
+              "id": "arch-root",
+              "kind": "root",
+              "title": "arch",
+              "meaning": "首领；统治 · arkhe/arkhos"
+            },
+            {
+              "id": "chief-rule",
+              "kind": "rule",
+              "title": "首席 · 首要",
+              "meaning": "archi-：首要、首领"
+            },
+            {
+              "id": "one-rule",
+              "kind": "rule",
+              "title": "一人统治",
+              "meaning": "mon- + arch"
+            },
+            {
+              "id": "no-rule",
+              "kind": "rule",
+              "title": "没有统治",
+              "meaning": "an- + arch"
+            },
+            {
+              "id": "holy-rule",
+              "kind": "rule",
+              "title": "神圣 · 等级",
+              "meaning": "hier- + arch"
+            },
+            {
+              "id": "archive-rule",
+              "kind": "rule",
+              "title": "官署 · 档案",
+              "meaning": "希腊 arkheion：同源整体借入"
+            },
+            {
+              "id": "architect",
+              "kind": "word",
+              "word": "architect"
+            },
+            {
+              "id": "monarchy",
+              "kind": "word",
+              "word": "monarchy"
+            },
+            {
+              "id": "anarchy",
+              "kind": "word",
+              "word": "anarchy"
+            },
+            {
+              "id": "hierarchy",
+              "kind": "word",
+              "word": "hierarchy"
+            },
+            {
+              "id": "archive",
+              "kind": "word",
+              "word": "archive"
+            }
+          ],
+          "edges": [
+            {
+              "source": "arch-root",
+              "target": "chief-rule",
+              "label": "首要 · 统领",
+              "explanation": "archi- 是希腊语“首要、首领”的构词形式；先看“首席建造者”这一支。",
+              "basis": "grouping"
+            },
+            {
+              "source": "arch-root",
+              "target": "one-rule",
+              "label": "一人统治",
+              "explanation": "mon- 表示“单一”，与表示“统治”的 -archy 组合，形成“一人统治”。",
+              "basis": "grouping"
+            },
+            {
+              "source": "arch-root",
+              "target": "no-rule",
+              "label": "没有统治",
+              "explanation": "an- 表示“无”，与 -archy“统治”组合，形成“没有政府或权威”的状态。",
+              "basis": "grouping"
+            },
+            {
+              "source": "arch-root",
+              "target": "holy-rule",
+              "label": "神圣 · 等级",
+              "explanation": "hier- 来自希腊语“神圣”，原指高级祭司的统治，后来扩展为等级体系。",
+              "basis": "grouping"
+            },
+            {
+              "source": "arch-root",
+              "target": "archive-rule",
+              "label": "官署 · 档案",
+              "explanation": "archive 与 arch 同出希腊语 arkhe“官署、统治”，但英语是整词借入，不按现代前缀拆分。",
+              "basis": "grouping"
+            },
+            {
+              "source": "chief-rule",
+              "target": "architect",
+              "label": "archi- + tect",
+              "explanation": "archi-“首要”+ tect“建造者”（希腊语 tekton），原意是“首席建造者”。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "one-rule",
+              "target": "monarchy",
+              "label": "mon- + arch + -y",
+              "explanation": "mon-“单一”+ arch“统治”+ -y 名词后缀，表示由一人统治的政体。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "no-rule",
+              "target": "anarchy",
+              "label": "an- + arch + -y",
+              "explanation": "an-“无”+ arch“统治”+ -y，表示没有政府或权威的状态。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "holy-rule",
+              "target": "hierarchy",
+              "label": "hier- + arch + -y",
+              "explanation": "hier-“神圣”+ arch“统治”+ -y；原指祭司等级，现代常指分层等级体系。",
+              "basis": "modern_form"
+            },
+            {
+              "source": "archive-rule",
+              "target": "archive",
+              "label": "希腊 arkheion 整体借入",
+              "explanation": "archive 经拉丁 archivum、法语进入英语，源头是希腊 arkheion“官署、档案库”，与 arch“统治”同源，但不是现代 arch + -ive 组合。",
+              "basis": "historical",
+              "evidence": [
+                "https://en.wiktionary.org/wiki/archive"
+              ]
+            }
+          ]
+        },
+        "origin": {
+          "summary": "arch 词族的核心是希腊语 arkhe“开始、统治”和 arkhos“首领”。architect 的 archi- 表示“首要”，monarchy、anarchy、hierarchy 共享 -archy“统治”；archive 经拉丁语、法语整体借入，源自 arkheion“官署、档案库”，与 arch 同源但不宜按现代英语前缀拆分。",
+          "stages": [
+            {
+              "label": "希腊语 arkhe / arkhos",
+              "meaning": "开始；统治；首领"
+            },
+            {
+              "label": "拉丁语与法语中转",
+              "meaning": "architectus、monarchia、anarchia、hierarchia、archivum 等进入英语"
+            },
+            {
+              "label": "现代英语形式",
+              "meaning": "archi- 表示首要，-archy 表示统治；archive 保留官署、档案义"
+            }
+          ],
+          "evidence": [
+            "https://en.wiktionary.org/wiki/architect",
+            "https://en.wiktionary.org/wiki/monarchy",
+            "https://en.wiktionary.org/wiki/anarchy",
+            "https://en.wiktionary.org/wiki/hierarchy",
+            "https://en.wiktionary.org/wiki/archive"
+          ]
+        }
+      }
+    }
+  ]
+}

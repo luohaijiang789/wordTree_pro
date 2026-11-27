@@ -8,28 +8,30 @@
 
 ## 运行方式
 
-已安装 `wordtree-root-worker.service`，常驻后台：
+`wordtree-root-pool.service` 常驻运行 2 个隔离 worker；每个 worker 有自己的 worktree、hash 分片和独立 headless Claude Code 上下文，互不干扰。旧的单进程 `wordtree-root-worker.service` 已停止并禁用。
 
 ```sh
-systemctl status wordtree-root-worker
-tail -f .runtime/root-worker/worker.log
-cat .runtime/root-worker/status.json
+systemctl status wordtree-root-pool wordtree-root-audit
+tail -f .runtime/root-worker/pool.log
+tail -f .runtime/root-worker/worker-0.log
+tail -f .runtime/root-worker/worker-1.log
+cat .runtime/root-worker/pool-status.json
 ```
 
 停止与恢复：
 
 ```sh
-sudo systemctl stop wordtree-root-worker
+sudo systemctl stop wordtree-root-pool wordtree-root-audit
 # 可选：放停止标记，worker 会在当前任务结束后退出
 touch .runtime/root-worker/STOP
-sudo systemctl start wordtree-root-worker
+sudo systemctl start wordtree-root-pool wordtree-root-audit
 rm -f .runtime/root-worker/STOP
 ```
 
-单次调试：
+单次调试一个分片：
 
 ```sh
-python3 scripts/root_content_worker.py --once --limit 1
+python3 scripts/root_content_worker.py --once --limit 1 --shard 0 --shards 2
 ```
 
 ## 隔离与安全

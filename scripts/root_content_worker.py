@@ -1,15 +1,17 @@
-"""Background root/affix content worker.
+"""Sharded background root/affix content worker.
 
-Sequentially asks a headless Claude Code session to draft inventory families in
-an isolated git worktree, validates each package with the project validator, and
-only then copies validated JSON into the main working tree. It never publishes,
-creates review receipts, or touches the database.
+Each instance owns a hash shard of the inventory and an isolated git worktree.
+It asks a fresh headless Claude Code session to draft one family at a time,
+validates the package, and only then copies it into the main worktree. Multiple
+instances can run concurrently; they never share a model context. No publishing,
+no review receipts, no database access.
 """
 from __future__ import annotations
 
 import argparse
 import csv
 import fcntl
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -21,15 +23,11 @@ from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parents[1]
 RUNTIME = ROOT / '.runtime/root-worker'
-WORKTREE = RUNTIME / 'worktree'
-OUT = RUNTIME / 'out'
 REJECTED = RUNTIME / 'rejected'
 LOG = RUNTIME / 'worker.log'
-STATUS = RUNTIME / 'status.json'
-STATE = RUNTIME / 'state.json'
-STOP = RUNTIME / 'STOP'
-LOCK = RUNTIME / 'worker.lock'
 INVENTORY = ROOT / 'data/editorial/roots/inventory.json'
+INVENTORY_LOCK = RUNTIME / 'inventory.lock'
+STOP = RUNTIME / 'STOP'
 ECDICT = ROOT / 'data/raw/ecdict.csv'
 VALIDATE = ROOT / 'scripts/validate_learning.py'
 VENV = ROOT / '.venv/bin/python'
@@ -37,9 +35,10 @@ CLAUDE = shutil.which('claude') or '/home/admin/.npm-global/bin/claude'
 BATCH = 3
 
 
-def log(message):
+def log(message, shard=None):
     stamp = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
-    line = f'{stamp} {message}'
+    prefix = f'[s{shard}] ' if shard is not None else ''
+    line = f'{stamp} {prefix}{message}'
     print(line, flush=True)
     LOG.parent.mkdir(parents=True, exist_ok=True)
     with LOG.open('a') as stream:
@@ -53,50 +52,71 @@ def write_json(path, value):
     temporary.replace(path)
 
 
-def run(command, **kwargs):
-    return subprocess.run(command, cwd=kwargs.pop('cwd', ROOT), text=True,
-                          capture_output=True, **kwargs)
+def context(shard, shards):
+    suffix = '' if shards == 1 else f'-{shard}'
+    return {
+        'shard': shard,
+        'shards': shards,
+        'worktree': RUNTIME / f'worktree{suffix}',
+        'lock': RUNTIME / f'worker{suffix}.lock',
+        'state': RUNTIME / f'state{suffix}.json',
+        'status': RUNTIME / f'status{suffix}.json',
+    }
 
 
-def ensure_worktree():
+def ensure_worktree(ctx):
     RUNTIME.mkdir(parents=True, exist_ok=True)
-    OUT.mkdir(parents=True, exist_ok=True)
     REJECTED.mkdir(parents=True, exist_ok=True)
-    if WORKTREE.exists() and (WORKTREE / '.git').exists():
+    worktree = ctx['worktree']
+    if worktree.exists() and (worktree / '.git').exists():
         return
-    result = run(['git', 'worktree', 'add', '--detach', str(WORKTREE), 'HEAD'])
+    result = subprocess.run(['git', 'worktree', 'add', '--detach', str(worktree), 'HEAD'],
+                            cwd=ROOT, text=True, capture_output=True)
     if result.returncode:
         raise RuntimeError('Could not create isolated worker worktree')
-    log('created isolated worker worktree')
+    log('created isolated worker worktree', ctx['shard'])
 
 
 def load_inventory():
     return json.loads(INVENTORY.read_text())
 
 
-def save_inventory(inventory):
-    write_json(INVENTORY, inventory)
-
-
-def load_state():
-    if STATE.exists():
-        return json.loads(STATE.read_text())
+def load_state(ctx):
+    if ctx['state'].exists():
+        return json.loads(ctx['state'].read_text())
     return {'attempts': {}, 'completed': [], 'failed': []}
 
 
-def save_state(state):
-    write_json(STATE, state)
+def save_state(ctx, state):
+    write_json(ctx['state'], state)
 
 
-def existing_slugs():
+def mark_draft(slug, path):
+    with INVENTORY_LOCK.open('w') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        inventory = load_inventory()
+        for entry in inventory['entries']:
+            if entry['planned_slug'] == slug:
+                entry['status'] = 'draft'
+                entry['notes'] = (f'候选包 {path} 已结构校验；'
+                                  '维护者审核发布前不算已审核课程。')
+                break
+        write_json(INVENTORY, inventory)
+
+
+def existing_slugs(ctx):
     slugs = set()
-    for base in (ROOT / 'data/editorial/roots', WORKTREE / 'data/editorial/roots'):
+    for base in (ROOT / 'data/editorial/roots', ctx['worktree'] / 'data/editorial/roots'):
         if base.exists():
             for path in base.rglob('*.v[1-9]*.json'):
                 if '.review.' in path.name:
                     continue
                 slugs.add(path.name.split('.v')[0])
     return slugs
+
+
+def shard_of(slug, shards):
+    return int(hashlib.sha256(slug.encode()).hexdigest(), 16) % shards
 
 
 def all_candidate_words(inventory):
@@ -122,13 +142,14 @@ def load_ecdict(words):
     return found
 
 
-def select_tasks(inventory, ecdict, limit):
-    state = load_state()
-    existing = existing_slugs()
+def select_tasks(ctx, inventory, ecdict, limit):
+    state = load_state(ctx)
+    existing = existing_slugs(ctx)
     tasks = []
-    # Process the remaining inventory alphabetically, including priority 3.
     entries = sorted(
-        (entry for entry in inventory['entries'] if entry.get('status') == 'inventory'),
+        (entry for entry in inventory['entries']
+         if entry.get('status') == 'inventory'
+         and shard_of(entry['planned_slug'], ctx['shards']) == ctx['shard']),
         key=lambda entry: (entry.get('planned_slug', ''), entry.get('form', '')),
     )
     for entry in entries:
@@ -176,7 +197,6 @@ PROMPT = """你是 WordTree 项目的词根词缀数据生产者。你只能在�
 
 def build_prompt(task):
     task_json = json.dumps(task, ensure_ascii=False, indent=2)
-    # Keep the readable task block short; the full data follows.
     summary = json.dumps({entry['id']: entry['form'] for entry in [task['entry']]}, ensure_ascii=False)
     return PROMPT.replace('{task}', summary).replace('{task_json}', task_json)
 
@@ -196,7 +216,8 @@ def quota_exhausted(text):
 
 
 def validate_bundle(path):
-    result = run([str(VENV), str(VALIDATE), str(path)])
+    result = subprocess.run([str(VENV), str(VALIDATE), str(path)], text=True,
+                            capture_output=True)
     if result.returncode:
         return False, (result.stdout + result.stderr)[-3000:]
     try:
@@ -208,53 +229,51 @@ def validate_bundle(path):
     return True, result.stdout
 
 
-def process_task(task, state, inventory):
+def process_task(ctx, task, state):
     entry = task['entry']
     slug = entry['planned_slug']
     target_main = ROOT / 'data/editorial/roots/ielts' / f'{slug}.v1.json'
-    target_work = WORKTREE / 'data/editorial/roots/ielts' / f'{slug}.v1.json'
+    target_work = ctx['worktree'] / 'data/editorial/roots/ielts' / f'{slug}.v1.json'
     prompt = build_prompt(task)
-    log(f'agent start {entry["id"]} -> {slug}')
+    log(f'agent start {entry["id"]} -> {slug}', ctx['shard'])
     try:
-        result = subprocess.run(agent_command(prompt), cwd=WORKTREE, text=True,
+        result = subprocess.run(agent_command(prompt), cwd=ctx['worktree'], text=True,
                                 capture_output=True, timeout=1800)
     except subprocess.TimeoutExpired:
-        log(f'agent timeout {entry["id"]}')
+        log(f'agent timeout {entry["id"]}', ctx['shard'])
         state['attempts'][entry['id']] = state['attempts'].get(entry['id'], 0) + 1
-        save_state(state)
+        save_state(ctx, state)
         return 'timeout'
     output = result.stdout + result.stderr
     if result.returncode and quota_exhausted(output):
-        log('agent quota/rate limit detected; sleeping 1800s')
+        log('agent quota/rate limit detected; sleeping 1800s', ctx['shard'])
         return 'quota'
     if result.returncode:
-        log(f'agent failed {entry["id"]} rc={result.returncode}: {output[-1000:]}')
+        log(f'agent failed {entry["id"]} rc={result.returncode}: {output[-1000:]}', ctx['shard'])
         state['attempts'][entry['id']] = state['attempts'].get(entry['id'], 0) + 1
-        save_state(state)
+        save_state(ctx, state)
         return 'failed'
     if not target_work.exists():
-        log(f'agent produced no file for {entry["id"]}')
+        log(f'agent produced no file for {entry["id"]}', ctx['shard'])
         state['attempts'][entry['id']] = state['attempts'].get(entry['id'], 0) + 1
-        save_state(state)
+        save_state(ctx, state)
         return 'missing'
     ok, detail = validate_bundle(target_work)
     if not ok:
         stamp = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
         shutil.copy2(target_work, REJECTED / f'{slug}.{stamp}.json')
         (REJECTED / f'{slug}.{stamp}.error.txt').write_text(detail)
-        log(f'validation failed {entry["id"]}; rejected copy saved')
+        log(f'validation failed {entry["id"]}; rejected copy saved', ctx['shard'])
         state['attempts'][entry['id']] = state['attempts'].get(entry['id'], 0) + 1
-        save_state(state)
+        save_state(ctx, state)
         return 'invalid'
     target_main.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy2(target_work, target_main)
-    entry['status'] = 'draft'
-    entry['notes'] = f'候选包 data/editorial/roots/ielts/{slug}.v1.json 已结构校验；维护者审核发布前不算已审核课程。'
-    save_inventory(inventory)
+    mark_draft(slug, f'data/editorial/roots/ielts/{slug}.v1.json')
     state['completed'].append(slug)
     state['attempts'][entry['id']] = 0
-    save_state(state)
-    log(f'validated and copied {slug}')
+    save_state(ctx, state)
+    log(f'validated and copied {slug}', ctx['shard'])
     return 'ok'
 
 
@@ -262,23 +281,28 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--once', action='store_true')
     parser.add_argument('--limit', type=int, default=BATCH)
+    parser.add_argument('--shard', type=int, default=0)
+    parser.add_argument('--shards', type=int, default=1)
     args = parser.parse_args()
+    if args.shards < 1 or not 0 <= args.shard < args.shards:
+        parser.error('invalid shard')
     RUNTIME.mkdir(parents=True, exist_ok=True)
-    with LOCK.open('w') as lock:
+    ctx = context(args.shard, args.shards)
+    with ctx['lock'].open('w') as lock:
         try:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:
-            raise SystemExit('another root worker is already running')
-        ensure_worktree()
-        inventory = load_inventory()
-        ecdict = load_ecdict(all_candidate_words(inventory))
+            raise SystemExit('another worker owns this shard')
+        ensure_worktree(ctx)
+        ecdict = load_ecdict(all_candidate_words(load_inventory()))
         while True:
             if STOP.exists():
-                log('STOP file present; exiting')
+                log('STOP file present; exiting', args.shard)
                 return
-            tasks = select_tasks(inventory, ecdict, args.limit)
+            inventory = load_inventory()
+            tasks = select_tasks(ctx, inventory, ecdict, args.limit)
             if not tasks:
-                log('no eligible inventory tasks; sleeping 3600s')
+                log('no eligible inventory tasks for this shard; sleeping 3600s', args.shard)
                 if args.once:
                     return
                 time.sleep(3600)
@@ -286,14 +310,19 @@ def main():
             for task in tasks:
                 if STOP.exists():
                     return
-                outcome = process_task(task, load_state(), inventory)
-                write_json(STATUS, {'updated_at': datetime.now(timezone.utc).isoformat(),
-                                    'last': task['entry']['id'], 'outcome': outcome,
-                                    'inventory_draft': sum(1 for e in inventory['entries'] if e['status'] == 'draft')})
+                state = load_state(ctx)
+                outcome = process_task(ctx, task, state)
+                write_json(ctx['status'], {
+                    'updated_at': datetime.now(timezone.utc).isoformat(),
+                    'shard': args.shard, 'last': task['entry']['id'],
+                    'outcome': outcome,
+                    'inventory_draft': sum(1 for e in load_inventory()['entries']
+                                            if e['status'] == 'draft'),
+                })
                 if outcome == 'quota':
                     time.sleep(1800)
                     break
-                time.sleep(20)
+                time.sleep(15)
             if args.once:
                 return
 

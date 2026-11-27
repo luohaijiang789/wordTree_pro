@@ -4,6 +4,8 @@
 
 `scripts/root_content_worker.py` 从 `data/editorial/roots/inventory.json` 选择尚未处理的词根/词缀族，在隔离 git worktree 中调用本机 headless Claude Code 生成课程包，校验通过后只把课程 JSON 拷回主工作区的 `data/editorial/roots/`。它不发布、不生成正式 review、不连接数据库、不修改生产代码。
 
+`scripts/root_audit_worker.py` 常驻检查已有课程包：把当前版本复制到隔离目录，让 headless Claude Code 修正高置信度错误，并把不足 12–25 词的家族补到目标词数；校验通过才拷回主工作区，失败保留原文件。审计服务不发布、不生成 review。词数目标是常见词根/词缀尽量 12–25 个，稀有形式至少 8 个，系统上限 40 词/63 边；准确优先，不凑数。
+
 ## 运行方式
 
 已安装 `wordtree-root-worker.service`，常驻后台：

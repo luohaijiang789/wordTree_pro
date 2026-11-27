@@ -1,0 +1,1 @@
+Standalone release prepared: 6W5K6UgDqrjbarC8pnPsr. Activate with scripts/deploy.py.

@@ -1,0 +1,4030 @@
+{
+  "schema_version": 1,
+  "author": "WordTree project",
+  "license": "LicenseRef-WordTree-Original",
+  "review_status": "draft",
+  "groups": [
+    {
+      "collection_id": "cs",
+      "slug": "http-messages",
+      "version": 3,
+      "title": "一次 HTTP 请求：从点击到响应",
+      "kind": "topic",
+      "learning_goal": "读懂一次获取图书信息的请求，分清通信角色、消息结构和状态码。",
+      "senses": [
+        {
+          "word": "client",
+          "sense_key": "http-messages-concept",
+          "domain": "concept-http",
+          "pos": "noun",
+          "definition_zh": "客户端：在本次交互中发起请求的一方",
+          "definition_en": "The participant that initiates a request in this exchange.",
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Messages",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Port",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The client sends a request for a book.",
+          "example_zh": "客户端发送一个获取图书的请求。",
+          "prompt": "The ___ sends a request for a book.",
+          "answer": [
+            "client"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "server",
+          "sense_key": "http-messages-concept",
+          "domain": "concept-http",
+          "pos": "noun",
+          "definition_zh": "服务端：接收请求并返回响应的一方",
+          "definition_en": "The participant that handles a request and returns a response.",
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Messages",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Port",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The server returns the book details.",
+          "example_zh": "服务端返回图书详情。",
+          "prompt": "The ___ returns the book details.",
+          "answer": [
+            "server"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "request",
+          "sense_key": "http-messages-concept",
+          "domain": "concept-http",
+          "pos": "noun",
+          "definition_zh": "请求：客户端发出的操作消息",
+          "definition_en": "A message asking a server to perform an operation.",
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Messages",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Port",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The request asks for /books/42.",
+          "example_zh": "该请求获取 /books/42。",
+          "prompt": "The ___ asks for /books/42.",
+          "answer": [
+            "request"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "response",
+          "sense_key": "http-messages-concept",
+          "domain": "concept-http",
+          "pos": "noun",
+          "definition_zh": "响应：服务端针对请求返回的消息",
+          "definition_en": "A message returned by a server after a request.",
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Messages",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Port",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The response includes the requested book.",
+          "example_zh": "响应包含所请求的图书信息。",
+          "prompt": "The ___ includes the requested book.",
+          "answer": [
+            "response"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "port",
+          "sense_key": "http-messages-concept",
+          "domain": "concept-http",
+          "pos": "noun",
+          "definition_zh": "端口：与传输协议共同标识通信端点的数字",
+          "definition_en": "A number used with a transport protocol to identify an endpoint.",
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Messages",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Port",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The service listens on port 8100.",
+          "example_zh": "服务监听 8100 端口。",
+          "prompt": "The service listens on ___ 8100.",
+          "answer": [
+            "port"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "header",
+          "sense_key": "http-messages-concept",
+          "domain": "concept-http",
+          "pos": "noun",
+          "definition_zh": "消息头字段：传递消息的附加信息",
+          "definition_en": "A field carrying information about a message or its content.",
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Messages",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Port",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "A header identifies the content as JSON.",
+          "example_zh": "一个消息头字段说明内容是 JSON。",
+          "prompt": "A ___ identifies the content as JSON.",
+          "answer": [
+            "header"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "body",
+          "sense_key": "http-messages-concept",
+          "domain": "concept-http",
+          "pos": "noun",
+          "definition_zh": "消息正文：承载内容的可选部分",
+          "definition_en": "The optional content carried in a message.",
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Messages",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Port",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The body contains a short JSON object.",
+          "example_zh": "消息正文包含一个简短的 JSON 对象。",
+          "prompt": "The ___ contains a short JSON object.",
+          "answer": [
+            "body"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "status code",
+          "sense_key": "http-messages-concept",
+          "domain": "concept-http",
+          "pos": "noun phrase",
+          "definition_zh": "状态码：响应中表示处理结果的数字",
+          "definition_en": "A number in a response that identifies its outcome category.",
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Messages",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Port",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The status code is 404 because the book was not found.",
+          "example_zh": "因为未找到图书，状态码是 404。",
+          "prompt": "The ___ is 404 because the book was not found.",
+          "answer": [
+            "status code"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        }
+      ],
+      "diagram": {
+        "kind": "flow",
+        "title": "一次 HTTP 请求：从点击到响应",
+        "note": "只跟踪一个教学示例，省略 DNS、TLS、代理、HTTP 版本和多资源加载；端口不是消息步骤。HTTP/3 的底层传输与 HTTP/1.1、HTTP/2 不同，本图不概括所有传输细节。",
+        "focus": "Roles send messages; a status code describes an outcome.",
+        "nodes": [
+          {
+            "word": "client",
+            "label": "client"
+          },
+          {
+            "word": "server",
+            "label": "server"
+          },
+          {
+            "word": "request",
+            "label": "request"
+          },
+          {
+            "word": "response",
+            "label": "response"
+          },
+          {
+            "word": "port",
+            "label": "port"
+          },
+          {
+            "word": "header",
+            "label": "header"
+          },
+          {
+            "word": "body",
+            "label": "body"
+          },
+          {
+            "word": "status code",
+            "label": "status code"
+          }
+        ],
+        "edges": [
+          {
+            "source": "client",
+            "target": "request",
+            "label": "发出",
+            "kind": "process",
+            "explanation": "客户端在本次交互中发出请求。"
+          },
+          {
+            "source": "request",
+            "target": "server",
+            "label": "交给",
+            "kind": "process",
+            "explanation": "请求到达服务端处理。"
+          },
+          {
+            "source": "server",
+            "target": "response",
+            "label": "返回",
+            "kind": "process",
+            "explanation": "服务端对请求生成响应。"
+          },
+          {
+            "source": "response",
+            "target": "client",
+            "label": "送回",
+            "kind": "process",
+            "explanation": "响应回到发起请求的客户端。"
+          },
+          {
+            "source": "port",
+            "target": "server",
+            "label": "标识端点",
+            "kind": "process",
+            "explanation": "端口是端点配置，不是消息步骤。"
+          },
+          {
+            "source": "response",
+            "target": "status code",
+            "label": "包含结果标识",
+            "kind": "process",
+            "explanation": "状态码是响应的一部分。"
+          },
+          {
+            "source": "response",
+            "target": "header",
+            "label": "包含元信息",
+            "kind": "process",
+            "explanation": "消息头描述消息或内容。"
+          },
+          {
+            "source": "response",
+            "target": "body",
+            "label": "可包含内容",
+            "kind": "process",
+            "explanation": "本例响应正文承载 JSON；并非每条响应都有正文。"
+          }
+        ],
+        "teaching": {
+          "client": {
+            "memory": "客户端发送一个获取图书的请求。",
+            "caution": "client 是通信角色，不等于某一台固定电脑；程序也可以是客户端。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "'klaiәnt"
+          },
+          "server": {
+            "memory": "服务端返回图书详情。",
+            "caution": "server 可指提供服务的程序或运行它的机器，本课强调通信角色。",
+            "phonetic_note": "本课不新增未经核实的音标；可用设备朗读辅助，具体读音请参考词典。"
+          },
+          "request": {
+            "memory": "该请求获取 /books/42。",
+            "caution": "request 不是服务端返回的数据；一次页面加载可能触发多个请求。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "ri'kwest"
+          },
+          "response": {
+            "memory": "响应包含所请求的图书信息。",
+            "caution": "响应不一定成功，也不一定包含正文；404 仍是一条响应。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "ri'spɒns"
+          },
+          "port": {
+            "memory": "服务监听 8100 端口。",
+            "caution": "端口是端点配置，不是消息步骤；本课不把它解释成海港。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "pɒ:t"
+          },
+          "header": {
+            "memory": "一个消息头字段说明内容是 JSON。",
+            "caution": "Content-Type 是一个消息头字段；消息头既可出现在请求也可出现在响应中。",
+            "phonetic_note": "本课不新增未经核实的音标；可用设备朗读辅助，具体读音请参考词典。"
+          },
+          "body": {
+            "memory": "消息正文包含一个简短的 JSON 对象。",
+            "caution": "body 是正文，不是人体；并非每条请求或响应都有正文。",
+            "phonetic_note": "本课不新增未经核实的音标；可用设备朗读辅助，具体读音请参考词典。"
+          },
+          "status code": {
+            "memory": "因为未找到图书，状态码是 404。",
+            "caution": "200 和 404 都是响应状态码；状态码不是正文，也不是端口号。",
+            "phonetic_note": "本课不新增未经核实的音标；可用设备朗读辅助，具体读音请参考词典。"
+          }
+        },
+        "guide": {
+          "kind": "process",
+          "scenario_en": "A book page asks for /books/42. The server returns 200 and a short JSON message. What travelled, and in which direction?",
+          "scenario_zh": "图书页请求 /books/42，服务端返回 200 和一段 JSON。传过去的是什么？谁发给谁？",
+          "takeaway_en": "Roles send messages; a status code describes an outcome.",
+          "takeaway_zh": "角色发送消息；状态码描述处理结果。",
+          "steps": [
+            {
+              "id": "roles",
+              "title": "先认角色：谁向谁提问？",
+              "explanation_en": "In this example the browser is the client. A book service is the server. These are roles in an exchange, not names for every device.",
+              "explanation_zh": "本例中浏览器充当客户端，图书服务充当服务端。先分清角色，不把它们当成固定设备名称。",
+              "example_en": "A client asks a server for book 42.",
+              "example_zh": "客户端向服务端请求 42 号图书。",
+              "words": [
+                "client",
+                "server"
+              ]
+            },
+            {
+              "id": "send",
+              "title": "再看请求：发出什么操作？",
+              "explanation_en": "The client sends a request for /books/42 to the service endpoint. Port 8100 identifies an endpoint in this example; it is not a message sent after the request.",
+              "explanation_zh": "客户端向服务端端点发送 /books/42 请求。8100 是本例端口配置，不是请求之后出现的另一条消息。",
+              "example_en": "GET /books/42 → service on port 8100",
+              "example_zh": "GET /books/42 → 监听 8100 端口的服务",
+              "words": [
+                "request",
+                "port"
+              ]
+            },
+            {
+              "id": "return",
+              "title": "收到响应：先判断结果",
+              "explanation_en": "The server sends a response. A status code of 200 indicates success here; 404 indicates that the requested resource was not found. Both are responses.",
+              "explanation_zh": "服务端返回响应。本例 200 表示成功，404 表示未找到所请求的资源；失败的结果仍然通过响应传回。",
+              "example_en": "Request → server → response: 200 OK",
+              "example_zh": "请求 → 服务端 → 响应：200 OK",
+              "words": [
+                "response",
+                "status code"
+              ]
+            },
+            {
+              "id": "read",
+              "title": "拆开响应：说明与内容不同",
+              "explanation_en": "A Content-Type header describes the format. The body carries the book data when present. Do not confuse metadata with the content itself.",
+              "explanation_zh": "Content-Type 消息头说明格式；存在正文时，正文承载图书数据。说明数据格式的字段和数据本身不是一回事。",
+              "example_en": "Content-Type: application/json | {\"title\":\"River\"}",
+              "example_zh": "格式说明：JSON；正文内容：一本名为 River 的图书。",
+              "words": [
+                "header",
+                "body"
+              ]
+            }
+          ],
+          "contrasts": [
+            {
+              "left": "client",
+              "right": "server",
+              "distinction_en": "A client initiates; a server handles and responds.",
+              "distinction_zh": "客户端发起请求；服务端处理并回应。"
+            },
+            {
+              "left": "request",
+              "right": "response",
+              "distinction_en": "A request asks for an operation; a response reports its result.",
+              "distinction_zh": "请求提出操作；响应返回处理结果。"
+            },
+            {
+              "left": "header",
+              "right": "body",
+              "distinction_en": "A header describes a message; a body carries optional content.",
+              "distinction_zh": "消息头描述消息；正文承载可选内容。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "missing-book",
+              "prompt_en": "The server returns 404 for /books/999. Which description is accurate?",
+              "prompt_zh": "服务端为 /books/999 返回 404，哪种说法准确？",
+              "hint_zh": "先判断是否收到了服务端消息，不把失败结果等同于没有响应。",
+              "step_id": "return",
+              "words": [
+                "response",
+                "status code"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "No response was sent.",
+                  "explanation_zh": "404 已经随响应返回，不能据此说没有响应。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "A response reports that the resource was not found.",
+                  "explanation_zh": "正确：404 是响应状态码，表示请求的资源未找到。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "The server changed its port to 404.",
+                  "explanation_zh": "状态码描述结果，不是监听端口。"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": "json-content",
+              "prompt_en": "Where is {\"title\":\"River\"} carried in this response?",
+              "prompt_zh": "本例响应中的 {\"title\":\"River\"} 放在哪里？",
+              "hint_zh": "格式说明和实际内容分开看。",
+              "step_id": "read",
+              "words": [
+                "header",
+                "body"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "In the Content-Type header.",
+                  "explanation_zh": "Content-Type 说明媒体类型，不承载这段图书 JSON。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "In the status code.",
+                  "explanation_zh": "状态码表示处理结果，不承载图书 JSON 内容。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "In the response body.",
+                  "explanation_zh": "正确：本例 JSON 数据位于响应正文。"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": "who-starts",
+              "prompt_en": "In this exchange, which participant asks for /books/42?",
+              "prompt_zh": "这次交互中，哪一方提出获取 /books/42？",
+              "hint_zh": "角色按本次交互中的动作划分。",
+              "step_id": "roles",
+              "words": [
+                "client",
+                "server"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "The client.",
+                  "explanation_zh": "正确：客户端发起这次请求。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "The server, because it stores the book.",
+                  "explanation_zh": "存储图书不意味着发起这次请求；本例由客户端提出请求。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "Both roles jointly send this same request.",
+                  "explanation_zh": "本例请求从客户端发往服务端；服务端随后返回响应。"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": "endpoint",
+              "prompt_en": "A service listens on 8100 and returns 200. What does 8100 identify here?",
+              "prompt_zh": "某服务监听 8100 并返回 200。本例 8100 标识什么？",
+              "hint_zh": "一个数用于到达服务，另一个数用于描述处理结果。",
+              "step_id": "send",
+              "words": [
+                "port",
+                "status code"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "The success result.",
+                  "explanation_zh": "本例表示成功的数字是 200。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "A transport endpoint port.",
+                  "explanation_zh": "正确：8100 是本例监听端口，不是状态码。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "The book identifier.",
+                  "explanation_zh": "本例图书编号在路径中，端口用于标识端点。"
+                }
+              ],
+              "answer": "b"
+            }
+          ],
+          "expression": {
+            "prompt_zh": "用 2—3 句英语说明一次图书请求，包含 client、request、response，并解释 404 仍是响应。",
+            "scaffold_en": "The client sends ... The server returns ... A 404 response means ...",
+            "reference_en": "The client sends a request for a book. The server returns a response. A 404 response means the requested resource was not found.",
+            "reference_zh": "客户端发送图书请求，服务端返回响应。404 响应表示所请求的资源未找到。",
+            "checklist": [
+              "写清谁发出 request、谁返回 response",
+              "没有把 404 误写成没有响应",
+              "没有把端口号当作状态码"
+            ]
+          },
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Messages",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Port",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ]
+        }
+      }
+    },
+    {
+      "collection_id": "cs",
+      "slug": "digital-neighborhood",
+      "version": 2,
+      "title": "网页背后的分工：页面、缓存与数据",
+      "kind": "topic",
+      "learning_goal": "用一次查书案例区分网页入口、网络过滤、缓存与数据库，避免把比喻当成架构。",
+      "senses": [
+        {
+          "word": "network",
+          "sense_key": "digital-neighborhood-concept",
+          "domain": "concept-web",
+          "pos": "noun",
+          "definition_zh": "网络：互联设备交换数据的连接系统",
+          "definition_en": "Connections through which devices exchange data.",
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Glossary/Database",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Cache",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Firewall",
+            "https://www.postgresql.org/docs/19/tutorial-concepts.html",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The network carries messages between the browser and the service.",
+          "example_zh": "网络在浏览器和服务之间传输消息。",
+          "prompt": "The ___ carries messages between the browser and the service.",
+          "answer": [
+            "network"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "website",
+          "sense_key": "digital-neighborhood-concept",
+          "domain": "concept-web",
+          "pos": "noun",
+          "definition_zh": "网站：一组相关网页及其提供的内容",
+          "definition_en": "A collection of related web pages and content.",
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Glossary/Database",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Cache",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Firewall",
+            "https://www.postgresql.org/docs/19/tutorial-concepts.html",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The website lets readers search for books.",
+          "example_zh": "网站让读者搜索图书。",
+          "prompt": "The ___ lets readers search for books.",
+          "answer": [
+            "website"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "browser",
+          "sense_key": "digital-neighborhood-concept",
+          "domain": "concept-web",
+          "pos": "noun",
+          "definition_zh": "浏览器：获取并呈现网页的软件",
+          "definition_en": "Software that retrieves and presents web content.",
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Glossary/Database",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Cache",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Firewall",
+            "https://www.postgresql.org/docs/19/tutorial-concepts.html",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The browser displays the search results.",
+          "example_zh": "浏览器显示搜索结果。",
+          "prompt": "The ___ displays the search results.",
+          "answer": [
+            "browser"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "firewall",
+          "sense_key": "digital-neighborhood-concept",
+          "domain": "concept-web",
+          "pos": "noun",
+          "definition_zh": "防火墙：按规则允许或阻止网络流量的组件",
+          "definition_en": "A component that permits or blocks network traffic using rules.",
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Glossary/Database",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Cache",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Firewall",
+            "https://www.postgresql.org/docs/19/tutorial-concepts.html",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The firewall blocks traffic that violates its rules.",
+          "example_zh": "防火墙阻止违反规则的网络流量。",
+          "prompt": "The ___ blocks traffic that violates its rules.",
+          "answer": [
+            "firewall"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "database",
+          "sense_key": "digital-neighborhood-concept",
+          "domain": "concept-web",
+          "pos": "noun",
+          "definition_zh": "数据库：有组织地存储并管理数据的系统",
+          "definition_en": "An organized store of data that can be managed and queried.",
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Glossary/Database",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Cache",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Firewall",
+            "https://www.postgresql.org/docs/19/tutorial-concepts.html",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The database stores the library catalogue.",
+          "example_zh": "数据库存储图书馆目录数据。",
+          "prompt": "The ___ stores the library catalogue.",
+          "answer": [
+            "database"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "query",
+          "sense_key": "digital-neighborhood-concept",
+          "domain": "concept-web",
+          "pos": "noun",
+          "definition_zh": "查询：对数据提出的检索或操作指令",
+          "definition_en": "An instruction used to retrieve or work with stored data.",
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Glossary/Database",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Cache",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Firewall",
+            "https://www.postgresql.org/docs/19/tutorial-concepts.html",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The query selects books about rivers.",
+          "example_zh": "该查询选出关于河流的书。",
+          "prompt": "The ___ selects books about rivers.",
+          "answer": [
+            "query"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "record",
+          "sense_key": "digital-neighborhood-concept",
+          "domain": "concept-web",
+          "pos": "noun",
+          "definition_zh": "记录：本例数据表中描述一个实体的一行",
+          "definition_en": "One row representing an item in the example table.",
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Glossary/Database",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Cache",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Firewall",
+            "https://www.postgresql.org/docs/19/tutorial-concepts.html"
+          ],
+          "example_en": "Each record describes one book in this table.",
+          "example_zh": "本例表中每条记录描述一本书。",
+          "prompt": "Each ___ describes one book in this table.",
+          "answer": [
+            "record"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "cache",
+          "sense_key": "digital-neighborhood-concept",
+          "domain": "concept-web",
+          "pos": "noun",
+          "definition_zh": "缓存：保存可复用结果以便再次访问的存储层",
+          "definition_en": "Storage that keeps reusable results for later access.",
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Glossary/Database",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Cache",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Firewall",
+            "https://www.postgresql.org/docs/19/tutorial-concepts.html",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The cache holds a recent search result.",
+          "example_zh": "缓存保留一份近期搜索结果。",
+          "prompt": "The ___ holds a recent search result.",
+          "answer": [
+            "cache"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        }
+      ],
+      "diagram": {
+        "kind": "flow",
+        "title": "网页背后的分工：页面、缓存与数据",
+        "note": "本课是简化的图书应用示例，不是所有网站的通用架构。页面、网络、过滤、数据和缓存是不同职责；不再把街区比喻当成真实系统。",
+        "focus": "A website is an entry point, not the database behind it.",
+        "nodes": [
+          {
+            "word": "network",
+            "label": "network"
+          },
+          {
+            "word": "website",
+            "label": "website"
+          },
+          {
+            "word": "browser",
+            "label": "browser"
+          },
+          {
+            "word": "firewall",
+            "label": "firewall"
+          },
+          {
+            "word": "database",
+            "label": "database"
+          },
+          {
+            "word": "query",
+            "label": "query"
+          },
+          {
+            "word": "record",
+            "label": "record"
+          },
+          {
+            "word": "cache",
+            "label": "cache"
+          }
+        ],
+        "edges": [
+          {
+            "source": "browser",
+            "target": "website",
+            "label": "访问",
+            "kind": "topic",
+            "explanation": "浏览器获取并呈现网站内容。"
+          },
+          {
+            "source": "browser",
+            "target": "network",
+            "label": "经由连接",
+            "kind": "topic",
+            "explanation": "浏览器通过网络交换消息。"
+          },
+          {
+            "source": "firewall",
+            "target": "network",
+            "label": "按规则过滤流量",
+            "kind": "topic",
+            "explanation": "这是边界规则关系，不是每条消息的固定串行步骤。"
+          },
+          {
+            "source": "website",
+            "target": "cache",
+            "label": "应用可能复用",
+            "kind": "topic",
+            "explanation": "该网站的示例应用可能使用缓存。"
+          },
+          {
+            "source": "cache",
+            "target": "query",
+            "label": "未命中时再查询",
+            "kind": "topic",
+            "explanation": "有效缓存命中时可以不重复查询。"
+          },
+          {
+            "source": "query",
+            "target": "database",
+            "label": "发往数据系统",
+            "kind": "topic",
+            "explanation": "应用向数据库提交查询。"
+          },
+          {
+            "source": "database",
+            "target": "record",
+            "label": "管理数据项",
+            "kind": "topic",
+            "explanation": "本例数据库管理图书表中的记录。"
+          }
+        ],
+        "teaching": {
+          "network": {
+            "memory": "网络在浏览器和服务之间传输消息。",
+            "caution": "network 不等于 Internet；局域网也是网络。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "'netwә:k"
+          },
+          "website": {
+            "memory": "网站让读者搜索图书。",
+            "caution": "website 不是数据库；也不是打开网页的软件。",
+            "phonetic_note": "本课不新增未经核实的音标；可用设备朗读辅助，具体读音请参考词典。"
+          },
+          "browser": {
+            "memory": "浏览器显示搜索结果。",
+            "caution": "browser 是客户端软件，不等于搜索引擎或网站。",
+            "phonetic_note": "本课不新增未经核实的音标；可用设备朗读辅助，具体读音请参考词典。"
+          },
+          "firewall": {
+            "memory": "防火墙阻止违反规则的网络流量。",
+            "caution": "防火墙并不保证发现所有攻击，也不负责回答查书问题。",
+            "phonetic_note": "本课不新增未经核实的音标；可用设备朗读辅助，具体读音请参考词典。"
+          },
+          "database": {
+            "memory": "数据库存储图书馆目录数据。",
+            "caution": "本例使用表与记录；并非所有数据库都采用同一种数据模型。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "'deitәbeis"
+          },
+          "query": {
+            "memory": "该查询选出关于河流的书。",
+            "caution": "query 在本课指数据查询，不是用户输入框本身。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "'kwiәri"
+          },
+          "record": {
+            "memory": "本例表中每条记录描述一本书。",
+            "caution": "本例把 record 与关系表的一行对应；不要把所有数据结构都叫表格。",
+            "phonetic_note": "本机缓存记音对应 record 的动词读法；本课使用名词义，未核实对应记音，故留空。设备合成朗读也可能受多义词影响。"
+          },
+          "cache": {
+            "memory": "缓存保留一份近期搜索结果。",
+            "caution": "缓存可能过期；缓存命中时不必重新执行同一查询，本例不是所有网站的固定架构。",
+            "phonetic_note": "本课不新增未经核实的音标；可用设备朗读辅助，具体读音请参考词典。"
+          }
+        },
+        "guide": {
+          "kind": "system",
+          "scenario_en": "You search a book website. A fresh cached result may be used; otherwise the application queries its database. Which component does which job?",
+          "scenario_zh": "你在图书网站查书。应用可能使用仍有效的缓存；否则查询数据库。各部分到底负责什么？",
+          "takeaway_en": "A website is an entry point, not the database behind it.",
+          "takeaway_zh": "网站是用户入口，不等于背后的数据库。",
+          "steps": [
+            {
+              "id": "entry",
+              "title": "入口与工具：网站不等于浏览器",
+              "explanation_en": "The reader opens a website using a browser. The browser sends and displays information; the website provides the pages and service.",
+              "explanation_zh": "读者使用浏览器访问网站。浏览器是获取和显示信息的工具，网站是提供页面与服务的入口。",
+              "example_en": "A browser opens the library website.",
+              "example_zh": "浏览器打开图书馆网站。",
+              "words": [
+                "website",
+                "browser"
+              ]
+            },
+            {
+              "id": "boundary",
+              "title": "连接与边界：网络不等于防护",
+              "explanation_en": "Messages cross a network. A firewall can allow or block traffic according to rules. It does not choose the book records that answer a search.",
+              "explanation_zh": "消息经过网络。防火墙根据规则允许或阻止流量，不负责挑选回答搜索的图书记录。",
+              "example_en": "Allowed traffic reaches the book application.",
+              "example_zh": "符合规则的流量到达图书应用。",
+              "words": [
+                "network",
+                "firewall"
+              ]
+            },
+            {
+              "id": "lookup",
+              "title": "数据操作：查询返回记录",
+              "explanation_en": "If the application needs stored catalogue data, it sends a query to a database. In our relational-table example, each returned record describes a book.",
+              "explanation_zh": "应用需要目录数据时会查询数据库。在本课关系表的例子中，返回的每条记录描述一本书。",
+              "example_en": "query: books about rivers → matching records",
+              "example_zh": "查询“河流主题图书” → 返回匹配记录",
+              "words": [
+                "query",
+                "database",
+                "record"
+              ]
+            },
+            {
+              "id": "reuse",
+              "title": "复用结果：缓存命中与未命中",
+              "explanation_en": "A usable cached result may avoid a repeated database query. On a miss, or when the cached result is unsuitable, this application queries the database.",
+              "explanation_zh": "仍可使用的缓存结果可能省去重复查询。未命中或缓存结果不适用时，本例应用才查询数据库。",
+              "example_en": "Usable cache hit → reuse; cache miss → query.",
+              "example_zh": "有效缓存命中 → 复用；未命中 → 查询。",
+              "words": [
+                "cache",
+                "database"
+              ]
+            }
+          ],
+          "contrasts": [
+            {
+              "left": "website",
+              "right": "browser",
+              "distinction_en": "The website provides content; the browser retrieves and displays it.",
+              "distinction_zh": "网站提供内容，浏览器获取并显示内容。"
+            },
+            {
+              "left": "cache",
+              "right": "database",
+              "distinction_en": "A cache keeps reusable results; the database manages the example catalogue.",
+              "distinction_zh": "缓存保留可复用结果；本例数据库管理目录数据。"
+            },
+            {
+              "left": "query",
+              "right": "record",
+              "distinction_en": "A query is an instruction; a record is a data item it may return.",
+              "distinction_zh": "query 是操作指令；record 是可能返回的数据项。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "cache-hit",
+              "prompt_en": "A valid cached search result is available. What can this example application do?",
+              "prompt_zh": "已有有效缓存结果，本例应用可以怎样处理？",
+              "hint_zh": "这里存在“命中”和“未命中”两条路径。",
+              "step_id": "reuse",
+              "words": [
+                "cache",
+                "query"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "Always repeat the same database query first.",
+                  "explanation_zh": "有效缓存可以用于复用；本例不要求每次都查数据库。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "Reuse the result without repeating that query.",
+                  "explanation_zh": "正确：本例可复用有效缓存结果。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "Reuse any older cached result without checking its suitability.",
+                  "explanation_zh": "本例可复用的是仍有效且适用的缓存，不能把任意旧结果当作正确结果。"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": "row",
+              "prompt_en": "One returned table row contains a book title and author. What is it here?",
+              "prompt_zh": "返回表格中的一行包含书名和作者，本例把它称为什么？",
+              "hint_zh": "区分指令、存储系统和返回的数据项。",
+              "step_id": "lookup",
+              "words": [
+                "query",
+                "record"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "A record.",
+                  "explanation_zh": "正确：本例一行图书数据是一条 record。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "A query.",
+                  "explanation_zh": "query 是检索或操作指令，不是它返回的一行数据。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "The whole database.",
+                  "explanation_zh": "一条记录是数据项，不等于管理所有目录数据的数据库。"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": "traffic",
+              "prompt_en": "Which component applies rules to permit or block network traffic?",
+              "prompt_zh": "哪个组件根据规则允许或阻止网络流量？",
+              "hint_zh": "不要把数据检索和网络边界控制混为一谈。",
+              "step_id": "boundary",
+              "words": [
+                "network",
+                "firewall"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "The cache.",
+                  "explanation_zh": "缓存用于复用结果，不是本例按规则过滤网络流量的组件。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "The database query.",
+                  "explanation_zh": "查询执行数据操作，不承担本例网络边界规则的职责。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "The firewall.",
+                  "explanation_zh": "正确：防火墙按配置规则过滤网络流量，但不是万能防护。"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": "entry-tools",
+              "prompt_en": "A learner says, \"The browser is the library website.\" Which correction is useful?",
+              "prompt_zh": "有人说“浏览器就是图书馆网站”，哪种修正准确？",
+              "hint_zh": "一个是访问工具，一个是内容入口。",
+              "step_id": "entry",
+              "words": [
+                "website",
+                "browser"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "They are the same because both are involved in displaying results.",
+                  "explanation_zh": "参与同一任务不代表职责相同；网站提供内容，浏览器获取并呈现。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "The browser is software used to access the website.",
+                  "explanation_zh": "正确：浏览器是访问网站的软件。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "The website is just the browser's cached copy of a page.",
+                  "explanation_zh": "浏览器可能缓存内容，但网站本身不等于那份本地副本。"
+                }
+              ],
+              "answer": "b"
+            }
+          ],
+          "expression": {
+            "prompt_zh": "用 2—3 句英语解释“网站为什么不等于数据库”，包含 browser、database、cache，并使用 may 表示缓存路径不是必然。",
+            "scaffold_en": "A browser ... The database ... A cache may ...",
+            "reference_en": "A browser displays the website. The database stores the book catalogue. A cache may supply a reusable result without another database query.",
+            "reference_zh": "浏览器显示网站，数据库存储图书目录。缓存可能提供可复用的结果，从而省去再次查询数据库。",
+            "checklist": [
+              "区分入口、访问工具与数据存储",
+              "写出 may，未把缓存路径说成每次必经",
+              "没有声称防火墙保证挡住所有攻击"
+            ]
+          },
+          "evidence": [
+            "https://developer.mozilla.org/en-US/docs/Glossary/Database",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Cache",
+            "https://developer.mozilla.org/en-US/docs/Glossary/Firewall",
+            "https://www.postgresql.org/docs/19/tutorial-concepts.html",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ]
+        }
+      }
+    },
+    {
+      "collection_id": "cs",
+      "slug": "debugging-loop",
+      "version": 1,
+      "title": "调试闭环：复现、定位、修复与验证",
+      "kind": "topic",
+      "learning_goal": "根据一个计算结果异常的例子，说明如何复现问题、检查变量并验证修复。",
+      "senses": [
+        {
+          "word": "bug",
+          "sense_key": "debugging-loop-concept",
+          "domain": "concept-debug",
+          "pos": "noun",
+          "definition_zh": "缺陷：程序中导致非预期行为的问题",
+          "definition_en": "A defect that can cause software to behave incorrectly.",
+          "evidence": [
+            "https://developer.chrome.com/docs/devtools/javascript",
+            "https://developer.chrome.com/docs/devtools/javascript/breakpoints",
+            "https://developer.chrome.com/docs/devtools/sources",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The bug appears when the function joins two strings.",
+          "example_zh": "当函数拼接两个字符串时，这个缺陷显现出来。",
+          "prompt": "The ___ appears when the function joins two strings.",
+          "answer": [
+            "bug"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "error",
+          "sense_key": "debugging-loop-concept",
+          "domain": "concept-debug",
+          "pos": "noun",
+          "definition_zh": "错误：观察到的错误结果或报告",
+          "definition_en": "An incorrect result or a report that something went wrong.",
+          "evidence": [
+            "https://developer.chrome.com/docs/devtools/javascript",
+            "https://developer.chrome.com/docs/devtools/javascript/breakpoints",
+            "https://developer.chrome.com/docs/devtools/sources",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The error is a total of 23 instead of 5.",
+          "example_zh": "观察到的错误结果是总数为 23，而不是 5。",
+          "prompt": "The ___ is a total of 23 instead of 5.",
+          "answer": [
+            "error"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "reproduce",
+          "sense_key": "debugging-loop-concept",
+          "domain": "concept-debug",
+          "pos": "verb",
+          "definition_zh": "复现：按明确条件再次产生同一问题",
+          "definition_en": "To make the same problem occur again under stated conditions.",
+          "evidence": [
+            "https://developer.chrome.com/docs/devtools/javascript",
+            "https://developer.chrome.com/docs/devtools/javascript/breakpoints",
+            "https://developer.chrome.com/docs/devtools/sources",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "We reproduce the problem with the same two inputs.",
+          "example_zh": "我们用相同的两个输入复现问题。",
+          "prompt": "We ___ the problem with the same two inputs.",
+          "answer": [
+            "reproduce"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "log",
+          "sense_key": "debugging-loop-concept",
+          "domain": "concept-debug",
+          "pos": "noun",
+          "definition_zh": "日志：运行过程中记录的信息",
+          "definition_en": "Information recorded while a program runs.",
+          "evidence": [
+            "https://developer.chrome.com/docs/devtools/javascript",
+            "https://developer.chrome.com/docs/devtools/javascript/breakpoints",
+            "https://developer.chrome.com/docs/devtools/sources",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The log shows both input values as text.",
+          "example_zh": "日志显示两个输入值都是文本。",
+          "prompt": "The ___ shows both input values as text.",
+          "answer": [
+            "log"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "breakpoint",
+          "sense_key": "debugging-loop-concept",
+          "domain": "concept-debug",
+          "pos": "noun",
+          "definition_zh": "断点：让调试器在指定位置暂停的设置",
+          "definition_en": "A point where a debugger pauses execution for inspection.",
+          "evidence": [
+            "https://developer.chrome.com/docs/devtools/javascript",
+            "https://developer.chrome.com/docs/devtools/javascript/breakpoints",
+            "https://developer.chrome.com/docs/devtools/sources",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "A breakpoint pauses the function before addition.",
+          "example_zh": "断点让函数在加法操作前暂停。",
+          "prompt": "A ___ pauses the function before addition.",
+          "answer": [
+            "breakpoint"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "variable",
+          "sense_key": "debugging-loop-concept",
+          "domain": "concept-debug",
+          "pos": "noun",
+          "definition_zh": "变量：在程序中保存或引用值的命名位置",
+          "definition_en": "A named program location that stores or refers to a value.",
+          "evidence": [
+            "https://developer.chrome.com/docs/devtools/javascript",
+            "https://developer.chrome.com/docs/devtools/javascript/breakpoints",
+            "https://developer.chrome.com/docs/devtools/sources",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The variable contains the string \"2\".",
+          "example_zh": "该变量包含字符串 \"2\"。",
+          "prompt": "The ___ contains the string \"2\".",
+          "answer": [
+            "variable"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "fix",
+          "sense_key": "debugging-loop-concept",
+          "domain": "concept-debug",
+          "pos": "noun",
+          "definition_zh": "修复：针对问题原因作出的改动",
+          "definition_en": "A change intended to remove the cause of a defect.",
+          "evidence": [
+            "https://developer.chrome.com/docs/devtools/javascript",
+            "https://developer.chrome.com/docs/devtools/javascript/breakpoints",
+            "https://developer.chrome.com/docs/devtools/sources",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The fix converts the inputs to numbers.",
+          "example_zh": "修复把输入转换为数字。",
+          "prompt": "The ___ converts the inputs to numbers.",
+          "answer": [
+            "fix"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "test",
+          "sense_key": "debugging-loop-concept",
+          "domain": "concept-debug",
+          "pos": "noun",
+          "definition_zh": "测试：用输入和预期结果检验行为的检查",
+          "definition_en": "A check that compares behaviour with an expected result.",
+          "evidence": [
+            "https://developer.chrome.com/docs/devtools/javascript",
+            "https://developer.chrome.com/docs/devtools/javascript/breakpoints",
+            "https://developer.chrome.com/docs/devtools/sources",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The test expects 5 for inputs 2 and 3.",
+          "example_zh": "该测试期望输入 2 与 3 时得到 5。",
+          "prompt": "The ___ expects 5 for inputs 2 and 3.",
+          "answer": [
+            "test"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        }
+      ],
+      "diagram": {
+        "kind": "flow",
+        "title": "调试闭环：复现、定位、修复与验证",
+        "note": "JavaScript 字符串拼接为本课特定案例，不代表所有语言的加号规则。闭环图是排错策略，不是保证找到所有缺陷的算法。",
+        "focus": "Reproduce, inspect, fix, then test again.",
+        "nodes": [
+          {
+            "word": "bug",
+            "label": "bug"
+          },
+          {
+            "word": "error",
+            "label": "error"
+          },
+          {
+            "word": "reproduce",
+            "label": "reproduce"
+          },
+          {
+            "word": "log",
+            "label": "log"
+          },
+          {
+            "word": "breakpoint",
+            "label": "breakpoint"
+          },
+          {
+            "word": "variable",
+            "label": "variable"
+          },
+          {
+            "word": "fix",
+            "label": "fix"
+          },
+          {
+            "word": "test",
+            "label": "test"
+          }
+        ],
+        "edges": [
+          {
+            "source": "error",
+            "target": "reproduce",
+            "label": "固定条件",
+            "kind": "process",
+            "explanation": "记录实际与预期结果，使问题可复现。"
+          },
+          {
+            "source": "reproduce",
+            "target": "log",
+            "label": "收集记录",
+            "kind": "process",
+            "explanation": "复现时可以记录运行信息。"
+          },
+          {
+            "source": "reproduce",
+            "target": "breakpoint",
+            "label": "暂停检查",
+            "kind": "process",
+            "explanation": "在相关执行路径上暂停。"
+          },
+          {
+            "source": "breakpoint",
+            "target": "variable",
+            "label": "检查值与类型",
+            "kind": "process",
+            "explanation": "本例检查输入是否为字符串。"
+          },
+          {
+            "source": "variable",
+            "target": "bug",
+            "label": "帮助定位原因",
+            "kind": "process",
+            "explanation": "变量观察是定位证据，不自动保证原因结论。"
+          },
+          {
+            "source": "bug",
+            "target": "fix",
+            "label": "针对原因改动",
+            "kind": "process",
+            "explanation": "针对已识别的问题原因提出修复。"
+          },
+          {
+            "source": "fix",
+            "target": "test",
+            "label": "验证行为",
+            "kind": "process",
+            "explanation": "修复后运行测试。"
+          },
+          {
+            "source": "test",
+            "target": "reproduce",
+            "label": "仍失败则返回",
+            "kind": "process",
+            "explanation": "测试失败时回到复现和检查，不是一次性直线流程。"
+          }
+        ],
+        "teaching": {
+          "bug": {
+            "memory": "当函数拼接两个字符串时，这个缺陷显现出来。",
+            "caution": "bug 不一定导致程序崩溃；输出错误也可能暴露缺陷。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "bʌg"
+          },
+          "error": {
+            "memory": "观察到的错误结果是总数为 23，而不是 5。",
+            "caution": "本课区分缺陷与表面错误；error 在编程中也常指异常或错误对象。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "'erә"
+          },
+          "reproduce": {
+            "memory": "我们用相同的两个输入复现问题。",
+            "caution": "reproduce the bug 指复现，不是复制一份源代码。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": ".ri:prә'dju:s"
+          },
+          "log": {
+            "memory": "日志显示两个输入值都是文本。",
+            "caution": "日志是证据之一；打印更多日志不等于已经找到原因，避免记录敏感数据。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "lɒg"
+          },
+          "breakpoint": {
+            "memory": "断点让函数在加法操作前暂停。",
+            "caution": "断点不是程序缺陷；设置后仍要确认相关代码被执行。",
+            "phonetic_note": "本课不新增未经核实的音标；可用设备朗读辅助，具体读音请参考词典。"
+          },
+          "variable": {
+            "memory": "该变量包含字符串 \"2\"。",
+            "caution": "变量的值与类型都重要；字符串 \"2\" 与数字 2 并不相同。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "'vєәriәbl"
+          },
+          "fix": {
+            "memory": "修复把输入转换为数字。",
+            "caution": "fix 也可作动词；修复意图不能替代验证结果。",
+            "phonetic_note": "本课不新增未经核实的音标；可用设备朗读辅助，具体读音请参考词典。"
+          },
+          "test": {
+            "memory": "该测试期望输入 2 与 3 时得到 5。",
+            "caution": "一条测试通过不代表没有任何缺陷；应检查相关边界和回归情况。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "test"
+          }
+        },
+        "guide": {
+          "kind": "process",
+          "scenario_en": "A total-price function returns 23 for inputs 2 and 3 instead of 5. How can a developer investigate without guessing?",
+          "scenario_zh": "一个求和函数输入 2 和 3 却返回 23，而不是 5。如何通过证据排查，而非随意改代码？",
+          "takeaway_en": "Reproduce, inspect, fix, then test again.",
+          "takeaway_zh": "先复现与观察，再修复并重新验证。",
+          "steps": [
+            {
+              "id": "notice",
+              "title": "先描述：实际与预期哪里不同？",
+              "explanation_en": "The expected total is 5, but the observed result is 23. That error is evidence of a possible bug; it does not by itself identify the cause.",
+              "explanation_zh": "先记下预期 5 和实际 23。错误结果提示可能存在缺陷，但单凭结果尚不能断定原因。",
+              "example_en": "Expected: 5 | Actual: 23",
+              "example_zh": "预期：5；实际：23。",
+              "words": [
+                "error",
+                "bug"
+              ]
+            },
+            {
+              "id": "repeat",
+              "title": "固定条件：让问题再次发生",
+              "explanation_en": "Use the same steps and inputs to reproduce the problem. A log can record observed values and help make the report specific.",
+              "explanation_zh": "固定步骤和输入复现问题。日志记录观察到的值，让问题报告可检查，而不是只写“有时候不对”。",
+              "example_en": "Inputs \"2\", \"3\" → result \"23\"",
+              "example_zh": "输入字符串 \"2\"、\"3\" → 结果字符串 \"23\"。",
+              "words": [
+                "reproduce",
+                "log"
+              ]
+            },
+            {
+              "id": "inspect",
+              "title": "暂停观察：检查值和类型",
+              "explanation_en": "Set a breakpoint before the operation and inspect each variable. In this example both inputs are strings, so the plus operator concatenates them.",
+              "explanation_zh": "在操作前设置断点，检查变量的值和类型。本例两个输入都是字符串，所以加号把它们拼接起来。",
+              "example_en": "\"2\" + \"3\" → \"23\"",
+              "example_zh": "字符串加号在本例执行拼接，而不是数值相加。",
+              "words": [
+                "breakpoint",
+                "variable"
+              ]
+            },
+            {
+              "id": "change",
+              "title": "针对原因：提出修复",
+              "explanation_en": "For these numeric inputs, explicit conversion addresses the mismatch. A real input path also needs a decision about invalid or empty input.",
+              "explanation_zh": "针对本例数值输入，显式转成数字可以处理类型不一致。真实输入还要定义空值和无效输入的行为。",
+              "example_en": "Number(\"2\") + Number(\"3\") → 5",
+              "example_zh": "先转成数字，再求和，结果为 5。",
+              "words": [
+                "fix",
+                "variable"
+              ]
+            },
+            {
+              "id": "verify",
+              "title": "重新测试：失败就回到观察",
+              "explanation_en": "Run a test for the original case and check related cases. If it fails, return to inspection rather than calling the issue solved.",
+              "explanation_zh": "重跑原始案例及相关情况；如果仍失败，就回到观察环节，不能因为改过代码就宣布问题解决。",
+              "example_en": "Original case → test → pass, or inspect again.",
+              "example_zh": "原始案例 → 测试 → 通过，或者继续检查。",
+              "words": [
+                "test",
+                "fix"
+              ]
+            }
+          ],
+          "contrasts": [
+            {
+              "left": "bug",
+              "right": "error",
+              "distinction_en": "A bug is a defect; an error can be the observed symptom.",
+              "distinction_zh": "bug 是缺陷；error 在本例指观察到的错误表现。"
+            },
+            {
+              "left": "log",
+              "right": "breakpoint",
+              "distinction_en": "A log records information; a breakpoint pauses execution for inspection.",
+              "distinction_zh": "日志记录信息；断点暂停执行以便检查。"
+            },
+            {
+              "left": "fix",
+              "right": "test",
+              "distinction_en": "A fix changes software; a test checks behaviour against an expectation.",
+              "distinction_zh": "修复改变程序；测试依据预期检验行为。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "first-action",
+              "prompt_en": "A report only says \"the total is wrong\". What makes it actionable first?",
+              "prompt_zh": "报告只写“总数不对”，先补充什么才便于处理？",
+              "hint_zh": "先让别人能重现同样的实际结果和预期结果。",
+              "step_id": "repeat",
+              "words": [
+                "reproduce",
+                "error"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "Start with a likely fix before recording the failing case.",
+                  "explanation_zh": "先随猜测修复却不记录失败条件，会缺少复现和验证依据。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "Record inputs, steps, expected result and actual result.",
+                  "explanation_zh": "正确：这些信息让问题可复现并可验证。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "Record only that an error occurred, without inputs or expectations.",
+                  "explanation_zh": "仅写有错误仍不足以明确复现条件和预期行为。"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": "pause",
+              "prompt_en": "You want execution to pause immediately before addition. What should you set?",
+              "prompt_zh": "你想让程序在加法前暂停，应设置什么？",
+              "hint_zh": "一个工具记录信息，另一个可以暂停。",
+              "step_id": "inspect",
+              "words": [
+                "breakpoint",
+                "log"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "A breakpoint.",
+                  "explanation_zh": "正确：断点可以让调试器在指定位置暂停。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "A log entry.",
+                  "explanation_zh": "日志记录运行信息，本身不会像断点那样在指定位置暂停。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "A test expectation.",
+                  "explanation_zh": "测试预期定义要检查的行为，不等于设置调试暂停点。"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": "type",
+              "prompt_en": "At the pause, both variables contain strings \"2\" and \"3\". Why is the result \"23\" here?",
+              "prompt_zh": "暂停时两个变量都是字符串，为什么本例得到 \"23\"？",
+              "hint_zh": "关注值的类型，而不只看显示出来的数字符号。",
+              "step_id": "inspect",
+              "words": [
+                "variable",
+                "bug"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "Every plus operator always adds numbers.",
+                  "explanation_zh": "在 JavaScript 中，本例字符串操作会拼接，不能概括成始终数值相加。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "Pausing at the breakpoint changes the values into 23.",
+                  "explanation_zh": "断点暂停执行以便观察；本例的 23 来自字符串拼接，不是断点改值。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "The operation joins the two strings.",
+                  "explanation_zh": "正确：本例的加号拼接了两个字符串。"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": "not-done",
+              "prompt_en": "You changed the conversion code but have not rerun the case. What can you honestly report?",
+              "prompt_zh": "已修改类型转换，但尚未重跑案例，可以如实报告什么？",
+              "hint_zh": "区分改动已经写下和行为已经验证。",
+              "step_id": "verify",
+              "words": [
+                "fix",
+                "test"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "The original case is verified because the code was edited.",
+                  "explanation_zh": "改动已经写下与原始案例已验证是两个不同事实。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "A proposed fix is ready; verification is still needed.",
+                  "explanation_zh": "正确：修复已提出，但还需测试原始及相关情况。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "Input conversion makes tests unnecessary.",
+                  "explanation_zh": "类型转换仍需针对预期行为、无效输入和相关案例验证。"
+                }
+              ],
+              "answer": "b"
+            }
+          ],
+          "expression": {
+            "prompt_zh": "用 3 句英语写一个简短排错交接，包含 reproduce、variable、fix、test，并明确尚需哪些验证。",
+            "scaffold_en": "We reproduced ... We inspected ... After the fix, we need to ...",
+            "reference_en": "We reproduced the error with two text inputs. We inspected each variable at a breakpoint and found string concatenation. After the fix, we need to run the original test and related cases.",
+            "reference_zh": "我们用两个文本输入复现错误，在断点处检查变量并发现字符串拼接。修复后还需运行原始测试和相关案例。",
+            "checklist": [
+              "给出复现条件与观察证据",
+              "把 proposed fix 与已验证结果分开",
+              "没有把单例通过等同于没有任何缺陷"
+            ]
+          },
+          "evidence": [
+            "https://developer.chrome.com/docs/devtools/javascript",
+            "https://developer.chrome.com/docs/devtools/javascript/breakpoints",
+            "https://developer.chrome.com/docs/devtools/sources",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ]
+        }
+      }
+    },
+    {
+      "collection_id": "ielts",
+      "slug": "resource-actions",
+      "version": 3,
+      "title": "一只杯子的选择：减量、再用还是回收？",
+      "kind": "contrast",
+      "learning_goal": "根据物品是否产生、是否继续使用和是否加工成材料，分清三类环保行动并说明限制。",
+      "senses": [
+        {
+          "word": "reduce",
+          "sense_key": "resource-actions-concept",
+          "domain": "concept-waste",
+          "pos": "verb",
+          "definition_zh": "减少：从源头降低资源使用或废物产生",
+          "definition_en": "To use less of a resource or create less waste.",
+          "evidence": [
+            "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/warr-strategy/The-waste-hierarchy",
+            "https://www.epa.gov/smm/sustainable-materials-management-non-hazardous-materials-and-waste-management-hierarchy",
+            "https://19january2021snapshot.epa.gov/recycle/reducing-and-reusing-basics_.html",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "We reduce waste by refusing an extra cup.",
+          "example_zh": "我们通过不领取多余杯子来减少废物。",
+          "prompt": "We ___ waste by refusing an extra cup.",
+          "answer": [
+            "reduce"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "reuse",
+          "sense_key": "resource-actions-concept",
+          "domain": "concept-waste",
+          "pos": "verb",
+          "definition_zh": "再使用：继续利用已有物品",
+          "definition_en": "To use an existing item again instead of discarding it.",
+          "evidence": [
+            "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/warr-strategy/The-waste-hierarchy",
+            "https://www.epa.gov/smm/sustainable-materials-management-non-hazardous-materials-and-waste-management-hierarchy",
+            "https://19january2021snapshot.epa.gov/recycle/reducing-and-reusing-basics_.html",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "We reuse the same cup on another day.",
+          "example_zh": "我们另一天继续使用同一只杯子。",
+          "prompt": "We ___ the same cup on another day.",
+          "answer": [
+            "reuse"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "recycle",
+          "sense_key": "resource-actions-concept",
+          "domain": "concept-waste",
+          "pos": "verb",
+          "definition_zh": "回收再加工：把废弃材料处理为可再利用材料",
+          "definition_en": "To process discarded material for use in new products.",
+          "evidence": [
+            "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/warr-strategy/The-waste-hierarchy",
+            "https://www.epa.gov/smm/sustainable-materials-management-non-hazardous-materials-and-waste-management-hierarchy",
+            "https://19january2021snapshot.epa.gov/recycle/reducing-and-reusing-basics_.html",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "We recycle accepted containers through the local collection scheme.",
+          "example_zh": "我们通过当地回收计划回收其接收的容器。",
+          "prompt": "We ___ accepted containers through the local collection scheme.",
+          "answer": [
+            "recycle"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "waste",
+          "sense_key": "resource-actions-concept",
+          "domain": "concept-waste",
+          "pos": "noun",
+          "definition_zh": "废物：使用后被丢弃或不再需要的材料",
+          "definition_en": "Material that is discarded or no longer wanted.",
+          "evidence": [
+            "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/warr-strategy/The-waste-hierarchy",
+            "https://www.epa.gov/smm/sustainable-materials-management-non-hazardous-materials-and-waste-management-hierarchy",
+            "https://19january2021snapshot.epa.gov/recycle/reducing-and-reusing-basics_.html",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The class measures the waste left after lunch.",
+          "example_zh": "班级测量午餐后留下的废物量。",
+          "prompt": "The class measures the ___ left after lunch.",
+          "answer": [
+            "waste"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "disposable",
+          "sense_key": "resource-actions-concept",
+          "domain": "concept-waste",
+          "pos": "adjective",
+          "definition_zh": "一次性的：设计为使用后丢弃的",
+          "definition_en": "Designed to be discarded after a short period of use.",
+          "evidence": [
+            "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/warr-strategy/The-waste-hierarchy",
+            "https://www.epa.gov/smm/sustainable-materials-management-non-hazardous-materials-and-waste-management-hierarchy",
+            "https://19january2021snapshot.epa.gov/recycle/reducing-and-reusing-basics_.html",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "A disposable cup is offered with the drink.",
+          "example_zh": "饮料随附一个一次性杯子。",
+          "prompt": "A ___ cup is offered with the drink.",
+          "answer": [
+            "disposable"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "reusable",
+          "sense_key": "resource-actions-concept",
+          "domain": "concept-waste",
+          "pos": "adjective",
+          "definition_zh": "可重复使用的：设计为使用多次的",
+          "definition_en": "Designed or suitable to be used more than once.",
+          "evidence": [
+            "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/warr-strategy/The-waste-hierarchy",
+            "https://www.epa.gov/smm/sustainable-materials-management-non-hazardous-materials-and-waste-management-hierarchy",
+            "https://19january2021snapshot.epa.gov/recycle/reducing-and-reusing-basics_.html",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "Her reusable cup replaces a single-use one.",
+          "example_zh": "她的可重复使用杯子替代了一次性杯。",
+          "prompt": "Her ___ cup replaces a single-use one.",
+          "answer": [
+            "reusable"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "sort",
+          "sense_key": "resource-actions-concept",
+          "domain": "concept-waste",
+          "pos": "verb",
+          "definition_zh": "分类：按材料或接收规则将废物分开",
+          "definition_en": "To separate items according to material or collection rules.",
+          "evidence": [
+            "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/warr-strategy/The-waste-hierarchy",
+            "https://www.epa.gov/smm/sustainable-materials-management-non-hazardous-materials-and-waste-management-hierarchy",
+            "https://19january2021snapshot.epa.gov/recycle/reducing-and-reusing-basics_.html",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "We sort the accepted containers before collection.",
+          "example_zh": "收集前，我们把接收的容器分类。",
+          "prompt": "We ___ the accepted containers before collection.",
+          "answer": [
+            "sort"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "landfill",
+          "sense_key": "resource-actions-concept",
+          "domain": "concept-waste",
+          "pos": "noun",
+          "definition_zh": "填埋场：用于填埋废物的处置地点",
+          "definition_en": "A site where waste is disposed of by burial.",
+          "evidence": [
+            "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/warr-strategy/The-waste-hierarchy",
+            "https://www.epa.gov/smm/sustainable-materials-management-non-hazardous-materials-and-waste-management-hierarchy",
+            "https://19january2021snapshot.epa.gov/recycle/reducing-and-reusing-basics_.html",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "Some rejected waste is sent to landfill.",
+          "example_zh": "部分不接收回收的废物被送去填埋。",
+          "prompt": "Some rejected waste is sent to ___.",
+          "answer": [
+            "landfill"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        }
+      ],
+      "diagram": {
+        "kind": "table",
+        "title": "一只杯子的选择：减量、再用还是回收？",
+        "note": "行动对照图不是强制顺序，也不代替当地实际分类规则。所举杯子和容器为原创教学情境，不提供特定材料的处置许可或环境效益保证。",
+        "focus": "Reduce the need, reuse an item, recycle its material.",
+        "nodes": [
+          {
+            "word": "reduce",
+            "label": "reduce"
+          },
+          {
+            "word": "reuse",
+            "label": "reuse"
+          },
+          {
+            "word": "recycle",
+            "label": "recycle"
+          },
+          {
+            "word": "waste",
+            "label": "waste"
+          },
+          {
+            "word": "disposable",
+            "label": "disposable"
+          },
+          {
+            "word": "reusable",
+            "label": "reusable"
+          },
+          {
+            "word": "sort",
+            "label": "sort"
+          },
+          {
+            "word": "landfill",
+            "label": "landfill"
+          }
+        ],
+        "edges": [
+          {
+            "source": "disposable",
+            "target": "reduce",
+            "label": "可通过避免额外使用来减量",
+            "kind": "topic",
+            "explanation": "少领取不必要的一次性物品是减量实例，不是一次性物品自动导致减量。"
+          },
+          {
+            "source": "reusable",
+            "target": "reuse",
+            "label": "适合继续使用",
+            "kind": "topic",
+            "explanation": "可重复使用描述设计，reuse 描述实际再次使用。"
+          },
+          {
+            "source": "reuse",
+            "target": "waste",
+            "label": "可推迟成为废物",
+            "kind": "topic",
+            "explanation": "本例让同一物品继续使用，而非立即丢弃。"
+          },
+          {
+            "source": "waste",
+            "target": "sort",
+            "label": "按接收规则分类",
+            "kind": "topic",
+            "explanation": "分类有助于形成不同处理路线。"
+          },
+          {
+            "source": "sort",
+            "target": "recycle",
+            "label": "接收材料进入回收路线",
+            "kind": "topic",
+            "explanation": "不是所有分类后的材料都必然被回收。"
+          },
+          {
+            "source": "waste",
+            "target": "landfill",
+            "label": "部分残余的处置去向",
+            "kind": "topic",
+            "explanation": "本例的一种处置路线，不是所有废物的必然去向。"
+          }
+        ],
+        "teaching": {
+          "reduce": {
+            "memory": "我们通过不领取多余杯子来减少废物。",
+            "caution": "reduce 指数量或需求减少，不是把物品放进某个垃圾桶。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "ri'dju:s"
+          },
+          "reuse": {
+            "memory": "我们另一天继续使用同一只杯子。",
+            "caution": "reuse 不要求把原材料重新加工；安全与适用性仍需考虑。",
+            "phonetic_note": "本课不新增未经核实的音标；可用设备朗读辅助，具体读音请参考词典。"
+          },
+          "recycle": {
+            "memory": "我们通过当地回收计划回收其接收的容器。",
+            "caution": "recyclable 不等于当地一定接收；分类投放也不等于材料已完成回收。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": ".ri:'saikl"
+          },
+          "waste": {
+            "memory": "班级测量午餐后留下的废物量。",
+            "caution": "waste 在本课作不可数名词；也可作动词表示浪费，但不是此处义项。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "weist"
+          },
+          "disposable": {
+            "memory": "饮料随附一个一次性杯子。",
+            "caution": "disposable 不意味着可回收，更不表示可以随意丢弃。",
+            "phonetic_note": "本课不新增未经核实的音标；可用设备朗读辅助，具体读音请参考词典。"
+          },
+          "reusable": {
+            "memory": "她的可重复使用杯子替代了一次性杯。",
+            "caution": "可重复使用不等于每种情形下影响都更小；实际使用次数与清洗方式也有关。",
+            "phonetic_note": "本课不新增未经核实的音标；可用设备朗读辅助，具体读音请参考词典。"
+          },
+          "sort": {
+            "memory": "收集前，我们把接收的容器分类。",
+            "caution": "分类是收集与回收的准备步骤，不是已经再加工。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "sɒ:t"
+          },
+          "landfill": {
+            "memory": "部分不接收回收的废物被送去填埋。",
+            "caution": "填埋是处置方式，不是回收；不能据本例推定所有残余废物都走同一路径。",
+            "phonetic_note": "本课不新增未经核实的音标；可用设备朗读辅助，具体读音请参考词典。"
+          }
+        },
+        "guide": {
+          "kind": "comparison",
+          "scenario_en": "A student buys coffee daily. She can avoid a disposable cup, use her own cup again, or sort an accepted used container for recycling. Are these the same action?",
+          "scenario_zh": "一位学生每天买咖啡。她可以不领取一次性杯、继续使用自己的杯子，或按规则分类可回收容器。这三种行动一样吗？",
+          "takeaway_en": "Reduce the need, reuse an item, recycle its material.",
+          "takeaway_zh": "减少需求、继续用物品、加工回收材料：三者不同。",
+          "steps": [
+            {
+              "id": "avoid",
+              "title": "先问：能否少产生一个？",
+              "explanation_en": "Refusing an unnecessary disposable cup reduces the number of cups used. The action happens before that extra item becomes waste.",
+              "explanation_zh": "不领取不必要的一次性杯，意味着少使用一个杯子。这是在额外物品变成废物前减少产生量。",
+              "example_en": "No extra cup → less waste to manage.",
+              "example_zh": "不多拿杯子 → 少一份需要处理的废物。",
+              "words": [
+                "reduce",
+                "disposable",
+                "waste"
+              ]
+            },
+            {
+              "id": "again",
+              "title": "再问：现有物品能否继续用？",
+              "explanation_en": "Using a suitable reusable cup again is reuse. The same item remains in use; it is not processed into new material in this example.",
+              "explanation_zh": "继续使用合适的可重复使用杯，是再使用。这里保留同一个物品，没有把它加工成新材料。",
+              "example_en": "Use the same cup tomorrow → reuse.",
+              "example_zh": "明天继续用同一只杯子 → 再使用。",
+              "words": [
+                "reusable",
+                "reuse"
+              ]
+            },
+            {
+              "id": "material",
+              "title": "需要丢弃时：先核对接收规则",
+              "explanation_en": "Sort items according to the actual collection scheme. Only accepted material enters this example recycling route; placing an item in a bin does not prove it was recycled.",
+              "explanation_zh": "按实际收集规则分类。只有符合接收条件的材料才走本例回收路线；投进回收桶不代表已经完成回收。",
+              "example_en": "Accepted material → collection → processing.",
+              "example_zh": "接收的材料 → 收集 → 加工处理。",
+              "words": [
+                "sort",
+                "recycle"
+              ]
+            },
+            {
+              "id": "limits",
+              "title": "看清去向：并非全部可回收",
+              "explanation_en": "Some remaining waste requires another treatment or disposal route, including landfill where used. Reduction, reuse and recycling are choices with conditions, not three compulsory steps for every item.",
+              "explanation_zh": "部分剩余废物需要其他处理或处置方式，在采用填埋的地方可能进入填埋场。三种行动有不同条件，不是每个物品都必须顺序经过的三个步骤。",
+              "example_en": "Not accepted for recycling ≠ already recycled.",
+              "example_zh": "未被回收体系接收，不等于已完成回收。",
+              "words": [
+                "landfill",
+                "waste"
+              ]
+            }
+          ],
+          "contrasts": [
+            {
+              "left": "reduce",
+              "right": "reuse",
+              "distinction_en": "Reduce means needing less; reuse means using an item again.",
+              "distinction_zh": "reduce 是少产生或少用；reuse 是把已有物品继续用。"
+            },
+            {
+              "left": "reuse",
+              "right": "recycle",
+              "distinction_en": "Reuse keeps the item in use; recycling processes its material.",
+              "distinction_zh": "再使用保留物品用途；回收再加工处理材料。"
+            },
+            {
+              "left": "disposable",
+              "right": "reusable",
+              "distinction_en": "Disposable describes short-use design; reusable describes repeated-use design.",
+              "distinction_zh": "两词描述使用设计，不直接保证最终环境影响或当地回收条件。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "same-jar",
+              "prompt_en": "You keep a glass jar and use it to store pencils. Which action is clearest?",
+              "prompt_zh": "留下一个玻璃罐，用它装铅笔，最明确属于哪类行动？",
+              "hint_zh": "原物品继续使用，还是材料已经再加工？",
+              "step_id": "again",
+              "words": [
+                "reuse",
+                "recycle"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "Reuse.",
+                  "explanation_zh": "正确：同一个罐子继续使用，没有材料再加工。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "Recycling, because the jar now has a different use.",
+                  "explanation_zh": "改变用途仍是在用同一个罐子；本题没有材料再加工过程。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "Disposal, because its original food-storage role has ended.",
+                  "explanation_zh": "原用途结束不等于丢弃；物品现在仍被用来装铅笔。"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": "no-spare",
+              "prompt_en": "You refuse an unnecessary extra disposable cup. What does this directly reduce?",
+              "prompt_zh": "拒绝不必要的额外一次性杯，直接减少了什么？",
+              "hint_zh": "这是在废物产生之前作出的选择。",
+              "step_id": "avoid",
+              "words": [
+                "reduce",
+                "disposable"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "The need to use that extra cup.",
+                  "explanation_zh": "正确：源头减少了一个不必要物品的使用。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "The material processing time in a recycling plant, with certainty.",
+                  "explanation_zh": "本例没有回收厂操作数据，不能保证处理时间变化。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "The lifetime of a cup she already owns.",
+                  "explanation_zh": "拒绝额外一次性杯直接减少额外物品的需求，未说明已有杯子的使用寿命改变。"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": "bin",
+              "prompt_en": "An item is placed in a recycling bin. What still needs checking?",
+              "prompt_zh": "物品被放进回收桶后，仍需核对什么？",
+              "hint_zh": "投放动作和实际接收、后续加工不是同一事实。",
+              "step_id": "material",
+              "words": [
+                "sort",
+                "recycle"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "Nothing; every item in that bin is guaranteed to be recycled.",
+                  "explanation_zh": "投放并不能保证接收和再加工。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "Whether the local scheme accepts it and can process it.",
+                  "explanation_zh": "正确：材料、污染情况和当地接收规则会影响后续路线。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "Only whether a recycling symbol is printed on the item.",
+                  "explanation_zh": "标识不能代替当地接收条件与后续处理核对。"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": "not-sequence",
+              "prompt_en": "Must every cup pass through reduce, reuse and recycle in that order?",
+              "prompt_zh": "每只杯子是否都必须依次经过 reduce、reuse、recycle？",
+              "hint_zh": "三类行动描述的改变不同，不是同一个物品的固定时间线。",
+              "step_id": "limits",
+              "words": [
+                "reduce",
+                "reuse",
+                "recycle"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "Yes, they name three identical stages.",
+                  "explanation_zh": "三词不是同义词，也不是每件物品固定经过的阶段。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "No; once reused, an item can never become waste later.",
+                  "explanation_zh": "物品再用后仍可能在将来被丢弃；不能从再用推出永不成为废物。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "No; they describe different actions with different conditions.",
+                  "explanation_zh": "正确：源头减量、物品再用与材料回收各有条件。"
+                }
+              ],
+              "answer": "c"
+            }
+          ],
+          "expression": {
+            "prompt_zh": "用 3 句英语区分自带杯、不领多余杯和回收容器，至少使用 reduce、reuse、recycle，并说明一个限制。",
+            "scaffold_en": "We reduce ... We reuse ... We recycle ... if ...",
+            "reference_en": "We reduce waste by refusing an extra cup. We reuse a suitable cup on another day. We recycle a discarded container only if the local scheme accepts its material.",
+            "reference_zh": "不领取额外杯可以减少废物，另一天继续用合适杯子属于再使用。丢弃容器时，只有当地体系接收其材料，才按该回收路线处理。",
+            "checklist": [
+              "每个动词对应不同的行动",
+              "没有把投进回收桶等同于完成回收",
+              "写出接收条件，而非使用 always 保证"
+            ]
+          },
+          "evidence": [
+            "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/warr-strategy/The-waste-hierarchy",
+            "https://www.epa.gov/smm/sustainable-materials-management-non-hazardous-materials-and-waste-management-hierarchy",
+            "https://19january2021snapshot.epa.gov/recycle/reducing-and-reusing-basics_.html",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ]
+        }
+      }
+    },
+    {
+      "collection_id": "toefl",
+      "slug": "water-cycle",
+      "version": 3,
+      "title": "雨后的一滴水：径流、入渗与回到大气",
+      "kind": "topic",
+      "learning_goal": "沿雨水的不同去向理解水循环词汇，区分物态变化、运动过程和储存位置。",
+      "senses": [
+        {
+          "word": "evaporation",
+          "sense_key": "water-cycle-concept",
+          "domain": "concept-water",
+          "pos": "noun",
+          "definition_zh": "蒸发：液态水变成水蒸气",
+          "definition_en": "The change of liquid water into water vapour.",
+          "evidence": [
+            "https://www.usgs.gov/water-science-school/water-cycle",
+            "https://www.usgs.gov/water-science-school/science/infiltration-and-water-cycle",
+            "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle",
+            "https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The puddle loses water through evaporation.",
+          "example_zh": "水洼通过蒸发失去水分。",
+          "prompt": "The puddle loses water through ___.",
+          "answer": [
+            "evaporation"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "condensation",
+          "sense_key": "water-cycle-concept",
+          "domain": "concept-water",
+          "pos": "noun",
+          "definition_zh": "凝结：水蒸气变成液态小水滴",
+          "definition_en": "The change of water vapour into liquid droplets.",
+          "evidence": [
+            "https://www.usgs.gov/water-science-school/water-cycle",
+            "https://www.usgs.gov/water-science-school/science/infiltration-and-water-cycle",
+            "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle",
+            "https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "Cooling air can lead to condensation.",
+          "example_zh": "空气冷却可能促成凝结。",
+          "prompt": "Cooling air can lead to ___.",
+          "answer": [
+            "condensation"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "precipitation",
+          "sense_key": "water-cycle-concept",
+          "domain": "concept-water",
+          "pos": "noun",
+          "definition_zh": "降水：从云中落向地表的水或冰",
+          "definition_en": "Water or ice that falls from clouds toward the surface.",
+          "evidence": [
+            "https://www.usgs.gov/water-science-school/water-cycle",
+            "https://www.usgs.gov/water-science-school/science/infiltration-and-water-cycle",
+            "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle",
+            "https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The storm brings precipitation to the valley.",
+          "example_zh": "这场风暴给山谷带来降水。",
+          "prompt": "The storm brings ___ to the valley.",
+          "answer": [
+            "precipitation"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "runoff",
+          "sense_key": "water-cycle-concept",
+          "domain": "concept-water",
+          "pos": "noun",
+          "definition_zh": "地表径流：沿地表流动的水",
+          "definition_en": "Water that flows over the land surface.",
+          "evidence": [
+            "https://www.usgs.gov/water-science-school/water-cycle",
+            "https://www.usgs.gov/water-science-school/science/infiltration-and-water-cycle",
+            "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle",
+            "https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The paved slope produces visible runoff.",
+          "example_zh": "铺装坡面上出现可见的地表径流。",
+          "prompt": "The paved slope produces visible ___.",
+          "answer": [
+            "runoff"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "infiltration",
+          "sense_key": "water-cycle-concept",
+          "domain": "concept-water",
+          "pos": "noun",
+          "definition_zh": "入渗：水从地表进入土壤或地下材料",
+          "definition_en": "The movement of water from the surface into soil or subsurface material.",
+          "evidence": [
+            "https://www.usgs.gov/water-science-school/water-cycle",
+            "https://www.usgs.gov/water-science-school/science/infiltration-and-water-cycle",
+            "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle",
+            "https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "Loose soil allows infiltration after rain.",
+          "example_zh": "松散土壤让雨后水分发生入渗。",
+          "prompt": "Loose soil allows ___ after rain.",
+          "answer": [
+            "infiltration"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "groundwater",
+          "sense_key": "water-cycle-concept",
+          "domain": "concept-water",
+          "pos": "noun",
+          "definition_zh": "地下水：地下饱和带中的水",
+          "definition_en": "Water occupying saturated spaces below the ground.",
+          "evidence": [
+            "https://www.usgs.gov/water-science-school/water-cycle",
+            "https://www.usgs.gov/water-science-school/science/infiltration-and-water-cycle",
+            "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle",
+            "https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The well draws water from groundwater.",
+          "example_zh": "这口井从地下水中取水。",
+          "prompt": "The well draws water from ___.",
+          "answer": [
+            "groundwater"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "transpiration",
+          "sense_key": "water-cycle-concept",
+          "domain": "concept-water",
+          "pos": "noun",
+          "definition_zh": "蒸腾：植物向空气释放水蒸气的过程",
+          "definition_en": "The release of water vapour from plants into the atmosphere.",
+          "evidence": [
+            "https://www.usgs.gov/water-science-school/water-cycle",
+            "https://www.usgs.gov/water-science-school/science/infiltration-and-water-cycle",
+            "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle",
+            "https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The leaves release water through transpiration.",
+          "example_zh": "叶片通过蒸腾向空气释放水分。",
+          "prompt": "The leaves release water through ___.",
+          "answer": [
+            "transpiration"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "collection",
+          "sense_key": "water-cycle-concept",
+          "domain": "concept-water",
+          "pos": "noun",
+          "definition_zh": "汇集：水在河流、湖泊等处聚集",
+          "definition_en": "The gathering of water in places such as rivers and lakes.",
+          "evidence": [
+            "https://www.usgs.gov/water-science-school/water-cycle",
+            "https://www.usgs.gov/water-science-school/science/infiltration-and-water-cycle",
+            "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle",
+            "https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The lake is a place of water collection in this diagram.",
+          "example_zh": "在本图中，湖泊是水汇集的地点。",
+          "prompt": "The lake is a place of water ___ in this diagram.",
+          "answer": [
+            "collection"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        }
+      ],
+      "diagram": {
+        "kind": "flow",
+        "title": "雨后的一滴水：径流、入渗与回到大气",
+        "note": "本课展示部分水循环路径，省略积雪、升华、冰川等过程。教学顺序不是每滴水的固定旅程；植物也可利用未饱和土壤中的水。",
+        "focus": "Water follows branching pathways, not one fixed queue.",
+        "nodes": [
+          {
+            "word": "evaporation",
+            "label": "evaporation"
+          },
+          {
+            "word": "condensation",
+            "label": "condensation"
+          },
+          {
+            "word": "precipitation",
+            "label": "precipitation"
+          },
+          {
+            "word": "runoff",
+            "label": "runoff"
+          },
+          {
+            "word": "infiltration",
+            "label": "infiltration"
+          },
+          {
+            "word": "groundwater",
+            "label": "groundwater"
+          },
+          {
+            "word": "transpiration",
+            "label": "transpiration"
+          },
+          {
+            "word": "collection",
+            "label": "collection"
+          }
+        ],
+        "edges": [
+          {
+            "source": "evaporation",
+            "target": "condensation",
+            "label": "水蒸气在合适条件下凝结",
+            "kind": "process",
+            "explanation": "表示示例中的后续可能过程，不意味着每一份蒸气立即凝结。"
+          },
+          {
+            "source": "condensation",
+            "target": "precipitation",
+            "label": "云中水或冰可能形成降水",
+            "kind": "process",
+            "explanation": "并非所有云都立即产生到达地面的降水。"
+          },
+          {
+            "source": "precipitation",
+            "target": "runoff",
+            "label": "部分沿地表流动",
+            "kind": "process",
+            "explanation": "降水后的一个去向。"
+          },
+          {
+            "source": "precipitation",
+            "target": "infiltration",
+            "label": "部分进入土壤",
+            "kind": "process",
+            "explanation": "与径流构成分支，而非强制前后顺序。"
+          },
+          {
+            "source": "infiltration",
+            "target": "groundwater",
+            "label": "部分继续补给饱和带",
+            "kind": "process",
+            "explanation": "入渗后可能滞留土壤，不能等同于即时补给。"
+          },
+          {
+            "source": "runoff",
+            "target": "collection",
+            "label": "可汇入河湖",
+            "kind": "process",
+            "explanation": "地表水可能汇集并储存。"
+          },
+          {
+            "source": "collection",
+            "target": "evaporation",
+            "label": "可蒸发回大气",
+            "kind": "process",
+            "explanation": "汇集不是固定终点。"
+          },
+          {
+            "source": "groundwater",
+            "target": "transpiration",
+            "label": "部分经植物回到空气",
+            "kind": "process",
+            "explanation": "这是经植物吸收再释放的概括路径，并非所有植物都直接利用地下水。"
+          }
+        ],
+        "teaching": {
+          "evaporation": {
+            "memory": "水洼通过蒸发失去水分。",
+            "caution": "蒸发不要求水达到沸点，也不是水变成液滴。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "i.væpә'reiʃәn"
+          },
+          "condensation": {
+            "memory": "空气冷却可能促成凝结。",
+            "caution": "凝结不是降雨本身；云的形成还涉及条件，云也可含冰晶。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": ".kɒnden'seiʃәn"
+          },
+          "precipitation": {
+            "memory": "这场风暴给山谷带来降水。",
+            "caution": "precipitation 不仅指雨，也包括雪等形式。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "pri.sipi'teiʃәn"
+          },
+          "runoff": {
+            "memory": "铺装坡面上出现可见的地表径流。",
+            "caution": "runoff 与进入土壤的 infiltration 不同；并非所有降水都变成径流。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "'rʌnɒf"
+          },
+          "infiltration": {
+            "memory": "松散土壤让雨后水分发生入渗。",
+            "caution": "入渗不等于立刻到达地下水饱和带；一部分水留在土壤。",
+            "phonetic_note": "本课不新增未经核实的音标；可用设备朗读辅助，具体读音请参考词典。"
+          },
+          "groundwater": {
+            "memory": "这口井从地下水中取水。",
+            "caution": "groundwater 不是所有地下湿土的统称；本课与未饱和土壤水区分。",
+            "phonetic_note": "本课不新增未经核实的音标；可用设备朗读辅助，具体读音请参考词典。"
+          },
+          "transpiration": {
+            "memory": "叶片通过蒸腾向空气释放水分。",
+            "caution": "本课强调植物参与的途径，不把它与水面直接蒸发混成一个词。",
+            "phonetic_note": "本课不新增未经核实的音标；可用设备朗读辅助，具体读音请参考词典。"
+          },
+          "collection": {
+            "memory": "在本图中，湖泊是水汇集的地点。",
+            "caution": "collection 是本图简化的汇集标签，不是水循环唯一起点或终点。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "kә'lekʃәn"
+          }
+        },
+        "guide": {
+          "kind": "process",
+          "scenario_en": "After rain, some water flows over a slope, some enters soil, and some later returns to the air. Why is a single four-arrow circle incomplete?",
+          "scenario_zh": "雨后，一部分水沿坡面流走，一部分进入土壤，还有水后来返回空气。为什么只画四个箭头的单圈不够？",
+          "takeaway_en": "Water follows branching pathways, not one fixed queue.",
+          "takeaway_zh": "水有分支路径，不是每一滴都排同一条队。",
+          "steps": [
+            {
+              "id": "air",
+              "title": "先看物态：上升并不都是液态水",
+              "explanation_en": "Liquid water can evaporate. Water vapour may condense into droplets under suitable conditions. These are different directions of phase change.",
+              "explanation_zh": "液态水可以蒸发；在合适条件下，水蒸气可凝结成小液滴。这是方向不同的物态变化。",
+              "example_en": "Liquid → vapour: evaporation | vapour → liquid: condensation",
+              "example_zh": "液态到气态是蒸发，气态到液态是凝结。",
+              "words": [
+                "evaporation",
+                "condensation"
+              ]
+            },
+            {
+              "id": "fall",
+              "title": "从云到地表：降水包括不止雨",
+              "explanation_en": "Precipitation brings water or ice from clouds toward the surface. Once it reaches land, its route depends on surface and soil conditions.",
+              "explanation_zh": "降水把水或冰从云带向地表。到达陆地后，去向取决于地表与土壤等条件。",
+              "example_en": "Rain or snow → precipitation",
+              "example_zh": "雨或雪 → 都属于降水。",
+              "words": [
+                "precipitation"
+              ]
+            },
+            {
+              "id": "split",
+              "title": "到地面后分路：流走或进入土壤",
+              "explanation_en": "Some water becomes runoff over the surface. Some enters soil through infiltration. These are alternative pathways, not two compulsory consecutive stages.",
+              "explanation_zh": "部分水沿地表形成径流，部分水通过入渗进入土壤。两者是可分流的途径，不是必须依次发生的两个阶段。",
+              "example_en": "Rain on a slope → runoff; rain entering soil → infiltration.",
+              "example_zh": "坡面流走的雨水形成径流；进入土壤则发生入渗。",
+              "words": [
+                "runoff",
+                "infiltration"
+              ]
+            },
+            {
+              "id": "store",
+              "title": "区分储存位置：湖里和地下不同",
+              "explanation_en": "Surface water may collect in a lake. Some infiltrated water moves deeper and replenishes groundwater; some remains in shallower soil instead.",
+              "explanation_zh": "地表水可汇集于湖泊。一部分入渗水继续向下补给地下水，另一部分留在较浅土层；不能把所有入渗都等同于地下水补给。",
+              "example_en": "Surface storage: lake | saturated subsurface storage: groundwater",
+              "example_zh": "地表储水可在湖泊；地下饱和带储水属于地下水。",
+              "words": [
+                "collection",
+                "groundwater"
+              ]
+            },
+            {
+              "id": "plants",
+              "title": "回到空气：植物也是一条路径",
+              "explanation_en": "Plants can take up water and release vapour by transpiration. Evaporation and plant pathways reconnect storage and movement with the atmosphere.",
+              "explanation_zh": "植物可吸收水分，再通过蒸腾释放水蒸气。蒸发与植物途径把储水、流动和大气重新联系起来。",
+              "example_en": "Plant water → leaves → water vapour",
+              "example_zh": "植物中的水 → 叶片 → 水蒸气。",
+              "words": [
+                "transpiration",
+                "evaporation"
+              ]
+            }
+          ],
+          "contrasts": [
+            {
+              "left": "evaporation",
+              "right": "condensation",
+              "distinction_en": "Evaporation is liquid to vapour; condensation is vapour to liquid.",
+              "distinction_zh": "两者是方向相反的物态变化。"
+            },
+            {
+              "left": "runoff",
+              "right": "infiltration",
+              "distinction_en": "Runoff crosses the surface; infiltration enters soil or subsurface material.",
+              "distinction_zh": "径流沿地表流动；入渗进入土壤或地下材料。"
+            },
+            {
+              "left": "infiltration",
+              "right": "groundwater",
+              "distinction_en": "Infiltration is a movement; groundwater is water in saturated underground spaces.",
+              "distinction_zh": "入渗是进入地下的过程；地下水是地下饱和带中的水。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "pavement",
+              "prompt_en": "Rainwater flows across a paved slope into a stream. Which term fits that movement?",
+              "prompt_zh": "雨水沿铺装坡面流入溪流，这个运动用哪个词？",
+              "hint_zh": "判断水是在地表流动，还是正在进入土壤。",
+              "step_id": "split",
+              "words": [
+                "runoff",
+                "infiltration"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "Collection in storage.",
+                  "explanation_zh": "本题重点是沿坡面流动，后续可能汇集，但汇集不是该运动的准确名称。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "Runoff.",
+                  "explanation_zh": "正确：雨水正在沿地表流动。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "Infiltration.",
+                  "explanation_zh": "这里描述地表流动，并没有进入土壤。"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": "soil-water",
+              "prompt_en": "Water enters soil but stays above the saturated zone. What can you safely say?",
+              "prompt_zh": "水进入土壤，但停留在饱和带上方，哪种说法可靠？",
+              "hint_zh": "过程已经发生，并不代表某个更深储水位置已经补给。",
+              "step_id": "store",
+              "words": [
+                "infiltration",
+                "groundwater"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "Infiltration occurred, but groundwater recharge is not established here.",
+                  "explanation_zh": "正确：可确认入渗，不能从本情境确认地下水补给。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "All the water instantly became groundwater.",
+                  "explanation_zh": "这把入渗和到达饱和带混为一谈。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "This must be runoff because the water moved downwards.",
+                  "explanation_zh": "向下移动不能单独定义径流；本题水已进入土壤，应区分地表与地下路径。"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": "cold",
+              "prompt_en": "Water vapour becomes liquid droplets. Which change is being described?",
+              "prompt_zh": "水蒸气变成液态小水滴，描述的是哪种变化？",
+              "hint_zh": "先写出物态变化的方向。",
+              "step_id": "air",
+              "words": [
+                "condensation",
+                "evaporation"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "Evaporation.",
+                  "explanation_zh": "蒸发的方向是液态到气态。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "Precipitation, even before droplets start falling.",
+                  "explanation_zh": "凝结是物态变化；降水还涉及水或冰从云落向地表。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "Condensation.",
+                  "explanation_zh": "正确：水蒸气变成液态小水滴是凝结。"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": "leaves",
+              "prompt_en": "A plant releases water vapour from its leaves. Which pathway is emphasised?",
+              "prompt_zh": "植物从叶片释放水蒸气，重点是哪条路径？",
+              "hint_zh": "本题强调植物参与，不是水从云落下。",
+              "step_id": "plants",
+              "words": [
+                "transpiration",
+                "precipitation"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "Precipitation.",
+                  "explanation_zh": "降水是水或冰从云落向地表。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "Transpiration.",
+                  "explanation_zh": "正确：这里强调植物向空气释放水蒸气。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "Direct evaporation from a lake surface.",
+                  "explanation_zh": "本题强调植物叶片途径，不是湖面水直接蒸发。"
+                }
+              ],
+              "answer": "b"
+            }
+          ],
+          "expression": {
+            "prompt_zh": "用 3 句英语描述雨后水的两条去向，再说明植物如何让水回到大气。使用 some、while 和 can，避免把全部雨水写成同一路线。",
+            "scaffold_en": "Some water ... while some ... Plants can ...",
+            "reference_en": "Some rainwater becomes runoff, while some enters soil through infiltration. Some infiltrated water may replenish groundwater. Plants can return water vapour to the air through transpiration.",
+            "reference_zh": "部分雨水形成地表径流，另一些通过入渗进入土壤。部分入渗水可能补给地下水；植物可通过蒸腾把水蒸气带回空气。",
+            "checklist": [
+              "清楚区分径流与入渗",
+              "没有把所有入渗水都说成立刻成为地下水",
+              "使用 some、may 或 can 表达路径条件"
+            ]
+          },
+          "evidence": [
+            "https://www.usgs.gov/water-science-school/water-cycle",
+            "https://www.usgs.gov/water-science-school/science/infiltration-and-water-cycle",
+            "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle",
+            "https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ]
+        }
+      }
+    },
+    {
+      "collection_id": "toefl",
+      "slug": "research-evidence",
+      "version": 1,
+      "title": "从假设到结论：读懂一项课堂研究",
+      "kind": "topic",
+      "learning_goal": "区分假设、变量、对照、观察和结论，练习用有限证据表达有边界的学术判断。",
+      "senses": [
+        {
+          "word": "hypothesis",
+          "sense_key": "research-evidence-concept",
+          "domain": "concept-study",
+          "pos": "noun",
+          "definition_zh": "假设：能用观察或研究检验的暂定解释",
+          "definition_en": "A tentative explanation that can be examined using evidence.",
+          "evidence": [
+            "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables",
+            "https://www.sciencebuddies.org/science-fair-projects/student-workbook/beginner/define-your-variables",
+            "https://labwrite.ncsu.edu/res/scimethod.html",
+            "https://www.niehs.nih.gov/health/kids/topics/how-science-works/scientific-method",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The hypothesis predicts more growth under the longer light schedule.",
+          "example_zh": "该假设预测较长光照时长下会有更多生长。",
+          "prompt": "The ___ predicts more growth under the longer light schedule.",
+          "answer": [
+            "hypothesis"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "variable",
+          "sense_key": "research-evidence-concept",
+          "domain": "concept-study",
+          "pos": "noun",
+          "definition_zh": "变量：研究中可变化、被改变或被测量的因素",
+          "definition_en": "A factor that can vary, be changed, or be measured in a study.",
+          "evidence": [
+            "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables",
+            "https://www.sciencebuddies.org/science-fair-projects/student-workbook/beginner/define-your-variables",
+            "https://labwrite.ncsu.edu/res/scimethod.html",
+            "https://www.niehs.nih.gov/health/kids/topics/how-science-works/scientific-method",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "Light duration is the variable changed in this example.",
+          "example_zh": "光照时长是本例改变的变量。",
+          "prompt": "Light duration is the ___ changed in this example.",
+          "answer": [
+            "variable"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "control group",
+          "sense_key": "research-evidence-concept",
+          "domain": "concept-study",
+          "pos": "noun phrase",
+          "definition_zh": "对照组：提供比较基线的一组研究对象",
+          "definition_en": "A group providing a baseline for comparison in a study.",
+          "evidence": [
+            "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables",
+            "https://www.sciencebuddies.org/science-fair-projects/student-workbook/beginner/define-your-variables",
+            "https://labwrite.ncsu.edu/res/scimethod.html",
+            "https://www.niehs.nih.gov/health/kids/topics/how-science-works/scientific-method",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The control group follows the usual light schedule.",
+          "example_zh": "对照组采用通常的光照安排。",
+          "prompt": "The ___ follows the usual light schedule.",
+          "answer": [
+            "control group"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "sample",
+          "sense_key": "research-evidence-concept",
+          "domain": "concept-study",
+          "pos": "noun",
+          "definition_zh": "样本：本研究实际观察的对象集合",
+          "definition_en": "The set of participants or items actually examined in a study.",
+          "evidence": [
+            "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables",
+            "https://www.sciencebuddies.org/science-fair-projects/student-workbook/beginner/define-your-variables",
+            "https://labwrite.ncsu.edu/res/scimethod.html",
+            "https://www.niehs.nih.gov/health/kids/topics/how-science-works/scientific-method",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The sample contains twelve seedlings in this fictional study.",
+          "example_zh": "这项虚构研究的样本包含十二株幼苗。",
+          "prompt": "The ___ contains twelve seedlings in this fictional study.",
+          "answer": [
+            "sample"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "observation",
+          "sense_key": "research-evidence-concept",
+          "domain": "concept-study",
+          "pos": "noun",
+          "definition_zh": "观察记录：通过观察或测量获得的信息",
+          "definition_en": "Information recorded through observation or measurement.",
+          "evidence": [
+            "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables",
+            "https://www.sciencebuddies.org/science-fair-projects/student-workbook/beginner/define-your-variables",
+            "https://labwrite.ncsu.edu/res/scimethod.html",
+            "https://www.niehs.nih.gov/health/kids/topics/how-science-works/scientific-method",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "Each observation records a seedling height.",
+          "example_zh": "每条观察记录记下某株幼苗的高度。",
+          "prompt": "Each ___ records a seedling height.",
+          "answer": [
+            "observation"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "evidence",
+          "sense_key": "research-evidence-concept",
+          "domain": "concept-study",
+          "pos": "noun",
+          "definition_zh": "证据：用于评价解释或主张的信息",
+          "definition_en": "Information used to evaluate an explanation or claim.",
+          "evidence": [
+            "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables",
+            "https://www.sciencebuddies.org/science-fair-projects/student-workbook/beginner/define-your-variables",
+            "https://labwrite.ncsu.edu/res/scimethod.html",
+            "https://www.niehs.nih.gov/health/kids/topics/how-science-works/scientific-method",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The height measurements provide evidence for comparison.",
+          "example_zh": "高度测量为比较提供证据。",
+          "prompt": "The height measurements provide ___ for comparison.",
+          "answer": [
+            "evidence"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "analysis",
+          "sense_key": "research-evidence-concept",
+          "domain": "concept-study",
+          "pos": "noun",
+          "definition_zh": "分析：系统比较和解释收集的信息",
+          "definition_en": "The systematic examination and comparison of collected information.",
+          "evidence": [
+            "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables",
+            "https://www.sciencebuddies.org/science-fair-projects/student-workbook/beginner/define-your-variables",
+            "https://labwrite.ncsu.edu/res/scimethod.html",
+            "https://www.niehs.nih.gov/health/kids/topics/how-science-works/scientific-method",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The analysis compares growth across the two groups.",
+          "example_zh": "分析比较两组的生长情况。",
+          "prompt": "The ___ compares growth across the two groups.",
+          "answer": [
+            "analysis"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "conclusion",
+          "sense_key": "research-evidence-concept",
+          "domain": "concept-study",
+          "pos": "noun",
+          "definition_zh": "结论：依据证据和分析作出的有范围的判断",
+          "definition_en": "A judgement drawn from evidence and analysis within stated limits.",
+          "evidence": [
+            "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables",
+            "https://www.sciencebuddies.org/science-fair-projects/student-workbook/beginner/define-your-variables",
+            "https://labwrite.ncsu.edu/res/scimethod.html",
+            "https://www.niehs.nih.gov/health/kids/topics/how-science-works/scientific-method",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The conclusion is limited to the plants and conditions studied.",
+          "example_zh": "结论限定在本研究的植物与条件范围内。",
+          "prompt": "The ___ is limited to the plants and conditions studied.",
+          "answer": [
+            "conclusion"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        }
+      ],
+      "diagram": {
+        "kind": "flow",
+        "title": "从假设到结论：读懂一项课堂研究",
+        "note": "植物、样本数量和测量数值均为虚构语言教学案例，不是实际研究证据。研究并非总按单一路线进行；本图不提供实验安全或统计显著性结论。",
+        "focus": "Evidence can support a hypothesis without proving a universal rule.",
+        "nodes": [
+          {
+            "word": "hypothesis",
+            "label": "hypothesis"
+          },
+          {
+            "word": "variable",
+            "label": "variable"
+          },
+          {
+            "word": "control group",
+            "label": "control group"
+          },
+          {
+            "word": "sample",
+            "label": "sample"
+          },
+          {
+            "word": "observation",
+            "label": "observation"
+          },
+          {
+            "word": "evidence",
+            "label": "evidence"
+          },
+          {
+            "word": "analysis",
+            "label": "analysis"
+          },
+          {
+            "word": "conclusion",
+            "label": "conclusion"
+          }
+        ],
+        "edges": [
+          {
+            "source": "hypothesis",
+            "target": "variable",
+            "label": "决定比较因素",
+            "kind": "process",
+            "explanation": "假设引导研究中改变或测量什么。"
+          },
+          {
+            "source": "variable",
+            "target": "control group",
+            "label": "设置比较基线",
+            "kind": "process",
+            "explanation": "对照组提供基线，变量本身不是一个对象组。"
+          },
+          {
+            "source": "control group",
+            "target": "sample",
+            "label": "属于实际研究对象",
+            "kind": "process",
+            "explanation": "本例对照组是样本的一部分，不等于整个总体。"
+          },
+          {
+            "source": "sample",
+            "target": "observation",
+            "label": "收集测量",
+            "kind": "process",
+            "explanation": "观察来自实际研究样本。"
+          },
+          {
+            "source": "observation",
+            "target": "evidence",
+            "label": "用于评价主张",
+            "kind": "process",
+            "explanation": "观察和测量可作为评价主张的证据。"
+          },
+          {
+            "source": "evidence",
+            "target": "analysis",
+            "label": "比较与检视",
+            "kind": "process",
+            "explanation": "分析考虑数据及其条件与限制。"
+          },
+          {
+            "source": "analysis",
+            "target": "conclusion",
+            "label": "形成有范围判断",
+            "kind": "process",
+            "explanation": "结论基于分析，不是必然支持原假设。"
+          },
+          {
+            "source": "conclusion",
+            "target": "hypothesis",
+            "label": "可能修正下一轮假设",
+            "kind": "process",
+            "explanation": "研究可以迭代，不是必须一次得到确定答案。"
+          }
+        ],
+        "teaching": {
+          "hypothesis": {
+            "memory": "该假设预测较长光照时长下会有更多生长。",
+            "caution": "hypothesis 不是已经证实的结论，也不是不需检验的随意断言。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "hai'pɒθәsis"
+          },
+          "variable": {
+            "memory": "光照时长是本例改变的变量。",
+            "caution": "区分被改变、被测量和尽量保持一致的因素；不把变量都叫原因。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "'vєәriәbl"
+          },
+          "control group": {
+            "memory": "对照组采用通常的光照安排。",
+            "caution": "对照组不等于“控制所有变量”的动作；不同研究的对照条件可能不同。",
+            "phonetic_note": "本课不新增未经核实的音标；可用设备朗读辅助，具体读音请参考词典。"
+          },
+          "sample": {
+            "memory": "这项虚构研究的样本包含十二株幼苗。",
+            "caution": "样本不是整个总体，小样本不能自动代表所有植物。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "'sæmpl"
+          },
+          "observation": {
+            "memory": "每条观察记录记下某株幼苗的高度。",
+            "caution": "记录“更高”与解释“为什么更高”不同；观察不自动等于因果结论。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": ".ɒbzә:'veiʃәn"
+          },
+          "evidence": {
+            "memory": "高度测量为比较提供证据。",
+            "caution": "evidence 通常不可数；证据可能支持、限制或反对原假设。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "'evidәns"
+          },
+          "analysis": {
+            "memory": "分析比较两组的生长情况。",
+            "caution": "分析并非只挑支持假设的数据，也不等于单个测量值。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "ә'nælәsis"
+          },
+          "conclusion": {
+            "memory": "结论限定在本研究的植物与条件范围内。",
+            "caution": "结论要保留研究条件和限制；未支持原假设也可以是有效研究结果。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "kәn'klu:ʒәn"
+          }
+        },
+        "guide": {
+          "kind": "process",
+          "scenario_en": "In a fictional classroom study, students compare plant growth under two light schedules. One small sample grows taller. Does that prove a rule for every plant?",
+          "scenario_zh": "虚构课堂研究比较两种光照时长下的植物生长。一个小样本长得更高，能证明所有植物的规律吗？",
+          "takeaway_en": "Evidence can support a hypothesis without proving a universal rule.",
+          "takeaway_zh": "证据可以支持假设，但不等于证明普遍规律。",
+          "steps": [
+            {
+              "id": "ask",
+              "title": "提出可检验的解释",
+              "explanation_en": "The class proposes that a longer light schedule may increase growth under specified conditions. The hypothesis guides what to compare; it is not the result.",
+              "explanation_zh": "课堂提出：在指定条件下，较长光照时长可能增加生长。假设引导比较对象，不是研究结果。",
+              "example_en": "Hypothesis: longer light may increase growth.",
+              "example_zh": "假设：更长光照时长可能增加生长。",
+              "words": [
+                "hypothesis"
+              ]
+            },
+            {
+              "id": "design",
+              "title": "设计比较：改什么，和谁比？",
+              "explanation_en": "Light duration is the changed variable. The control group uses the usual schedule; other important conditions should be kept comparable.",
+              "explanation_zh": "改变的变量是光照时长，对照组采用通常安排；其他重要条件应尽量保持可比。",
+              "example_en": "Changed: light duration | baseline: usual schedule",
+              "example_zh": "改变因素：光照时长；比较基线：通常安排。",
+              "words": [
+                "variable",
+                "control group"
+              ]
+            },
+            {
+              "id": "collect",
+              "title": "收集观察：样本不是总体",
+              "explanation_en": "The fictional sample has twelve seedlings. Students record height observations for those seedlings, not for all plants everywhere.",
+              "explanation_zh": "虚构样本只有十二株幼苗。学生记录的是这些幼苗的高度，不是世界上所有植物的生长情况。",
+              "example_en": "Sample → repeated height observations",
+              "example_zh": "研究样本 → 多次高度观察记录。",
+              "words": [
+                "sample",
+                "observation"
+              ]
+            },
+            {
+              "id": "compare",
+              "title": "分析证据：比较，不挑结果",
+              "explanation_en": "Measurements become evidence when used to evaluate the claim. Analysis compares the groups and considers variation, conditions and possible alternative explanations.",
+              "explanation_zh": "测量数据被用于评价主张时构成证据。分析应比较组间情况，也考虑差异、条件与其他可能解释，而非只挑合意结果。",
+              "example_en": "Compare group patterns, not just the tallest seedling.",
+              "example_zh": "比较组间表现，不能只挑最高的一株。",
+              "words": [
+                "evidence",
+                "analysis"
+              ]
+            },
+            {
+              "id": "limit",
+              "title": "写结论：支持程度与边界一起说",
+              "explanation_en": "A result may support the hypothesis under these conditions. A small classroom study does not establish a universal law; further studies may challenge or refine the explanation.",
+              "explanation_zh": "结果可能在本研究条件下支持假设。一个小型课堂研究不能建立普遍规律，后续研究还可能修正解释。",
+              "example_en": "These observations support the hypothesis in this sample.",
+              "example_zh": "这些观察在本样本范围内支持该假设。",
+              "words": [
+                "conclusion",
+                "hypothesis"
+              ]
+            }
+          ],
+          "contrasts": [
+            {
+              "left": "hypothesis",
+              "right": "conclusion",
+              "distinction_en": "A hypothesis proposes an explanation; a conclusion evaluates what the study found.",
+              "distinction_zh": "假设是待检验解释；结论根据研究证据作判断。"
+            },
+            {
+              "left": "variable",
+              "right": "control group",
+              "distinction_en": "A variable is a factor; a control group provides a comparison baseline.",
+              "distinction_zh": "变量是因素；对照组是提供基线的一组对象。"
+            },
+            {
+              "left": "observation",
+              "right": "analysis",
+              "distinction_en": "An observation records information; analysis examines what the information may imply.",
+              "distinction_zh": "观察记录信息；分析检视这些信息可能意味着什么。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "baseline",
+              "prompt_en": "The usual-light group is compared with a longer-light group. What role does the usual-light group play?",
+              "prompt_zh": "通常光照组与较长光照组作比较，前者承担什么角色？",
+              "hint_zh": "对照是一个比较基线，不是研究结束后才写下的判断。",
+              "step_id": "design",
+              "words": [
+                "control group",
+                "variable"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "It is the changed light-duration variable.",
+                  "explanation_zh": "对照组是一组对象，光照时长是因素，两者层级不同。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "It is the control group in this example.",
+                  "explanation_zh": "正确：通常光照组提供本例比较基线。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "It is the entire sample rather than a comparison group within it.",
+                  "explanation_zh": "本例对照组属于样本的一部分，另一光照组也在研究样本中。"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": "recorded",
+              "prompt_en": "\"Seedling 4 is 8 cm tall today\" is best described as what?",
+              "prompt_zh": "“4 号幼苗今天高 8 厘米”最直接属于什么？",
+              "hint_zh": "区分原始测量记录与对原因的解释。",
+              "step_id": "collect",
+              "words": [
+                "observation",
+                "conclusion"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "A height observation.",
+                  "explanation_zh": "正确：这是一次具体测量记录，数值为本题虚构。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "Proof that every plant needs more light.",
+                  "explanation_zh": "一条测量不能证明所有植物的普遍规律。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "A hypothesis predicting a future height.",
+                  "explanation_zh": "本句记录的是今天已经测量的高度，不是对未来的待检验预测。"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": "cherry-pick",
+              "prompt_en": "Only the tallest plant is reported, while other observations are ignored. What is missing?",
+              "prompt_zh": "只报告最高一株、忽略其余观察，缺少什么？",
+              "hint_zh": "比较应考虑整组数据与差异，不只是合意样本。",
+              "step_id": "compare",
+              "words": [
+                "analysis",
+                "evidence"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "More confident wording in the conclusion.",
+                  "explanation_zh": "更强措辞不能补上对其余观察数据的分析。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "Discarding shorter plants as invalid without a stated reason.",
+                  "explanation_zh": "不能只因结果不合意就排除观察；需要透明且合理的处理依据。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "A balanced analysis of the collected evidence.",
+                  "explanation_zh": "正确：应分析已收集证据，而非只选支持主张的一例。"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": "scope",
+              "prompt_en": "This small study shows more growth under one schedule. Which conclusion respects its scope?",
+              "prompt_zh": "这项小研究中一种安排下生长更多，哪个结论保留了研究边界？",
+              "hint_zh": "看是否保留样本和研究条件。",
+              "step_id": "limit",
+              "words": [
+                "sample",
+                "conclusion"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "The rule is proven for every plant everywhere.",
+                  "explanation_zh": "这把小样本结果不当推广为普遍规律。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "The findings support the hypothesis under the studied conditions.",
+                  "explanation_zh": "正确：写出支持程度及研究条件，未夸大范围。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "The hypothesis must be false because the sample is small.",
+                  "explanation_zh": "样本小限制推广范围，但不能单凭这一点断言假设必定为假。"
+                }
+              ],
+              "answer": "b"
+            }
+          ],
+          "expression": {
+            "prompt_zh": "用 3 句英语概括这项虚构研究：说明 hypothesis、一个 variable、一个 observation，并在 conclusion 中保留样本限制。",
+            "scaffold_en": "The hypothesis was ... We changed ... The observations suggest ..., but ...",
+            "reference_en": "The hypothesis was that longer light might increase growth. Light duration was the changed variable, and height was recorded as an observation. The observations support the hypothesis in this sample, but they do not prove a rule for every plant.",
+            "reference_zh": "假设是更长光照可能增加生长。改变光照时长并记录高度。观察在本样本中支持假设，但不证明所有植物的普遍规律。",
+            "checklist": [
+              "把待检验假设与结果分开",
+              "清楚交代改变因素和测量信息",
+              "结论保留样本、条件与支持程度"
+            ]
+          },
+          "evidence": [
+            "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables",
+            "https://www.sciencebuddies.org/science-fair-projects/student-workbook/beginner/define-your-variables",
+            "https://labwrite.ncsu.edu/res/scimethod.html",
+            "https://www.niehs.nih.gov/health/kids/topics/how-science-works/scientific-method",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ]
+        }
+      }
+    },
+    {
+      "collection_id": "ielts",
+      "slug": "urban-transport",
+      "version": 1,
+      "title": "城市通勤：比较方案并说明取舍",
+      "kind": "contrast",
+      "learning_goal": "围绕一个通勤选择，用原因、条件和让步比较交通方案，而不是只列交通词。",
+      "senses": [
+        {
+          "word": "commute",
+          "sense_key": "urban-transport-concept",
+          "domain": "concept-city",
+          "pos": "noun",
+          "definition_zh": "通勤：居住地与工作或学习地点间的常规往返",
+          "definition_en": "A regular journey between home and a place of work or study.",
+          "evidence": [
+            "https://www.gov.uk/government/publications/local-transport-plans/local-transport-plans",
+            "https://www.gov.uk/guidance/national-planning-policy-framework-chapter-15-promoting-sustainable-transport-tr1-8",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "Her commute includes a walk and a bus journey.",
+          "example_zh": "她的通勤包括步行和一段公交行程。",
+          "prompt": "Her ___ includes a walk and a bus journey.",
+          "answer": [
+            "commute"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "congestion",
+          "sense_key": "urban-transport-concept",
+          "domain": "concept-city",
+          "pos": "noun",
+          "definition_zh": "拥堵：交通量使道路运行受阻的状态",
+          "definition_en": "A traffic condition in which movement is slowed by crowding.",
+          "evidence": [
+            "https://www.gov.uk/government/publications/local-transport-plans/local-transport-plans",
+            "https://www.gov.uk/guidance/national-planning-policy-framework-chapter-15-promoting-sustainable-transport-tr1-8",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "Morning congestion makes the road journey less predictable.",
+          "example_zh": "早高峰拥堵使道路出行时间更难预测。",
+          "prompt": "Morning ___ makes the road journey less predictable.",
+          "answer": [
+            "congestion"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "public transport",
+          "sense_key": "urban-transport-concept",
+          "domain": "concept-city",
+          "pos": "noun phrase",
+          "definition_zh": "公共交通：可供公众共同使用的客运服务",
+          "definition_en": "Passenger services available for use by the public.",
+          "evidence": [
+            "https://www.gov.uk/government/publications/local-transport-plans/local-transport-plans",
+            "https://www.gov.uk/guidance/national-planning-policy-framework-chapter-15-promoting-sustainable-transport-tr1-8",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The city offers public transport between several districts.",
+          "example_zh": "该市提供连接几个地区的公共交通。",
+          "prompt": "The city offers ___ between several districts.",
+          "answer": [
+            "public transport"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "fare",
+          "sense_key": "urban-transport-concept",
+          "domain": "concept-city",
+          "pos": "noun",
+          "definition_zh": "票价：乘坐交通服务所支付的费用",
+          "definition_en": "The amount paid for a journey on a transport service.",
+          "evidence": [
+            "https://www.gov.uk/government/publications/local-transport-plans/local-transport-plans",
+            "https://www.gov.uk/guidance/national-planning-policy-framework-chapter-15-promoting-sustainable-transport-tr1-8",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The bus fare is affordable in this fictional example.",
+          "example_zh": "在这个虚构例子中，公交票价可以负担。",
+          "prompt": "The bus ___ is affordable in this fictional example.",
+          "answer": [
+            "fare"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "pedestrian",
+          "sense_key": "urban-transport-concept",
+          "domain": "concept-city",
+          "pos": "noun",
+          "definition_zh": "行人：步行出行的人",
+          "definition_en": "A person travelling on foot.",
+          "evidence": [
+            "https://www.gov.uk/government/publications/local-transport-plans/local-transport-plans",
+            "https://www.gov.uk/guidance/national-planning-policy-framework-chapter-15-promoting-sustainable-transport-tr1-8",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "A pedestrian waits at the crossing.",
+          "example_zh": "一位行人在过街处等候。",
+          "prompt": "A ___ waits at the crossing.",
+          "answer": [
+            "pedestrian"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "cycle lane",
+          "sense_key": "urban-transport-concept",
+          "domain": "concept-city",
+          "pos": "noun phrase",
+          "definition_zh": "自行车道：为骑行划定的道路空间",
+          "definition_en": "Road space designated for cycling.",
+          "evidence": [
+            "https://www.gov.uk/government/publications/local-transport-plans/local-transport-plans",
+            "https://www.gov.uk/guidance/national-planning-policy-framework-chapter-15-promoting-sustainable-transport-tr1-8",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "A cycle lane covers part of her route.",
+          "example_zh": "一条自行车道覆盖她路线的一部分。",
+          "prompt": "A ___ covers part of her route.",
+          "answer": [
+            "cycle lane"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "accessibility",
+          "sense_key": "urban-transport-concept",
+          "domain": "concept-city",
+          "pos": "noun",
+          "definition_zh": "无障碍与可达性：不同需求的人能否使用服务",
+          "definition_en": "The extent to which people with different needs can use a service or place.",
+          "evidence": [
+            "https://www.gov.uk/government/publications/local-transport-plans/local-transport-plans",
+            "https://www.gov.uk/guidance/national-planning-policy-framework-chapter-15-promoting-sustainable-transport-tr1-8",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "Step-free access improves accessibility for some passengers.",
+          "example_zh": "无台阶通行改善了部分乘客的使用便利性。",
+          "prompt": "Step-free access improves ___ for some passengers.",
+          "answer": [
+            "accessibility"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        },
+        {
+          "word": "emissions",
+          "sense_key": "urban-transport-concept",
+          "domain": "concept-city",
+          "pos": "plural noun",
+          "definition_zh": "排放物：向环境释放的气体或颗粒等物质",
+          "definition_en": "Gases or particles released into the environment.",
+          "evidence": [
+            "https://www.gov.uk/government/publications/local-transport-plans/local-transport-plans",
+            "https://www.gov.uk/guidance/national-planning-policy-framework-chapter-15-promoting-sustainable-transport-tr1-8",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ],
+          "example_en": "The class discusses vehicle emissions when comparing routes.",
+          "example_zh": "班级比较路线时讨论车辆排放。",
+          "prompt": "The class discusses vehicle ___ when comparing routes.",
+          "answer": [
+            "emissions"
+          ],
+          "rubric": "填写本课指定词或词组；其他合理表达不由精确匹配自动否定。"
+        }
+      ],
+      "diagram": {
+        "kind": "table",
+        "title": "城市通勤：比较方案并说明取舍",
+        "note": "这是虚构通勤口语/写作案例，不涉及真实票价、路线推荐、法规或效果统计。关系表示比较维度和条件，不是保证因果效果的流程。",
+        "focus": "Compare time, cost and access; avoid one-size-fits-all claims.",
+        "nodes": [
+          {
+            "word": "commute",
+            "label": "commute"
+          },
+          {
+            "word": "congestion",
+            "label": "congestion"
+          },
+          {
+            "word": "public transport",
+            "label": "public transport"
+          },
+          {
+            "word": "fare",
+            "label": "fare"
+          },
+          {
+            "word": "pedestrian",
+            "label": "pedestrian"
+          },
+          {
+            "word": "cycle lane",
+            "label": "cycle lane"
+          },
+          {
+            "word": "accessibility",
+            "label": "accessibility"
+          },
+          {
+            "word": "emissions",
+            "label": "emissions"
+          }
+        ],
+        "edges": [
+          {
+            "source": "commute",
+            "target": "congestion",
+            "label": "时间可靠性受影响",
+            "kind": "topic",
+            "explanation": "常规通勤可能受拥堵影响，非每条路线必然拥堵。"
+          },
+          {
+            "source": "commute",
+            "target": "public transport",
+            "label": "一种可比较方案",
+            "kind": "topic",
+            "explanation": "公共交通是本例候选方式之一。"
+          },
+          {
+            "source": "public transport",
+            "target": "fare",
+            "label": "比较乘坐费用",
+            "kind": "topic",
+            "explanation": "服务与价格是不同概念。"
+          },
+          {
+            "source": "public transport",
+            "target": "accessibility",
+            "label": "评估能否使用",
+            "kind": "topic",
+            "explanation": "需考虑站点、换乘、信息与个体需求。"
+          },
+          {
+            "source": "pedestrian",
+            "target": "accessibility",
+            "label": "评估步行连接",
+            "kind": "topic",
+            "explanation": "步行到站路线是全程可达性的一部分。"
+          },
+          {
+            "source": "cycle lane",
+            "target": "commute",
+            "label": "覆盖部分路线",
+            "kind": "topic",
+            "explanation": "一段车道不能代表全程条件。"
+          },
+          {
+            "source": "commute",
+            "target": "emissions",
+            "label": "比较环境维度",
+            "kind": "topic",
+            "explanation": "排放只是比较维度之一，不能由单个标签直接确定。"
+          }
+        ],
+        "teaching": {
+          "commute": {
+            "memory": "她的通勤包括步行和一段公交行程。",
+            "caution": "commute 本课作名词；旅行、购物出行不一定属于通勤。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "kә'mju:t"
+          },
+          "congestion": {
+            "memory": "早高峰拥堵使道路出行时间更难预测。",
+            "caution": "congestion 通常不可数；新建一条线路不自动保证全城拥堵消失。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "kәn'dʒestʃәn"
+          },
+          "public transport": {
+            "memory": "该市提供连接几个地区的公共交通。",
+            "caution": "英式常用 public transport，美式常用 public transportation；不等于所有共享车辆。",
+            "phonetic_note": "本课不新增未经核实的音标；可用设备朗读辅助，具体读音请参考词典。"
+          },
+          "fare": {
+            "memory": "在这个虚构例子中，公交票价可以负担。",
+            "caution": "fare 不是 fair；本课不提供任何城市的现行价格。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "fєә"
+          },
+          "pedestrian": {
+            "memory": "一位行人在过街处等候。",
+            "caution": "pedestrian 作名词是行人，也可作形容词；不要直接把它等同于 sidewalk。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "pә'destriәn"
+          },
+          "cycle lane": {
+            "memory": "一条自行车道覆盖她路线的一部分。",
+            "caution": "cycle lane 不一定有实体隔离；本例不对具体路线安全作保证。",
+            "phonetic_note": "本课不新增未经核实的音标；可用设备朗读辅助，具体读音请参考词典。"
+          },
+          "accessibility": {
+            "memory": "无台阶通行改善了部分乘客的使用便利性。",
+            "caution": "accessibility 不只等于有坡道；也涉及信息、换乘及不同身体和感官需求。",
+            "phonetic_note": "沿用本机固定 ECDICT 版本的词典记音，保留上游符号，未统一口音或逐词重新审音。",
+            "phonetic": "әk.sesә'biliti"
+          },
+          "emissions": {
+            "memory": "班级比较路线时讨论车辆排放。",
+            "caution": "排放与车型、能源、载客及比较边界有关；不能据单一标签保证每次出行排放更低。",
+            "phonetic_note": "本课不新增未经核实的音标；可用设备朗读辅助，具体读音请参考词典。"
+          }
+        },
+        "guide": {
+          "kind": "comparison",
+          "scenario_en": "In a fictional city, Maya compares driving, a bus and cycling. A bus fare is affordable, but the route is slow; a cycle lane is available for only part of the journey. What should her explanation include?",
+          "scenario_zh": "在虚构城市中，Maya 比较开车、公交和骑行。公交票价能负担但线路较慢，自行车道只覆盖部分路段。她的英语解释应包含哪些取舍？",
+          "takeaway_en": "Compare time, cost and access; avoid one-size-fits-all claims.",
+          "takeaway_zh": "一起比较时间、费用与可达性，不把一种方案说成人人适用。",
+          "steps": [
+            {
+              "id": "problem",
+              "title": "说清任务：通勤，不是所有旅行",
+              "explanation_en": "Maya needs a regular journey to college. Congestion may affect reliability, so she compares more than the shortest route on a map.",
+              "explanation_zh": "Maya 要完成日常上学通勤。拥堵可能影响时间可靠性，因此不能只比较地图距离。",
+              "example_en": "My commute is short, but congestion can make it slow.",
+              "example_zh": "我的通勤距离短，但拥堵可能让它变慢。",
+              "words": [
+                "commute",
+                "congestion"
+              ]
+            },
+            {
+              "id": "cost",
+              "title": "比较一个方案：服务与票价分开",
+              "explanation_en": "Public transport describes the service; a fare is its price for a journey. An affordable fare is one advantage, but it does not establish journey time or access for every passenger.",
+              "explanation_zh": "公共交通描述服务，票价描述乘坐费用。票价能负担是一个优点，却不能同时证明时间合适或所有乘客都能使用。",
+              "example_en": "The bus fare is low, although the journey is slow.",
+              "example_zh": "公交票价低，尽管行程较慢。",
+              "words": [
+                "public transport",
+                "fare"
+              ]
+            },
+            {
+              "id": "access",
+              "title": "检查路线：谁能实际使用？",
+              "explanation_en": "A pedestrian route and a cycle lane serve different movements. Accessibility asks whether people with different needs can use the whole journey, including stops and transfers.",
+              "explanation_zh": "步行路线与自行车道服务不同出行方式。可达性要看不同需求的人能否完成整段行程，包括到站和换乘，而不只看一段道路。",
+              "example_en": "A lane exists, but it does not cover the whole route.",
+              "example_zh": "虽有自行车道，但它并未覆盖整段路线。",
+              "words": [
+                "pedestrian",
+                "cycle lane",
+                "accessibility"
+              ]
+            },
+            {
+              "id": "tradeoff",
+              "title": "给出有条件的结论",
+              "explanation_en": "Emissions are one comparison dimension, alongside time, cost and access. The example supports a conditional choice, not a claim that one mode is always best for everyone.",
+              "explanation_zh": "排放只是比较维度之一，还应考虑时间、费用与可达性。本例适合形成有条件的选择，不能推出一种方式永远最适合所有人。",
+              "example_en": "Public transport may suit her if the timetable and access work.",
+              "example_zh": "若班次和到达条件合适，公共交通可能适合她。",
+              "words": [
+                "emissions",
+                "public transport",
+                "accessibility"
+              ]
+            }
+          ],
+          "contrasts": [
+            {
+              "left": "public transport",
+              "right": "fare",
+              "distinction_en": "Public transport is a service; a fare is a journey price.",
+              "distinction_zh": "一个描述服务类别，另一个描述乘坐费用。"
+            },
+            {
+              "left": "pedestrian",
+              "right": "cycle lane",
+              "distinction_en": "A pedestrian is a person on foot; a cycle lane is space for cycling.",
+              "distinction_zh": "一个是步行的人，另一个是骑行使用的道路空间。"
+            },
+            {
+              "left": "congestion",
+              "right": "emissions",
+              "distinction_en": "Congestion describes crowded traffic; emissions describe releases into the environment.",
+              "distinction_zh": "拥堵描述交通运行状态；排放描述向环境释放的物质。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "price",
+              "prompt_en": "\"The bus costs less, but takes longer.\" What distinction does this sentence make?",
+              "prompt_zh": "“公交花钱少，但耗时长”区分了什么？",
+              "hint_zh": "识别一个优点和一个代价，不将低价等同于快速。",
+              "step_id": "cost",
+              "words": [
+                "fare",
+                "commute"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "A trade-off between journey cost and time.",
+                  "explanation_zh": "正确：比较了费用优势和时间代价。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "An affordable fare establishes accessibility for every passenger.",
+                  "explanation_zh": "费用能负担不等于站点、换乘和不同需求都已满足。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "Congestion and fare are two names for the same measure.",
+                  "explanation_zh": "拥堵与票价分别描述交通运行状态和费用，原句也在比较不同维度。"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": "whole-route",
+              "prompt_en": "A cycle lane covers only half the trip. What should the comparison still consider?",
+              "prompt_zh": "自行车道只覆盖一半路程，比较时还应考虑什么？",
+              "hint_zh": "路线上的一段条件不能代表完整通勤。",
+              "step_id": "access",
+              "words": [
+                "cycle lane",
+                "accessibility"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "Only the covered half, since one lane establishes a complete route.",
+                  "explanation_zh": "一段车道不能建立全程条件，仍需查看其余路段。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "Only the fare, because accessibility is purely a price measure.",
+                  "explanation_zh": "可达性与不同需求和完整行程有关，不只描述价格。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "The remaining route and the traveller's access needs.",
+                  "explanation_zh": "正确：还应看剩余路段以及出行者的实际需求。"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": "two-measures",
+              "prompt_en": "A road has less congestion today. Does that alone establish the emissions of every trip?",
+              "prompt_zh": "今天道路较少拥堵，这一信息足以确定每次出行的排放吗？",
+              "hint_zh": "区分交通运行状态与排放量，后者还依赖其他条件。",
+              "step_id": "tradeoff",
+              "words": [
+                "congestion",
+                "emissions"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "Yes; the two words have exactly the same meaning.",
+                  "explanation_zh": "拥堵与排放不是同义词。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "No; vehicle, energy and journey conditions also matter.",
+                  "explanation_zh": "正确：不能仅凭较少拥堵确定每次出行的排放。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "Yes; less congestion guarantees lower emissions for each vehicle.",
+                  "explanation_zh": "本题只有拥堵变化，没有足够信息保证每辆车的排放变化。"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": "conditional",
+              "prompt_en": "Which recommendation matches this limited fictional scenario?",
+              "prompt_zh": "哪种建议符合这个有限的虚构情境？",
+              "hint_zh": "保留费用、时间与可达性条件，避免一刀切。",
+              "step_id": "tradeoff",
+              "words": [
+                "public transport",
+                "fare",
+                "accessibility"
+              ],
+              "options": [
+                {
+                  "id": "a",
+                  "text_en": "The low fare makes the bus the best choice for every traveller.",
+                  "explanation_zh": "费用优势不能消除时间、路线和不同需求的差异。"
+                },
+                {
+                  "id": "b",
+                  "text_en": "The partial cycle lane establishes equal access for all travellers.",
+                  "explanation_zh": "部分车道覆盖不能证明完整路线对所有人同样可用。"
+                },
+                {
+                  "id": "c",
+                  "text_en": "The bus may suit Maya if its timetable and access meet her needs.",
+                  "explanation_zh": "正确：有条件地比较，与本例信息范围相符。"
+                }
+              ],
+              "answer": "c"
+            }
+          ],
+          "expression": {
+            "prompt_zh": "写 3 句英语比较本例公交与骑行，至少用 fare、cycle lane、accessibility，并用 although 或 if 表达取舍。",
+            "scaffold_en": "Although ..., ... The cycle lane ... If ..., ...",
+            "reference_en": "Although the bus fare is affordable, the journey is slow. The cycle lane covers only part of the route. If the timetable and accessibility meet her needs, public transport may be a suitable choice.",
+            "reference_zh": "虽然公交票价能负担，但行程较慢。自行车道只覆盖部分路线。如果班次和可达性满足需求，公共交通可能是合适选择。",
+            "checklist": [
+              "区分费用、时间与路线条件",
+              "至少使用一个让步或条件连接词",
+              "没有把虚构个案说成所有城市或所有人的结论"
+            ]
+          },
+          "evidence": [
+            "https://www.gov.uk/government/publications/local-transport-plans/local-transport-plans",
+            "https://www.gov.uk/guidance/national-planning-policy-framework-chapter-15-promoting-sustainable-transport-tr1-8",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+            "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          ]
+        }
+      }
+    }
+  ]
+}

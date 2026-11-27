@@ -1,0 +1,66 @@
+
+Running 2 tests using 1 worker
+
+(node:901773) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: supermarket-scene (13.2s)
+(node:901875) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  2 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: cafe-scene (14.1s)
+
+
+  1) tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: supermarket-scene ──────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 500
+
+      24 |       `/api/v1/learning/lessons/${fixture.collection_id}/${fixture.slug}`,
+      25 |     );
+    > 26 |     expect(result.status()).toBe(200);
+         |                             ^
+      27 |     const lesson = await result.json();
+      28 |     expect(lesson.category).toBe("pictures");
+      29 |     const asset = await request.get(lesson.diagram.image.path);
+        at /home/admin/code/wordTree_pro/tests/e2e/generated-scenes.spec.ts:26:29
+
+    Error Context: test-results/generated-scenes-generated-picture-scene-supermarket-scene/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/generated-scenes-generated-picture-scene-supermarket-scene/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/generated-scenes-generated-picture-scene-supermarket-scene/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: cafe-scene ─────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 500
+
+      24 |       `/api/v1/learning/lessons/${fixture.collection_id}/${fixture.slug}`,
+      25 |     );
+    > 26 |     expect(result.status()).toBe(200);
+         |                             ^
+      27 |     const lesson = await result.json();
+      28 |     expect(lesson.category).toBe("pictures");
+      29 |     const asset = await request.get(lesson.diagram.image.path);
+        at /home/admin/code/wordTree_pro/tests/e2e/generated-scenes.spec.ts:26:29
+
+    Error Context: test-results/generated-scenes-generated-picture-scene-cafe-scene/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/generated-scenes-generated-picture-scene-cafe-scene/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/generated-scenes-generated-picture-scene-cafe-scene/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: supermarket-scene ───────────
+    tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: cafe-scene ──────────────────

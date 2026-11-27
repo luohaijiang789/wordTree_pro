@@ -27,6 +27,8 @@ def checked_package(bundle_path, review_path):
     urls = set()
     for group in bundle.groups:
         urls.update(str(url) for sense in group.senses for url in sense.evidence)
+        if group.diagram.guide:
+            urls.update(map(str, group.diagram.guide.evidence))
         if group.diagram.origin:
             urls.update(map(str, group.diagram.origin.evidence))
         for note in (group.diagram.teaching or {}).values():
@@ -84,6 +86,8 @@ def directory_document():
     doc = t.diagrams.c.document
     return sa.func.jsonb_build_object('kind', doc['kind'], 'image', doc['image'],
             'layout', doc['layout'], 'focus', doc['focus'],
+            'concept_kind', doc['guide']['kind'],
+            'concept_questions', sa.func.coalesce(sa.func.jsonb_array_length(doc['guide']['questions']), 0),
             'aliases', sa.func.coalesce(doc['aliases'], sa.literal([], type_=JSONB)),
             'word_count', sa.func.jsonb_array_length(doc['nodes']),
             'preview_words', sa.func.jsonb_path_query_array(doc, sa.literal_column("'$.nodes[0 to 3].word'")),
@@ -124,6 +128,7 @@ def list_learning(connection):
             'preview_words': row['document']['preview_words'][:4],
             'focus': row['document'].get('focus') or row['title'],
             'branch_labels': row['document']['branch_labels'][:4],
+            'concept_kind': row['document'].get('concept_kind'), 'concept_questions': row['document'].get('concept_questions', 0),
             'layout': row['document'].get('layout'), 'diagram_kind': row['document']['kind'], 'image': row['document'].get('image')})
     return items
 
@@ -172,6 +177,7 @@ def paged_learning(connection, category_filter='roots', collection_id=None, q=''
         items.append({key:row[key] for key in ('id','collection_id','slug','title','kind','version','learning_goal','category')} | {
             'word_count':data['word_count'], 'preview_words':data['preview_words'],
             'focus':data.get('focus') or row['title'], 'branch_labels':data['branch_labels'][:4],
+            'concept_kind':data.get('concept_kind'), 'concept_questions':data.get('concept_questions', 0),
             'layout':data.get('layout'), 'diagram_kind':data['kind'], 'image':data.get('image')})
     return dict(items=items, total=total, page=page, page_size=page_size)
 

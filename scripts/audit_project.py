@@ -306,6 +306,38 @@ def main():
     require(placement['browser_passed'] == 35 and placement['browser_failed'] == 0,
             'Picture placement production regression did not pass')
     print('PASS: picture placement sources, 104 positions and production browser evidence')
+    cases = verify_preview_receipt(ROOT / 'output/phase-05-10/preview-manifest.json')
+    require(cases['status'] == 'verified-concept-cases', 'Concept case acceptance missing')
+    bundle_path = ROOT / 'data/editorial/concepts/courses-v1.json'
+    bundle = json.loads(bundle_path.read_text())
+    review = json.loads(bundle_path.with_suffix('.review.json').read_text())
+    publication = json.loads((ROOT / 'output/phase-05-10/publication.json').read_text())
+    require(digest(bundle_path) == review['bundle_sha256'] == publication['bundle_sha256'],
+            'Concept source/review/publication mismatch')
+    require(review['method'] == publication['review_method'] == 'project-source-check'
+            and publication['status'] == 'published', 'Concept source review is not a published project check')
+    groups = bundle['groups']
+    require(len(groups) == publication['groups'] == cases['concept_topics'] == 7,
+            'Concept course count mismatch')
+    require(sum(len(g['senses']) for g in groups) == publication['entries'] == cases['concept_entries'] == 56,
+            'Concept entry count mismatch')
+    require(sorted(review['group_keys']) == sorted(f"{g['collection_id']}/{g['slug']}/v{g['version']}" for g in groups),
+            'Concept review scope mismatch')
+    require(sum(len(g['diagram']['guide']['steps']) for g in groups) == 31
+            and sum(len(g['diagram']['guide']['questions']) for g in groups) == 28,
+            'Concept teaching/assessment coverage mismatch')
+    require(cases['api_suite_passed'] == 71 and cases['final_pack_tests_passed'] == 19
+            and cases['browser_distinct_passed'] == 55, 'Missing concept production acceptance')
+    for group in groups:
+        words = {sense['word'] for sense in group['senses']}
+        guide = group['diagram']['guide']
+        require({word for step in guide['steps'] for word in step['words']} == words,
+                'Concept steps omit or invent course words')
+        require(set(guide['evidence']) <= set(review['source_urls']), 'Concept guide source coverage missing')
+        for question in guide['questions']:
+            require(question['answer'] in {option['id'] for option in question['options']},
+                    'Concept answer is not an option')
+    print('PASS: seven versioned concept cases, exact source review and production acceptance')
     kitchen = json.loads((ROOT / 'output/phase-05-02a/source-manifest.json').read_text())
     require(kitchen['status'] == 'draft' and kitchen['published'] is False and kitchen.get('browser_checked') is True,
             'Kitchen review manuscript must remain a checked, unpublished draft')

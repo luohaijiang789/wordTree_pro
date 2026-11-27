@@ -2,6 +2,7 @@ import { notFound, redirect } from "next/navigation";
 import { getLesson } from "@/lib/api";
 import { questionsFor, type PracticeMode } from "@/lib/practice";
 import { PracticeWorkspace } from "@/components/practice/practice-workspace";
+import { ConceptWorkspace } from "@/components/learning/concept-workspace";
 import { PicturePractice } from "@/components/practice/picture-practice";
 export const dynamic = "force-dynamic";
 export const metadata = { title: "语境练习" };
@@ -30,6 +31,18 @@ export default async function Practice({
   if (lesson.slug !== slug)
     redirect(
       `/practice/${collectionId}/${lesson.slug}?mode=${picture ? "picture" : mode}`,
+    );
+  if (
+    lesson.category === "concepts" &&
+    lesson.diagram.guide &&
+    (!requested || requested === "concept")
+  )
+    return (
+      <ConceptWorkspace
+        key={lesson.id}
+        lesson={lesson}
+        initialView="practice"
+      />
     );
   if (picture) return <PicturePractice key={lesson.id} lesson={lesson} />;
   return (

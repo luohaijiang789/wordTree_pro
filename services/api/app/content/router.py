@@ -25,6 +25,8 @@ class LessonSummary(BaseModel):
     diagram_kind: str
     image: SceneImage | None = None
     branch_labels: list[str] = []
+    concept_kind: Literal['process', 'comparison', 'system'] | None = None
+    concept_questions: int = 0
 
 
 class LessonList(BaseModel):

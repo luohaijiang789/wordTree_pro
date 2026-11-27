@@ -53,6 +53,16 @@ export default async function PracticeDirectory() {
               <p>{lesson.preview_words.join(" · ")}</p>
             </CardContent>
             <CardFooter className="flex-wrap gap-2">
+              {lesson.category === "concepts" && (
+                <Button size="sm" asChild>
+                  <Link
+                    prefetch={false}
+                    href={`/practice/${lesson.collection_id}/${lesson.slug}?mode=concept`}
+                  >
+                    概念情境判断
+                  </Link>
+                </Button>
+              )}
               {lesson.category === "pictures" && (
                 <Button size="sm" asChild>
                   <Link
@@ -69,7 +79,7 @@ export default async function PracticeDirectory() {
                   <Button
                     key={id}
                     variant={
-                      id === "cloze" && lesson.category !== "pictures"
+                      id === "cloze" && lesson.category === "roots"
                         ? "default"
                         : "outline"
                     }

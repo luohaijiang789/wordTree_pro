@@ -2585,3 +2585,136 @@
   .picture-practice-canvas { flex: none; height: 50dvh; min-height: 300px; }
   .picture-practice-panel { width: 100%; overflow: visible; padding: 4px; gap: 12px; }
 }
+
+/* Concept courses: a concrete case, explicit relations, then transfer. */
+.concept-eyebrow { font-size: 12px; letter-spacing: .12em; font-weight: 650; color: var(--primary); }
+.concept-directory { display: flex; flex-direction: column; gap: 24px; }
+.concept-directory-hero { border: 1px solid var(--border); background: linear-gradient(120deg,var(--secondary),var(--card)); border-radius: 20px; padding: 32px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.concept-directory-hero h1 { font-size: clamp(28px,3vw,38px); font-weight: 700; margin: 10px 0; }
+.concept-directory-hero p { line-height: 1.8; }
+.concept-learning-route { display: flex; align-items: center; gap: 16px; color: var(--primary); flex-shrink: 0; }
+.concept-learning-route span { font: 28px Georgia,serif; }
+.concept-learning-route small { display: block; font: 13px/2 system-ui,sans-serif; }
+.concept-directory-tools { max-width: 720px; }
+.concept-directory-filter { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.concept-directory-filter nav { display: flex; flex-wrap: wrap; gap: 8px; }
+.concept-directory-filter p { flex-shrink: 0; font-size: 14px; color: var(--muted-foreground); }
+.concept-course-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
+.concept-course-card { overflow: hidden; padding-top: 0; }
+.concept-course-card [data-slot="card-footer"] { margin-top: auto; gap: 8px; flex-wrap: wrap; }
+.concept-course-cover { padding: 22px; background: var(--secondary); min-height: 190px; border-bottom: 1px solid var(--border); }
+.concept-course-cover > svg { width: 26px; height: 26px; display: inline-block; margin-right: 12px; vertical-align: middle; color: var(--primary); }
+.concept-course-cover > p { font: 600 19px/1.4 Georgia,serif; margin: 18px 0 14px; overflow-wrap: anywhere; }
+.concept-course-cover > div { display: flex; flex-wrap: wrap; gap: 6px; }
+.concept-course-cover > div span { border: 1px solid var(--border); background: var(--card); border-radius: 6px; padding: 4px 7px; font-size: 12px; }
+.concept-workspace { display: flex; flex-direction: column; gap: 0; overflow: hidden; }
+.concept-header { display: flex; justify-content: space-between; align-items: center; gap: 16px; border-bottom: 1px solid var(--border); padding: 16px 22px; }
+.concept-heading { display: flex; align-items: center; gap: 16px; min-width: 0; }
+.concept-heading h1 { font-size: 20px; line-height: 1.4; font-weight: 650; }
+.concept-heading p { font-size: 12px; color: var(--muted-foreground); margin-bottom: 5px; }
+.concept-tabs { flex: 1; min-height: 0; gap: 0; }
+.concept-tabs > [data-slot="tabs-list"] { margin: 12px 22px; flex-shrink: 0; max-width: calc(100% - 44px); }
+.concept-body { display: grid; grid-template-columns: minmax(0,1fr) 320px; flex: 1; min-height: 0; border-top: 1px solid var(--border); }
+.concept-main { min-width: 0; min-height: 0; overflow-y: auto; padding: 24px; }
+.concept-main [data-slot="tabs-content"] { display: flex; flex-direction: column; gap: 24px; }
+.concept-main [data-slot="tabs-content"][hidden] { display: none; }
+.concept-scenario { background: var(--secondary); border: 1px solid var(--border); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+.concept-scenario > [data-slot="badge"] { align-self: flex-start; }
+.concept-scenario h2 { font: 600 clamp(21px,2vw,28px)/1.35 Georgia,serif; max-width: 800px; }
+.concept-scenario p, .concept-step-detail p, .concept-section-heading p, .concept-contrast p, .concept-question p, .concept-expression p { line-height: 1.8; }
+.concept-scenario p[lang="en"], .concept-step-detail > p[lang="en"], .concept-expression p[lang="en"] { font-size: 17px; }
+.concept-learn-layout { display: grid; grid-template-columns: 240px minmax(0,1fr); gap: 24px; align-items: start; }
+.concept-step-nav > p { font-size: 13px; color: var(--muted-foreground); margin-bottom: 12px; }
+.concept-step-nav small { display: block; font-size: 12px; line-height: 1.6; }
+.concept-step-nav li { position: relative; padding-bottom: 8px; }
+.concept-step-nav button { width: 100%; min-height: 64px; display: flex; align-items: flex-start; gap: 12px; text-align: left; border: 1px solid transparent; border-radius: 12px; padding: 12px; }
+.concept-step-nav button > span { color: var(--primary); font: 600 20px Georgia,serif; }
+.concept-step-nav button strong { font-size: 14px; line-height: 1.6; display: block; }
+.concept-step-nav button small { color: var(--muted-foreground); overflow-wrap: anywhere; margin-top: 4px; }
+.concept-step-nav button[aria-current="step"] { border-color: var(--primary); background: var(--secondary); }
+.concept-step-nav button:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }
+.concept-step-detail { border: 1px solid var(--border); background: var(--card); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 16px; }
+.concept-step-detail h2, .concept-section-heading h2, .concept-question h2, .concept-expression h2 { font-size: 22px; font-weight: 650; line-height: 1.5; }
+.concept-example { border-left: 3px solid var(--primary); padding: 14px 16px; background: var(--secondary); border-radius: 0 10px 10px 0; overflow-wrap: anywhere; }
+.concept-example > span { display: block; font-size: 12px; color: var(--muted-foreground); margin-bottom: 8px; }
+.concept-example p[lang="en"] { font-family: Georgia,serif; font-size: 18px; white-space: pre-wrap; }
+.concept-example p + p { margin-top: 8px; }
+.concept-step-actions { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 8px; }
+.concept-glossary { min-height: 0; min-width: 0; overflow-y: auto; padding: 24px; background: var(--card); border-left: 1px solid var(--border); display: flex; flex-direction: column; gap: 16px; }
+.concept-glossary-heading > p { font-size: 11px; letter-spacing: .1em; color: var(--muted-foreground); }
+.concept-glossary h2 { font: 600 30px/1.3 Georgia,serif; margin: 10px 0; overflow-wrap: anywhere; }
+.concept-glossary p { font-size: 14px; line-height: 1.8; }
+.concept-glossary h3, .concept-expression-reference h3 { font-size: 14px; font-weight: 650; }
+.concept-word-meaning { font-weight: 650; }
+.concept-word-example { border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 14px 0; }
+.concept-word-example p + p { margin-top: 8px; }
+.concept-word-caution { padding: 12px; background: var(--muted); border-radius: 8px; }
+.concept-glossary details { font-size: 12px; line-height: 1.8; }
+.concept-glossary summary { cursor: pointer; min-height: 32px; }
+.concept-glossary details li { margin-top: 8px; overflow-wrap: anywhere; }
+.concept-glossary details a { text-decoration: underline; }
+.concept-local-note { color: var(--muted-foreground); font-size: 12px !important; }
+.concept-contrast-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+.concept-contrast { border: 1px solid var(--border); border-radius: 14px; background: var(--card); padding: 18px; display: flex; flex-direction: column; gap: 12px; }
+.concept-relations-title { font-size: 18px; font-weight: 650; }
+.concept-relation-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+.concept-relation-list > article { padding: 16px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); }
+.concept-relation-list > article > p { font-size: 13px; line-height: 1.7; margin-top: 12px; }
+.concept-edge { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.concept-edge > span { display: flex; align-items: center; gap: 4px; font-size: 11px; color: var(--muted-foreground); }
+.concept-edge > span svg { width: 14px; height: 14px; }
+.concept-overview { height: 560px; min-height: 0; display: flex; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
+.concept-overview .mermaid-map { flex: 1; min-width: 0; }
+.concept-question-nav { display: flex; flex-wrap: wrap; gap: 8px; }
+.concept-question, .concept-expression { padding: 24px; border: 1px solid var(--border); border-radius: 16px; background: var(--card); display: flex; flex-direction: column; gap: 20px; }
+.concept-option { padding: 14px; border: 1px solid var(--border); border-radius: 10px; min-height: 52px; }
+.concept-option input { width: 18px; height: 18px; flex-shrink: 0; accent-color: var(--primary); }
+.concept-option [data-slot="field-label"] { flex: 1; font-size: 16px; line-height: 1.6; cursor: pointer; }
+.concept-hint { padding: 12px 16px; background: var(--secondary); border-radius: 10px; }
+.concept-answer-feedback { border: 1px solid var(--primary); border-radius: 12px; padding: 20px; background: var(--secondary); display: flex; flex-direction: column; gap: 16px; }
+.concept-answer-feedback[data-result="unmatched"] { border-color: var(--destructive); }
+.concept-answer-feedback h3 { font-size: 18px; font-weight: 650; }
+.concept-answer-feedback span, .concept-first-attempt { font-size: 12px; color: var(--muted-foreground); }
+.concept-answer-feedback p { font-size: 14px; }
+.concept-reset { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.concept-reset p { font-size: 13px; }
+.concept-expression-reference { padding: 20px; background: var(--secondary); border: 1px solid var(--border); border-radius: 12px; display: flex; flex-direction: column; gap: 14px; }
+.concept-expression-reference ul { list-style: disc; padding-left: 20px; font-size: 14px; line-height: 1.9; }
+@media (max-width: 1150px) {
+  .concept-course-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .concept-directory-hero { align-items: flex-start; flex-direction: column; }
+  .concept-body { grid-template-columns: minmax(0,1fr) 280px; }
+  .concept-main, .concept-glossary { padding: 18px; }
+  .concept-learn-layout { grid-template-columns: 1fr; gap: 16px; }
+  .concept-step-nav ol { display: flex; overflow-x: auto; gap: 8px; padding: 3px; }
+  .concept-step-nav li { width: 220px; flex-shrink: 0; }
+  .concept-step-nav button { height: 100%; }
+  .concept-contrast-grid, .concept-relation-list { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .concept-directory-hero { padding: 22px; }
+  .concept-learning-route { gap: 12px; }
+  .concept-course-grid { grid-template-columns: 1fr; }
+  .concept-directory-filter { align-items: flex-start; flex-direction: column; gap: 8px; }
+  .concept-header { flex-wrap: wrap; padding: 12px; gap: 8px; }
+  .concept-heading { gap: 8px; width: 100%; align-items: flex-start; }
+  .concept-heading > div { flex: 1; }
+  .concept-heading h1 { font-size: 17px; }
+  .concept-heading > [data-slot="button"] { padding-inline: 8px; }
+  .concept-tabs > [data-slot="tabs-list"] { margin: 10px 12px; max-width: calc(100% - 24px); width: calc(100% - 24px); }
+  .concept-tabs [data-slot="tabs-trigger"] { padding-inline: 5px; font-size: 12px; }
+  .concept-body { display: block; overflow-y: auto; }
+  .concept-main, .concept-glossary { overflow: visible; padding: 16px; }
+  .concept-glossary { border-left: 0; border-top: 1px solid var(--border); }
+  .concept-scenario, .concept-step-detail, .concept-question, .concept-expression { padding: 18px; }
+  .concept-scenario h2 { font-size: 23px; }
+  .concept-step-detail h2, .concept-question h2, .concept-expression h2 { font-size: 20px; }
+  .concept-step-nav li { width: 210px; }
+  .concept-overview { height: 440px; }
+}
+
+.concept-glossary-return { display: none; }
+@media (max-width: 760px) { .concept-glossary-return { display: inline-flex; align-self: flex-start; } }
+
+.concept-course-cover > p { min-height: 80px; }
+.concept-course-card [data-slot="card-title"] h2 { font-size: 18px; line-height: 1.5; }

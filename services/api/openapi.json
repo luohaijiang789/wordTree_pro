@@ -526,6 +526,335 @@
         ],
         "title": "CollectionList"
       },
+      "ConceptContrast": {
+        "properties": {
+          "left": {
+            "type": "string",
+            "title": "Left"
+          },
+          "right": {
+            "type": "string",
+            "title": "Right"
+          },
+          "distinction_en": {
+            "type": "string",
+            "maxLength": 600,
+            "minLength": 1,
+            "title": "Distinction En"
+          },
+          "distinction_zh": {
+            "type": "string",
+            "maxLength": 600,
+            "minLength": 1,
+            "title": "Distinction Zh"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "left",
+          "right",
+          "distinction_en",
+          "distinction_zh"
+        ],
+        "title": "ConceptContrast"
+      },
+      "ConceptExpression": {
+        "properties": {
+          "prompt_zh": {
+            "type": "string",
+            "maxLength": 700,
+            "minLength": 1,
+            "title": "Prompt Zh"
+          },
+          "scaffold_en": {
+            "type": "string",
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Scaffold En"
+          },
+          "reference_en": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Reference En"
+          },
+          "reference_zh": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Reference Zh"
+          },
+          "checklist": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "maxItems": 5,
+            "minItems": 2,
+            "title": "Checklist"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "prompt_zh",
+          "scaffold_en",
+          "reference_en",
+          "reference_zh",
+          "checklist"
+        ],
+        "title": "ConceptExpression"
+      },
+      "ConceptGuide": {
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "process",
+              "comparison",
+              "system"
+            ],
+            "title": "Kind"
+          },
+          "scenario_en": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Scenario En"
+          },
+          "scenario_zh": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Scenario Zh"
+          },
+          "takeaway_en": {
+            "type": "string",
+            "maxLength": 400,
+            "minLength": 1,
+            "title": "Takeaway En"
+          },
+          "takeaway_zh": {
+            "type": "string",
+            "maxLength": 400,
+            "minLength": 1,
+            "title": "Takeaway Zh"
+          },
+          "steps": {
+            "items": {
+              "$ref": "#/components/schemas/ConceptStep"
+            },
+            "type": "array",
+            "maxItems": 7,
+            "minItems": 4,
+            "title": "Steps"
+          },
+          "contrasts": {
+            "items": {
+              "$ref": "#/components/schemas/ConceptContrast"
+            },
+            "type": "array",
+            "maxItems": 5,
+            "minItems": 2,
+            "title": "Contrasts"
+          },
+          "questions": {
+            "items": {
+              "$ref": "#/components/schemas/ConceptQuestion"
+            },
+            "type": "array",
+            "maxItems": 8,
+            "minItems": 4,
+            "title": "Questions"
+          },
+          "expression": {
+            "$ref": "#/components/schemas/ConceptExpression"
+          },
+          "evidence": {
+            "items": {
+              "type": "string",
+              "maxLength": 2083,
+              "minLength": 1,
+              "format": "uri"
+            },
+            "type": "array",
+            "maxItems": 12,
+            "minItems": 1,
+            "title": "Evidence"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "kind",
+          "scenario_en",
+          "scenario_zh",
+          "takeaway_en",
+          "takeaway_zh",
+          "steps",
+          "contrasts",
+          "questions",
+          "expression",
+          "evidence"
+        ],
+        "title": "ConceptGuide"
+      },
+      "ConceptOption": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]{0,39}$",
+            "title": "Id"
+          },
+          "text_en": {
+            "type": "string",
+            "maxLength": 400,
+            "minLength": 1,
+            "title": "Text En"
+          },
+          "explanation_zh": {
+            "type": "string",
+            "maxLength": 600,
+            "minLength": 1,
+            "title": "Explanation Zh"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "text_en",
+          "explanation_zh"
+        ],
+        "title": "ConceptOption"
+      },
+      "ConceptQuestion": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]{0,39}$",
+            "title": "Id"
+          },
+          "prompt_en": {
+            "type": "string",
+            "maxLength": 700,
+            "minLength": 1,
+            "title": "Prompt En"
+          },
+          "prompt_zh": {
+            "type": "string",
+            "maxLength": 700,
+            "minLength": 1,
+            "title": "Prompt Zh"
+          },
+          "hint_zh": {
+            "type": "string",
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Hint Zh"
+          },
+          "step_id": {
+            "type": "string",
+            "title": "Step Id"
+          },
+          "words": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "maxItems": 12,
+            "minItems": 1,
+            "title": "Words"
+          },
+          "options": {
+            "items": {
+              "$ref": "#/components/schemas/ConceptOption"
+            },
+            "type": "array",
+            "maxItems": 4,
+            "minItems": 2,
+            "title": "Options"
+          },
+          "answer": {
+            "type": "string",
+            "title": "Answer"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "prompt_en",
+          "prompt_zh",
+          "hint_zh",
+          "step_id",
+          "words",
+          "options",
+          "answer"
+        ],
+        "title": "ConceptQuestion"
+      },
+      "ConceptStep": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]{0,39}$",
+            "title": "Id"
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 100,
+            "minLength": 1,
+            "title": "Title"
+          },
+          "explanation_en": {
+            "type": "string",
+            "maxLength": 1200,
+            "minLength": 1,
+            "title": "Explanation En"
+          },
+          "explanation_zh": {
+            "type": "string",
+            "maxLength": 1200,
+            "minLength": 1,
+            "title": "Explanation Zh"
+          },
+          "example_en": {
+            "type": "string",
+            "maxLength": 600,
+            "minLength": 1,
+            "title": "Example En"
+          },
+          "example_zh": {
+            "type": "string",
+            "maxLength": 600,
+            "minLength": 1,
+            "title": "Example Zh"
+          },
+          "words": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "maxItems": 12,
+            "minItems": 1,
+            "title": "Words"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "explanation_en",
+          "explanation_zh",
+          "example_en",
+          "example_zh",
+          "words"
+        ],
+        "title": "ConceptStep"
+      },
       "DiagramCluster": {
         "properties": {
           "id": {
@@ -560,6 +889,16 @@
       },
       "DiagramDraft": {
         "properties": {
+          "guide": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ConceptGuide"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
           "image": {
             "anyOf": [
               {
@@ -1275,6 +1614,27 @@
             "type": "array",
             "title": "Branch Labels",
             "default": []
+          },
+          "concept_kind": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "process",
+                  "comparison",
+                  "system"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Concept Kind"
+          },
+          "concept_questions": {
+            "type": "integer",
+            "title": "Concept Questions",
+            "default": 0
           }
         },
         "type": "object",

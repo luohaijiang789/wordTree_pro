@@ -24,6 +24,7 @@ import type { Lesson } from "@/lib/api";
 import { MermaidMap } from "./mermaid-map";
 import { PictureMap } from "./picture-map";
 import { RootWorkspace } from "./root-workspace";
+import { ConceptWorkspace } from "./concept-workspace";
 import { VisualWorkspace } from "./visual-workspace";
 import { lessonTree, treeWord } from "./rule-path";
 
@@ -104,6 +105,7 @@ export function StudyView({
     setRevealed(false);
     setHint(false);
   }
+  if (lesson.category === "concepts" && lesson.diagram.guide) return <ConceptWorkspace lesson={lesson} />;
   if (lesson.category !== "roots") return <VisualWorkspace lesson={lesson} />;
   return (
     <>

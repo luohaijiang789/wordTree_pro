@@ -1,0 +1,12 @@
+{
+  "status": "validated-not-published",
+  "packages": [
+    {
+      "bundle": "data/editorial/concepts/courses-v1.json",
+      "review": "data/editorial/concepts/courses-v1.review.json",
+      "bundle_sha256": "721b22d3d2c9cc63835fcd0671752f8aa35e40ac82a378f12e11e6f2cf5a756f",
+      "groups": 7,
+      "entries": 56
+    }
+  ]
+}

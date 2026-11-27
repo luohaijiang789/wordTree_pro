@@ -9,7 +9,7 @@ async function capture(page: import("@playwright/test").Page, name: string) {
   });
 }
 
-test("legacy picture and concept lessons open as a single full-page workspace", async ({
+test("legacy picture lessons retain the full-page scene workspace", async ({
   page,
   request,
 }) => {
@@ -20,7 +20,7 @@ test("legacy picture and concept lessons open as a single full-page workspace", 
   ).json();
   for (const lesson of items.filter(
     (item: { category: string; image?: unknown }) =>
-      item.category !== "roots" && !item.image,
+      item.category === "pictures" && !item.image,
   )) {
     await page.goto(`/explore/${lesson.collection_id}/${lesson.slug}`);
     const workspace = page.getByRole("dialog");
@@ -127,32 +127,29 @@ test("picture search, complete details, zoom, recall and return keep learning us
   await expect(page.getByRole("dialog")).toHaveCount(0);
 });
 
-test("flow keyboard selection and comparison details retain their own meanings", async ({
+test("concept cases retain keyboard glossary selection and comparison meanings", async ({
   page,
 }) => {
   await page.goto("/explore/cs/http-messages");
   const workspace = page.getByRole("dialog");
-  const port = workspace.getByRole("button", {
-    name: "选择 port",
-    exact: true,
-  });
-  await expect(port).toBeVisible({ timeout: 15000 });
+  const glossary = workspace.locator(".concept-glossary");
+  const port = glossary.getByRole("button", { name: "选择 port", exact: true });
   await port.focus();
   await page.keyboard.press("Enter");
-  await expect(workspace.locator(".visual-word-detail h2")).toHaveText("port");
-  await workspace.getByText("主题说明", { exact: true }).click();
-  await expect(workspace.locator(".visual-topic-note")).toContainText(
-    "不是消息步骤",
-  );
-  await capture(page, "http-full-detail");
-  await workspace
-    .getByRole("button", { name: "返回目录", exact: true })
-    .click();
+  await expect(glossary.locator("h2")).toHaveText("port");
+  await glossary.getByText("内容依据与说明", { exact: true }).click();
+  await expect(glossary.locator("details")).toContainText("端口不是消息步骤");
+  await capture(page, "http-case-detail");
+  await workspace.getByRole("link", { name: "返回目录", exact: true }).click();
   await expect(page).toHaveURL(/\/concepts$/);
   await page.goto("/explore/ielts/resource-actions");
-  await workspace
+  await glossary
     .getByRole("button", { name: "选择 reuse", exact: true })
     .click();
-  await expect(workspace.locator(".visual-word-detail h2")).toHaveText("reuse");
-  await capture(page, "comparison-full-detail");
+  await expect(glossary.locator("h2")).toHaveText("reuse");
+  await workspace.getByRole("tab", { name: "关系对照", exact: true }).click();
+  await expect(workspace.locator(".concept-contrast-grid")).toContainText(
+    "Reuse keeps the item in use",
+  );
+  await capture(page, "resource-comparison-case");
 });

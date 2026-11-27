@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "supermarket-scene",
+    "cost": 90.9,
+    "jit": false,
+    "http_status": 200,
+    "seconds": 2.662
+  },
+  {
+    "slug": "cafe-scene",
+    "cost": 99.29,
+    "jit": false,
+    "http_status": 200,
+    "seconds": 2.981
+  },
+  {
+    "slug": "http-messages",
+    "cost": 90.9,
+    "jit": false,
+    "http_status": 200,
+    "seconds": 0.791
+  }
+]

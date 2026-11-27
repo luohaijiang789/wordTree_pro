@@ -1,0 +1,134 @@
+{
+  "current_business_cases": {
+    "concepts.spec.ts: concept reading and glossary: cs/http-messages": true,
+    "concepts.spec.ts: concept decisions and expression: cs/http-messages": true,
+    "concepts.spec.ts: concept reading and glossary: cs/digital-neighborhood": true,
+    "concepts.spec.ts: concept decisions and expression: cs/digital-neighborhood": true,
+    "concepts.spec.ts: concept reading and glossary: cs/debugging-loop": true,
+    "concepts.spec.ts: concept decisions and expression: cs/debugging-loop": true,
+    "concepts.spec.ts: concept reading and glossary: ielts/resource-actions": true,
+    "concepts.spec.ts: concept decisions and expression: ielts/resource-actions": true,
+    "concepts.spec.ts: concept reading and glossary: toefl/water-cycle": true,
+    "concepts.spec.ts: concept decisions and expression: toefl/water-cycle": true,
+    "concepts.spec.ts: concept reading and glossary: toefl/research-evidence": true,
+    "concepts.spec.ts: concept decisions and expression: toefl/research-evidence": true,
+    "concepts.spec.ts: concept reading and glossary: ielts/urban-transport": true,
+    "concepts.spec.ts: concept decisions and expression: ielts/urban-transport": true,
+    "concepts.spec.ts: concept directory counts only concepts and supports direction filters and non-preview meaning search": true,
+    "concepts.spec.ts: wrong first decision, retry, hint and linked explanation remain distinct after refresh": true,
+    "concepts.spec.ts: relation overview remains keyboard accessible: http-messages": true,
+    "concepts.spec.ts: relation overview remains keyboard accessible: water-cycle": true,
+    "concepts.spec.ts: concept rounds keep older text records, handle corruption, and freeze on another tab update": true,
+    "concepts.spec.ts: unavailable storage still allows concept decisions and expression reference is not an objective score": true,
+    "generated-scenes.spec.ts: generated picture scene: supermarket-scene": true,
+    "generated-scenes.spec.ts: generated picture scene: cafe-scene": true,
+    "generated-scenes.spec.ts: generated picture scene: station-scene": true,
+    "generated-scenes.spec.ts: generated picture scene: park-scene": true,
+    "generated-scenes.spec.ts: generated picture scene: library-scene": true,
+    "generated-scenes.spec.ts: generated picture scene: laboratory-scene": true,
+    "generated-scenes.spec.ts: picture directory searches meanings and sends a selected scene into context practice": true,
+    "generated-scenes.spec.ts: failed scene image keeps a visible fallback and working word navigation": true,
+    "generated-scenes.spec.ts: a new distinction pack preserves the previous local round instead of overwriting it": true,
+    "picture-practice.spec.ts: picture blank canvas and keyboard matching: body-map": true,
+    "picture-practice.spec.ts: picture blank canvas and keyboard matching: room-map": true,
+    "picture-practice.spec.ts: picture blank canvas and keyboard matching: mall-map": true,
+    "picture-practice.spec.ts: picture blank canvas and keyboard matching: kitchen-map": true,
+    "picture-practice.spec.ts: picture blank canvas and keyboard matching: airport-map": true,
+    "picture-practice.spec.ts: picture blank canvas and keyboard matching: supermarket-scene": true,
+    "picture-practice.spec.ts: picture blank canvas and keyboard matching: cafe-scene": true,
+    "picture-practice.spec.ts: picture blank canvas and keyboard matching: station-scene": true,
+    "picture-practice.spec.ts: picture blank canvas and keyboard matching: park-scene": true,
+    "picture-practice.spec.ts: picture blank canvas and keyboard matching: library-scene": true,
+    "picture-practice.spec.ts: picture blank canvas and keyboard matching: laboratory-scene": true,
+    "picture-practice.spec.ts: real desktop drag gives relevant wrong/correct feedback and preserves first attempt on reload": true,
+    "picture-practice.spec.ts: Chinese hint, old records and other-tab conflict remain explicit": true,
+    "picture-practice.spec.ts: failed image pauses practice and retry restores blank targets": true,
+    "picture-practice.spec.ts: real phone touch drag matches a word without requiring HTML drag support": true,
+    "practice.spec.ts: fourth module is reachable from desktop, home and phone navigation": true,
+    "practice.spec.ts: wrong first answer, retry and refresh retain separate first-attempt evidence": true,
+    "practice.spec.ts: hints and direct reference are not independent successes": true,
+    "practice.spec.ts: context distinctions explain options and complete without inventing mastery": true,
+    "practice.spec.ts: open expression is self comparison rather than automated grading": true,
+    "practice.spec.ts: corrupt records can be cleared explicitly without touching courses": true,
+    "practice.spec.ts: unavailable storage stays usable and reports memory-only recording": true,
+    "practice.spec.ts: cross-tab updates stop stale edits from overwriting local evidence": true,
+    "visual-workspace.spec.ts: legacy picture lessons retain the full-page scene workspace": true,
+    "visual-workspace.spec.ts: picture search, complete details, zoom, recall and return keep learning usable": true,
+    "visual-workspace.spec.ts: concept cases retain keyboard glossary selection and comparison meanings": true
+  },
+  "root_cases": {
+    "learning.spec.ts: shared horizontal tree: act-family": true,
+    "learning.spec.ts: shared horizontal tree: re-prefix": true,
+    "learning.spec.ts: shared horizontal tree: bio-family": true,
+    "learning.spec.ts: shared horizontal tree: able-family": true,
+    "learning.spec.ts: shared horizontal tree: possible-family": true
+  },
+  "initial_browser_passed": 42,
+  "initial_browser_failed": 6,
+  "final_concept_stats": {
+    "startTime": "2026-11-27T03:55:47.891Z",
+    "duration": 212159.839,
+    "expected": 20,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "final_regression_stats": {
+    "startTime": "2026-11-27T03:59:26.231Z",
+    "duration": 425364.29,
+    "expected": 31,
+    "skipped": 0,
+    "unexpected": 4,
+    "flaky": 0
+  },
+  "root_stats": {
+    "startTime": "2026-11-27T04:11:16.281Z",
+    "duration": 205626.77300000002,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 4,
+    "flaky": 0
+  },
+  "root_recheck_stats": {
+    "startTime": "2026-11-27T04:17:51.358Z",
+    "duration": 29357.599000000002,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "targeted_rechecks": [
+    {
+      "recheck-last-report.json": {
+        "startTime": "2026-11-27T04:10:27.229Z",
+        "duration": 45117.565,
+        "expected": 0,
+        "skipped": 0,
+        "unexpected": 2,
+        "flaky": 0
+      }
+    },
+    {
+      "recheck-limited-report.json": {
+        "startTime": "2026-11-27T04:17:11.987Z",
+        "duration": 36018.972,
+        "expected": 2,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      }
+    },
+    {
+      "recheck-regression-report.json": {
+        "startTime": "2026-11-27T04:06:38.219Z",
+        "duration": 91153.33099999999,
+        "expected": 2,
+        "skipped": 0,
+        "unexpected": 2,
+        "flaky": 0
+      }
+    }
+  ],
+  "final_business_distinct_passed": 55,
+  "root_passed": 5
+}

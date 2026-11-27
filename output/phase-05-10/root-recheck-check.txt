@@ -1,0 +1,11 @@
+
+Running 4 tests using 1 worker
+
+(node:903067) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/learning.spec.ts:586:3 › shared horizontal tree: act-family (6.2s)
+  ✓  2 tests/e2e/learning.spec.ts:586:3 › shared horizontal tree: re-prefix (6.7s)
+  ✓  3 tests/e2e/learning.spec.ts:586:3 › shared horizontal tree: bio-family (3.9s)
+  ✓  4 tests/e2e/learning.spec.ts:586:3 › shared horizontal tree: able-family (6.9s)
+
+  4 passed (29.4s)

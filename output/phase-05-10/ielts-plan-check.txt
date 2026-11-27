@@ -1,0 +1,6 @@
+{
+  "cost": 102.86,
+  "jit": false,
+  "rows": 1,
+  "actual_ms": 109.311
+}

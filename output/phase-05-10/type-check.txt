@@ -1,0 +1,4 @@
+npm notice run wordtree-pro@0.2.0 typecheck
+npm notice run npm run typecheck --workspace @wordtree/web
+npm notice run @wordtree/web@0.2.0 typecheck
+npm notice run tsc --noEmit

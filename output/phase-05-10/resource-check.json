@@ -1,0 +1,12 @@
+{
+  "bounded_to_project_workers": true,
+  "worker_parents": 2,
+  "surviving_original_processes_verified_restored": 4,
+  "restoration_exit_codes": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "global_database_or_timeout_settings_changed": false
+}

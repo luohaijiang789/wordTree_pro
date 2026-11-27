@@ -92,7 +92,72 @@ class SceneImage(StrictModel):
     kind: Literal['ai-generated-illustration']
 
 
+class ConceptStep(StrictModel):
+    id: str = Field(pattern=r'^[a-z][a-z0-9-]{0,39}$')
+    title: str = Field(min_length=1, max_length=100)
+    explanation_en: str = Field(min_length=1, max_length=1200)
+    explanation_zh: str = Field(min_length=1, max_length=1200)
+    example_en: str = Field(min_length=1, max_length=600)
+    example_zh: str = Field(min_length=1, max_length=600)
+    words: list[str] = Field(min_length=1, max_length=12)
+
+
+class ConceptContrast(StrictModel):
+    left: str
+    right: str
+    distinction_en: str = Field(min_length=1, max_length=600)
+    distinction_zh: str = Field(min_length=1, max_length=600)
+
+
+class ConceptOption(StrictModel):
+    id: str = Field(pattern=r'^[a-z][a-z0-9-]{0,39}$')
+    text_en: str = Field(min_length=1, max_length=400)
+    explanation_zh: str = Field(min_length=1, max_length=600)
+
+
+class ConceptQuestion(StrictModel):
+    id: str = Field(pattern=r'^[a-z][a-z0-9-]{0,39}$')
+    prompt_en: str = Field(min_length=1, max_length=700)
+    prompt_zh: str = Field(min_length=1, max_length=700)
+    hint_zh: str = Field(min_length=1, max_length=500)
+    step_id: str
+    words: list[str] = Field(min_length=1, max_length=12)
+    options: list[ConceptOption] = Field(min_length=2, max_length=4)
+    answer: str
+
+    @model_validator(mode='after')
+    def valid_answer(self):
+        ids = [option.id for option in self.options]
+        if len(set(ids)) != len(ids) or self.answer not in ids:
+            raise ValueError('Concept answers must reference one unique option')
+        if len({option.text_en.casefold() for option in self.options}) != len(ids):
+            raise ValueError('Concept options must have distinct text')
+        return self
+
+
+class ConceptExpression(StrictModel):
+    prompt_zh: str = Field(min_length=1, max_length=700)
+    scaffold_en: str = Field(min_length=1, max_length=500)
+    reference_en: str = Field(min_length=1, max_length=1000)
+    reference_zh: str = Field(min_length=1, max_length=1000)
+    checklist: list[str] = Field(min_length=2, max_length=5)
+
+
+class ConceptGuide(StrictModel):
+    kind: Literal['process', 'comparison', 'system']
+    scenario_en: str = Field(min_length=1, max_length=1000)
+    scenario_zh: str = Field(min_length=1, max_length=1000)
+    takeaway_en: str = Field(min_length=1, max_length=400)
+    takeaway_zh: str = Field(min_length=1, max_length=400)
+    steps: list[ConceptStep] = Field(min_length=4, max_length=7)
+    contrasts: list[ConceptContrast] = Field(min_length=2, max_length=5)
+    questions: list[ConceptQuestion] = Field(min_length=4, max_length=8)
+    expression: ConceptExpression
+    evidence: list[HttpUrl] = Field(min_length=1, max_length=12)
+
+
 class DiagramDraft(StrictModel):
+    guide: ConceptGuide | None = None
     image: SceneImage | None = None
     tree: 'RuleTree | None' = None
     aliases: list[str] | None = Field(default=None, max_length=10)
@@ -155,6 +220,27 @@ class GroupDraft(StrictModel):
             raise ValueError('Dangling diagram edge')
         if self.diagram.aliases and (self.slug in self.diagram.aliases or any(not re.fullmatch(r'[a-z0-9-]{1,100}', alias) for alias in self.diagram.aliases)):
             raise ValueError('Aliases must be valid distinct course slugs')
+        if self.diagram.guide:
+            guide = self.diagram.guide
+            if self.diagram.kind not in ('flow', 'table') or self.diagram.tree or self.diagram.image:
+                raise ValueError('Concept guides need a flow or comparison diagram')
+            ids = [step.id for step in guide.steps]
+            question_ids = [question.id for question in guide.questions]
+            if len(ids) != len(set(ids)) or len(question_ids) != len(set(question_ids)):
+                raise ValueError('Concept step and question IDs must be unique')
+            covered = {normalize(word) for step in guide.steps for word in step.words}
+            if covered != words:
+                raise ValueError('Concept steps must cover exactly the course senses')
+            for step in guide.steps:
+                if len(set(map(normalize, step.words))) != len(step.words):
+                    raise ValueError('Concept step words must be distinct')
+            if any(normalize(c.left) not in words or normalize(c.right) not in words or normalize(c.left) == normalize(c.right) for c in guide.contrasts):
+                raise ValueError('Concept comparisons must reference two different course words')
+            for question in guide.questions:
+                if question.step_id not in ids or not set(map(normalize, question.words)) <= words:
+                    raise ValueError('Concept questions must reference current steps and words')
+            if any(url.scheme != 'https' for url in guide.evidence):
+                raise ValueError('Concept evidence must use HTTPS')
         if self.diagram.tree:
             tree = self.diagram.tree
             ids = {n.id for n in tree.nodes}

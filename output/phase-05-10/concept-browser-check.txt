@@ -1,0 +1,27 @@
+
+Running 20 tests using 1 worker
+
+(node:899407) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/e2e/concepts.spec.ts:21:3 › concept reading and glossary: cs/http-messages (15.6s)
+  ✓   2 tests/e2e/concepts.spec.ts:120:3 › concept decisions and expression: cs/http-messages (7.5s)
+  ✓   3 tests/e2e/concepts.spec.ts:21:3 › concept reading and glossary: cs/digital-neighborhood (6.5s)
+  ✓   4 tests/e2e/concepts.spec.ts:120:3 › concept decisions and expression: cs/digital-neighborhood (6.4s)
+  ✓   5 tests/e2e/concepts.spec.ts:21:3 › concept reading and glossary: cs/debugging-loop (6.3s)
+  ✓   6 tests/e2e/concepts.spec.ts:120:3 › concept decisions and expression: cs/debugging-loop (11.4s)
+  ✓   7 tests/e2e/concepts.spec.ts:21:3 › concept reading and glossary: ielts/resource-actions (10.4s)
+  ✓   8 tests/e2e/concepts.spec.ts:120:3 › concept decisions and expression: ielts/resource-actions (9.1s)
+  ✓   9 tests/e2e/concepts.spec.ts:21:3 › concept reading and glossary: toefl/water-cycle (6.8s)
+  ✓  10 tests/e2e/concepts.spec.ts:120:3 › concept decisions and expression: toefl/water-cycle (8.2s)
+  ✓  11 tests/e2e/concepts.spec.ts:21:3 › concept reading and glossary: toefl/research-evidence (14.8s)
+  ✓  12 tests/e2e/concepts.spec.ts:120:3 › concept decisions and expression: toefl/research-evidence (6.6s)
+  ✓  13 tests/e2e/concepts.spec.ts:21:3 › concept reading and glossary: ielts/urban-transport (6.4s)
+  ✓  14 tests/e2e/concepts.spec.ts:120:3 › concept decisions and expression: ielts/urban-transport (16.5s)
+  ✓  15 tests/e2e/concepts.spec.ts:194:1 › concept directory counts only concepts and supports direction filters and non-preview meaning search (21.1s)
+  ✓  16 tests/e2e/concepts.spec.ts:240:1 › wrong first decision, retry, hint and linked explanation remain distinct after refresh (10.9s)
+  ✓  17 tests/e2e/concepts.spec.ts:330:3 › relation overview remains keyboard accessible: http-messages (8.8s)
+  ✓  18 tests/e2e/concepts.spec.ts:330:3 › relation overview remains keyboard accessible: water-cycle (4.4s)
+  ✓  19 tests/e2e/concepts.spec.ts:357:1 › concept rounds keep older text records, handle corruption, and freeze on another tab update (4.4s)
+  ✓  20 tests/e2e/concepts.spec.ts:392:1 › unavailable storage still allows concept decisions and expression reference is not an objective score (2.1s)
+
+  20 passed (3.5m)

@@ -1,0 +1,39 @@
+{
+  "started_at": "2026-11-27T03:44:47.367290+00:00",
+  "pid": 896314,
+  "steps": [
+    {
+      "name": "preflight-final",
+      "exit_code": 0
+    },
+    {
+      "name": "typecheck-final",
+      "exit_code": 0
+    },
+    {
+      "name": "build-final",
+      "exit_code": 0
+    },
+    {
+      "name": "standalone-final",
+      "exit_code": 0
+    },
+    {
+      "name": "deploy-web-final",
+      "exit_code": 0
+    },
+    {
+      "name": "concept-browser-final",
+      "exit_code": 0
+    },
+    {
+      "name": "regression-browser-final",
+      "exit_code": 1
+    }
+  ],
+  "publication_retained": true,
+  "current": "regression-browser-final",
+  "result": "failed",
+  "error": "regression-browser-final failed; inspect its log",
+  "finished_at": "2026-11-27T04:06:34.886237+00:00"
+}

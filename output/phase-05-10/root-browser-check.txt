@@ -1,0 +1,152 @@
+
+Running 5 tests using 1 worker
+
+(node:901984) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 tests/e2e/learning.spec.ts:586:3 › shared horizontal tree: act-family (17.4s)
+(node:902104) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  2 tests/e2e/learning.spec.ts:586:3 › shared horizontal tree: re-prefix (55.7s)
+(node:902234) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  3 tests/e2e/learning.spec.ts:586:3 › shared horizontal tree: bio-family (37.5s)
+(node:902375) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  4 tests/e2e/learning.spec.ts:586:3 › shared horizontal tree: able-family (20.2s)
+(node:902472) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  5 tests/e2e/learning.spec.ts:586:3 › shared horizontal tree: possible-family (6.4s)
+
+
+  1) tests/e2e/learning.spec.ts:586:3 › shared horizontal tree: act-family ─────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: getByRole('dialog')
+    Expected: "true"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" getByRole('dialog') with timeout 5000ms
+      - waiting for getByRole('dialog')
+
+
+      596 |     );
+      597 |     const dialog = page.getByRole("dialog");
+    > 598 |     await expect(dialog).toHaveAttribute("data-rule-tree", "true");
+          |                          ^
+      599 |     const graph = dialog.locator(".map-viewport");
+      600 |     await expect(page.locator(".mermaid-map")).toHaveCount(1);
+      601 |     await expect(
+        at /home/admin/code/wordTree_pro/tests/e2e/learning.spec.ts:598:26
+
+    Error Context: test-results/learning-shared-horizontal-tree-act-family/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/learning-shared-horizontal-tree-act-family/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/learning-shared-horizontal-tree-act-family/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/e2e/learning.spec.ts:586:3 › shared horizontal tree: re-prefix ──────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.all: Test timeout of 30000ms exceeded.
+
+      647 |         positions[edge.source].x + positions[edge.source].width,
+      648 |       ).toBeLessThan(positions[edge.target].x);
+    > 649 |     for (const node of await graph.locator("g[data-word-index]").all()) {
+          |                                                                  ^
+      650 |       await expect(node.locator("br")).toHaveCount(1);
+      651 |       expect(await node.textContent()).not.toContain("/");
+      652 |       expect(await node.textContent()).not.toContain(" · ");
+        at /home/admin/code/wordTree_pro/tests/e2e/learning.spec.ts:649:66
+
+    Error Context: test-results/learning-shared-horizontal-tree-re-prefix/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/learning-shared-horizontal-tree-re-prefix/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/learning-shared-horizontal-tree-re-prefix/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) tests/e2e/learning.spec.ts:586:3 › shared horizontal tree: bio-family ─────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: getByRole('dialog')
+    Expected: "true"
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" getByRole('dialog') with timeout 5000ms
+      - waiting for getByRole('dialog')
+      - Test timeout of 30000ms exceeded.
+
+
+      596 |     );
+      597 |     const dialog = page.getByRole("dialog");
+    > 598 |     await expect(dialog).toHaveAttribute("data-rule-tree", "true");
+          |                          ^
+      599 |     const graph = dialog.locator(".map-viewport");
+      600 |     await expect(page.locator(".mermaid-map")).toHaveCount(1);
+      601 |     await expect(
+        at /home/admin/code/wordTree_pro/tests/e2e/learning.spec.ts:598:26
+
+    Error Context: test-results/learning-shared-horizontal-tree-bio-family/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/learning-shared-horizontal-tree-bio-family/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/learning-shared-horizontal-tree-bio-family/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) tests/e2e/learning.spec.ts:586:3 › shared horizontal tree: able-family ────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: getByRole('dialog')
+    Expected: "true"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" getByRole('dialog') with timeout 5000ms
+      - waiting for getByRole('dialog')
+
+
+      596 |     );
+      597 |     const dialog = page.getByRole("dialog");
+    > 598 |     await expect(dialog).toHaveAttribute("data-rule-tree", "true");
+          |                          ^
+      599 |     const graph = dialog.locator(".map-viewport");
+      600 |     await expect(page.locator(".mermaid-map")).toHaveCount(1);
+      601 |     await expect(
+        at /home/admin/code/wordTree_pro/tests/e2e/learning.spec.ts:598:26
+
+    Error Context: test-results/learning-shared-horizontal-tree-able-family/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/learning-shared-horizontal-tree-able-family/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/learning-shared-horizontal-tree-able-family/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4 failed
+    tests/e2e/learning.spec.ts:586:3 › shared horizontal tree: act-family ──────────────────────────
+    tests/e2e/learning.spec.ts:586:3 › shared horizontal tree: re-prefix ───────────────────────────
+    tests/e2e/learning.spec.ts:586:3 › shared horizontal tree: bio-family ──────────────────────────
+    tests/e2e/learning.spec.ts:586:3 › shared horizontal tree: able-family ─────────────────────────
+  1 passed (3.4m)

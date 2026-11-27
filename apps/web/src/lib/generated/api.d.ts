@@ -193,6 +193,100 @@ export interface components {
             /** Items */
             items: components["schemas"]["Collection"][];
         };
+        /** ConceptContrast */
+        ConceptContrast: {
+            /** Left */
+            left: string;
+            /** Right */
+            right: string;
+            /** Distinction En */
+            distinction_en: string;
+            /** Distinction Zh */
+            distinction_zh: string;
+        };
+        /** ConceptExpression */
+        ConceptExpression: {
+            /** Prompt Zh */
+            prompt_zh: string;
+            /** Scaffold En */
+            scaffold_en: string;
+            /** Reference En */
+            reference_en: string;
+            /** Reference Zh */
+            reference_zh: string;
+            /** Checklist */
+            checklist: string[];
+        };
+        /** ConceptGuide */
+        ConceptGuide: {
+            /**
+             * Kind
+             * @enum {string}
+             */
+            kind: "process" | "comparison" | "system";
+            /** Scenario En */
+            scenario_en: string;
+            /** Scenario Zh */
+            scenario_zh: string;
+            /** Takeaway En */
+            takeaway_en: string;
+            /** Takeaway Zh */
+            takeaway_zh: string;
+            /** Steps */
+            steps: components["schemas"]["ConceptStep"][];
+            /** Contrasts */
+            contrasts: components["schemas"]["ConceptContrast"][];
+            /** Questions */
+            questions: components["schemas"]["ConceptQuestion"][];
+            expression: components["schemas"]["ConceptExpression"];
+            /** Evidence */
+            evidence: string[];
+        };
+        /** ConceptOption */
+        ConceptOption: {
+            /** Id */
+            id: string;
+            /** Text En */
+            text_en: string;
+            /** Explanation Zh */
+            explanation_zh: string;
+        };
+        /** ConceptQuestion */
+        ConceptQuestion: {
+            /** Id */
+            id: string;
+            /** Prompt En */
+            prompt_en: string;
+            /** Prompt Zh */
+            prompt_zh: string;
+            /** Hint Zh */
+            hint_zh: string;
+            /** Step Id */
+            step_id: string;
+            /** Words */
+            words: string[];
+            /** Options */
+            options: components["schemas"]["ConceptOption"][];
+            /** Answer */
+            answer: string;
+        };
+        /** ConceptStep */
+        ConceptStep: {
+            /** Id */
+            id: string;
+            /** Title */
+            title: string;
+            /** Explanation En */
+            explanation_en: string;
+            /** Explanation Zh */
+            explanation_zh: string;
+            /** Example En */
+            example_en: string;
+            /** Example Zh */
+            example_zh: string;
+            /** Words */
+            words: string[];
+        };
         /** DiagramCluster */
         DiagramCluster: {
             /** Id */
@@ -204,6 +298,7 @@ export interface components {
         };
         /** DiagramDraft */
         DiagramDraft: {
+            guide?: components["schemas"]["ConceptGuide"] | null;
             image?: components["schemas"]["SceneImage"] | null;
             tree?: components["schemas"]["RuleTree"] | null;
             /** Aliases */
@@ -433,6 +528,13 @@ export interface components {
              * @default []
              */
             branch_labels: string[];
+            /** Concept Kind */
+            concept_kind?: ("process" | "comparison" | "system") | null;
+            /**
+             * Concept Questions
+             * @default 0
+             */
+            concept_questions: number;
         };
         /** LiveStatus */
         LiveStatus: {

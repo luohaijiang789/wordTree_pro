@@ -73,5 +73,7 @@
     "output/phase-06-02/unit-check.txt": "f78bad770457a394cbf0a4f9e1a18f0d424aeff4f9c3e5ca3835f12ad07dcda3",
     "output/phase-06-02/wrong-placement.png": "d16f60a11333cd4388d7f2a28a343cafe0c2e5f27255938637341a9b437cd423",
     "output/phase-06-02/audit-check.txt": "8b8f31a584bddd9cd4ab22ed9120df0b0b06361d5ab1c8f6166c4b5cab503c63"
-  }
+  },
+  "historical": true,
+  "source_commit": "5b934ec"
 }

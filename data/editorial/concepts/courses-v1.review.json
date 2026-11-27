@@ -1,0 +1,49 @@
+{
+  "bundle_sha256": "721b22d3d2c9cc63835fcd0671752f8aa35e40ac82a378f12e11e6f2cf5a756f",
+  "method": "project-source-check",
+  "reviewer_ref": "codex-project-source-check-2026-11-27-concept-cases",
+  "group_keys": [
+    "cs/http-messages/v3",
+    "cs/digital-neighborhood/v2",
+    "cs/debugging-loop/v1",
+    "ielts/resource-actions/v3",
+    "toefl/water-cycle/v3",
+    "toefl/research-evidence/v1",
+    "ielts/urban-transport/v1"
+  ],
+  "checks": {
+    "definitions": true,
+    "examples": true,
+    "morphology": true,
+    "origin_vs_mnemonic": true,
+    "visual_positions": true,
+    "provenance": true
+  },
+  "source_urls": [
+    "https://19january2021snapshot.epa.gov/recycle/reducing-and-reusing-basics_.html",
+    "https://developer.chrome.com/docs/devtools/javascript",
+    "https://developer.chrome.com/docs/devtools/javascript/breakpoints",
+    "https://developer.chrome.com/docs/devtools/sources",
+    "https://developer.mozilla.org/en-US/docs/Glossary/Cache",
+    "https://developer.mozilla.org/en-US/docs/Glossary/Database",
+    "https://developer.mozilla.org/en-US/docs/Glossary/Firewall",
+    "https://developer.mozilla.org/en-US/docs/Glossary/Port",
+    "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Messages",
+    "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+    "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+    "https://labwrite.ncsu.edu/res/scimethod.html",
+    "https://www.epa.gov/smm/sustainable-materials-management-non-hazardous-materials-and-waste-management-hierarchy",
+    "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/warr-strategy/The-waste-hierarchy",
+    "https://www.gov.uk/government/publications/local-transport-plans/local-transport-plans",
+    "https://www.gov.uk/guidance/national-planning-policy-framework-chapter-15-promoting-sustainable-transport-tr1-8",
+    "https://www.niehs.nih.gov/health/kids/topics/how-science-works/scientific-method",
+    "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle",
+    "https://www.postgresql.org/docs/19/tutorial-concepts.html",
+    "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables",
+    "https://www.sciencebuddies.org/science-fair-projects/student-workbook/beginner/define-your-variables",
+    "https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle",
+    "https://www.usgs.gov/water-science-school/science/infiltration-and-water-cycle",
+    "https://www.usgs.gov/water-science-school/water-cycle"
+  ],
+  "notes": "AI-assisted project concept/source review, not independent expert or learning-effect validation. Definitions, bilingual examples, cases, 31 guided steps, 28 questions with option-specific rationales, and seven expression tasks are original project writing. No source prose or diagrams copied. Morphology check means no new etymological claims. Visual-position check covers exact step/word/edge references; production visual/browser acceptance must still pass before this stage is complete. Research and commuting cases are fictional. HTTP transport details simplified, message body optional; water splits into alternative pathways; recycling acceptance and transport outcomes are conditional. TfL pages were unavailable and are not claimed as reviewed sources. Dictionary notation reused only where present in the existing pinned local cache; no invented syllables or phrase IPA. Distractors were revised to plausible within-course confusions (roles, data versus metadata, cache validity, observation versus inference, full-route access) rather than unrelated objects or formatting tricks. A pronunciation/sense audit removed the cached verb notation for record: the course uses its noun sense. Final count is 34 reused dictionary fields and 22 omitted fields, with the mismatch explicitly explained; no replacement pronunciation invented."
+}

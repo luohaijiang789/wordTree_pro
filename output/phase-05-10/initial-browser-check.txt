@@ -1,0 +1,231 @@
+
+Running 48 tests using 1 worker
+
+(node:889892) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   1 tests/e2e/concepts.spec.ts:21:3 › complete concept case: cs/http-messages (12.7s)
+(node:890157) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   2 tests/e2e/concepts.spec.ts:21:3 › complete concept case: cs/digital-neighborhood (28.3s)
+  ✓   3 tests/e2e/concepts.spec.ts:21:3 › complete concept case: cs/debugging-loop (17.7s)
+  ✓   4 tests/e2e/concepts.spec.ts:21:3 › complete concept case: ielts/resource-actions (17.1s)
+  ✘   5 tests/e2e/concepts.spec.ts:21:3 › complete concept case: toefl/water-cycle (56.2s)
+(node:891097) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   6 tests/e2e/concepts.spec.ts:21:3 › complete concept case: toefl/research-evidence (34.0s)
+(node:891556) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   7 tests/e2e/concepts.spec.ts:21:3 › complete concept case: ielts/urban-transport (7.7s)
+(node:891694) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   8 tests/e2e/concepts.spec.ts:167:1 › concept directory counts only concepts and supports direction filters and non-preview meaning search (11.8s)
+  ✓   9 tests/e2e/concepts.spec.ts:213:1 › wrong first decision, retry, hint and linked explanation remain distinct after refresh (7.8s)
+  ✓  10 tests/e2e/concepts.spec.ts:303:3 › relation overview remains keyboard accessible: http-messages (5.1s)
+  ✓  11 tests/e2e/concepts.spec.ts:303:3 › relation overview remains keyboard accessible: water-cycle (5.1s)
+  ✓  12 tests/e2e/concepts.spec.ts:330:1 › concept rounds keep older text records, handle corruption, and freeze on another tab update (4.2s)
+  ✓  13 tests/e2e/concepts.spec.ts:365:1 › unavailable storage still allows concept decisions and expression reference is not an objective score (2.7s)
+  ✓  14 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: supermarket-scene (20.5s)
+  ✓  15 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: cafe-scene (9.6s)
+  ✓  16 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: station-scene (6.6s)
+  ✓  17 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: park-scene (2.9s)
+  ✓  18 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: library-scene (4.0s)
+  ✓  19 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: laboratory-scene (3.7s)
+  ✓  20 tests/e2e/generated-scenes.spec.ts:104:1 › picture directory searches meanings and sends a selected scene into context practice (17.1s)
+  ✓  21 tests/e2e/generated-scenes.spec.ts:134:1 › failed scene image keeps a visible fallback and working word navigation (3.1s)
+  ✓  22 tests/e2e/generated-scenes.spec.ts:151:1 › a new distinction pack preserves the previous local round instead of overwriting it (5.0s)
+  ✓  23 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: body-map (6.3s)
+  ✓  24 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: room-map (4.1s)
+  ✓  25 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: mall-map (4.0s)
+  ✓  26 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: kitchen-map (3.9s)
+  ✓  27 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: airport-map (16.3s)
+  ✓  28 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: supermarket-scene (9.7s)
+  ✓  29 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: cafe-scene (6.5s)
+  ✓  30 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: station-scene (25.9s)
+  ✓  31 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: park-scene (25.9s)
+  ✓  32 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: library-scene (8.3s)
+  ✘  33 tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: laboratory-scene (35.7s)
+(node:893916) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  34 tests/e2e/picture-practice.spec.ts:128:1 › real desktop drag gives relevant wrong/correct feedback and preserves first attempt on reload (8.5s)
+(node:894107) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  35 tests/e2e/picture-practice.spec.ts:173:1 › Chinese hint, old records and other-tab conflict remain explicit (10.8s)
+  ✓  36 tests/e2e/picture-practice.spec.ts:217:1 › failed image pauses practice and retry restores blank targets (2.1s)
+  ✓  37 tests/e2e/picture-practice.spec.ts:234:1 › real phone touch drag matches a word without requiring HTML drag support (2.3s)
+  ✓  38 tests/e2e/practice.spec.ts:28:1 › fourth module is reachable from desktop, home and phone navigation (2.7s)
+  ✓  39 tests/e2e/practice.spec.ts:62:1 › wrong first answer, retry and refresh retain separate first-attempt evidence (2.5s)
+  ✓  40 tests/e2e/practice.spec.ts:91:1 › hints and direct reference are not independent successes (1.9s)
+  ✓  41 tests/e2e/practice.spec.ts:106:1 › context distinctions explain options and complete without inventing mastery (2.6s)
+  ✓  42 tests/e2e/practice.spec.ts:122:1 › open expression is self comparison rather than automated grading (2.1s)
+  ✓  43 tests/e2e/practice.spec.ts:140:1 › corrupt records can be cleared explicitly without touching courses (1.5s)
+  ✓  44 tests/e2e/practice.spec.ts:153:1 › unavailable storage stays usable and reports memory-only recording (1.3s)
+  ✓  45 tests/e2e/practice.spec.ts:169:1 › cross-tab updates stop stale edits from overwriting local evidence (2.0s)
+  ✓  46 tests/e2e/visual-workspace.spec.ts:12:1 › legacy picture lessons retain the full-page scene workspace (10.8s)
+  ✓  47 tests/e2e/visual-workspace.spec.ts:69:1 › picture search, complete details, zoom, recall and return keep learning usable (6.3s)
+  ✓  48 tests/e2e/visual-workspace.spec.ts:130:1 › concept cases retain keyboard glossary selection and comparison meanings (3.8s)
+
+
+  1) tests/e2e/concepts.spec.ts:21:3 › complete concept case: cs/http-messages ─────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 500
+
+      28 |       `/api/v1/learning/lessons/${group.collection_id}/${group.slug}`,
+      29 |     );
+    > 30 |     expect(result.status()).toBe(200);
+         |                             ^
+      31 |     const lesson = await result.json();
+      32 |     expect(lesson.version).toBe(group.version);
+      33 |     expect(lesson.diagram.guide).toEqual(group.diagram.guide);
+        at /home/admin/code/wordTree_pro/tests/e2e/concepts.spec.ts:30:29
+
+    Error Context: test-results/concepts-complete-concept-case-cs-http-messages/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/concepts-complete-concept-case-cs-http-messages/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/concepts-complete-concept-case-cs-http-messages/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/e2e/concepts.spec.ts:21:3 › complete concept case: toefl/water-cycle ────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error Context: test-results/concepts-complete-concept-case-toefl-water-cycle/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/concepts-complete-concept-case-toefl-water-cycle/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/concepts-complete-concept-case-toefl-water-cycle/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) tests/e2e/concepts.spec.ts:21:3 › complete concept case: toefl/research-evidence ──────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('.concept-word-example')
+    Expected substring: "Each observation records a seedling height."
+    Error: Test timeout of 30000ms exceeded.
+
+    Call log:
+      - Expect "toContainText" locator('.concept-word-example') with timeout 5000ms
+      - waiting for locator('.concept-word-example')
+      - Test timeout of 30000ms exceeded.
+
+
+      71 |         .click();
+      72 |       await expect(page.locator(".concept-glossary h2")).toHaveText(word.word);
+    > 73 |       await expect(page.locator(".concept-word-example")).toContainText(
+         |                                                           ^
+      74 |         word.example_en,
+      75 |       );
+      76 |       await expect(page.locator(".concept-word-meaning")).toHaveText(
+        at /home/admin/code/wordTree_pro/tests/e2e/concepts.spec.ts:73:59
+
+    Error Context: test-results/concepts-complete-concept-case-toefl-research-evidence/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/concepts-complete-concept-case-toefl-research-evidence/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/concepts-complete-concept-case-toefl-research-evidence/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) tests/e2e/concepts.spec.ts:21:3 › complete concept case: ielts/urban-transport ────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 500
+
+      28 |       `/api/v1/learning/lessons/${group.collection_id}/${group.slug}`,
+      29 |     );
+    > 30 |     expect(result.status()).toBe(200);
+         |                             ^
+      31 |     const lesson = await result.json();
+      32 |     expect(lesson.version).toBe(group.version);
+      33 |     expect(lesson.diagram.guide).toEqual(group.diagram.guide);
+        at /home/admin/code/wordTree_pro/tests/e2e/concepts.spec.ts:30:29
+
+    Error Context: test-results/concepts-complete-concept-case-ielts-urban-transport/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/concepts-complete-concept-case-ielts-urban-transport/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/concepts-complete-concept-case-ielts-urban-transport/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: laboratory-scene
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.focus: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('.picture-slot').first()
+
+
+      92 |     await chip.focus();
+      93 |     await page.keyboard.press("Enter");
+    > 94 |     await slots.first().focus();
+         |                         ^
+      95 |     await page.keyboard.press("Enter");
+      96 |     await expect(page.locator(".picture-feedback")).toContainText(
+      97 |       word.example_en,
+        at /home/admin/code/wordTree_pro/tests/e2e/picture-practice.spec.ts:94:25
+
+    Error Context: test-results/picture-practice-picture-b-a80e9-d-matching-laboratory-scene/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/picture-practice-picture-b-a80e9-d-matching-laboratory-scene/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/picture-practice-picture-b-a80e9-d-matching-laboratory-scene/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) tests/e2e/picture-practice.spec.ts:128:1 › real desktop drag gives relevant wrong/correct feedback and preserves first attempt on reload
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 500
+
+      37 |     `/api/v1/learning/lessons/${collection}/${slug}`,
+      38 |   );
+    > 39 |   expect(result.status()).toBe(200);
+         |                           ^
+      40 |   return result.json();
+      41 | }
+      42 | for (const g of groups)
+        at getLesson (/home/admin/code/wordTree_pro/tests/e2e/picture-practice.spec.ts:39:27)
+        at /home/admin/code/wordTree_pro/tests/e2e/picture-practice.spec.ts:132:18
+
+    Error Context: test-results/picture-practice-real-desk-67880-ves-first-attempt-on-reload/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/picture-practice-real-desk-67880-ves-first-attempt-on-reload/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/picture-practice-real-desk-67880-ves-first-attempt-on-reload/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6 failed
+    tests/e2e/concepts.spec.ts:21:3 › complete concept case: cs/http-messages ──────────────────────
+    tests/e2e/concepts.spec.ts:21:3 › complete concept case: toefl/water-cycle ─────────────────────
+    tests/e2e/concepts.spec.ts:21:3 › complete concept case: toefl/research-evidence ───────────────
+    tests/e2e/concepts.spec.ts:21:3 › complete concept case: ielts/urban-transport ─────────────────
+    tests/e2e/picture-practice.spec.ts:43:3 › picture blank canvas and keyboard matching: laboratory-scene
+    tests/e2e/picture-practice.spec.ts:128:1 › real desktop drag gives relevant wrong/correct feedback and preserves first attempt on reload
+  42 passed (9.7m)

@@ -1,0 +1,5 @@
+{
+  "cost": 42.15,
+  "jit": false,
+  "rows": 1
+}

@@ -1,0 +1,71 @@
+
+Running 4 tests using 1 worker
+
+(node:901072) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: supermarket-scene (17.2s)
+(node:901169) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  2 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: cafe-scene (16.5s)
+(node:901262) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  3 tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: station-scene (10.7s)
+  ✓  4 tests/e2e/visual-workspace.spec.ts:130:1 › concept cases retain keyboard glossary selection and comparison meanings (10.4s)
+
+
+  1) tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: supermarket-scene ──────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 500
+
+      24 |       `/api/v1/learning/lessons/${fixture.collection_id}/${fixture.slug}`,
+      25 |     );
+    > 26 |     expect(result.status()).toBe(200);
+         |                             ^
+      27 |     const lesson = await result.json();
+      28 |     expect(lesson.category).toBe("pictures");
+      29 |     const asset = await request.get(lesson.diagram.image.path);
+        at /home/admin/code/wordTree_pro/tests/e2e/generated-scenes.spec.ts:26:29
+
+    Error Context: test-results/generated-scenes-generated-picture-scene-supermarket-scene/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/generated-scenes-generated-picture-scene-supermarket-scene/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/generated-scenes-generated-picture-scene-supermarket-scene/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: cafe-scene ─────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 500
+
+      24 |       `/api/v1/learning/lessons/${fixture.collection_id}/${fixture.slug}`,
+      25 |     );
+    > 26 |     expect(result.status()).toBe(200);
+         |                             ^
+      27 |     const lesson = await result.json();
+      28 |     expect(lesson.category).toBe("pictures");
+      29 |     const asset = await request.get(lesson.diagram.image.path);
+        at /home/admin/code/wordTree_pro/tests/e2e/generated-scenes.spec.ts:26:29
+
+    Error Context: test-results/generated-scenes-generated-picture-scene-cafe-scene/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/generated-scenes-generated-picture-scene-cafe-scene/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/generated-scenes-generated-picture-scene-cafe-scene/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: supermarket-scene ───────────
+    tests/e2e/generated-scenes.spec.ts:17:3 › generated picture scene: cafe-scene ──────────────────
+  2 passed (1.5m)
